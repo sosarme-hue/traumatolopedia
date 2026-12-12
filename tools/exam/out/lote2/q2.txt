@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/la-marcha-humana-y-el-equilibrio/|fase de balanceo
+Q: A velocidad normal, ¿qué proporción aproximada del ciclo de la marcha ocupa la fase de apoyo?
+= Alrededor del 60 %, frente a un 40 % de balanceo
+- Alrededor del 40 %, frente a un 60 % de balanceo
+- Alrededor del 50 %, igual que la fase de balanceo
+- Alrededor del 80 %, frente a un 20 % de balanceo
+X: La fase de apoyo ocupa en torno al 60 % del ciclo y el balanceo el 40 %, con dos periodos de doble apoyo de un 10 % cada uno. No se reparte al 50 % porque el doble apoyo pertenece a la fase de apoyo; al correr desaparece y aparece una fase de vuelo.
+q: At normal speed, what approximate proportion of the gait cycle does the stance phase take up?
+= About 60%, compared with 40% swing
+- About 40%, compared with 60% swing
+- About 50%, the same as the swing phase
+- About 80%, compared with 20% swing
+x: The stance phase takes up around 60% of the cycle and swing 40%, with two double-support periods of about 10% each. It is not split 50/50 because double support belongs to stance; when running it disappears and a flight phase appears.
+
+@anatomia-exploracion|est|anatomia/la-marcha-humana-y-el-equilibrio/|Debilidad o dolor del glúteo medio
+Q: Mujer de 70 años con artrosis de cadera derecha: al apoyar sobre la pierna derecha, la pelvis cae hacia el lado izquierdo. ¿Qué músculo explica este patrón de marcha?
+= El glúteo medio derecho
+- El cuádriceps derecho
+- El tibial anterior derecho
+- El psoas ilíaco izquierdo
+X: Es una marcha de Trendelenburg, por debilidad o dolor del glúteo medio, que en el apoyo medio evita que la pelvis caiga hacia el lado contrario. El tibial anterior se asocia al pie caído (marcha en steppage), no a la caída de la pelvis.
+q: A 70-year-old woman with right hip osteoarthritis: when she stands on her right leg, her pelvis drops towards the left side. Which muscle explains this gait pattern?
+= The right gluteus medius
+- The right quadriceps
+- The right tibialis anterior
+- The left iliopsoas
+x: This is a Trendelenburg gait, due to weakness or pain of the gluteus medius, which in mid-stance stops the pelvis dropping towards the opposite side. Tibialis anterior is linked to foot drop (steppage gait), not to pelvic drop.
+
+@anatomia-exploracion|fis|anatomia/la-marcha-humana-y-el-equilibrio/|avanza a la vez que ella
+Q: Un paciente con artrosis de cadera derecha empieza a usar un bastón. ¿Qué indicación le da el fisioterapeuta?
+= Llevarlo en la mano izquierda y avanzarlo a la vez que la pierna derecha
+- Llevarlo en la mano derecha y avanzarlo a la vez que la pierna derecha
+- Llevarlo en la mano izquierda y avanzarlo a la vez que la pierna izquierda
+- Llevarlo en la mano derecha y avanzarlo antes de mover ninguna pierna
+X: El bastón se lleva en la mano contraria a la pierna dolorosa y avanza a la vez que ella, lo que reduce la carga sobre la cadera afectada. Llevarlo en el mismo lado, el error más frecuente, no descarga la cadera de la misma forma.
+q: A patient with right hip osteoarthritis is starting to use a walking stick. What instruction does the physiotherapist give?
+= Hold it in the left hand and move it forward together with the right leg
+- Hold it in the right hand and move it forward together with the right leg
+- Hold it in the left hand and move it forward together with the left leg
+- Hold it in the right hand and move it forward before moving either leg
+x: The stick is held in the hand opposite the painful leg and moves forward together with it, which reduces the load on the affected hip. Holding it on the same side, the most common mistake, does not offload the hip in the same way.
+
+@fracturas-urgencias|est|sintomas/dolor-de-cuello/|no hace falta ninguna imagen
+Q: Adulto con dolor de cuello mecánico de dos semanas, sin traumatismo ni señales de alarma. ¿Qué prueba de imagen está indicada?
+= Ninguna por ahora, porque no cambia el tratamiento
+- Una radiografía cervical en dos proyecciones
+- Una resonancia magnética cervical preferente
+- Una TC cervical para descartar fractura
+X: Sin traumatismo y sin señales de alarma no hace falta ninguna imagen en las primeras semanas: no cambia el tratamiento y puede alarmar con hallazgos banales, como la artrosis presente en la mayoría de las personas mayores de 50 años. La radiografía tampoco está indicada en esta situación.
+q: An adult with two weeks of mechanical neck pain, no trauma and no red flags. Which imaging test is indicated?
+= None for now, because it does not change management
+- A two-view cervical spine X-ray
+- An urgent-priority cervical MRI scan
+- A cervical CT scan to rule out fracture
+x: Without trauma or red flags no imaging is needed in the first weeks: it does not change treatment and may cause alarm with trivial findings, such as the osteoarthritis present in most people over 50. An X-ray is not indicated in this situation either.
+
+@fracturas-urgencias|est|sintomas/dolor-de-cuello/|arteritis de células gigantes
+Q: Mujer de 74 años con dolor y rigidez de cuello y hombros, malestar general, dolor de cabeza de reciente aparición y molestias al masticar. ¿Qué actitud es la más adecuada?
+= Valoración urgente por posible arteritis de células gigantes
+- Fisioterapia cervical y revisión en seis semanas
+- Resonancia cervical programada por posible mielopatía
+- Analgesia y collarín blando durante dos semanas
+X: Dolor y rigidez de hombros y cuello en mayores de 50 con malestar general sugiere polimialgia; si además hay cefalea nueva, molestias al masticar o alteraciones visuales, puede ser una arteritis de células gigantes y es urgente. La mielopatía se manifiesta con torpeza de manos e inestabilidad, no con estos síntomas.
+q: A 74-year-old woman has neck and shoulder pain and stiffness, general malaise, a recent-onset headache and discomfort when chewing. What is the most appropriate course of action?
+= Urgent assessment for possible giant cell arteritis
+- Neck physiotherapy and review in six weeks
+- Routine cervical MRI for possible myelopathy
+- Analgesia and a soft collar for two weeks
+x: Shoulder and neck pain and stiffness in over-50s with malaise suggests polymyalgia; if there is also a new headache, jaw discomfort on chewing or visual disturbance, it may be giant cell arteritis and is urgent. Myelopathy presents with clumsy hands and unsteadiness, not these symptoms.
+
+@fracturas-urgencias|est|sintomas/dolor-de-cuello/|bastante específica pero poco sensible
+Q: Sobre la maniobra de Spurling en la sospecha de radiculopatía cervical, ¿qué afirmación es correcta?
+= Es bastante específica pero poco sensible
+- Es muy sensible pero poco específica
+- Confirma por sí sola el diagnóstico de radiculopatía
+- Sirve sobre todo para detectar una mielopatía
+X: La maniobra de Spurling (extensión, inclinación y compresión hacia el lado doloroso) es bastante específica pero poco sensible, y se interpreta junto a otras maniobras; ninguna sirve sola. Los signos de mielopatía son otros: reflejos vivos, Hoffmann, clonus o Babinski.
+q: Regarding Spurling's test in suspected cervical radiculopathy, which statement is correct?
+= It is fairly specific but not very sensitive
+- It is very sensitive but not very specific
+- On its own it confirms a diagnosis of radiculopathy
+- It is mainly used to detect myelopathy
+x: Spurling's test (extension, side-bending and compression towards the painful side) is fairly specific but not very sensitive, and is interpreted together with other tests; none is enough alone. The signs of myelopathy are different: brisk reflexes, Hoffmann's sign, clonus or Babinski.
+
+@fracturas-urgencias|est|lesiones/fracturas-por-fragilidad/|oportunidad de prevención
+Q: Mujer de 58 años que tropieza en la calle, cae sobre la mano extendida y sufre una fractura de la extremidad distal del radio. Además de tratar la fractura, ¿qué debe hacerse?
+= Estudiar la osteoporosis y el riesgo de nuevas fracturas
+- Nada más, porque a su edad no se considera fragilidad
+- Indicar reposo para evitar nuevas caídas este año
+- Esperar a una segunda fractura antes de estudiarla
+X: La fractura de la extremidad distal del radio suele ser la primera fractura por fragilidad, hacia los 50-65 años, y es una oportunidad de prevención: el riesgo de nueva fractura es máximo en los dos primeros años. El reposo es contraproducente, porque la inactividad debilita y aumenta las caídas.
+q: A 58-year-old woman trips in the street, falls on her outstretched hand and sustains a distal radius fracture. Besides treating the fracture, what should be done?
+= Investigate osteoporosis and the risk of further fractures
+- Nothing else, because at her age it is not considered fragility
+- Advise rest to avoid further falls this year
+- Wait for a second fracture before investigating
+x: A distal radius fracture is often the first fragility fracture, at around 50-65 years, and is an opportunity for prevention: the risk of a new fracture is highest in the first two years. Rest is counterproductive, because inactivity weakens and increases falls.
+
+@fracturas-urgencias|est|lesiones/fracturas-por-fragilidad/|efecto rebote
+Q: ¿Qué precaución específica tiene el denosumab cuando se usa para prevenir nuevas fracturas por fragilidad?
+= No debe suspenderse sin pasar a otro fármaco
+- Debe suspenderse siempre a los tres años
+- Solo puede usarse tras un bisfosfonato oral
+- Está contraindicado tras una fractura de cadera
+X: El denosumab no se debe suspender sin pasar a otro fármaco por el efecto rebote, con riesgo de fracturas vertebrales múltiples. La pausa tras 3-5 años se valora con los bisfosfonatos, no con el denosumab.
+q: What specific precaution applies to denosumab when used to prevent further fragility fractures?
+= It should not be stopped without switching to another drug
+- It must always be stopped after three years
+- It can only be used after an oral bisphosphonate
+- It is contraindicated after a hip fracture
+x: Denosumab should not be stopped without switching to another drug because of the rebound effect, with a risk of multiple vertebral fractures. A drug holiday after 3-5 years is considered with bisphosphonates, not with denosumab.
+
+@fracturas-urgencias|fis|lesiones/fracturas-por-fragilidad/|Sedestación y bipedestación el día siguiente
+Q: Tras operar una fractura de cadera en una persona mayor, ¿qué se busca en la fase precoz de la rehabilitación?
+= Sentarse y ponerse de pie al día siguiente y caminar con andador
+- Reposo en cama hasta que el dolor desaparezca del todo
+- Iniciar la marcha sin ayudas a partir de la sexta semana
+- Ejercicios de impacto moderado para estimular el hueso
+X: En la fase precoz, desde el primer día, se busca la sedestación y la bipedestación el día siguiente a la cirugía y la marcha con andador, para prevenir delirium, úlceras y trombosis. Tener a la persona mayor encamada días «hasta que deje de doler» es precisamente lo que no hay que hacer.
+q: After surgery for a hip fracture in an older person, what is the aim of the early phase of rehabilitation?
+= Sitting and standing the day after surgery and walking with a frame
+- Bed rest until the pain has completely gone
+- Starting to walk without aids from the sixth week
+- Moderate-impact exercise to stimulate the bone
+x: In the early phase, from day one, the aim is sitting and standing the day after surgery and walking with a frame, to prevent delirium, pressure ulcers and thrombosis. Keeping an older person in bed for days "until it stops hurting" is exactly what should be avoided.
+
+@hombro-codo-mano|est|lesiones/dedo-en-martillo/|Férula que mantiene la articulación recta
+Q: Hombre de 28 años que juega a balonmano: tras un balonazo en la punta del anular no puede estirar activamente la última articulación, aunque sí con la otra mano. La radiografía no muestra fractura. ¿Cuál es el tratamiento?
+= Férula continua que mantenga la interfalángica distal recta 6-8 semanas
+- Sindactilia con el dedo vecino durante dos semanas
+- Sutura quirúrgica del tendón extensor en los primeros días
+- Férula solo nocturna y movilidad libre durante el día
+X: El dedo en martillo tendinoso cerrado se trata con una férula que mantiene la articulación recta de forma continua 6-8 semanas, seguida de 2-4 semanas de uso nocturno. La cirugía se reserva para heridas abiertas y algunas fracturas con subluxación; en el tendinoso cerrado no aporta ventajas claras.
+q: A 28-year-old handball player: after the ball strikes the tip of his ring finger he cannot actively straighten the last joint, although he can with the other hand. The X-ray shows no fracture. What is the treatment?
+= A continuous splint holding the distal interphalangeal joint straight for 6-8 weeks
+- Buddy strapping to the neighbouring finger for two weeks
+- Surgical repair of the extensor tendon in the first few days
+- A night-only splint with free movement during the day
+x: A closed tendinous mallet finger is treated with a splint holding the joint straight continuously for 6-8 weeks, followed by 2-4 weeks of night-time use. Surgery is reserved for open wounds and some fractures with subluxation; in closed tendinous cases it offers no clear advantage.
+
+@hombro-codo-mano|fis|lesiones/dedo-en-martillo/|apoyar el dedo plano sobre una mesa
+Q: La enfermera enseña a un paciente con dedo en martillo a lavar la piel bajo la férula. ¿Qué instrucción es correcta?
+= Retirarla con el dedo apoyado plano sobre una mesa, sin dejar caer la punta
+- Retirarla y flexionar suavemente la punta para que no se ponga rígida
+- No retirarla nunca, aunque la piel se macere o se blanquee
+- Retirarla solo por la noche, cuando el dedo está en reposo
+X: Para limpiar la piel hay que apoyar el dedo plano sobre una mesa, retirar la férula, lavar, secar y volver a colocarla siempre con la punta recta. La articulación no debe doblarse ni una sola vez: si se dobla, el tendón puede volver a separarse y el periodo de férula vuelve a contar.
+q: The nurse is teaching a patient with mallet finger how to wash the skin under the splint. Which instruction is correct?
+= Remove it with the finger resting flat on a table, without letting the tip drop
+- Remove it and gently bend the tip so that it does not stiffen
+- Never remove it, even if the skin becomes macerated or blanched
+- Remove it only at night, when the finger is at rest
+x: To clean the skin, rest the finger flat on a table, remove the splint, wash, dry and put it back on, always with the tip straight. The joint must not bend even once: if it does, the tendon may separate again and the splinting period starts over.
+
+@hombro-codo-mano|est|lesiones/dedo-en-martillo/|es una fractura abierta
+Q: En un niño, una lesión que parece un dedo en martillo pero con sangre bajo la uña y la uña levantada debe hacer sospechar:
+= Una fractura de Seymour, que es una fractura abierta
+- Un dedo en martillo tendinoso que se trata con férula
+- Un dedo de jersey por rotura del flexor profundo
+- Una luxación simple de la interfalángica distal
+X: La fractura de Seymour es una lesión fisaria abierta, con la uña arrancada o el lecho ungueal atrapado: exige lavado, antibiótico y a menudo cirugía, y se deriva a urgencias el mismo día. En el dedo de jersey falla la flexión de la punta, no la extensión.
+q: In a child, an injury that looks like a mallet finger but with blood under the nail and a lifted nail should raise suspicion of:
+= A Seymour fracture, which is an open fracture
+- A tendinous mallet finger treated with a splint
+- A jersey finger due to rupture of the deep flexor
+- A simple dislocation of the distal interphalangeal joint
+x: A Seymour fracture is an open physeal injury, with the nail avulsed or the nail bed trapped: it needs washout, antibiotics and often surgery, and is referred to A&E the same day. In jersey finger it is flexion of the tip that fails, not extension.
+
+@tobillo-pie|est|lesiones/fractura-de-calcaneo/|fracturas de la columna
+Q: Tras una caída de pie desde un andamio con fractura de calcáneo, ¿qué lesión asociada hay que buscar siempre?
+= Una fractura vertebral, sobre todo toracolumbar
+- Una rotura del tendón de Aquiles
+- Una lesión del nervio peroneo común
+- Una luxación de los tendones tibiales
+X: Alrededor de un 10 % de las fracturas de calcáneo se asocian a fracturas vertebrales, sobre todo de la transición toracolumbar, por la misma carga axial; el dolor del pie puede enmascarar el de la espalda. También son frecuentes las fracturas bilaterales, de meseta o pilón tibial, pelvis o muñeca.
+q: After landing on the feet in a fall from scaffolding with a calcaneal fracture, which associated injury must always be looked for?
+= A vertebral fracture, especially thoracolumbar
+- An Achilles tendon rupture
+- A common peroneal nerve injury
+- A dislocation of the tibialis tendons
+x: Around 10% of calcaneal fractures are associated with vertebral fractures, especially at the thoracolumbar junction, from the same axial load; foot pain can mask back pain. Bilateral fractures and tibial plateau, pilon, pelvic or wrist fractures are also common.
+
+@tobillo-pie|est|lesiones/fractura-de-calcaneo/|Un Böhler muy disminuido
+Q: ¿Qué indica un ángulo de Böhler muy disminuido en la radiografía lateral de una fractura de calcáneo?
+= Hundimiento de la carilla posterior y peor pronóstico
+- Fractura extraarticular de la tuberosidad con buen pronóstico
+- Fractura de la apófisis anterior por torcedura en inversión
+- Integridad de la articulación subastragalina
+X: El ángulo de Böhler (normal, unos 20-40°) disminuye cuando la carilla posterior se hunde; un Böhler muy disminuido indica una fractura más grave y peor pronóstico. Las fracturas extraarticulares, al contrario, tienen mejor pronóstico.
+q: What does a markedly reduced Böhler's angle on the lateral X-ray of a calcaneal fracture indicate?
+= Depression of the posterior facet and a worse prognosis
+- An extra-articular tuberosity fracture with a good prognosis
+- An anterior process fracture from an inversion sprain
+- An intact subtalar joint
+x: Böhler's angle (normally about 20-40°) falls when the posterior facet is depressed; a markedly reduced Böhler's angle indicates a more severe fracture and a worse prognosis. Extra-articular fractures, by contrast, have a better prognosis.
+
+@tobillo-pie|est|lesiones/fractura-de-calcaneo/|evita complicaciones graves de la herida
+Q: Hombre de 52 años, fumador y con diabetes mal controlada, con una fractura intraarticular desplazada de calcáneo (Sanders III). ¿Qué opción es la más razonable?
+= Tratamiento conservador, sin apoyo varias semanas y movilización precoz
+- Reducción abierta urgente por abordaje lateral extenso
+- Artrodesis subastragalina primaria en las primeras horas
+- Yeso sin movilizar el tobillo hasta la consolidación
+X: En una persona fumadora, con diabetes o mala circulación, el tratamiento conservador evita complicaciones graves de la herida, y los ensayos no muestran una ventaja general de la cirugía en las fracturas desplazadas. Inmovilizar el tobillo sin moverlo es un error: mover pronto el tobillo y los dedos sin apoyar evita la rigidez.
+q: A 52-year-old man who smokes and has poorly controlled diabetes has a displaced intra-articular calcaneal fracture (Sanders III). What is the most reasonable option?
+= Non-operative treatment, non-weight-bearing for several weeks with early mobilisation
+- Urgent open reduction through an extensile lateral approach
+- Primary subtalar arthrodesis within the first few hours
+- A cast without moving the ankle until union
+x: In someone who smokes, has diabetes or poor circulation, non-operative treatment avoids serious wound complications, and trials show no overall advantage of surgery in displaced fractures. Immobilising the ankle without moving it is a mistake: early ankle and toe movement without weight-bearing prevents stiffness.
+
+@cadera-rodilla|est|enfermedades/choque-femoroacetabular-y-lesiones-del-labrum/|Varón joven deportista
+Q: El choque femoroacetabular tipo cam se caracteriza por:
+= Exceso de hueso en la unión cabeza-cuello femoral, típico del varón joven deportista
+- Cobertura acetabular excesiva, típica de la mujer de mediana edad
+- Acetábulo poco profundo que cubre poco la cabeza femoral
+- Pérdida de esfericidad por necrosis avascular de la cabeza femoral
+X: En el tipo cam la unión cabeza-cuello femoral pierde su forma esférica por un exceso de hueso, que cizalla el cartílago anterosuperior; es más frecuente en varones jóvenes deportistas. La cobertura excesiva en mujeres de mediana edad corresponde al tipo pincer, y el acetábulo poco cubriente a la displasia.
+q: Cam-type femoroacetabular impingement is characterised by:
+= Excess bone at the femoral head-neck junction, typical of young male athletes
+- Excessive acetabular coverage, typical of middle-aged women
+- A shallow acetabulum that covers too little of the femoral head
+- Loss of sphericity due to avascular necrosis of the femoral head
+x: In cam type, the femoral head-neck junction loses its spherical shape because of excess bone, which shears the anterosuperior cartilage; it is more common in young male athletes. Excessive coverage in middle-aged women is pincer type, and an undercovering acetabulum is dysplasia.
+
+@cadera-rodilla|est|enfermedades/choque-femoroacetabular-y-lesiones-del-labrum/|muy sensible pero poco específica
+Q: Respecto a la maniobra FADIR (flexión, aducción y rotación interna) en la sospecha de choque femoroacetabular, ¿qué es cierto?
+= Si es negativa hace menos probable el choque, pero si es positiva no lo confirma
+- Si es positiva confirma el choque y justifica la artroscopia
+- Es muy específica, pero su sensibilidad es baja
+- Solo es valorable si la resonancia muestra una rotura del labrum
+X: La FADIR es muy sensible pero poco específica: negativa hace menos probable el choque, pero positiva no lo confirma porque también duele en otras patologías de la cadera. Además, las roturas del labrum son frecuentes en personas sin dolor, por lo que la imagen tampoco decide sola.
+q: Regarding the FADIR test (flexion, adduction and internal rotation) in suspected femoroacetabular impingement, which is true?
+= A negative test makes impingement less likely, but a positive test does not confirm it
+- A positive test confirms impingement and justifies arthroscopy
+- It is very specific, but its sensitivity is low
+- It can only be interpreted if MRI shows a labral tear
+x: FADIR is very sensitive but not very specific: a negative result makes impingement less likely, but a positive one does not confirm it because it is also painful in other hip conditions. Labral tears are also common in people without pain, so imaging does not decide on its own either.
+
+@cadera-rodilla|est|enfermedades/choque-femoroacetabular-y-lesiones-del-labrum/|al menos 3 meses
+Q: Futbolista de 24 años con dolor inguinal al estar mucho tiempo sentado y al girar, FADIR positiva, deformidad cam en la radiografía y sin signos de artrosis. ¿Cuál es el tratamiento inicial?
+= Fisioterapia dirigida durante al menos 3 meses y adaptación de la actividad
+- Artroscopia de cadera precoz para prevenir la artrosis
+- Infiltraciones repetidas de corticoide cada mes
+- Abandono definitivo del deporte de competición
+X: La primera línea es la educación, la adaptación de la actividad y la fisioterapia con fortalecimiento de cadera y tronco durante al menos 3 meses; la artroscopia se valora si persisten dolor y limitación tras 3-6 meses. No se ha demostrado que operar la deformidad prevenga la artrosis.
+q: A 24-year-old footballer has groin pain when sitting for long periods and when twisting, a positive FADIR test, a cam deformity on X-ray and no signs of osteoarthritis. What is the initial treatment?
+= Targeted physiotherapy for at least 3 months and activity modification
+- Early hip arthroscopy to prevent osteoarthritis
+- Repeated monthly corticosteroid injections
+- Permanently giving up competitive sport
+x: First-line treatment is education, activity modification and physiotherapy strengthening the hip and trunk for at least 3 months; arthroscopy is considered if pain and limitation persist after 3-6 months. Operating on the deformity has not been shown to prevent osteoarthritis.
+
+@hueso-infeccion-tumores|est|enfermedades/artrosis-vision-general/|sin pruebas de imagen
+Q: Mujer de 61 años con dolor de rodilla al caminar y subir escaleras que mejora con el reposo, y rigidez matutina de 15 minutos. Según la guía NICE, ¿cómo se establece el diagnóstico de artrosis?
+= Clínicamente, sin necesidad de pruebas de imagen
+- Con una resonancia magnética de la rodilla
+- Con una radiografía en carga obligatoria
+- Con análisis de sangre y de líquido sinovial
+X: NICE NG226 recomienda diagnosticar la artrosis sin pruebas de imagen en personas de 45 años o más con dolor relacionado con la actividad y rigidez matutina de 30 minutos o menos. La radiografía se reserva para dudas, síntomas atípicos o si se plantea cirugía, y la resonancia no está indicada para el diagnóstico.
+q: A 61-year-old woman has knee pain on walking and climbing stairs that improves with rest, and 15 minutes of morning stiffness. According to NICE guidance, how is osteoarthritis diagnosed?
+= Clinically, without the need for imaging
+- With an MRI scan of the knee
+- With a mandatory weight-bearing X-ray
+- With blood tests and synovial fluid analysis
+x: NICE NG226 recommends diagnosing osteoarthritis without imaging in people aged 45 or over with activity-related pain and morning stiffness of 30 minutes or less. X-rays are reserved for diagnostic doubt, atypical symptoms or when surgery is being considered, and MRI is not indicated for diagnosis.
+
+@hueso-infeccion-tumores|est|enfermedades/artrosis-vision-general/|Salvo bloqueo mecánico verdadero
+Q: ¿Qué lugar ocupa la artroscopia de lavado o desbridamiento en la artrosis de rodilla?
+= No está recomendada, salvo un bloqueo mecánico verdadero
+- Es el tratamiento de elección antes de la prótesis
+- Está indicada si fracasan los AINE tópicos
+- Está indicada en los brotes con derrame articular
+X: La artroscopia de lavado o desbridamiento no está recomendada en la artrosis: en el ensayo de Moseley no fue mejor que una cirugía simulada. Los brotes con derrame se tratan con medidas como la infiltración de corticoide a corto plazo, no con artroscopia.
+q: What is the role of arthroscopic lavage or debridement in knee osteoarthritis?
+= It is not recommended, except for true mechanical locking
+- It is the treatment of choice before joint replacement
+- It is indicated if topical NSAIDs fail
+- It is indicated in flares with joint effusion
+x: Arthroscopic lavage or debridement is not recommended in osteoarthritis: in Moseley's trial it was no better than sham surgery. Flares with effusion are managed with measures such as a short-term corticosteroid injection, not arthroscopy.
+
+@hueso-infeccion-tumores|fis|enfermedades/artrosis-vision-general/|vuelve a su nivel en 24 horas
+Q: Durante un programa de ejercicio terapéutico para la artrosis de rodilla, ¿qué nivel de dolor se considera aceptable para seguir progresando?
+= Hasta 5 sobre 10 durante el ejercicio, si vuelve a su nivel en 24 horas
+- Ningún dolor: hay que parar en cuanto aparezca cualquier molestia
+- Cualquier dolor, aunque persista aumentado varios días después
+- Hasta 8 sobre 10, siempre que ceda con analgésicos
+X: Se acepta un dolor de hasta 5 sobre 10 durante el ejercicio que vuelve a su nivel en 24 horas. Parar ante cualquier molestia favorece el miedo a moverse y la inactividad, que empeoran el dolor y la función; un brote obliga solo a reducir la carga unos días.
+q: In a therapeutic exercise programme for knee osteoarthritis, what level of pain is considered acceptable for continuing to progress?
+= Up to 5 out of 10 during exercise, if it returns to baseline within 24 hours
+- No pain at all: stop as soon as any discomfort appears
+- Any pain, even if it stays worse for several days afterwards
+- Up to 8 out of 10, as long as it settles with painkillers
+x: Pain of up to 5 out of 10 during exercise that returns to baseline within 24 hours is acceptable. Stopping at any discomfort encourages fear of movement and inactivity, which worsen pain and function; a flare only means reducing the load for a few days.
+
+@columna|est|columna/hernia-discal-cervical-y-radiculopatia-cervical/|cada raíz sale por encima
+Q: En la columna cervical, ¿a qué raíz afecta habitualmente una hernia del disco C5-C6?
+= A la raíz C6
+- A la raíz C5
+- A la raíz C7
+- A la raíz C8
+X: En el cuello cada raíz sale por encima de la vértebra de su mismo número, de modo que la hernia C5-C6 irrita la raíz C6 y la C6-C7, la raíz C7. Es al revés que en la columna lumbar, de ahí el error de elegir C5.
+q: In the cervical spine, which nerve root is usually affected by a C5-C6 disc herniation?
+= The C6 root
+- The C5 root
+- The C7 root
+- The C8 root
+x: In the neck each root exits above the vertebra of the same number, so a C5-C6 herniation irritates the C6 root and a C6-C7 herniation the C7 root. This is the opposite of the lumbar spine, hence the mistake of choosing C5.
+
+@columna|est|columna/hernia-discal-cervical-y-radiculopatia-cervical/|Extensión del codo (tríceps)
+Q: Hombre de 47 años con dolor que baja por la cara posterior del brazo hasta el dedo medio, debilidad para extender el codo y reflejo tricipital disminuido. ¿Qué raíz está afectada?
+= C7
+- C5
+- C6
+- C8
+X: La raíz C7 produce dolor en la cara posterior del brazo y el dedo medio, debilidad de la extensión del codo (tríceps) y disminución del reflejo tricipital. La C6 afecta al pulgar y al índice, con reflejos bicipital y estilorradial.
+q: A 47-year-old man has pain running down the back of the arm to the middle finger, weakness of elbow extension and a reduced triceps reflex. Which root is affected?
+= C7
+- C5
+- C6
+- C8
+x: The C7 root causes pain in the back of the arm and the middle finger, weakness of elbow extension (triceps) and a reduced triceps reflex. C6 affects the thumb and index finger, with the biceps and brachioradialis reflexes.
+
+@columna|est|columna/hernia-discal-cervical-y-radiculopatia-cervical/|No hace falta imagen
+Q: Mujer de 42 años con dolor en el brazo de tres semanas de evolución y hormigueo en el pulgar, sin déficit motor ni banderas rojas. ¿Qué actitud es la adecuada?
+= Tratamiento conservador con actividad y analgesia, sin resonancia por ahora
+- Resonancia urgente y derivación a neurocirugía
+- Collarín rígido durante tres meses
+- Infiltración transforaminal cervical como primera medida
+X: En las primeras semanas, sin déficit motor relevante ni banderas rojas, no hace falta imagen y la mayoría (75-90 %) mejora sin cirugía. El collarín, como mucho, unos días o pocas semanas: usarlo más debilita y retrasa la recuperación.
+q: A 42-year-old woman has had arm pain for three weeks with tingling in the thumb, no motor deficit and no red flags. What is the appropriate approach?
+= Conservative treatment with activity and analgesia, no MRI for now
+- Urgent MRI and referral to neurosurgery
+- A rigid collar for three months
+- A cervical transforaminal injection as the first step
+x: In the first weeks, with no significant motor deficit or red flags, no imaging is needed and most people (75-90%) improve without surgery. A collar should be used for a few days or weeks at most: longer use weakens the muscles and delays recovery.
+
+@infantil-deporte|est|infantil/pronacion-dolorosa/|fracasa menos veces en el primer intento
+Q: Niña de 2 años que deja de mover el brazo tras ser levantada de la mano; lo mantiene colgando, con el codo algo flexionado y la palma hacia abajo, sin hinchazón ni deformidad. ¿Qué se recomienda?
+= Reducir con la maniobra de hiperpronación, sin radiografía previa
+- Radiografía de codo antes de cualquier maniobra
+- Yeso braquiopalmar durante tres semanas
+- Cabestrillo y antiinflamatorios durante una semana
+X: Con una historia típica, el diagnóstico de pronación dolorosa es clínico y no hace falta radiografía. La hiperpronación fracasa menos veces en el primer intento que la supinación-flexión, y tras la reducción no hace falta yeso.
+q: A 2-year-old girl stops moving her arm after being lifted by the hand; she holds it hanging down, with the elbow slightly bent and the palm facing down, with no swelling or deformity. What is recommended?
+= Reduction with the hyperpronation manoeuvre, without a prior X-ray
+- An elbow X-ray before any manoeuvre
+- An above-elbow cast for three weeks
+- A sling and anti-inflammatories for one week
+x: With a typical history, pulled elbow is a clinical diagnosis and no X-ray is needed. Hyperpronation fails less often at the first attempt than supination-flexion, and no cast is needed after reduction.
+
+@infantil-deporte|est|infantil/pronacion-dolorosa/|fracaso de dos o tres intentos de reducción
+Q: Ante una posible pronación dolorosa, ¿cuándo está indicado hacer una radiografía?
+= Si hubo caída, hinchazón o dolor óseo localizado, o tras dos o tres intentos fallidos
+- Siempre, antes de intentar la primera maniobra
+- Solo si el niño tiene menos de un año
+- Solo si es el segundo episodio en el mismo brazo
+X: La radiografía sirve para descartar una fractura cuando hay caída, hinchazón, hematoma, dolor óseo localizado, edad atípica o fracaso de dos o tres intentos de reducción. Los episodios repetidos son frecuentes y, si son idénticos, no la requieren por sí mismos.
+q: In a possible pulled elbow, when is an X-ray indicated?
+= If there was a fall, swelling or localised bony tenderness, or after two or three failed attempts
+- Always, before attempting the first manoeuvre
+- Only if the child is under one year old
+- Only if it is the second episode in the same arm
+x: An X-ray is used to rule out a fracture when there has been a fall, swelling, bruising, localised bony tenderness, an atypical age or failure of two or three reduction attempts. Recurrent episodes are common and, if identical, do not require one in themselves.
+
+@infantil-deporte|est|deporte/la-deportista-lesiones-triada-y-deficit-energetico/|no tratan la causa
+Q: Una deportista tiene amenorrea por déficit energético relativo (REDs). ¿Qué papel tienen los anticonceptivos orales?
+= No tratan la causa ni han demostrado mejorar la masa ósea
+- Son el tratamiento de elección para proteger el hueso
+- Restablecen la disponibilidad energética en pocas semanas
+- Permiten seguir entrenando igual sin cambiar la dieta
+X: Los anticonceptivos orales no tratan la causa, no han demostrado mejorar la masa ósea en la amenorrea hipotalámica y el sangrado que producen da una falsa sensación de normalidad. La base del tratamiento es corregir la disponibilidad energética comiendo más y, si hace falta, entrenando menos.
+q: A female athlete has amenorrhoea due to relative energy deficiency in sport (REDs). What is the role of the oral contraceptive pill?
+= It does not treat the cause and has not been shown to improve bone mass
+- It is the treatment of choice to protect bone
+- It restores energy availability within a few weeks
+- It allows her to keep training the same without changing her diet
+x: The pill does not treat the cause, has not been shown to improve bone mass in hypothalamic amenorrhoea, and the bleeding it causes gives a false sense of normality. The basis of treatment is correcting energy availability by eating more and, if necessary, training less.
+
+@infantil-deporte|est|deporte/la-deportista-lesiones-triada-y-deficit-energetico/|puntuación Z
+Q: Corredora de 19 años con cinco meses sin regla y una segunda fractura por estrés. Se solicita una densitometría: ¿qué valor se utiliza para interpretarla?
+= La puntuación Z, que la compara con personas de su edad
+- La puntuación T, que la compara con adultos jóvenes
+- El FRAX, que estima su riesgo de fractura a 10 años
+- El índice de masa corporal ajustado a la talla
+X: En personas jóvenes se usa la puntuación Z, no la T; en deportistas de impacto una Z inferior a -1 ya preocupa, porque su hueso debería ser más denso que el de la población general. La escala T y el FRAX se emplean en adultos mayores para la osteoporosis.
+q: A 19-year-old runner has had no periods for five months and a second stress fracture. A bone density scan is requested: which value is used to interpret it?
+= The Z-score, which compares her with people of her age
+- The T-score, which compares her with young adults
+- FRAX, which estimates her 10-year fracture risk
+- Body mass index adjusted for height
+x: In young people the Z-score is used, not the T-score; in impact athletes a Z-score below -1 is already a concern, because their bone should be denser than that of the general population. The T-score and FRAX are used in older adults for osteoporosis.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-muneca/|cerrar el puño del todo
+Q: Mientras lleva el yeso por una fractura de la extremidad distal del radio, ¿cuál es el ejercicio más importante?
+= Cerrar el puño del todo y abrir la mano por completo varias veces cada hora
+- Mantener la mano quieta en cabestrillo para no mover la fractura
+- Apretar con fuerza una masilla terapéutica desde el primer día
+- Apoyar el peso del cuerpo sobre la mano escayolada
+X: Desde el primer día hay que mover lo que queda libre, y el ejercicio más importante es cerrar el puño del todo y abrir la mano por completo, además de mover hombro y codo. Llevar el brazo en cabestrillo todo el tiempo favorece la rigidez del hombro; la masilla corresponde a la fase de fortalecimiento.
+q: While wearing a cast for a distal radius fracture, what is the most important exercise?
+= Making a full fist and opening the hand completely several times every hour
+- Keeping the hand still in a sling so as not to move the fracture
+- Squeezing therapy putty hard from the first day
+- Taking body weight through the hand in the cast
+x: From day one, whatever is free should be moved, and the most important exercise is making a full fist and opening the hand completely, as well as moving the shoulder and elbow. Wearing a sling all the time encourages shoulder stiffness; putty belongs to the strengthening phase.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-muneca/|Urgencias el mismo día
+Q: Mujer de 69 años con un yeso de antebrazo desde hace dos días que llama a la consulta de enfermería: dolor creciente pese a la analgesia, dedos hinchados y morados y hormigueo. ¿Qué debe aconsejarle la enfermera?
+= Acudir a urgencias el mismo día
+- Elevar la mano y esperar a la revisión programada
+- Tomar un antiinflamatorio y llamar si sigue igual en una semana
+- Retirar ella misma el yeso en casa
+X: Dolor creciente bajo el yeso, dedos hinchados, pálidos o morados y hormigueo pueden indicar un yeso demasiado apretado o un síndrome compartimental: urgencias el mismo día. Esperar a la revisión retrasa una complicación que puede ser grave.
+q: A 69-year-old woman who has had a forearm cast for two days phones the nurse: increasing pain despite painkillers, swollen purple fingers and tingling. What should the nurse advise?
+= Go to A&E the same day
+- Elevate the hand and wait for the scheduled review
+- Take an anti-inflammatory and call back if unchanged in a week
+- Remove the cast herself at home
+x: Increasing pain under the cast, swollen, pale or purple fingers and tingling may indicate a cast that is too tight or compartment syndrome: A&E the same day. Waiting for the review delays a complication that can be serious.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-muneca/|programa de ejercicios en casa bien enseñado
+Q: ¿Qué indican los ensayos sobre la fisioterapia supervisada en las fracturas de muñeca sin complicaciones?
+= Un programa en casa bien enseñado consigue resultados parecidos
+- La fisioterapia presencial diaria es claramente superior
+- La electroterapia y los ultrasonidos aceleran la consolidación
+- Más sesiones presenciales mejoran la fuerza final de prensión
+X: En fracturas sin complicaciones, un programa de ejercicios en casa bien enseñado consigue resultados parecidos a la fisioterapia supervisada, que sí tiene sentido si hay rigidez importante, complicaciones o la persona no puede seguir sola el programa. No hay pruebas de que ultrasonidos, láser o electroterapia aceleren la consolidación.
+q: What do trials show about supervised physiotherapy for uncomplicated wrist fractures?
+= A well-taught home programme achieves similar results
+- Daily face-to-face physiotherapy is clearly superior
+- Electrotherapy and ultrasound speed up bone healing
+- More face-to-face sessions improve final grip strength
+x: In uncomplicated fractures, a well-taught home exercise programme achieves results similar to supervised physiotherapy, which does make sense if there is marked stiffness, complications or the person cannot follow the programme alone. There is no evidence that ultrasound, laser or electrotherapy speed up healing.
+
+@fracturas-urgencias|est|urgencias/sospecha-de-lesion-de-la-columna-tras-un-accidente/|no colocar collarines
+Q: Un testigo atiende a un motorista consciente que se queja del cuello tras un accidente. Según las guías de primeros auxilios, ¿qué debe hacer?
+= Llamar al 112, mantener la cabeza en la postura en que está y no colocar collarín
+- Quitarle el casco enseguida para explorarle el cuello
+- Ayudarle a ponerse de pie para comprobar si puede andar
+- Colocarle un collarín improvisado con una toalla enrollada
+X: Las guías del Consejo Europeo de Resucitación (2021) recomiendan mantener la cabeza en la postura en que esté, sujetándola si hace falta, y no colocar collarines por parte de testigos. El casco no se quita salvo que impida respirar o reanimar.
+q: A bystander is helping a conscious motorcyclist who complains of neck pain after an accident. According to first aid guidelines, what should they do?
+= Call 112, keep the head in the position it is in and not apply a collar
+- Remove the helmet straight away to examine the neck
+- Help him stand up to check whether he can walk
+- Apply an improvised collar using a rolled-up towel
+x: The European Resuscitation Council guidelines (2021) recommend keeping the head in the position it is in, supporting it if needed, and that bystanders should not apply collars. The helmet is not removed unless it prevents breathing or resuscitation.
+
+@fracturas-urgencias|est|urgencias/sospecha-de-lesion-de-la-columna-tras-un-accidente/|urgencias hospitalarias para TC
+Q: Hombre de 78 años que se cae en casa desde su propia altura, se golpea la cabeza y refiere dolor cervical leve; camina sin ayuda. ¿Qué actitud es la correcta?
+= Valoración en urgencias hospitalarias el mismo día para hacer una TC
+- Analgesia y revisión en atención primaria en una semana
+- Radiografía cervical programada si el dolor persiste
+- Collarín blando y fisioterapia sin más pruebas
+X: Tener 65 años o más es un factor de alto riesgo en la regla canadiense, y en mayores una caída desde la propia altura es causa frecuente de fractura de odontoides: urgencias hospitalarias para TC el mismo día. Caminar sin ayuda no descarta la lesión en esta edad.
+q: A 78-year-old man falls at home from standing height, hits his head and reports mild neck pain; he walks unaided. What is the correct approach?
+= Same-day hospital A&E assessment for a CT scan
+- Analgesia and review by his GP in a week
+- A routine cervical X-ray if the pain persists
+- A soft collar and physiotherapy without further tests
+x: Being 65 or over is a high-risk factor in the Canadian C-spine rule, and in older people a fall from standing height is a common cause of odontoid fracture: hospital A&E for CT the same day. Walking unaided does not rule out injury at this age.
+
+@fracturas-urgencias|est|urgencias/sospecha-de-lesion-de-la-columna-tras-un-accidente/|tensión arterial baja con pulso lento
+Q: Tras un traumatismo con lesión medular cervical, ¿qué cuadro sugiere un shock neurogénico?
+= Hipotensión con pulso lento y piel caliente y seca
+- Hipotensión con pulso rápido y piel fría y sudorosa
+- Hipertensión con pulso lento y respiración irregular
+- Tensión normal con fiebre alta y rigidez de nuca
+X: El shock neurogénico se presenta con tensión arterial baja con pulso lento y piel caliente y seca, en lesiones por encima de la sexta vértebra dorsal. La hipotensión con taquicardia y piel fría orienta, en cambio, a un shock hemorrágico.
+q: After trauma with a cervical spinal cord injury, which picture suggests neurogenic shock?
+= Low blood pressure with a slow pulse and warm, dry skin
+- Low blood pressure with a fast pulse and cold, sweaty skin
+- High blood pressure with a slow pulse and irregular breathing
+- Normal blood pressure with a high fever and neck stiffness
+x: Neurogenic shock presents with low blood pressure, a slow pulse and warm, dry skin, in injuries above the sixth thoracic vertebra. Hypotension with tachycardia and cold skin points instead to haemorrhagic shock.
+
+@pruebas-tratamientos-farmacos|est|pruebas/gammagrafia-osea-y-pet/|lesiones líticas puras pueden no captar
+Q: ¿En cuál de estas enfermedades es poco útil la gammagrafía ósea?
+= Mieloma múltiple
+- Enfermedad ósea de Paget
+- Metástasis de cáncer de próstata
+- Osteoma osteoide
+X: En el mieloma la gammagrafía es poco útil porque las lesiones líticas puras pueden no captar; se prefieren la TC de cuerpo entero de baja dosis, la RM o la PET-TC. En el Paget, en cambio, muestra bien la extensión de la enfermedad.
+q: In which of these conditions is a bone scan of little use?
+= Multiple myeloma
+- Paget's disease of bone
+- Prostate cancer metastases
+- Osteoid osteoma
+x: In myeloma a bone scan is of little use because purely lytic lesions may not take up tracer; low-dose whole-body CT, MRI or PET-CT are preferred. In Paget's disease, by contrast, it shows the extent of disease well.
+
+@pruebas-tratamientos-farmacos|est|pruebas/gammagrafia-osea-y-pet/|Normal durante 1-2 años tras la cirugía
+Q: Hombre de 68 años con una prótesis de rodilla colocada hace 8 meses, sin dolor ni signos de infección. Una gammagrafía hecha por otro motivo muestra captación alrededor de la prótesis. ¿Cómo se interpreta?
+= Puede ser normal durante 1-2 años tras la cirugía
+- Confirma un aflojamiento séptico de la prótesis
+- Obliga a un recambio protésico preferente
+- Indica metástasis periprotésicas que hay que biopsiar
+X: La captación alrededor de una prótesis es normal durante 1-2 años tras la cirugía (más en la rodilla); después puede indicar aflojamiento o infección. Una captación aumentada significa que el hueso está activo, no que haya infección ni cáncer, y se interpreta con la clínica.
+q: A 68-year-old man had a knee replacement 8 months ago and has no pain or signs of infection. A bone scan done for another reason shows uptake around the prosthesis. How should it be interpreted?
+= It may be normal for 1-2 years after surgery
+- It confirms septic loosening of the prosthesis
+- It requires an urgent-priority revision
+- It indicates periprosthetic metastases needing biopsy
+x: Uptake around a prosthesis is normal for 1-2 years after surgery (longer in the knee); after that it may indicate loosening or infection. Increased uptake means the bone is active, not that there is infection or cancer, and it is interpreted alongside the clinical picture.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-rodilla/|el ejercicio debe intentarse antes
+Q: ¿Qué mostró el ensayo de Skou y colaboradores (NEJM, 2015) sobre la prótesis de rodilla frente a un programa no quirúrgico?
+= La prótesis mejoró más, con más efectos adversos graves, y la mayoría del grupo no quirúrgico no se operó al año
+- La prótesis no aportó ninguna mejoría adicional frente al ejercicio
+- El programa no quirúrgico fue superior en dolor y función al año
+- Casi todo el grupo no quirúrgico necesitó operarse en el primer año
+X: El grupo operado mejoró más en la escala KOOS, pero con más efectos adversos graves (24 frente a 6), y unas tres cuartas partes del grupo no quirúrgico no se operaron y mejoraron de forma relevante. Respalda que la prótesis es eficaz, pero que el ejercicio debe intentarse antes.
+q: What did the trial by Skou and colleagues (NEJM, 2015) show about knee replacement versus a non-surgical programme?
+= Replacement improved outcomes more, with more serious adverse events, and most of the non-surgical group had not had surgery at one year
+- Replacement gave no additional improvement over exercise
+- The non-surgical programme was superior for pain and function at one year
+- Almost all the non-surgical group needed surgery within the first year
+x: The surgical group improved more on the KOOS score, but with more serious adverse events (24 versus 6), and about three quarters of the non-surgical group did not have surgery and improved meaningfully. It supports replacement being effective, but exercise should be tried first.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-rodilla/|no se deben dar antibióticos
+Q: Mujer de 73 años con una prótesis de rodilla de hace 3 años que consulta en atención primaria por dolor creciente, rodilla roja y caliente y fiebre. ¿Qué es lo correcto?
+= Derivar urgente sin dar antibióticos antes de que el equipo especialista tome muestras
+- Iniciar un antibiótico oral de amplio espectro y revisar en una semana
+- Infiltrar un corticoide intraarticular para calmar la inflamación
+- Pedir una resonancia programada antes de derivar
+X: Una rodilla protésica caliente, roja, con fiebre o supuración se deriva de forma urgente el mismo día, y no se deben dar antibióticos «a ciegas» antes de que el especialista tome muestras, porque dificultan el diagnóstico de la infección. Infiltrar corticoide ante una posible infección sería peligroso.
+q: A 73-year-old woman with a 3-year-old knee replacement sees her GP with increasing pain, a red, hot knee and fever. What is correct?
+= Refer urgently without giving antibiotics before the specialist team takes samples
+- Start a broad-spectrum oral antibiotic and review in a week
+- Give an intra-articular corticosteroid injection to settle the inflammation
+- Request a routine MRI before referring
+x: A hot, red prosthetic knee with fever or discharge is referred urgently the same day, and antibiotics should not be given "blind" before the specialist takes samples, because they make the infection harder to diagnose. Injecting a steroid into a possibly infected joint would be dangerous.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/protesis-de-rodilla/|es difícil de recuperar
+Q: Tras una prótesis de rodilla, ¿por qué se insiste en no abandonar los ejercicios de flexión en las primeras semanas?
+= Porque la flexión que no se gana en los primeros dos o tres meses es difícil de recuperar
+- Porque la flexión solo se puede trabajar mientras se toma la tromboprofilaxis
+- Porque después de la sexta semana la prótesis ya no permite doblar la rodilla
+- Porque la flexión precoz es la principal medida para evitar la infección
+X: Abandonar los ejercicios tras las primeras semanas es un error frecuente: la flexión que no se gana en los primeros dos o tres meses es difícil de recuperar. Si la rigidez no progresa a las 6 semanas se deriva de forma preferente, y a veces requiere movilización bajo anestesia.
+q: After a knee replacement, why is it stressed that flexion exercises must not be abandoned in the first weeks?
+= Because flexion not gained in the first two or three months is difficult to recover
+- Because flexion can only be worked on while taking thromboprophylaxis
+- Because after the sixth week the prosthesis no longer allows the knee to bend
+- Because early flexion is the main measure to prevent infection
+x: Giving up the exercises after the first few weeks is a common mistake: flexion not gained in the first two or three months is difficult to recover. If stiffness is not improving at 6 weeks, referral is urgent-priority, and manipulation under anaesthesia is sometimes needed.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/prevencion-de-la-trombosis-en-traumatologia/|varias veces cada hora
+Q: ¿Qué medida sencilla de prevención de la trombosis se enseña al paciente antes de una prótesis de cadera?
+= Mover los tobillos arriba y abajo varias veces cada hora y levantarse pronto
+- Mantener la pierna operada inmóvil y elevada los primeros días
+- Limitar la ingesta de líquidos para reducir la hinchazón
+- Permanecer sentado con las piernas cruzadas para mejorar el retorno venoso
+X: Levantarse y caminar el mismo día o al día siguiente, mover los tobillos («bombeo» del pie) varias veces cada hora y beber lo suficiente reducen la estasis venosa. Mantener la pierna inmóvil favorece precisamente la estasis, uno de los factores de Virchow.
+q: What simple thrombosis-prevention measure is taught to patients before a hip replacement?
+= Moving the ankles up and down several times every hour and getting up early
+- Keeping the operated leg still and elevated for the first few days
+- Limiting fluid intake to reduce swelling
+- Sitting with the legs crossed to improve venous return
+x: Getting up and walking on the same or next day, moving the ankles (foot "pumping") several times every hour and drinking enough reduce venous stasis. Keeping the leg still promotes stasis, one of Virchow's factors.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/prevencion-de-la-trombosis-en-traumatologia/|enfermedad arterial periférica
+Q: Sobre las medias de compresión gradual en la tromboprofilaxis tras cirugía, ¿qué es cierto?
+= No añaden beneficio si ya se usa heparina y están contraindicadas en la enfermedad arterial periférica
+- Son tan eficaces como la heparina y pueden sustituirla siempre
+- Están especialmente indicadas en la enfermedad arterial periférica
+- Son la medida de elección en todos los pacientes con prótesis
+X: El ensayo GAPS no encontró beneficio añadido de las medias cuando ya se usaba heparina; pueden lesionar la piel y están contraindicadas en la enfermedad arterial periférica. Confiar solo en las medias cuando puede usarse un fármaco es un error frecuente.
+q: Regarding graduated compression stockings in thromboprophylaxis after surgery, which is true?
+= They add no benefit if heparin is already used and are contraindicated in peripheral arterial disease
+- They are as effective as heparin and can always replace it
+- They are particularly indicated in peripheral arterial disease
+- They are the measure of choice in all patients with a joint replacement
+x: The GAPS trial found no added benefit from stockings when heparin was already being used; they can damage the skin and are contraindicated in peripheral arterial disease. Relying only on stockings when a drug can be used is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/prevencion-de-la-trombosis-en-traumatologia/|28-35 días
+Q: Mujer de 70 años intervenida de una prótesis total de cadera programada, sin contraindicaciones. ¿Cuánto dura habitualmente la profilaxis farmacológica de la trombosis?
+= Unas 4-5 semanas
+- Solo durante el ingreso hospitalario
+- Unas 2 semanas, como en la rodilla
+- Tres meses como mínimo
+X: Tras una prótesis de cadera programada la profilaxis farmacológica se mantiene unas 4-5 semanas (28-35 días), porque el riesgo dura varias semanas; en la prótesis de rodilla suele ser de unas 2 semanas. Dejarla antes de tiempo al sentirse bien es un error frecuente.
+q: A 70-year-old woman has had an elective total hip replacement and has no contraindications. How long does pharmacological thromboprophylaxis usually last?
+= About 4-5 weeks
+- Only during the hospital stay
+- About 2 weeks, as for the knee
+- At least three months
+x: After an elective hip replacement, pharmacological prophylaxis is continued for about 4-5 weeks (28-35 days), because the risk lasts several weeks; for knee replacement it is usually about 2 weeks. Stopping early because one feels well is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-cirugia-ortopedica-y-fracturas-abiertas/|60 minutos previos a la incisión
+Q: ¿Cuál es la pauta correcta de profilaxis antibiótica en una prótesis de rodilla programada?
+= Cefazolina en los 60 minutos previos a la incisión, sin prolongarla más de 24 horas
+- Cefazolina al cerrar la herida y durante 7 días
+- Antibiótico oral desde 3 días antes de la cirugía
+- Cefazolina mientras se mantenga el drenaje
+X: La profilaxis se hace con una cefalosporina de primera generación en los 60 minutos previos a la incisión, repitiéndola si la cirugía es larga, en dosis única o hasta 24 horas. Los drenajes no justifican prolongarla, y alargarla aumenta resistencias y diarrea por C. difficile.
+q: What is the correct antibiotic prophylaxis regimen for an elective knee replacement?
+= Cefazolin within the 60 minutes before incision, not continued beyond 24 hours
+- Cefazolin at wound closure and for 7 days
+- An oral antibiotic starting 3 days before surgery
+- Cefazolin for as long as the drain remains in
+x: Prophylaxis uses a first-generation cephalosporin within the 60 minutes before incision, repeated if surgery is long, as a single dose or for up to 24 hours. Drains do not justify prolonging it, and longer courses increase resistance and C. difficile diarrhoea.
+
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-cirugia-ortopedica-y-fracturas-abiertas/|idealmente en la primera hora
+Q: Motorista de 30 años con una fractura abierta de tibia, herida de 12 cm y lesión extensa de partes blandas (tipo IIIA de Gustilo-Anderson). ¿Qué es correcto respecto al antibiótico?
+= Darlo lo antes posible, idealmente en la primera hora, con cobertura frente a gramnegativos
+- Esperar a la TC para clasificar bien la fractura antes de darlo
+- Darlo solo después de la limpieza quirúrgica en quirófano
+- Basta una cefalosporina de primera generación, como en el tipo I
+X: En la fractura abierta el antibiótico es urgente, idealmente en la primera hora; en las de tipo III se añade cobertura frente a gramnegativos. Retrasarlo mientras se esperan pruebas de imagen es un error, y el retraso se asocia a más infecciones profundas.
+q: A 30-year-old motorcyclist has an open tibial fracture with a 12 cm wound and extensive soft-tissue injury (Gustilo-Anderson type IIIA). What is correct regarding antibiotics?
+= Give them as soon as possible, ideally within the first hour, with Gram-negative cover
+- Wait for the CT scan to classify the fracture properly before giving them
+- Give them only after surgical debridement in theatre
+- A first-generation cephalosporin alone is enough, as in type I
+x: In an open fracture antibiotics are urgent, ideally within the first hour; in type III fractures Gram-negative cover is added. Delaying them while waiting for imaging is a mistake, and delay is associated with more deep infections.
+
+@guias-historia|est|novedades/ingenieria-tisular-de-cartilago-y-menisco/|defecto focal y sintomático
+Q: ¿Qué perfil de paciente es el típico candidato a técnicas de ingeniería tisular del cartílago, como el implante de condrocitos autólogos?
+= Persona joven con un defecto focal sintomático y la rodilla estable y alineada
+- Persona mayor con artrosis generalizada de ambas rodillas
+- Cualquier persona con artrosis de rodilla en grado 4 de Kellgren-Lawrence
+- Persona con rodilla inestable que no desea reconstrucción ligamentosa
+X: El perfil típico es una persona joven o de mediana edad, en general menor de 50 años, con un defecto focal y sintomático de cartílago y la rodilla estable y alineada. Estas técnicas no son un tratamiento de la artrosis generalizada, que se trata con ejercicio, educación, peso y, si fracasan, prótesis.
+q: What patient profile is the typical candidate for cartilage tissue engineering techniques, such as autologous chondrocyte implantation?
+= A young person with a focal symptomatic defect and a stable, well-aligned knee
+- An older person with generalised osteoarthritis of both knees
+- Anyone with Kellgren-Lawrence grade 4 knee osteoarthritis
+- A person with an unstable knee who does not want ligament reconstruction
+x: The typical profile is a young or middle-aged person, generally under 50, with a focal symptomatic cartilage defect and a stable, well-aligned knee. These techniques are not a treatment for generalised osteoarthritis, which is managed with exercise, education, weight control and, if these fail, joint replacement.
+
+@guias-historia|est|novedades/ingenieria-tisular-de-cartilago-y-menisco/|mejoró más el dolor y la función
+Q: En defectos de cartílago de 3 cm² o más en el cóndilo femoral, ¿qué mostró el ensayo SUMMIT (2014)?
+= El implante de condrocitos sobre membrana (MACI) mejoró más el dolor y la función que la microfractura a los 2 años
+- La microfractura fue superior al MACI a los 2 años
+- No hubo diferencias entre MACI y microfractura a los 15 años
+- Las células madre inyectadas regeneraron el cartílago artrósico
+X: En SUMMIT, el MACI mejoró más el dolor y la función (KOOS) que la microfractura a los 2 años, y la ventaja se mantuvo a 5 años. La ausencia de diferencias a 15 años corresponde al ensayo noruego de Knutsen con ACI de primera generación.
+q: What did the SUMMIT trial (2014) show in cartilage defects of 3 cm² or more on the femoral condyle?
+= Matrix-applied chondrocyte implantation (MACI) improved pain and function more than microfracture at 2 years
+- Microfracture was superior to MACI at 2 years
+- There was no difference between MACI and microfracture at 15 years
+- Injected stem cells regenerated osteoarthritic cartilage
+x: In SUMMIT, MACI improved pain and function (KOOS) more than microfracture at 2 years, and the advantage was maintained at 5 years. The absence of differences at 15 years refers to Knutsen's Norwegian trial with first-generation ACI.
+
+@guias-historia|est|personajes/hugh-owen-thomas/|contractura en flexión de la cadera
+Q: La prueba de Thomas, que se sigue utilizando a diario en la exploración, sirve para detectar:
+= Una contractura en flexión de la cadera
+- Una rotura del ligamento cruzado anterior
+- Una radiculopatía lumbar por hernia discal
+- Una inestabilidad de la articulación sacroilíaca
+X: Con la persona boca arriba se lleva una rodilla al pecho; si el muslo contrario se levanta de la camilla, hay una contractura en flexión de la cadera que de pie quedaría disimulada por la lordosis lumbar. Es útil en la artrosis de cadera y en la valoración de la cojera.
+q: Thomas's test, still used every day in clinical examination, is used to detect:
+= A fixed flexion deformity of the hip
+- An anterior cruciate ligament rupture
+- A lumbar radiculopathy due to disc herniation
+- Instability of the sacroiliac joint
+x: With the person lying on their back, one knee is brought to the chest; if the opposite thigh lifts off the couch, there is a hip flexion contracture that would be masked by lumbar lordosis when standing. It is useful in hip osteoarthritis and in assessing a limp.
+
+@guias-historia|est|personajes/hugh-owen-thomas/|fracturas abiertas de fémur
+Q: ¿Por qué se dice que la férula de Thomas salvó miles de vidas?
+= Promovida por Robert Jones en la Primera Guerra Mundial, redujo mucho la mortalidad de las fracturas abiertas de fémur
+- Permitió por primera vez operar las fracturas de fémur con clavo intramedular
+- Sustituyó a la amputación en la tuberculosis de cadera de los niños
+- Redujo las infecciones al combinarse con los primeros antibióticos
+X: Su sobrino Robert Jones aplicó la férula a las fracturas de fémur y promovió su uso en la Primera Guerra Mundial: la mortalidad de las fracturas abiertas de fémur bajó, según las series de la época, de alrededor del 80 % a menos del 20 %. El clavo intramedular llegó después, con Küntscher.
+q: Why is the Thomas splint said to have saved thousands of lives?
+= Promoted by Robert Jones in the First World War, it greatly reduced mortality from open femoral fractures
+- It allowed femoral fractures to be treated with an intramedullary nail for the first time
+- It replaced amputation in childhood tuberculosis of the hip
+- It reduced infections when combined with the first antibiotics
+x: His nephew Robert Jones applied the splint to femoral fractures and promoted its use in the First World War: mortality from open femoral fractures fell, according to series of the time, from around 80% to under 20%. The intramedullary nail came later, with Küntscher.
+
+@guias-historia|est|preguntas-frecuentes/crujir-los-nudillos-produce-artrosis/|cavidad de gas
+Q: ¿Qué explica el chasquido que se oye al crujir los nudillos?
+= La cavitación: al bajar la presión del líquido sinovial se forma una cavidad de gas
+- El roce del hueso contra el hueso por desgaste del cartílago
+- El salto de un tendón sobre una prominencia ósea
+- La rotura de pequeñas adherencias de la cápsula articular
+X: Al separar las superficies, la presión dentro de la cápsula cae y los gases disueltos forman una cavidad de gas; tras el chasquido hay un periodo refractario de unos 20 minutos. No es hueso rozando con hueso ni un roce dañino.
+q: What explains the cracking sound heard when cracking the knuckles?
+= Cavitation: as synovial fluid pressure drops, a gas cavity forms
+- Bone rubbing on bone because of cartilage wear
+- A tendon snapping over a bony prominence
+- The tearing of small adhesions in the joint capsule
+x: When the surfaces separate, pressure inside the capsule falls and dissolved gases form a gas cavity; after the crack there is a refractory period of about 20 minutes. It is not bone rubbing on bone or harmful friction.
+
+@guias-historia|est|preguntas-frecuentes/crujir-los-nudillos-produce-artrosis/|fuerte componente familiar
+Q: Mujer de 55 años que se cruje los nudillos a menudo pregunta si eso le producirá artrosis; su madre tiene nódulos de Heberden. ¿Qué es lo correcto responderle?
+= No hay pruebas de que crujir los nudillos cause artrosis; la herencia sí influye
+- Que deje el hábito, porque desgasta el cartílago de los nudillos
+- Que el hábito duplica su riesgo de artrosis de mano
+- Que necesita radiografías anuales de las manos por el hábito
+X: Los estudios no muestran que crujir los nudillos cause artrosis; en cambio, la edad, el sexo femenino y la herencia (los nódulos de Heberden y Bouchard tienen un fuerte componente familiar) sí aumentan el riesgo. En el estudio de deWeber la artrosis fue igual de frecuente en quienes crujían y en quienes no.
+q: A 55-year-old woman who often cracks her knuckles asks whether this will cause osteoarthritis; her mother has Heberden's nodes. What is the correct answer?
+= There is no evidence that knuckle cracking causes osteoarthritis; heredity does play a part
+- She should stop the habit, because it wears away the knuckle cartilage
+- The habit doubles her risk of hand osteoarthritis
+- She needs yearly hand X-rays because of the habit
+x: Studies do not show that knuckle cracking causes osteoarthritis; instead, age, female sex and heredity (Heberden's and Bouchard's nodes have a strong family component) do increase risk. In deWeber's study osteoarthritis was equally common in those who cracked their knuckles and those who did not.

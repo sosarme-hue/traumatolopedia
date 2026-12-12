@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Traumatolopedia (parte 2 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote1/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/02-el-hueso-estructura-crecimiento-y-remodelado.md  → ref `anatomia/el-hueso-estructura-crecimiento-y-remodelado/`  → cat `anatomia-exploracion`  (El hueso: estructura, crecimiento y remodelado)
+- src/es/sintomas/01-dolor-de-hombro.md  → ref `sintomas/dolor-de-hombro/`  → cat `fracturas-urgencias`  (Dolor de hombro)
+- src/es/sintomas/21-dolor-muscular-y-calambres.md  → ref `sintomas/dolor-muscular-y-calambres/`  → cat `fracturas-urgencias`  (Dolor muscular y calambres)
+- src/es/lesiones/19-lesiones-de-los-ligamentos-del-carpo.md  → ref `lesiones/lesiones-de-los-ligamentos-del-carpo/`  → cat `hombro-codo-mano`  (Lesiones de los ligamentos del carpo)
+- src/es/lesiones/39-fracturas-de-tibia-y-perone.md  → ref `lesiones/fracturas-de-tibia-y-perone/`  → cat `cadera-rodilla`  (Fracturas de tibia y peroné)
+- src/es/enfermedades/15-rizartrosis.md  → ref `enfermedades/rizartrosis/`  → cat `hombro-codo-mano`  (Rizartrosis (artrosis del pulgar))
+- src/es/enfermedades/35-pie-plano-del-adulto-y-disfuncion-del-tibial-posterior.md  → ref `enfermedades/pie-plano-del-adulto-y-disfuncion-del-tibial-posterior/`  → cat `tobillo-pie`  (Pie plano del adulto y disfunción del tibial posterior)
+- src/es/columna/05-espondilolisis-y-espondilolistesis.md  → ref `columna/espondilolisis-y-espondilolistesis/`  → cat `columna`  (Espondilolisis y espondilolistesis)
+- src/es/infantil/07-epifisiolisis-femoral-proximal.md  → ref `infantil/epifisiolisis-femoral-proximal/`  → cat `infantil-deporte`  (Epifisiólisis femoral proximal)
+- src/es/deporte/09-lesiones-del-tenis-y-el-padel.md  → ref `deporte/lesiones-del-tenis-y-el-padel/`  → cat `infantil-deporte`  (Lesiones del tenis y el pádel)
+- src/es/fisioterapia-y-ortopedia/14-rehabilitacion-tras-una-protesis-de-rodilla.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-tras-una-protesis-de-rodilla/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación tras una prótesis de rodilla)
+- src/es/urgencias/03-sindrome-compartimental-agudo.md  → ref `urgencias/sindrome-compartimental-agudo/`  → cat `fracturas-urgencias`  (Síndrome compartimental agudo)
+- src/es/pruebas/09-radiografia-simple-en-traumatologia.md  → ref `pruebas/radiografia-simple-en-traumatologia/`  → cat `pruebas-tratamientos-farmacos`  (Radiografía simple en traumatología)
+- src/es/tratamientos/09-radiofrecuencia-y-bloqueos-en-el-dolor-de-columna.md  → ref `tratamientos/radiofrecuencia-y-bloqueos-en-el-dolor-de-columna/`  → cat `pruebas-tratamientos-farmacos`  (Radiofrecuencia y bloqueos en el dolor de columna)
+- src/es/tratamientos/29-prepararse-para-una-cirugia-ortopedica.md  → ref `tratamientos/prepararse-para-una-cirugia-ortopedica/`  → cat `pruebas-tratamientos-farmacos`  (Prepararse para una cirugía ortopédica)
+- src/es/farmacos/15-heparinas-de-bajo-peso-molecular.md  → ref `farmacos/heparinas-de-bajo-peso-molecular/`  → cat `pruebas-tratamientos-farmacos`  (Heparinas de bajo peso molecular)
+- src/es/novedades/03-cirugia-simulada-los-ensayos-que-cuestionaron-intervenciones.md  → ref `novedades/cirugia-simulada-los-ensayos-que-cuestionaron-intervenciones/`  → cat `guias-historia`  (Cirugía simulada: los ensayos que cuestionaron intervenciones)
+- src/es/personajes/02-ambroise-pare.md  → ref `personajes/ambroise-pare/`  → cat `guias-historia`  (Ambroise Paré)
+- src/es/personajes/22-andreas-vesalio.md  → ref `personajes/andreas-vesalio/`  → cat `guias-historia`  (Andreas Vesalio)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

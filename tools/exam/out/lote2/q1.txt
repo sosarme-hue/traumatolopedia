@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/musculos-tendones-y-ligamentos/|útil para empezar a cargar
+Q: ¿Qué tipo de contracción muscular se considera útil para empezar a cargar un tendón doloroso?
+= La contracción isométrica, en la que el músculo se tensa sin cambiar de longitud
+- La contracción excéntrica brusca, en la que el músculo se alarga mientras frena
+- La contracción concéntrica rápida, en la que el músculo se acorta venciendo la resistencia
+- La contracción pliométrica, que combina saltos y cambios de dirección
+X: La ficha indica que la contracción isométrica es útil para empezar a cargar un tendón doloroso. La excéntrica bien dosificada es clave en la rehabilitación de los tendones, pero cuando es brusca es la que más agujetas y roturas produce.
+q: Which type of muscle contraction is considered useful for starting to load a painful tendon?
+= Isometric contraction, in which the muscle tenses without changing length
+- Sudden eccentric contraction, in which the muscle lengthens while braking
+- Fast concentric contraction, in which the muscle shortens while overcoming resistance
+- Plyometric contraction, combining jumps and changes of direction
+x: The article states that isometric contraction is useful for starting to load a painful tendon. Well-dosed eccentric work is key in tendon rehabilitation, but when sudden it is the type that causes most muscle soreness and tears.
+
+@anatomia-exploracion|est|anatomia/musculos-tendones-y-ligamentos/|confirmada por baja cantidad
+Q: Según el consenso europeo EWGSOP2, ¿cuál es el punto de partida para definir la sarcopenia?
+= La baja fuerza muscular, confirmada por baja cantidad o calidad muscular
+- La baja masa muscular medida por densitometría, aunque la fuerza sea normal
+- Una velocidad de marcha baja, sin necesidad de medir la fuerza
+- Un índice de masa corporal bajo con pérdida de peso involuntaria
+X: El EWGSOP2 define la sarcopenia a partir de la baja fuerza (dinamómetro de mano o prueba de levantarse de la silla), confirmada por baja cantidad o calidad muscular. La velocidad de marcha baja no la define: sirve para calificarla de grave.
+q: According to the European EWGSOP2 consensus, what is the starting point for defining sarcopenia?
+= Low muscle strength, confirmed by low muscle quantity or quality
+- Low muscle mass measured by densitometry, even if strength is normal
+- A slow gait speed, without the need to measure strength
+- A low body mass index with unintentional weight loss
+x: EWGSOP2 defines sarcopenia on the basis of low strength (handgrip dynamometer or chair-rise test), confirmed by low muscle quantity or quality. Slow gait speed does not define it; it is used to classify it as severe.
+
+@fracturas-urgencias|est|sintomas/hormigueo-y-adormecimiento-en-la-mano/|signo de la sacudida
+Q: Mujer de 52 años con hormigueo nocturno en el pulgar, el índice y el dedo medio que la despierta y mejora al sacudir la mano; el meñique está respetado. ¿Qué es lo más probable?
+= Compresión del nervio mediano en el túnel carpiano
+- Atrapamiento del nervio cubital en el codo
+- Radiculopatía cervical de la raíz C8
+- Compresión de la rama superficial del nervio radial
+X: El hormigueo nocturno en pulgar, índice y medio con el meñique respetado y el signo de la sacudida orienta al túnel carpiano. El cubital y la raíz C8 afectan al anular y al meñique.
+q: A 52-year-old woman has night-time tingling in the thumb, index and middle fingers that wakes her and improves when she shakes her hand; the little finger is spared. What is the most likely cause?
+= Compression of the median nerve in the carpal tunnel
+- Entrapment of the ulnar nerve at the elbow
+- Cervical radiculopathy of the C8 root
+- Compression of the superficial branch of the radial nerve
+x: Night-time tingling in the thumb, index and middle fingers with the little finger spared and the flick sign points to carpal tunnel syndrome. The ulnar nerve and the C8 root affect the ring and little fingers.
+
+@fracturas-urgencias|est|sintomas/hormigueo-y-adormecimiento-en-la-mano/|borde interno del antebrazo
+Q: Si el adormecimiento del meñique se extiende hacia arriba por el borde interno del antebrazo, ¿dónde se localiza probablemente el problema?
+= Por encima del codo, en la raíz C8 o en el plexo
+- En el nervio cubital a su paso por el codo
+- En el nervio cubital dentro del canal de Guyon
+- En el nervio mediano dentro del túnel carpiano
+X: La ficha señala que si el adormecimiento sube por el borde interno del antebrazo, el problema está por encima del codo (raíz C8 o plexo) y no en el nervio cubital, cuyo territorio sensitivo es el meñique, la mitad del anular y el borde interno de la mano.
+q: If numbness of the little finger extends up the inner border of the forearm, where is the problem probably located?
+= Above the elbow, at the C8 root or the plexus
+- In the ulnar nerve as it passes the elbow
+- In the ulnar nerve within Guyon's canal
+- In the median nerve within the carpal tunnel
+x: The article notes that if numbness rises along the inner border of the forearm, the problem lies above the elbow (C8 root or plexus) rather than in the ulnar nerve, whose sensory territory is the little finger, half the ring finger and the inner border of the hand.
+
+@fracturas-urgencias|est|sintomas/hormigueo-y-adormecimiento-en-la-mano/|puede ser una mielopatía cervical
+Q: Varón de 68 años que desde hace meses tiene torpeza en ambas manos para abrocharse los botones e inestabilidad al caminar; el signo de Hoffmann es positivo. ¿Cuál es la actitud más adecuada?
+= Derivación preferente a neurocirugía o traumatología de columna por sospecha de mielopatía cervical
+- Férula nocturna de muñeca bilateral y revisión en atención primaria a los tres meses
+- Infiltración de corticoides en ambos túneles carpianos y control evolutivo
+- Suplementos de vitamina B6 y ejercicios de deslizamiento nervioso en casa
+X: La torpeza de ambas manos con inestabilidad al caminar y reflejos vivos sugiere una mielopatía cervical, que conviene tratar antes de que el daño sea permanente y requiere derivación preferente. Tratarla como un túnel carpiano retrasaría el diagnóstico.
+q: A 68-year-old man has had clumsiness in both hands when doing up buttons and unsteadiness when walking for several months; Hoffmann's sign is positive. What is the most appropriate course of action?
+= Priority referral to neurosurgery or spinal orthopaedics for suspected cervical myelopathy
+- Bilateral night-time wrist splints and review in primary care in three months
+- Corticosteroid injection into both carpal tunnels and follow-up
+- Vitamin B6 supplements and nerve-gliding exercises at home
+x: Clumsiness of both hands with unsteady gait and brisk reflexes suggests cervical myelopathy, which should be treated before the damage becomes permanent and needs priority referral. Treating it as carpal tunnel syndrome would delay the diagnosis.
+
+@fracturas-urgencias|est|lesiones/fracturas-abiertas/|idealmente en la primera hora
+Q: ¿Cuándo debe administrarse el antibiótico intravenoso en una fractura abierta?
+= Lo antes posible, idealmente en la primera hora desde la lesión
+- Después del desbridamiento quirúrgico, para no alterar los cultivos
+- Solo si aparecen fiebre, supuración u otros signos de infección
+- En las primeras 24 horas, una vez establecida la clasificación definitiva
+X: El antibiótico intravenoso se da lo antes posible, idealmente en la primera hora: cada hora de retraso aumenta la infección. No se retrasa a la espera de la cirugía ni de la clasificación.
+q: When should intravenous antibiotics be given for an open fracture?
+= As soon as possible, ideally within the first hour of the injury
+- After surgical debridement, so as not to affect the cultures
+- Only if fever, discharge or other signs of infection appear
+- Within the first 24 hours, once the definitive classification is established
+x: Intravenous antibiotics are given as soon as possible, ideally within the first hour: every hour of delay increases infection. They are not delayed while waiting for surgery or for the classification.
+
+@fracturas-urgencias|est|lesiones/fracturas-abiertas/|tras el desbridamiento
+Q: Motorista de 24 años con una fractura de tibia y una herida de 3 cm en la cara anterior de la pierna. ¿Cuándo se establece de forma definitiva el tipo de Gustilo-Anderson?
+= En el quirófano, tras el desbridamiento
+- En urgencias, según el tamaño de la herida cutánea
+- Tras la TC de la pierna, según el número de fragmentos
+- A las 72 horas, en el momento de la cobertura definitiva
+X: La clasificación de Gustilo-Anderson se establece en el quirófano tras el desbridamiento, no en urgencias, porque la herida externa engaña: la gravedad depende de la energía y del daño de partes blandas, no del tamaño de la herida.
+q: A 24-year-old motorcyclist has a tibial fracture with a 3 cm wound on the front of the leg. When is the Gustilo-Anderson type definitively established?
+= In theatre, after debridement
+- In A&E, according to the size of the skin wound
+- After a CT of the leg, according to the number of fragments
+- At 72 hours, at the time of definitive soft-tissue cover
+x: The Gustilo-Anderson classification is established in theatre after debridement, not in A&E, because the external wound is misleading: severity depends on the energy and the soft-tissue damage, not on the size of the wound.
+
+@fracturas-urgencias|fis|lesiones/fracturas-abiertas/|cubre la herida con una gasa
+Q: En una sesión de educación sanitaria, ¿qué debe hacer un testigo ante una herida junto a una posible fractura mientras llega la ayuda tras llamar al 112?
+= Cubrir la herida con una gasa o paño limpio, presionar si sangra e inmovilizar la extremidad tal como está
+- Lavar bien la herida con agua y jabón y aplicar una pomada antibiótica
+- Recolocar el hueso que asoma para alinear la extremidad antes del traslado
+- Explorar la herida con los dedos para retirar los cuerpos extraños
+X: Basta cubrir la herida con una gasa o paño limpio, controlar el sangrado con presión directa e inmovilizar sin recolocar. Lavar con agua y jabón en casa es un mito: el lavado se hace en el quirófano, con suero y sin jabón.
+q: In a health education session, what should a bystander do with a wound next to a possible fracture while waiting for help after calling 112?
+= Cover the wound with clean gauze or cloth, apply pressure if it bleeds and splint the limb as it lies
+- Wash the wound thoroughly with soap and water and apply an antibiotic ointment
+- Push back the protruding bone to align the limb before transfer
+- Explore the wound with the fingers to remove foreign bodies
+x: It is enough to cover the wound with clean gauze or cloth, control bleeding with direct pressure and immobilise without realigning. Washing with soap and water at home is a myth: irrigation is done in theatre, with saline and without soap.
+
+@hombro-codo-mano|est|lesiones/esguince-del-pulgar/|aponeurosis del aductor
+Q: ¿En qué consiste la lesión de Stener del pulgar?
+= El ligamento colateral cubital arrancado queda por encima de la aponeurosis del aductor, que se interpone en su inserción
+- El ligamento colateral radial se rompe y queda atrapado bajo los tendones extensores
+- Un fragmento de la base del primer metacarpiano se desplaza por la tracción del abductor largo
+- La placa volar se interpone en la articulación y hace irreductible la luxación
+X: Stener describió que el extremo del ligamento colateral cubital arrancado queda por encima de la aponeurosis del aductor, que impide que cicatrice: por eso obliga a operar. La interposición de la placa volar corresponde a algunas luxaciones irreductibles de la MCF.
+q: What is a Stener lesion of the thumb?
+= The avulsed ulnar collateral ligament lies superficial to the adductor aponeurosis, which is interposed at its insertion
+- The radial collateral ligament ruptures and becomes trapped beneath the extensor tendons
+- A fragment of the base of the first metacarpal is displaced by the pull of abductor pollicis longus
+- The volar plate is interposed in the joint and makes the dislocation irreducible
+x: Stener described how the end of the avulsed ulnar collateral ligament comes to lie superficial to the adductor aponeurosis, which prevents healing: that is why surgery is needed. Volar plate interposition relates to some irreducible MCP joint dislocations.
+
+@hombro-codo-mano|est|lesiones/esguince-del-pulgar/|no se nota un tope firme
+Q: Esquiador de 35 años que se cae con el bastón en la mano. Con la radiografía normal, la maniobra de estrés en valgo a 30° de flexión de la metacarpofalángica abre 40° y no tiene tope final. ¿Cómo se interpreta?
+= Rotura completa del ligamento colateral cubital
+- Distensión de grado I con el ligamento continuo
+- Rotura parcial estable del ligamento colateral cubital
+- Hallazgo normal, porque el dolor impide valorar la maniobra
+X: Se considera rotura completa una apertura superior a unos 30-35°, más de 15° mayor que el lado sano o sin tope firme. Un tope firme con dolor sugiere lesión parcial.
+q: A 35-year-old skier falls with the pole in his hand. With a normal X-ray, valgus stress testing at 30° of metacarpophalangeal flexion opens to 40° with no end point. How should this be interpreted?
+= Complete rupture of the ulnar collateral ligament
+- Grade I sprain with the ligament in continuity
+- Stable partial tear of the ulnar collateral ligament
+- A normal finding, because pain prevents assessment of the manoeuvre
+x: Complete rupture is considered when opening exceeds about 30-35°, is more than 15° greater than the uninjured side, or there is no firm end point. A firm end point with pain suggests a partial injury.
+
+@hombro-codo-mano|est|lesiones/esguince-del-pulgar/|radiografía antes de forzar el pulgar
+Q: En la consulta de atención primaria, ¿qué conviene hacer antes de realizar la maniobra de estrés en valgo a un pulgar lesionado?
+= Pedir una radiografía para no desplazar un posible fragmento óseo
+- Solicitar una resonancia magnética urgente del pulgar
+- Infiltrar un corticoide para eliminar el dolor y la contractura
+- Colocar una férula seis semanas sin explorar la estabilidad
+X: Muchos clínicos piden una radiografía antes de forzar el pulgar para no desplazar un arrancamiento óseo. La resonancia se reserva para casos dudosos, y lo que mejora la fiabilidad de la maniobra es un anestésico local, no un corticoide.
+q: In primary care, what should be done before performing valgus stress testing on an injured thumb?
+= Request an X-ray so as not to displace a possible bony fragment
+- Request an urgent MRI scan of the thumb
+- Inject a corticosteroid to abolish pain and muscle guarding
+- Apply a splint for six weeks without testing stability
+x: Many clinicians request an X-ray before stressing the thumb so as not to displace a bony avulsion. MRI is reserved for doubtful cases, and what improves the reliability of the manoeuvre is local anaesthetic, not a corticosteroid.
+
+@tobillo-pie|est|lesiones/rotura-del-tendon-de-aquiles/|prueba de Simmonds-Thompson
+Q: Varón de 42 años que, jugando al pádel, nota una «pedrada» en la pantorrilla con un chasquido; camina con el pie plano, aunque puede mover el tobillo hacia abajo. ¿Qué exploración es clave?
+= La prueba de Simmonds-Thompson: al apretar la pantorrilla, el pie no se mueve hacia abajo
+- La prueba del cajón anterior del tobillo para valorar el ligamento peroneoastragalino
+- La maniobra de Lachman para descartar una lesión del cruzado anterior
+- La palpación de los maléolos según las reglas de Ottawa
+X: La prueba de Simmonds-Thompson es la clave del diagnóstico. Poder flexionar el tobillo hacia abajo no descarta la rotura, porque el tibial posterior, los peroneos y los flexores de los dedos permiten ese movimiento.
+q: A 42-year-old man playing padel feels a "kick" in the calf with a snap; he walks flat-footed, although he can still point his foot downwards. Which examination is key?
+= The Simmonds-Thompson test: squeezing the calf does not move the foot downwards
+- The anterior drawer test of the ankle to assess the anterior talofibular ligament
+- Lachman's test to rule out an anterior cruciate ligament injury
+- Palpation of the malleoli according to the Ottawa rules
+x: The Simmonds-Thompson test is the key to diagnosis. Being able to plantarflex the ankle does not exclude rupture, because tibialis posterior, the peroneals and the toe flexors allow that movement.
+
+@tobillo-pie|est|lesiones/rotura-del-tendon-de-aquiles/|no hubo diferencias en la función
+Q: ¿Qué mostró el ensayo noruego de Myhrvold y colaboradores (NEJM, 2022) en la rotura aguda del tendón de Aquiles?
+= Función similar a los 12 meses con o sin cirugía, con más nuevas roturas sin cirugía
+- Mejor función a los 12 meses con la reparación abierta que con el tratamiento no quirúrgico
+- Menos nuevas roturas con el tratamiento no quirúrgico que con la cirugía
+- Ausencia de lesiones del nervio sural con la técnica mínimamente invasiva
+X: No hubo diferencias en la función (ATRS) a los 12 meses; la nueva rotura fue más frecuente sin cirugía (alrededor del 6 % frente a menos del 1 %) y las lesiones del nervio sural, más frecuentes con la técnica mínimamente invasiva.
+q: What did the Norwegian trial by Myhrvold and colleagues (NEJM, 2022) show in acute Achilles tendon rupture?
+= Similar function at 12 months with or without surgery, with more re-ruptures without surgery
+- Better function at 12 months with open repair than with non-operative treatment
+- Fewer re-ruptures with non-operative treatment than with surgery
+- No sural nerve injuries with the minimally invasive technique
+x: There was no difference in function (ATRS) at 12 months; re-rupture was more frequent without surgery (around 6% versus less than 1%) and sural nerve injuries were more frequent with the minimally invasive technique.
+
+@tobillo-pie|fis|lesiones/rotura-del-tendon-de-aquiles/|no estirar la pantorrilla
+Q: Durante los primeros meses de rehabilitación de una rotura del tendón de Aquiles, ¿qué debe evitarse?
+= Estirar la pantorrilla, porque el tendón puede curar alargado y debilitar el impulso
+- El apoyo precoz con la bota y las cuñas según tolerancia
+- Los ejercicios isométricos del gemelo dentro de la bota
+- Los ejercicios de cadera y rodilla durante la fase de protección
+X: Es esencial no estirar la pantorrilla en los primeros meses: un tendón que cura largo deja una debilidad que no se recupera. El apoyo precoz y los isométricos forman parte de los protocolos modernos.
+q: During the first months of rehabilitation after an Achilles tendon rupture, what should be avoided?
+= Stretching the calf, because the tendon may heal lengthened and weaken push-off
+- Early weight-bearing in the boot with wedges as tolerated
+- Isometric calf exercises inside the boot
+- Hip and knee exercises during the protection phase
+x: It is essential not to stretch the calf in the first months: a tendon that heals long leaves a weakness that does not recover. Early weight-bearing and isometric exercises are part of modern protocols.
+
+@cadera-rodilla|est|enfermedades/sindrome-doloroso-del-trocanter-mayor/|tendinopatía de los glúteos medio
+Q: Mujer de 58 años con dolor en la cara lateral de la cadera al tumbarse sobre ese lado y al subir escaleras, dolor a la palpación del trocánter y rotación interna conservada e indolora. ¿Cuál es la causa más probable?
+= Tendinopatía de los glúteos medio y menor
+- Artrosis de cadera con pinzamiento articular
+- Bursitis séptica trocantérea
+- Radiculopatía L5 por hernia discal
+X: El cuadro es típico del síndrome doloroso del trocánter mayor, cuya causa principal es la tendinopatía glútea. La artrosis de cadera da dolor inguinal y pérdida de rotación interna.
+q: A 58-year-old woman has pain on the lateral side of the hip when lying on that side and climbing stairs, tenderness over the trochanter and preserved, painless internal rotation. What is the most likely cause?
+= Gluteus medius and minimus tendinopathy
+- Hip osteoarthritis with joint space narrowing
+- Septic trochanteric bursitis
+- L5 radiculopathy due to disc herniation
+x: The picture is typical of greater trochanteric pain syndrome, whose main cause is gluteal tendinopathy. Hip osteoarthritis causes groin pain and loss of internal rotation.
+
+@cadera-rodilla|est|enfermedades/sindrome-doloroso-del-trocanter-mayor/|la infiltración ya no se diferenciaba
+Q: En el ensayo LEAP (BMJ, 2018) sobre la tendinopatía glútea, ¿qué ocurría al año de seguimiento?
+= Educación más ejercicio seguía siendo mejor que esperar, y la infiltración ya no se diferenciaba de esperar
+- La infiltración de corticoide era la opción con mejores resultados
+- Las tres opciones obtenían resultados equivalentes
+- Esperar y ver superaba a la infiltración y al ejercicio
+X: A las 8 semanas educación más ejercicio fue superior a las otras dos opciones; al año seguía siendo mejor que esperar, mientras que la infiltración, que alivia más rápido, ya no se diferenciaba de esperar.
+q: In the LEAP trial (BMJ, 2018) on gluteal tendinopathy, what happened at one-year follow-up?
+= Education plus exercise remained better than wait and see, and the injection was no longer different from wait and see
+- The corticosteroid injection was the option with the best results
+- All three options achieved equivalent results
+- Wait and see outperformed both injection and exercise
+x: At 8 weeks education plus exercise was superior to the other two options; at one year it was still better than wait and see, whereas the injection, which gives faster relief, was no longer different from wait and see.
+
+@cadera-rodilla|fis|enfermedades/sindrome-doloroso-del-trocanter-mayor/|almohada entre las rodillas
+Q: ¿Qué consejo de educación sobre la carga es adecuado en una persona con síndrome doloroso del trocánter mayor?
+= Dormir con una almohada entre las rodillas y evitar cruzar las piernas
+- Estirar a diario la cintilla iliotibial para descargar el tendón
+- Guardar reposo hasta que desaparezca por completo el dolor
+- Sentarse en sillas bajas con las rodillas por encima de las caderas
+X: La educación busca evitar la compresión del tendón: no cruzar las piernas, sillas no demasiado bajas y almohada entre las rodillas. Estirar la cintilla aumenta la compresión sobre el tendón y el reposo no lo recupera.
+q: Which load-education advice is appropriate for a person with greater trochanteric pain syndrome?
+= Sleep with a pillow between the knees and avoid crossing the legs
+- Stretch the iliotibial band daily to offload the tendon
+- Rest until the pain has completely disappeared
+- Sit on low chairs with the knees above the hips
+x: Education aims to avoid tendon compression: not crossing the legs, chairs that are not too low and a pillow between the knees. Stretching the iliotibial band increases compression of the tendon and rest does not help it recover.
+
+@tobillo-pie|est|enfermedades/pie-diabetico-vision-ortopedica/|inmovilizar y descargar
+Q: Varón de 63 años con diabetes y neuropatía que presenta un pie rojo, caliente e hinchado, poco doloroso, sin herida, con más de 2 °C de diferencia de temperatura con el otro pie. ¿Cuál es la actitud más adecuada?
+= Sospechar un Charcot agudo e inmovilizar y descargar de inmediato con un dispositivo hasta la rodilla
+- Tratar como celulitis con antibiótico oral y revisar en una semana
+- Tratar como esguince con vendaje funcional y carga según tolerancia
+- Pautar bisfosfonatos para acelerar la remisión y mantener la carga
+X: Ante la sospecha de Charcot agudo se recomienda inmovilizar y descargar de inmediato con yeso de contacto total u otro dispositivo hasta la rodilla, sin esperar a confirmar el diagnóstico. Los bisfosfonatos no han demostrado acelerar la remisión.
+q: A 63-year-old man with diabetes and neuropathy presents with a red, hot, swollen, mildly painful foot with no wound and a temperature difference of more than 2 °C from the other foot. What is the most appropriate course of action?
+= Suspect an acute Charcot foot and immobilise and offload immediately with a knee-high device
+- Treat as cellulitis with oral antibiotics and review in a week
+- Treat as a sprain with functional strapping and weight-bearing as tolerated
+- Prescribe bisphosphonates to speed remission and continue weight-bearing
+x: When acute Charcot is suspected, immediate immobilisation and offloading with a total contact cast or another knee-high device is recommended, without waiting to confirm the diagnosis. Bisphosphonates have not been shown to speed remission.
+
+@tobillo-pie|est|enfermedades/pie-diabetico-vision-ortopedica/|yeso de contacto total
+Q: ¿Cuál es el tratamiento de descarga de elección para una úlcera plantar neuropática del antepié en una persona con diabetes?
+= Un dispositivo hasta la rodilla no retirable, como el yeso de contacto total
+- Una sandalia de descarga con fieltros adhesivos en la planta
+- Calzado convencional ancho con plantilla blanda de farmacia
+- Una bota retirable que la persona se quite en casa
+X: El tratamiento de elección es un dispositivo de descarga hasta la rodilla no retirable: yeso de contacto total o bota hecha no retirable. La bota retirable tiene el inconveniente de que muchas personas se la quitan en casa.
+q: What is the offloading treatment of choice for a neuropathic plantar forefoot ulcer in a person with diabetes?
+= A non-removable knee-high device, such as a total contact cast
+- An offloading sandal with adhesive felt padding on the sole
+- Wide conventional footwear with a soft over-the-counter insole
+- A removable boot that the person takes off at home
+x: The treatment of choice is a non-removable knee-high offloading device: a total contact cast or a boot rendered non-removable. The removable boot has the drawback that many people take it off at home.
+
+@tobillo-pie|fis|enfermedades/pie-diabetico-vision-ortopedica/|no usar callicidas
+Q: En la educación de una persona con diabetes y pie de riesgo, ¿qué recomendación debe dar la enfermera?
+= Revisar los pies a diario, no andar descalzo y no usar callicidas
+- Aplicar crema hidratante también entre los dedos
+- Recortar las callosidades en casa con una cuchilla
+- Dejar al aire las heridas pequeñas para que se sequen
+X: La educación incluye revisar los pies a diario, no andar descalzo, hidratar sin poner crema entre los dedos y no usar callicidas ni cortar callosidades en casa. Las heridas necesitan cura húmeda y descarga, no dejarlas al aire.
+q: When educating a person with diabetes and an at-risk foot, what advice should the nurse give?
+= Check the feet daily, do not walk barefoot and do not use corn plasters or corn remedies
+- Apply moisturising cream between the toes as well
+- Trim calluses at home with a blade
+- Leave small wounds uncovered so that they dry out
+x: Education includes checking the feet daily, not walking barefoot, moisturising without putting cream between the toes and not using corn remedies or cutting calluses at home. Wounds need moist dressings and offloading, not exposure to the air.
+
+@columna|est|columna/cervicalgia/|no se necesita imagen
+Q: Mujer de 38 años con dolor cervical mecánico de 10 días, sin traumatismo, con exploración neurológica normal y sin señales de alarma, que pide una radiografía. ¿Qué es lo más adecuado?
+= No pedir imagen y pautar información, actividad y ejercicio
+- Pedir una radiografía cervical para descartar cervicoartrosis
+- Solicitar una resonancia cervical preferente
+- Indicar collarín cervical blando durante dos semanas
+X: Sin traumatismo ni señales de alarma no se necesita imagen: la radiografía mostraría cambios degenerativos que casi todo el mundo tiene y que no explican el dolor. El collarín favorece la rigidez.
+q: A 38-year-old woman has had mechanical neck pain for 10 days, with no trauma, a normal neurological examination and no red flags, and asks for an X-ray. What is most appropriate?
+= Do not request imaging; give information, advise activity and prescribe exercise
+- Request a cervical X-ray to rule out cervical spondylosis
+- Request a priority cervical MRI scan
+- Prescribe a soft cervical collar for two weeks
+x: Without trauma or red flags no imaging is needed: an X-ray would show degenerative changes that almost everyone has and that do not explain the pain. A collar promotes stiffness.
+
+@columna|est|columna/cervicalgia/|edad de 65 años o más
+Q: Según la regla canadiense de la columna cervical, ¿cuál de estos es un factor de alto riesgo que indica imagen tras un traumatismo?
+= Edad de 65 años o más
+- Dolor cervical de aparición diferida
+- Poder sentarse en la sala de espera
+- Girar activamente el cuello 45° a cada lado
+X: La regla canadiense indica imagen si hay un factor de alto riesgo: edad de 65 años o más, mecanismo peligroso o parestesias en las extremidades. Poder girar activamente el cuello 45° a cada lado, con factores de bajo riesgo, permite prescindir de ella.
+q: According to the Canadian C-spine rule, which of these is a high-risk factor indicating imaging after trauma?
+= Age 65 years or over
+- Delayed onset of neck pain
+- Being able to sit in the waiting room
+- Actively rotating the neck 45° to each side
+x: The Canadian rule indicates imaging if there is a high-risk factor: age 65 or over, a dangerous mechanism or paraesthesia in the limbs. Being able to actively rotate the neck 45° to each side, with low-risk factors, allows imaging to be omitted.
+
+@columna|fis|columna/cervicalgia/|Retracción del mentón
+Q: En la fase subaguda de la cervicalgia (semanas 2 a 6), ¿qué ejercicio es característico del programa de rehabilitación?
+= Retracción del mentón y activación de los flexores profundos del cuello
+- Programa de fuerza de mantenimiento dos o tres veces por semana
+- Remo con banda elástica e isométricos cervicales en cuatro direcciones
+- Reposo con collarín y calor local hasta que ceda el dolor
+X: En la fase subaguda se trabajan la retracción del mentón («doble papada»), la activación de los flexores profundos y la retracción escapular. El remo y los isométricos corresponden a la fase de fuerza (semanas 6-12) y el mantenimiento, a la última fase.
+q: In the subacute phase of neck pain (weeks 2 to 6), which exercise is characteristic of the rehabilitation programme?
+= Chin tucks and activation of the deep neck flexors
+- A maintenance strength programme two or three times a week
+- Rowing with a resistance band and cervical isometrics in four directions
+- Rest in a collar with local heat until the pain settles
+x: In the subacute phase the focus is on chin tucks ("double chin"), deep flexor activation and scapular retraction. Rowing and isometrics belong to the strength phase (weeks 6-12) and the maintenance programme to the final phase.
+
+@infantil-deporte|est|infantil/fractura-supracondilea-de-humero/|fractura oculta
+Q: Niño de 6 años que se cae de un columpio sobre la mano; tiene el codo hinchado y doloroso. La radiografía no muestra trazo de fractura, pero sí el signo de la almohadilla grasa posterior. ¿Qué actitud es correcta?
+= Tratarlo como una fractura oculta, probablemente supracondílea
+- Dar el alta con analgesia porque la radiografía es normal
+- Realizar la maniobra de reducción de una pronación dolorosa
+- Pedir una TC urgente antes de inmovilizar
+X: Tras un traumatismo, el signo de la almohadilla grasa posterior hace muy probable una fractura oculta, con frecuencia supracondílea, y se trata como tal. La TC no suele ser necesaria.
+q: A 6-year-old boy falls from a swing onto his hand; his elbow is swollen and painful. The X-ray shows no fracture line but does show the posterior fat pad sign. What is the correct approach?
+= Treat it as an occult fracture, probably supracondylar
+- Discharge with analgesia because the X-ray is normal
+- Perform the reduction manoeuvre for a pulled elbow
+- Request an urgent CT before immobilising
+x: After trauma, the posterior fat pad sign makes an occult fracture, often supracondylar, very likely, and it is treated as such. CT is not usually needed.
+
+@infantil-deporte|est|infantil/fractura-supracondilea-de-humero/|nervio interóseo anterior
+Q: En un niño con una fractura supracondílea desplazada, ¿qué nervio se lesiona con más frecuencia y qué prueba sencilla lo explora?
+= El nervio interóseo anterior, pidiendo al niño que haga «OK» con el pulgar y el índice
+- El nervio radial, pidiendo al niño que separe los dedos
+- El nervio cubital, pidiendo al niño que cierre el puño
+- El nervio musculocutáneo, pidiendo al niño que doble el codo
+X: La lesión nerviosa más frecuente al ingreso es la del interóseo anterior, que se explora con el gesto de «OK». Separar los dedos explora el cubital y el «pulgar arriba», el radial.
+q: In a child with a displaced supracondylar fracture, which nerve is most often injured and which simple test assesses it?
+= The anterior interosseous nerve, by asking the child to make an "OK" sign with the thumb and index finger
+- The radial nerve, by asking the child to spread the fingers
+- The ulnar nerve, by asking the child to make a fist
+- The musculocutaneous nerve, by asking the child to bend the elbow
+x: The most frequent nerve injury on admission is to the anterior interosseous nerve, assessed with the "OK" sign. Spreading the fingers tests the ulnar nerve and "thumbs up" tests the radial nerve.
+
+@infantil-deporte|fis|infantil/fractura-supracondilea-de-humero/|no forzar ni hacer estiramientos
+Q: Tras retirar el yeso y las agujas de una fractura supracondílea sin complicaciones, los padres preguntan cómo recuperar el movimiento del codo. ¿Qué se les recomienda?
+= Uso libre del brazo en las actividades cotidianas y el juego, sin forzar ni hacer estiramientos pasivos dolorosos
+- Fisioterapia formal diaria desde la retirada del yeso para evitar la rigidez
+- Estiramientos pasivos enérgicos para recuperar pronto la extensión completa
+- Mantener una férula dos semanas más hasta que el codo se estire solo
+X: Se recomienda uso libre del brazo sin forzar: los estiramientos pasivos dolorosos pueden favorecer la rigidez, y un ensayo aleatorizado mostró que la fisioterapia formal no mejoró la función. La extensión es lo último que vuelve.
+q: After removal of the cast and wires from an uncomplicated supracondylar fracture, the parents ask how to recover elbow movement. What is recommended?
+= Free use of the arm in daily activities and play, without forcing or painful passive stretching
+- Daily formal physiotherapy from cast removal to prevent stiffness
+- Vigorous passive stretching to regain full extension quickly
+- Keep a splint for two more weeks until the elbow straightens by itself
+x: Free use of the arm without forcing is recommended: painful passive stretching may promote stiffness, and a randomised trial showed formal physiotherapy did not improve function. Extension is the last movement to return.
+
+@infantil-deporte|est|deporte/conmocion-cerebral-en-el-deporte/|nunca volver a jugar el mismo día
+Q: Jugador de rugby de 17 años que, tras un placaje, se queda con la mirada perdida y mareado, sin haber perdido el conocimiento. A los diez minutos dice encontrarse bien y quiere volver al campo. ¿Qué hay que hacer?
+= Retirarlo del juego y no permitirle volver a jugar ese día
+- Dejarle volver si no perdió el conocimiento
+- Dejarle volver si supera el SCAT6 en la banda
+- Pedir un TAC craneal y decidir según el resultado
+X: La regla es «ante la duda, fuera del campo» y nunca volver a jugar el mismo día, porque los síntomas pueden aparecer más tarde. La mayoría de las conmociones cursan sin pérdida de conocimiento, y un TAC normal no descarta la conmoción.
+q: A 17-year-old rugby player has a blank stare and dizziness after a tackle, with no loss of consciousness. Ten minutes later he says he feels fine and wants to go back on. What should be done?
+= Remove him from play and not allow him to return that day
+- Let him return if he did not lose consciousness
+- Let him return if he passes the SCAT6 on the touchline
+- Request a head CT and decide according to the result
+x: The rule is "if in doubt, sit them out" and never return to play the same day, because symptoms may appear later. Most concussions occur without loss of consciousness, and a normal CT does not rule out concussion.
+
+@infantil-deporte|est|deporte/conmocion-cerebral-en-el-deporte/|no es necesario en la mayoría
+Q: Respecto al TAC craneal en la conmoción cerebral relacionada con el deporte, ¿qué afirmación es correcta?
+= No es necesario en la mayoría y se indica según reglas validadas
+- Es imprescindible para confirmar el diagnóstico de conmoción
+- Un resultado normal descarta que haya habido una conmoción
+- Debe repetirse antes de autorizar la vuelta al deporte
+X: El TAC no es necesario en la mayoría de las conmociones; se indica según reglas como la canadiense, NICE NG232 o PECARN. Descarta sangrados o fracturas, no la conmoción.
+q: Regarding head CT in sport-related concussion, which statement is correct?
+= It is not needed in most cases and is indicated according to validated rules
+- It is essential to confirm the diagnosis of concussion
+- A normal result rules out a concussion
+- It should be repeated before authorising return to sport
+x: CT is not needed in most concussions; it is indicated according to rules such as the Canadian rule, NICE NG232 or PECARN. It rules out bleeding or fractures, not concussion.
+
+@infantil-deporte|fis|deporte/conmocion-cerebral-en-el-deporte/|al menos 24 horas
+Q: Durante la vuelta gradual al deporte tras una conmoción según el consenso de Ámsterdam, ¿cómo se progresa entre los pasos?
+= Cada paso dura al menos 24 horas y, si los síntomas reaparecen claramente, se vuelve al anterior
+- Se mantiene reposo estricto hasta que desaparecen todos los síntomas y luego se compite
+- Se empieza por el entrenamiento con contacto antes de completar la vuelta al estudio
+- Cada paso dura una hora y se pueden completar todos en una sola jornada
+X: Cada paso dura al menos 24 horas, y si los síntomas reaparecen se vuelve al anterior; la vuelta al estudio o al trabajo se completa antes del deporte de contacto. El reposo estricto prolongado empeora la evolución.
+q: During graded return to sport after concussion according to the Amsterdam consensus, how does progression between stages work?
+= Each stage lasts at least 24 hours and, if symptoms clearly return, the person goes back to the previous one
+- Strict rest is kept until all symptoms disappear and then competition resumes
+- Contact training starts before return to study has been completed
+- Each stage lasts one hour and all of them can be completed in a single day
+x: Each stage lasts at least 24 hours, and if symptoms return the person drops back a stage; return to study or work is completed before contact sport. Prolonged strict rest worsens outcomes.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-del-hombro-tras-cirugia-del-manguito-rotador/|sin que trabajen los músculos
+Q: En la fase de protección tras una reparación del manguito rotador, ¿cómo se realiza correctamente el ejercicio de péndulo?
+= Inclinado hacia delante con la mano sana apoyada, dejando colgar el brazo operado que oscila con el balanceo del tronco, sin que trabajen los músculos del hombro
+- De pie, elevando activamente el brazo operado hacia delante hasta la horizontal contra la gravedad
+- Con el codo pegado al cuerpo, abriendo el antebrazo hacia fuera contra una goma elástica
+- Empujando con fuerza la mano operada contra una pared durante varios segundos
+X: El péndulo es un movimiento pasivo producido por el balanceo del tronco. La elevación activa corresponde a la fase de movilidad activa y la rotación externa con goma, a la de fortalecimiento.
+q: In the protection phase after rotator cuff repair, how is the pendulum exercise performed correctly?
+= Leaning forward with the good hand supported, letting the operated arm hang and swing with the movement of the trunk, without the shoulder muscles working
+- Standing, actively raising the operated arm forwards to horizontal against gravity
+- With the elbow by the side, rotating the forearm outwards against a resistance band
+- Pushing the operated hand firmly against a wall for several seconds
+x: The pendulum is a passive movement produced by swaying the trunk. Active elevation belongs to the active mobility phase and external rotation with a band to the strengthening phase.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-del-hombro-tras-cirugia-del-manguito-rotador/|Arco pasivo casi completo
+Q: Mujer de 60 años a las 10 semanas de una reparación del manguito rotador mediana. ¿Qué criterio indica que puede pasar de la fase de movilidad activa a la de fortalecimiento?
+= Arco pasivo casi completo y elevación activa sin encogimiento del hombro
+- Fuerza de los rotadores igual a la del lado sano
+- Ausencia completa de dolor en cualquier actividad
+- Haber retirado el cabestrillo hace al menos una semana
+X: Para pasar a la fase de fortalecimiento se exigen arco pasivo casi completo, elevación activa sin encogimiento y dolor bajo en las actividades diarias. La fuerza del 70-80 % del lado sano es un criterio para pasar a la fase de función, no para empezar a fortalecer.
+q: A 60-year-old woman is 10 weeks after repair of a medium-sized rotator cuff tear. Which criterion indicates she can move from the active mobility phase to the strengthening phase?
+= Nearly full passive range and active elevation without shoulder hitching
+- Rotator strength equal to the unaffected side
+- Complete absence of pain in any activity
+- Having stopped using the sling at least a week ago
+x: Moving to strengthening requires nearly full passive range, active elevation without hitching and low pain in daily activities. Strength of 70-80% of the other side is a criterion for moving to the function phase, not for starting strengthening.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/rehabilitacion-del-hombro-tras-cirugia-del-manguito-rotador/|resultados parecidos al año
+Q: En las roturas pequeñas y medianas del manguito rotador reparadas, ¿qué dice la evidencia sobre la movilidad precoz frente a la retrasada?
+= Resultados parecidos al año; la precoz recupera antes el arco sin aumento claro de rerroturas
+- La movilidad precoz duplica las rerroturas y está desaconsejada
+- La movilidad retrasada consigue mejor función a largo plazo
+- Solo la movilización pasiva continua con máquina mejora los resultados
+X: Los ensayos (Keener, 2014) y metaanálisis (Mazuquin, 2021) muestran resultados parecidos al año, con recuperación más rápida del arco con la movilidad precoz y sin aumento significativo de rerroturas. La movilización pasiva continua con máquina no ha mostrado beneficio claro.
+q: In repaired small and medium rotator cuff tears, what does the evidence say about early versus delayed mobilisation?
+= Similar results at one year; early mobilisation regains range sooner without a clear increase in re-tears
+- Early mobilisation doubles re-tears and is not recommended
+- Delayed mobilisation achieves better long-term function
+- Only continuous passive motion machines improve outcomes
+x: Trials (Keener, 2014) and meta-analyses (Mazuquin, 2021) show similar results at one year, with faster recovery of range with early mobilisation and no significant increase in re-tears. Continuous passive motion machines have shown no clear benefit.
+
+@fracturas-urgencias|est|urgencias/amputacion-traumatica-de-un-dedo-o-una-extremidad/|agua con hielo
+Q: Carpintero de 40 años que se amputa el dedo índice con una sierra circular. Un compañero pregunta cómo conservar el dedo hasta llegar al hospital. ¿Qué se le indica?
+= Envolverlo en una gasa húmeda, meterlo en una bolsa cerrada y poner la bolsa sobre agua con hielo
+- Meterlo directamente en una bolsa llena de hielo para enfriarlo antes
+- Sumergirlo en un vaso de agua o de suero para que no se seque
+- Lavarlo con un antiséptico y envolverlo en un paño seco
+X: La parte amputada se envuelve en gasa húmeda, dentro de una bolsa cerrada colocada sobre agua con hielo, sin contacto directo. El hielo directo congela y destruye los tejidos, y no se deben usar antisépticos.
+q: A 40-year-old carpenter amputates his index finger with a circular saw. A colleague asks how to preserve the finger until they reach hospital. What should he be told?
+= Wrap it in moist gauze, place it in a sealed bag and put the bag in iced water
+- Put it straight into a bag full of ice to cool it faster
+- Immerse it in a glass of water or saline so it does not dry out
+- Clean it with antiseptic and wrap it in a dry cloth
+x: The amputated part is wrapped in moist gauze inside a sealed bag placed in iced water, without direct contact. Direct ice freezes and destroys the tissue, and antiseptics should not be used.
+
+@fracturas-urgencias|est|urgencias/amputacion-traumatica-de-un-dedo-o-una-extremidad/|Indicación preferente de reimplante
+Q: ¿Cuál de estas amputaciones traumáticas es una indicación generalmente aceptada de reimplante?
+= Amputación del pulgar
+- Amputación de un único dedo largo entre las articulaciones en un adulto
+- Amputación de un dedo con aplastamiento extenso a varios niveles
+- Amputación de la pierna por debajo de la rodilla
+X: El pulgar aporta alrededor del 40 % de la función de la mano y es indicación preferente de reimplante. El dedo único largo entre las articulaciones se individualiza, el aplastamiento a varios niveles es contraindicación relativa y en la pierna rara vez se indica.
+q: Which of these traumatic amputations is a generally accepted indication for replantation?
+= Amputation of the thumb
+- Amputation of a single long finger between the joints in an adult
+- Amputation of a finger with extensive crushing at several levels
+- Amputation of the leg below the knee
+x: The thumb provides around 40% of hand function and is a preferred indication for replantation. A single long finger between the joints is decided case by case, multilevel crushing is a relative contraindication and replantation is rarely indicated in the leg.
+
+@fracturas-urgencias|est|urgencias/amputacion-traumatica-de-un-dedo-o-una-extremidad/|curan con curas
+Q: ¿Qué evolución suele tener una amputación de la punta de un dedo sin hueso expuesto en un niño?
+= Cura con curas por segunda intención, con muy buena sensibilidad y aspecto
+- Requiere siempre un reimplante microquirúrgico urgente
+- Necesita un colgajo en todos los casos para evitar secuelas
+- Deja casi siempre un neuroma doloroso que obliga a reintervenir
+X: La mayoría de las amputaciones de la punta sin hueso expuesto, sobre todo en niños, curan con curas (cicatrización por segunda intención) con muy buenos resultados; no siempre hace falta cirugía.
+q: What is the usual outcome of a fingertip amputation without exposed bone in a child?
+= It heals with dressings by secondary intention, with very good sensation and appearance
+- It always requires urgent microsurgical replantation
+- It needs a flap in every case to avoid sequelae
+- It almost always leaves a painful neuroma requiring further surgery
+x: Most fingertip amputations without exposed bone, especially in children, heal with dressings (secondary intention) with very good results; surgery is not always necessary.
+
+@pruebas-tratamientos-farmacos|est|pruebas/tomografia-computarizada-en-traumatologia/|la prueba recomendada hoy es la
+Q: Varón de 45 años tras un accidente de tráfico, con criterios de riesgo para lesión de la columna cervical según la regla canadiense. ¿Qué prueba de imagen se recomienda?
+= Tomografía computarizada de la columna cervical
+- Radiografía simple de columna cervical en tres proyecciones
+- Resonancia magnética como primera prueba en todos los casos
+- Ecografía de partes blandas del cuello
+X: En adultos con traumatismo y criterios de riesgo, la prueba recomendada hoy es la TC, más sensible y rápida que la radiografía (guías NICE NG41 y NG232). En niños se individualiza más y se recurre con más frecuencia a la RM.
+q: A 45-year-old man has had a road traffic collision and has risk criteria for cervical spine injury according to the Canadian rule. Which imaging test is recommended?
+= Computed tomography of the cervical spine
+- Plain cervical spine X-ray in three views
+- MRI as the first test in every case
+- Ultrasound of the soft tissues of the neck
+x: In adults with trauma and risk criteria, the recommended test today is CT, which is more sensitive and faster than X-ray (NICE NG41 and NG232). In children the decision is more individualised and MRI is used more often.
+
+@pruebas-tratamientos-farmacos|est|pruebas/tomografia-computarizada-en-traumatologia/|Fracturas articulares complejas
+Q: ¿En cuál de estas situaciones aporta más la tomografía computarizada?
+= Fractura de la meseta tibial, para medir hundimientos y planificar la osteosíntesis
+- Lumbalgia inespecífica sin banderas rojas en un adulto joven
+- Fractura simple de clavícula bien vista en la radiografía
+- Sospecha de rotura de menisco tras un giro de rodilla
+X: La TC es imprescindible en las fracturas articulares complejas para contar fragmentos, medir hundimientos y planificar la cirugía. En las fracturas simples no aporta, en la lumbalgia sin banderas rojas no está indicada y para el menisco es mejor la RM.
+q: In which of these situations does computed tomography add most?
+= Tibial plateau fracture, to measure depression and plan internal fixation
+- Non-specific low back pain without red flags in a young adult
+- Simple clavicle fracture clearly seen on X-ray
+- Suspected meniscal tear after a twisting knee injury
+x: CT is essential in complex articular fractures to count fragments, measure depression and plan surgery. In simple fractures it adds nothing, in low back pain without red flags it is not indicated and for the meniscus MRI is better.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/artroscopia/|recomendación fuerte
+Q: Mujer de 58 años con artrosis de rodilla cuya resonancia muestra una rotura meniscal degenerativa; no tiene bloqueo verdadero. Pregunta si le conviene una artroscopia. ¿Qué se le aconseja?
+= No está indicada; el tratamiento de primera línea es el ejercicio y la educación
+- Meniscectomía artroscópica parcial para eliminar el fragmento roto
+- Lavado y desbridamiento artroscópico de la rodilla
+- Sutura artroscópica del menisco para conservarlo
+X: Tras los ensayos con cirugía simulada, la BMJ Rapid Recommendation de 2017 emitió una recomendación fuerte en contra de la artroscopia en la enfermedad degenerativa de la rodilla, con o sin rotura meniscal. NICE solo acepta el lavado si hay bloqueo mecánico verdadero.
+q: A 58-year-old woman with knee osteoarthritis has an MRI showing a degenerative meniscal tear; she has no true locking. She asks whether arthroscopy would help. What is she advised?
+= It is not indicated; first-line treatment is exercise and education
+- Partial arthroscopic meniscectomy to remove the torn fragment
+- Arthroscopic washout and debridement of the knee
+- Arthroscopic meniscal repair to preserve the meniscus
+x: Following sham-surgery trials, the 2017 BMJ Rapid Recommendation made a strong recommendation against arthroscopy in degenerative knee disease, with or without a meniscal tear. NICE only accepts washout when there is true mechanical locking.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/artroscopia/|no superior a la artroscopia simulada
+Q: ¿Qué concluyó el ensayo CSAW (Lancet, 2018) sobre la descompresión subacromial artroscópica?
+= La descompresión no fue superior a la artroscopia exploradora simulada
+- La descompresión fue claramente superior a todas las alternativas
+- La descompresión solo fue útil si se asociaba a acromioplastia abierta
+- La artroscopia simulada obtuvo peores resultados que el seguimiento
+X: En CSAW, con 313 personas con dolor subacromial, la descompresión no fue superior a la artroscopia exploradora simulada; FIMPACT tampoco mostró beneficio relevante. Por eso la descompresión aislada figura entre las indicaciones discutidas.
+q: What did the CSAW trial (Lancet, 2018) conclude about arthroscopic subacromial decompression?
+= Decompression was not superior to sham exploratory arthroscopy
+- Decompression was clearly superior to all the alternatives
+- Decompression was only useful when combined with open acromioplasty
+- Sham arthroscopy had worse results than monitoring alone
+x: In CSAW, with 313 people with subacromial pain, decompression was not superior to sham exploratory arthroscopy; FIMPACT also showed no relevant benefit. That is why isolated decompression is listed among the disputed indications.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/complicaciones-de-la-cirugia-ortopedica/|sospecha de embolia
+Q: Mujer de 70 años, a los 10 días de una prótesis de rodilla, que nota falta de aire brusca y dolor en el pecho al respirar. ¿Qué actitud es correcta?
+= Derivación urgente a urgencias el mismo día o llamada al 112 por sospecha de embolia pulmonar
+- Atribuirlo a la anemia postoperatoria y pedir una analítica programada
+- Pautar un antibiótico oral por posible infección respiratoria
+- Citar en consulta de traumatología en las próximas semanas
+X: La disnea brusca con dolor torácico tras una prótesis obliga a descartar una embolia pulmonar de forma urgente. Atribuir la falta de aire a la anemia o a los nervios sin descartarla es uno de los errores frecuentes.
+q: A 70-year-old woman, 10 days after a knee replacement, develops sudden breathlessness and pleuritic chest pain. What is the correct course of action?
+= Urgent same-day referral to A&E or a 112 call for suspected pulmonary embolism
+- Attribute it to postoperative anaemia and arrange routine blood tests
+- Prescribe an oral antibiotic for a possible chest infection
+- Book an orthopaedic outpatient appointment in the coming weeks
+x: Sudden breathlessness with chest pain after joint replacement requires urgent exclusion of pulmonary embolism. Attributing breathlessness to anaemia or anxiety without ruling it out is one of the common errors.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/complicaciones-de-la-cirugia-ortopedica/|Lavado quirúrgico por infección
+Q: Según la clasificación de Clavien-Dindo, ¿qué grado corresponde a un lavado quirúrgico bajo anestesia general por infección tras una prótesis?
+= Grado IIIb
+- Grado I
+- Grado II
+- Grado IIIa
+X: El grado IIIb es una intervención con anestesia general, como el lavado quirúrgico por infección. El IIIa es una intervención sin anestesia general (reducción de una luxación con sedación) y el II, el tratamiento con fármacos como el antibiótico.
+q: According to the Clavien-Dindo classification, what grade is a surgical washout under general anaesthesia for infection after a joint replacement?
+= Grade IIIb
+- Grade I
+- Grade II
+- Grade IIIa
+x: Grade IIIb is an intervention under general anaesthesia, such as a surgical washout for infection. Grade IIIa is an intervention without general anaesthesia (reduction of a dislocation under sedation) and grade II is treatment with drugs such as antibiotics.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/complicaciones-de-la-cirugia-ortopedica/|Interrumpir la tromboprofilaxis antes de tiempo
+Q: Varón de 72 años dado de alta tras una prótesis de cadera con tromboprofilaxis pautada; en la visita domiciliaria dice a la enfermera que va a dejar las inyecciones porque ya se encuentra bien. ¿Qué le explica?
+= Que no debe interrumpir la tromboprofilaxis antes de tiempo y que conviene moverse y caminar a diario
+- Que puede suspenderla si no tiene dolor, porque el riesgo ya ha pasado
+- Que la sustituya por reposo en cama con las piernas elevadas
+- Que la mantenga solo los días en que no salga a caminar
+X: Interrumpir la tromboprofilaxis antes de tiempo es un error frecuente; la tromboprofilaxis junto con la movilización precoz es la medida que reduce la trombosis y la embolia. Retrasar la movilización por miedo favorece la trombosis.
+q: A 72-year-old man discharged after a hip replacement with prescribed thromboprophylaxis tells the nurse at a home visit that he is going to stop the injections because he feels well. What does she explain?
+= That he must not stop thromboprophylaxis early and that he should move about and walk every day
+- That he can stop it if he has no pain, because the risk has passed
+- That he should replace it with bed rest with the legs elevated
+- That he should only continue it on days when he does not go out walking
+x: Stopping thromboprophylaxis early is a common error; thromboprophylaxis together with early mobilisation is the measure that reduces thrombosis and embolism. Delaying mobilisation out of fear promotes thrombosis.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-las-infecciones-osteoarticulares/|no dar antibiótico antes de la artrocentesis
+Q: Un hombre de 66 años acude al centro de salud con una rodilla caliente, hinchada y muy dolorosa y fiebre de 38,5 °C. ¿Cuál es la actitud correcta?
+= Derivar a urgencias hospitalarias el mismo día sin dar antibiótico antes de la artrocentesis
+- Iniciar un antibiótico oral empírico y revisar en 48 horas
+- Infiltrar un corticoide intraarticular para aliviar el dolor
+- Pautar un antiinflamatorio y pedir una resonancia preferente
+X: Ante la sospecha de artritis séptica se deriva de forma urgente y no se da antibiótico antes de la artrocentesis, salvo shock séptico: un antibiótico a ciegas puede enmascarar la infección. Ante la sospecha, se deriva; no se trata a ciegas.
+q: A 66-year-old man comes to his GP surgery with a hot, swollen, very painful knee and a temperature of 38.5 °C. What is the correct course of action?
+= Refer to hospital A&E the same day without giving antibiotics before joint aspiration
+- Start an empirical oral antibiotic and review in 48 hours
+- Give an intra-articular corticosteroid injection to relieve pain
+- Prescribe an anti-inflammatory and request a priority MRI scan
+x: When septic arthritis is suspected, referral is urgent and antibiotics are not given before aspiration, except in septic shock: blind antibiotics can mask the infection. If in doubt, refer; do not treat blindly.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-las-infecciones-osteoarticulares/|antibióticos orales en la primera semana
+Q: ¿Qué demostró el ensayo OVIVA (NEJM, 2019) en adultos con infecciones de hueso, articulación o implante?
+= Que pasar a antibióticos orales en la primera semana no es inferior a mantener la vía intravenosa
+- Que seis semanas de antibiótico intravenoso son superiores a la vía oral
+- Que la rifampicina en monoterapia cura la mayoría de las infecciones de implantes
+- Que seis semanas bastan en todas las infecciones de prótesis
+X: En OVIVA el fracaso al año fue similar (alrededor del 15 % frente al 13 %) y la vía oral fue no inferior, con menos complicaciones del catéter. La rifampicina siempre se combina, y en la prótesis DATIPO mostró que 6 semanas son peores que 12.
+q: What did the OVIVA trial (NEJM, 2019) show in adults with bone, joint or implant infections?
+= That switching to oral antibiotics within the first week is non-inferior to continuing intravenous therapy
+- That six weeks of intravenous antibiotics are superior to oral therapy
+- That rifampicin monotherapy cures most implant infections
+- That six weeks are enough for all prosthetic joint infections
+x: In OVIVA failure at one year was similar (around 15% versus 13%) and oral therapy was non-inferior, with fewer catheter complications. Rifampicin is always combined, and in prosthetic joints DATIPO showed that 6 weeks are worse than 12.
+
+@guias-historia|est|novedades/inteligencia-artificial-en-la-imagen-musculoesqueletica/|acepta lo que dice la máquina
+Q: En el uso de la inteligencia artificial para leer radiografías, ¿qué se entiende por sesgo de automatización?
+= Que el profesional acepta lo que dice la máquina, incluso cuando se equivoca
+- Que el algoritmo pierde precisión con equipos y poblaciones distintos
+- Que el programa detecta hallazgos sin importancia clínica
+- Que no se sabe por qué el programa marca una zona concreta
+X: El sesgo de automatización es la tendencia del profesional a aceptar lo que dice la máquina aunque se equivoque; se mitiga con formación, lectura propia antes de mirar la IA y auditorías. Los demás son otros riesgos: rendimiento fuera de su entorno, sobrediagnóstico y caja negra.
+q: In the use of artificial intelligence to read X-rays, what is meant by automation bias?
+= That the clinician accepts what the machine says, even when it is wrong
+- That the algorithm loses accuracy with different equipment and populations
+- That the software detects findings of no clinical importance
+- That it is unclear why the software flags a particular area
+x: Automation bias is the clinician's tendency to accept what the machine says even when it is wrong; it is mitigated by training, reading the image before looking at the AI output, and audits. The others are different risks: performance outside its setting, overdiagnosis and the black box.
+
+@guias-historia|est|novedades/inteligencia-artificial-en-la-imagen-musculoesqueletica/|la ausencia de marca no descarta
+Q: Varón de 25 años que cae sobre la mano y tiene dolor en la tabaquera anatómica; el programa de inteligencia artificial no marca ninguna fractura en la radiografía. ¿Cómo debe actuarse?
+= Según la clínica, porque la ausencia de marca no descarta una fractura
+- Dar el alta, porque la IA tiene una sensibilidad cercana al 100 %
+- Repetir la lectura con otro programa de IA y seguir su resultado
+- Descartar la fractura si además lo confirma un lector no experto
+X: La IA es una herramienta de apoyo: una marca no es un diagnóstico y la ausencia de marca no descarta una fractura si la clínica la sugiere, como el dolor en la tabaquera anatómica. La sensibilidad descrita ronda el 90 %, no el 100 %.
+q: A 25-year-old man falls onto his hand and has pain in the anatomical snuffbox; the artificial intelligence software flags no fracture on the X-ray. How should he be managed?
+= According to the clinical picture, because the absence of a flag does not rule out a fracture
+- Discharge him, because AI has a sensitivity close to 100%
+- Re-read the image with another AI program and follow its result
+- Rule out the fracture if a non-expert reader also agrees
+x: AI is a support tool: a flag is not a diagnosis and the absence of a flag does not rule out a fracture if the clinical picture suggests one, such as snuffbox tenderness. The reported sensitivity is around 90%, not 100%.
+
+@guias-historia|est|personajes/antonius-mathijsen/|la venda impregnada
+Q: ¿Cuál fue la principal aportación del cirujano militar neerlandés Antonius Mathijsen en 1851-1852?
+= La venda de algodón o lino impregnada de yeso de París seco que se mojaba justo antes de aplicarla
+- El descubrimiento del yeso como material para inmovilizar fracturas
+- El vendaje almidonado que se endurecía tras varias horas de secado
+- Las vendas sintéticas de fibra de vidrio, ligeras y radiotransparentes
+X: Mathijsen no inventó la escayola, que se conocía desde la Antigüedad; su aportación fue la venda impregnada, rápida y práctica. El vendaje almidonado fue de Seutin y las vendas sintéticas llegaron en los años 70.
+q: What was the main contribution of the Dutch military surgeon Antonius Mathijsen in 1851-1852?
+= The cotton or linen bandage impregnated with dry plaster of Paris that was moistened just before application
+- The discovery of plaster as a material for immobilising fractures
+- The starched bandage that hardened after several hours of drying
+- Synthetic fibreglass bandages, light and radiolucent
+x: Mathijsen did not invent plaster, which had been known since antiquity; his contribution was the impregnated bandage, quick and practical. The starched bandage was Seutin's and synthetic bandages arrived in the 1970s.
+
+@guias-historia|est|personajes/antonius-mathijsen/|la prioridad de la publicación
+Q: Sobre el debate entre Mathijsen y Pirogov acerca del vendaje de escayola, ¿qué afirmación es correcta?
+= La prioridad de la publicación es de Mathijsen (1852) y la gran demostración en campaña, de Pirogov en Crimea
+- Pirogov publicó el método antes que Mathijsen y este lo copió
+- Mathijsen lo empleó de forma masiva en la guerra de Crimea
+- Ninguno de los dos lo usó en heridos de guerra
+X: Ambos llegaron a soluciones parecidas casi a la vez: Mathijsen lo publicó en 1852 y Pirogov lo usó de forma masiva en la guerra de Crimea (1854-1856).
+q: Regarding the debate between Mathijsen and Pirogov over the plaster bandage, which statement is correct?
+= Priority of publication belongs to Mathijsen (1852) and the great demonstration in the field to Pirogov in Crimea
+- Pirogov published the method before Mathijsen, who copied it
+- Mathijsen used it on a large scale in the Crimean War
+- Neither of them used it on war casualties
+x: Both reached similar solutions almost at the same time: Mathijsen published in 1852 and Pirogov used it on a large scale in the Crimean War (1854-1856).
+
+@guias-historia|est|preguntas-frecuentes/necesito-una-resonancia-para-mi-dolor-de-rodilla-o-de-espalda/|no mejora el dolor ni la función
+Q: Varón de 55 años con lumbalgia de tres semanas, sin señales de alarma, que pide una resonancia para «saber qué tiene». ¿Qué se le explica?
+= Que la imagen de rutina no mejora el dolor ni la función y que lo útil es el ejercicio y la educación
+- Que la resonancia es necesaria para elegir los ejercicios adecuados
+- Que conviene una radiografía primero y, si es normal, una resonancia
+- Que una resonancia normal es imprescindible antes de empezar la fisioterapia
+X: El metanálisis de Chou (Lancet, 2009) mostró que la imagen de rutina en la lumbalgia sin datos de gravedad no mejora el dolor ni la función, y la resonancia muestra cambios frecuentes en personas sin dolor. NICE NG59 desaconseja la imagen rutinaria en primaria.
+q: A 55-year-old man with three weeks of low back pain and no red flags asks for an MRI "to find out what is wrong". What is he told?
+= That routine imaging does not improve pain or function and that exercise and education are what help
+- That MRI is needed to choose the right exercises
+- That an X-ray should be done first and, if normal, an MRI
+- That a normal MRI is essential before starting physiotherapy
+x: Chou's meta-analysis (Lancet, 2009) showed that routine imaging in low back pain without serious features does not improve pain or function, and MRI shows frequent changes in people without pain. NICE NG59 advises against routine imaging in primary care.
+
+@guias-historia|est|preguntas-frecuentes/necesito-una-resonancia-para-mi-dolor-de-rodilla-o-de-espalda/|Urgente, el mismo día
+Q: ¿En cuál de estas situaciones está indicada una resonancia con carácter urgente, el mismo día?
+= Sospecha de síndrome de cola de caballo
+- Ciática de tres semanas sin déficit neurológico
+- Rodilla dolorosa con probable artrosis en un mayor de 45 años
+- Lesión de ligamento cruzado en una persona joven y activa
+X: La sospecha de síndrome de cola de caballo exige resonancia urgente porque puede necesitar cirugía urgente. La ciática solo se estudia si no mejora en 6-8 semanas y se plantea una intervención, la artrosis se diagnostica clínicamente y el cruzado es normal o preferente.
+q: In which of these situations is an urgent same-day MRI indicated?
+= Suspected cauda equina syndrome
+- Three-week sciatica without neurological deficit
+- Painful knee with probable osteoarthritis in a person over 45
+- Cruciate ligament injury in a young, active person
+x: Suspected cauda equina syndrome requires urgent MRI because it may need urgent surgery. Sciatica is investigated only if it does not improve in 6-8 weeks and an intervention is being considered, osteoarthritis is diagnosed clinically and the cruciate injury is routine or priority.

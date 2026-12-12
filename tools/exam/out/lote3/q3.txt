@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/anatomia-de-la-mano/|e interfalángicas en extensión
+Q: ¿En qué posición conviene inmovilizar la mano para evitar la rigidez por acortamiento de los ligamentos colaterales?
+= Metacarpofalángicas flexionadas a 70-90° e interfalángicas en extensión
+- Metacarpofalángicas en extensión e interfalángicas flexionadas a 90°
+- Metacarpofalángicas e interfalángicas en extensión completa
+- Metacarpofalángicas e interfalángicas en flexión máxima
+X: En la posición de seguridad («intrínseca plus») quedan estirados los colaterales de las MCF, que están tensos en flexión, y las placas volares de las interfalángicas. Inmovilizar con las MCF en extensión es una causa clásica de rigidez permanente.
+q: In which position should the hand be immobilised to avoid stiffness caused by shortening of the collateral ligaments?
+= Metacarpophalangeal joints flexed to 70-90° and interphalangeal joints in extension
+- Metacarpophalangeal joints in extension and interphalangeal joints flexed to 90°
+- Metacarpophalangeal and interphalangeal joints in full extension
+- Metacarpophalangeal and interphalangeal joints in maximal flexion
+x: The safe ('intrinsic plus') position keeps the MCP collateral ligaments, which are taut in flexion, and the volar plates of the interphalangeal joints stretched. Immobilising with the MCP joints in extension is a classic cause of permanent stiffness.
+
+@anatomia-exploracion|est|anatomia/anatomia-de-la-mano/|cuatro signos de Kanavel
+Q: Varón de 45 años con un pinchazo en el dedo índice hace dos días: el dedo está en ligera flexión, con hinchazón fusiforme, dolor a la palpación de la vaina y dolor intenso a la extensión pasiva. ¿Qué sospecha y qué actitud son correctas?
+= Tenosinovitis infecciosa de la vaina flexora; es una urgencia quirúrgica
+- Dedo en resorte por estrechamiento de la polea A1; infiltración programada
+- Celulitis superficial del dorso; antibiótico oral y control en una semana
+- Rotura de la polea A2; férula y rehabilitación diferida
+X: Son los cuatro signos de Kanavel, que reconocen una infección de la vaina flexora, una urgencia quirúrgica. El dedo en resorte produce enganche al extender, no fiebre local ni hinchazón fusiforme.
+q: A 45-year-old man pricked his index finger two days ago: the finger is held in slight flexion, with fusiform swelling, tenderness along the sheath and severe pain on passive extension. What is the suspected diagnosis and the correct approach?
+= Infectious flexor tenosynovitis; it is a surgical emergency
+- Trigger finger due to narrowing of the A1 pulley; scheduled injection
+- Superficial dorsal cellulitis; oral antibiotics and review in a week
+- Rupture of the A2 pulley; splint and delayed rehabilitation
+x: These are the four Kanavel signs, which identify flexor sheath infection, a surgical emergency. Trigger finger causes catching on extension, not fusiform swelling.
+
+@fracturas-urgencias|est|sintomas/rodilla-que-falla-o-se-bloquea/|menisco roto en asa de cubo
+Q: Futbolista de 22 años que, tras un giro en cuclillas, cojea con la rodilla ligeramente doblada: puede flexionarla, pero le faltan varios grados de extensión que no recupera y tiene dolor en la interlínea. ¿Cuál es la causa más probable y la actitud adecuada?
+= Menisco roto en asa de cubo desplazado; derivación preferente a traumatología
+- Falso bloqueo por dolor femororrotuliano; ejercicio supervisado tres meses
+- Inestabilidad funcional por debilidad del cuádriceps; fisioterapia ordinaria
+- Condromatosis sinovial; control evolutivo por su médico de familia
+X: Un déficit fijo de extensión tras un giro en carga es un bloqueo verdadero, típico del menisco en asa de cubo, y la derivación es preferente porque tiene más posibilidades de repararse si se actúa pronto. En el falso bloqueo la extensión pasiva acaba siendo posible al calmar el dolor.
+q: A 22-year-old footballer limps with the knee slightly bent after twisting while squatting: he can flex it, but lacks several degrees of extension that he cannot recover, and has joint-line pain. What is the most likely cause and the appropriate approach?
+= Displaced bucket-handle meniscal tear; urgent (priority) referral to orthopaedics
+- Pseudo-locking due to patellofemoral pain; supervised exercise for three months
+- Functional instability due to quadriceps weakness; routine physiotherapy
+- Synovial chondromatosis; follow-up by the GP
+x: A fixed extension deficit after a weight-bearing twist is true locking, typical of a bucket-handle meniscal tear, and referral is a priority because the meniscus is more likely to be repairable if treated early. In pseudo-locking, passive extension eventually becomes possible once pain settles.
+
+@fracturas-urgencias|est|sintomas/rodilla-que-falla-o-se-bloquea/|La artroscopia no está indicada
+Q: Mujer de 74 años con artrosis de rodilla que refiere que la rodilla «se le va» al bajar escaleras, sin traumatismo previo ni bloqueos; el cuádriceps está atrófico. ¿Qué tratamiento es el adecuado?
+= Ejercicio de fuerza y equilibrio, pérdida de peso y bastón si hace falta
+- Artroscopia para resecar las roturas degenerativas del menisco
+- Resonancia magnética urgente y derivación preferente a traumatología
+- Inmovilización con rodillera rígida durante varias semanas
+X: Es un fallo funcional por artrosis y debilidad: el tratamiento es el ejercicio de fuerza y equilibrio, que además previene caídas, y la artroscopia no está indicada. La resonancia rara vez cambia el tratamiento en mayores con artrosis y fallos sin bloqueo.
+q: A 74-year-old woman with knee osteoarthritis says her knee 'gives way' when going downstairs, with no previous injury or locking; the quadriceps is wasted. What is the appropriate treatment?
+= Strength and balance exercise, weight loss and a walking stick if needed
+- Arthroscopy to resect the degenerative meniscal tears
+- Urgent MRI and priority referral to orthopaedics
+- Immobilisation in a rigid knee brace for several weeks
+x: This is functional giving way due to osteoarthritis and weakness: treatment is strength and balance exercise, which also helps prevent falls, and arthroscopy is not indicated. MRI rarely changes management in older people with osteoarthritis and giving way without locking.
+
+@fracturas-urgencias|est|sintomas/rodilla-que-falla-o-se-bloquea/|fractura de Segond
+Q: En la radiografía de una rodilla tras un giro se ve una pequeña avulsión del margen externo de la tibia. ¿Qué lesión acompaña casi siempre a este hallazgo?
+= Rotura del ligamento cruzado anterior
+- Rotura del ligamento cruzado posterior
+- Luxación lateral de la rótula
+- Rotura del tendón rotuliano
+X: La pequeña avulsión del margen externo de la tibia es la fractura de Segond, que casi siempre acompaña a una rotura del cruzado anterior. La luxación de rótula se asocia más bien a fragmentos osteocondrales sueltos.
+q: A knee X-ray after a twisting injury shows a small avulsion from the lateral margin of the tibia. Which injury almost always accompanies this finding?
+= Anterior cruciate ligament rupture
+- Posterior cruciate ligament rupture
+- Lateral patellar dislocation
+- Patellar tendon rupture
+x: A small avulsion from the lateral tibial margin is a Segond fracture, which almost always accompanies an ACL rupture. Patellar dislocation is associated instead with loose osteochondral fragments.
+
+@hombro-codo-mano|est|lesiones/luxacion-acromioclavicular/|Conservador inicialmente
+Q: Ciclista de 28 años que cae sobre la punta del hombro. Tiene un escalón que se corrige al empujar el codo hacia arriba; la radiografía comparada muestra la distancia coracoclavicular aumentada un 50 % y la escápula es estable, sin discinesia. ¿Cuál es el manejo inicial más aceptado?
+= Tratamiento conservador con cabestrillo breve y fisioterapia supervisada
+- Cirugía urgente con placa gancho en las primeras 24 horas
+- Vendaje compresivo que baje la clavícula durante seis semanas
+- Reconstrucción coracoclavicular con injerto de tendón programada
+X: Es un grado IIIA de Rockwood, que se trata de entrada sin cirugía; la reconstrucción se reserva para quien no mejora tras 6-12 semanas de rehabilitación. Los ensayos no han demostrado ventaja funcional de la placa gancho frente al tratamiento conservador.
+q: A 28-year-old cyclist falls onto the point of the shoulder. There is a step that corrects when the elbow is pushed upwards; comparative X-rays show the coracoclavicular distance increased by 50% and the scapula is stable, without dyskinesis. What is the most widely accepted initial management?
+= Conservative treatment with a short period in a sling and supervised physiotherapy
+- Urgent hook plate surgery within the first 24 hours
+- A compressive strapping to push the clavicle down for six weeks
+- Planned coracoclavicular reconstruction with a tendon graft
+x: This is a Rockwood grade IIIA, which is initially managed without surgery; reconstruction is reserved for those who do not improve after 6-12 weeks of rehabilitation. Trials have not shown a functional advantage of the hook plate over conservative treatment.
+
+@hombro-codo-mano|est|lesiones/luxacion-acromioclavicular/|imprescindible para detectar el desplazamiento posterior
+Q: Ante la sospecha de una luxación acromioclavicular de grado IV, ¿qué proyección radiográfica no debe olvidarse?
+= La proyección axilar, que muestra el desplazamiento posterior de la clavícula
+- La radiografía con pesos colgando de ambas muñecas
+- La proyección de Zanca aislada, sin otras proyecciones
+- La proyección lateral de escápula en Y sin comparar lados
+X: En el grado IV la clavícula se desplaza hacia atrás a través del trapecio, y la proyección axilar es imprescindible para verlo. Las radiografías con pesos colgando ya no se recomiendan.
+q: When a grade IV acromioclavicular dislocation is suspected, which radiographic view must not be forgotten?
+= The axillary view, which shows posterior displacement of the clavicle
+- Weighted views with loads hanging from both wrists
+- A Zanca view alone, without other projections
+- A scapular Y lateral view without comparing both sides
+x: In grade IV the clavicle is displaced posteriorly through the trapezius, and the axillary view is essential to detect it. Weighted stress views are no longer recommended.
+
+@hombro-codo-mano|est|lesiones/luxacion-acromioclavicular/|no han demostrado utilidad
+Q: Sobre el tratamiento conservador de la luxación acromioclavicular, ¿qué afirmación es correcta?
+= Los vendajes o arneses que intentan bajar la clavícula no han demostrado utilidad
+- Un vendaje apretado mantiene la reducción si se lleva al menos seis semanas
+- Si queda bulto visible es obligatorio operar para recuperar la función
+- Los grados leves deben inmovilizarse varias semanas para que cicatricen
+X: Los vendajes que pretenden «recolocar» la clavícula no mantienen la reducción y pueden dañar la piel. El bulto de los grados III y V suele quedar de forma permanente, pero muchas veces no limita la función.
+q: Regarding conservative treatment of acromioclavicular dislocation, which statement is correct?
+= Strapping or harnesses that try to push the clavicle down have not been shown to be useful
+- Tight strapping maintains the reduction if worn for at least six weeks
+- If a visible bump remains, surgery is mandatory to restore function
+- Mild grades should be immobilised for several weeks so that they heal
+x: Strapping that aims to 'reposition' the clavicle does not maintain reduction and can damage the skin. The bump of grades III and V usually remains permanently but often does not limit function.
+
+@cadera-rodilla|est|lesiones/fractura-de-cadera-en-la-persona-mayor/|Prótesis con vástago cementado
+Q: Mujer de 86 años que se cae en casa y presenta la pierna derecha acortada y en rotación externa. La radiografía muestra una fractura desplazada del cuello del fémur (Garden IV). ¿Qué tratamiento es el habitual?
+= Prótesis de cadera (hemiartroplastia o total) con vástago cementado
+- Fijación con tornillos canulados conservando la cabeza femoral
+- Clavo intramedular largo bloqueado
+- Tratamiento conservador con reposo en cama y tracción
+X: En la fractura desplazada del cuello el riesgo de necrosis de la cabeza y de falta de consolidación es alto, por lo que en la persona mayor se sustituye la cabeza por una prótesis con vástago cementado. El clavo intramedular se usa en las fracturas trocantéreas inestables y subtrocantéreas.
+q: An 86-year-old woman falls at home and has a shortened, externally rotated right leg. The X-ray shows a displaced femoral neck fracture (Garden IV). What is the usual treatment?
+= Hip replacement (hemiarthroplasty or total) with a cemented stem
+- Fixation with cannulated screws preserving the femoral head
+- A long locked intramedullary nail
+- Conservative treatment with bed rest and traction
+x: In displaced femoral neck fractures the risk of avascular necrosis and non-union is high, so in older people the head is replaced with a cemented-stem prosthesis. Intramedullary nails are used for unstable trochanteric and subtrochanteric fractures.
+
+@cadera-rodilla|est|lesiones/fractura-de-cadera-en-la-persona-mayor/|si la radiografía es normal y persiste la sospecha
+Q: Varón de 81 años que, tras caerse de lado, camina con mucho dolor en la ingle. Las radiografías de pelvis y de cadera no muestran fractura, pero el dolor al rotar la cadera persiste. ¿Cuál es la prueba de elección?
+= Resonancia magnética, o TC si no está disponible en 24 horas
+- Gammagrafía ósea a las dos semanas de la caída
+- Repetir la radiografía simple dentro de un mes
+- Ecografía de cadera para descartar derrame articular
+X: Las fracturas impactadas pueden permitir caminar y pasar desapercibidas; si la radiografía es normal y persiste la sospecha, la resonancia es la prueba de elección según NICE, y la TC si no se dispone de ella en 24 horas. Esperar un mes retrasa una cirugía que debe ser precoz.
+q: An 81-year-old man who fell onto his side is walking with severe groin pain. Pelvic and hip X-rays show no fracture, but pain on hip rotation persists. What is the investigation of choice?
+= MRI, or CT if MRI is not available within 24 hours
+- A bone scan two weeks after the fall
+- A repeat plain X-ray in one month
+- Hip ultrasound to exclude a joint effusion
+x: Impacted fractures may allow walking and be missed; if the X-ray is normal and suspicion persists, MRI is the investigation of choice according to NICE, with CT if it is not available within 24 hours. Waiting a month delays surgery that should be early.
+
+@cadera-rodilla|fis|lesiones/fractura-de-cadera-en-la-persona-mayor/|Levantarse el día después de la cirugía
+Q: Una enfermera de planta planifica los cuidados de una mujer de 84 años operada ayer de una fractura trocantérea con un clavo. Salvo indicación contraria del cirujano, ¿qué pauta de movilización se recomienda?
+= Sentarse en el sillón y dar los primeros pasos con andador hoy, con carga completa
+- Reposo en cama una semana y después carga parcial con muletas
+- Sedestación a los tres días y descarga de la pierna operada seis semanas
+- Esperar a la primera revisión radiológica para autorizar el apoyo
+X: Las guías recomiendan levantarse el día después de la cirugía con carga completa permitida, lo que reduce complicaciones y mejora la recuperación. El reposo prolongado favorece delirium, neumonía, trombosis y úlceras por presión.
+q: A ward nurse is planning the care of an 84-year-old woman who had a trochanteric fracture fixed with a nail yesterday. Unless the surgeon indicates otherwise, which mobilisation plan is recommended?
+= Sitting out in a chair and taking the first steps with a frame today, fully weight-bearing
+- Bed rest for a week, then partial weight-bearing with crutches
+- Sitting out at three days and non-weight-bearing on the operated leg for six weeks
+- Waiting for the first follow-up X-ray before allowing weight-bearing
+x: Guidelines recommend getting up the day after surgery with full weight-bearing allowed, which reduces complications and improves recovery. Prolonged bed rest promotes delirium, pneumonia, thrombosis and pressure ulcers.
+
+@hombro-codo-mano|est|enfermedades/inestabilidad-del-hombro/|Edad joven
+Q: Jugador de rugby de 19 años, en competición, que sufre su primera luxación anterior de hombro, reducida en urgencias. ¿Qué factor es el más potente para predecir que vuelva a luxarse y qué conviene hacer?
+= La edad joven en la primera luxación; derivación preferente a una unidad de hombro
+- La rotación externa del cabestrillo; inmovilización en rotación externa seis semanas
+- El sexo masculino; rehabilitación y alta sin seguimiento
+- La lesión del nervio axilar; electromiograma antes de cualquier decisión
+X: La edad joven en la primera luxación es el factor de recidiva más potente, y en un deportista de contacto la derivación preferente permite valorar la estabilización precoz. La inmovilización en rotación externa no redujo la recidiva en los ensayos.
+q: A 19-year-old competitive rugby player has his first anterior shoulder dislocation, reduced in A&E. Which factor most strongly predicts recurrence and what should be done?
+= Young age at first dislocation; priority referral to a shoulder unit
+- External rotation of the sling; immobilisation in external rotation for six weeks
+- Male sex; rehabilitation and discharge without follow-up
+- Axillary nerve injury; electromyography before any decision
+x: Young age at first dislocation is the strongest risk factor for recurrence, and in a contact athlete priority referral allows early stabilisation to be considered. Immobilisation in external rotation did not reduce recurrence in trials.
+
+@hombro-codo-mano|est|enfermedades/inestabilidad-del-hombro/|la rehabilitación es el tratamiento principal
+Q: Nadadora de 21 años con hiperlaxitud generalizada (Beighton alto) y molestias en ambos hombros, que «se le salen» con movimientos cotidianos sin traumatismo previo; el signo del surco es positivo. ¿Cuál es el tratamiento de elección?
+= Rehabilitación prolongada centrada en el control escapular y del manguito
+- Reparación de Bankart artroscópica bilateral
+- Técnica de Latarjet en el hombro más sintomático
+- Inmovilización con cabestrillo durante seis semanas
+X: Es una inestabilidad multidireccional atraumática asociada a hipermovilidad, en la que la rehabilitación es el tratamiento principal; el retensado capsular se reserva para quien no mejora tras rehabilitación prolongada. La reparación de Bankart está pensada para la inestabilidad traumática anterior.
+q: A 21-year-old swimmer with generalised hyperlaxity (high Beighton score) has discomfort in both shoulders, which 'slip out' during everyday movements without previous trauma; the sulcus sign is positive. What is the treatment of choice?
+= Prolonged rehabilitation focused on scapular and rotator cuff control
+- Bilateral arthroscopic Bankart repair
+- Latarjet procedure on the more symptomatic shoulder
+- Immobilisation in a sling for six weeks
+x: This is atraumatic multidirectional instability associated with hypermobility, in which rehabilitation is the main treatment; capsular shift is reserved for those who do not improve after prolonged rehabilitation. Bankart repair is designed for traumatic anterior instability.
+
+@hombro-codo-mano|est|enfermedades/inestabilidad-del-hombro/|Pérdida de hueso glenoideo relevante
+Q: En un paciente con inestabilidad anterior traumática recurrente, la TC tridimensional muestra una pérdida relevante de hueso de la glena y la puntuación ISIS es alta. ¿Qué técnica se suele indicar?
+= Técnica de Latarjet, con traslado de la coracoides al borde anterior de la glena
+- Reparación de Bankart artroscópica aislada con anclajes
+- Retensado capsular inferior con cierre del intervalo rotador
+- Reparación artroscópica del rodete posterior
+X: La pérdida de hueso glenoideo relevante, un ISIS alto o el fracaso de un Bankart previo son indicaciones de la técnica de Latarjet, con recidiva baja. El Bankart aislado tiene una recidiva mayor cuando hay pérdida ósea.
+q: In a patient with recurrent traumatic anterior instability, 3D CT shows significant glenoid bone loss and the ISIS score is high. Which procedure is usually indicated?
+= The Latarjet procedure, transferring the coracoid to the anterior glenoid rim
+- Isolated arthroscopic Bankart repair with anchors
+- Inferior capsular shift with rotator interval closure
+- Arthroscopic posterior labral repair
+x: Significant glenoid bone loss, a high ISIS score or failure of a previous Bankart repair are indications for the Latarjet procedure, which has a low recurrence rate. Isolated Bankart repair has a higher recurrence rate when there is bone loss.
+
+@cadera-rodilla|est|enfermedades/tendinopatia-rotuliana/|ejercicio de carga progresiva
+Q: Jugador de voleibol de 20 años con dolor muy localizado en el polo inferior de la rótula desde hace dos meses, que aparece al empezar a saltar, mejora al calentar y empeora al día siguiente. La sentadilla declinada a una pierna reproduce el dolor. ¿Cuál es el tratamiento de elección?
+= Control de la carga y ejercicio de carga progresiva del tendón durante al menos 12 semanas
+- Reposo deportivo completo y antiinflamatorios hasta que desaparezca el dolor
+- Infiltración de corticoide peritendinosa guiada por ecografía
+- Desbridamiento artroscópico del tendón en la inserción proximal
+X: El tratamiento de elección de la tendinopatía rotuliana es el ejercicio de carga progresiva combinado con el control de la carga deportiva. El reposo completo desacondiciona el tendón y favorece la recaída; la cirugía se reserva para casos rebeldes tras 6-12 meses.
+q: A 20-year-old volleyball player has had very localised pain at the inferior pole of the patella for two months, which appears when he starts jumping, improves after warming up and worsens the next day. A single-leg decline squat reproduces the pain. What is the treatment of choice?
+= Load management and progressive tendon loading exercise for at least 12 weeks
+- Complete rest from sport and anti-inflammatories until the pain disappears
+- Ultrasound-guided peritendinous corticosteroid injection
+- Arthroscopic debridement of the tendon at its proximal insertion
+x: The treatment of choice for patellar tendinopathy is progressive loading exercise combined with management of sporting load. Complete rest deconditions the tendon and favours recurrence; surgery is reserved for refractory cases after 6-12 months.
+
+@cadera-rodilla|est|enfermedades/tendinopatia-rotuliana/|no se recomienda
+Q: ¿Qué papel tiene la infiltración de corticoides en la tendinopatía rotuliana?
+= No se recomienda: alivia a corto plazo, empeora después y aumenta el riesgo de rotura
+- Es el tratamiento de primera línea antes de iniciar el ejercicio
+- Se recomienda una infiltración intratendinosa en plena temporada
+- Es útil solo si la ecografía muestra neovascularización con Doppler
+X: La infiltración de corticoides dentro o alrededor del tendón da alivio a corto plazo con empeoramiento posterior y riesgo de rotura, por lo que no se recomienda. La neovascularización ecográfica no cambia esta indicación, porque las alteraciones de imagen aparecen también en deportistas sin dolor.
+q: What role does corticosteroid injection play in patellar tendinopathy?
+= It is not recommended: it relieves pain in the short term, then worsens it and raises the risk of rupture
+- It is the first-line treatment before starting exercise
+- A single intratendinous injection is recommended during the competitive season
+- It is useful only if ultrasound shows Doppler neovascularisation
+x: Corticosteroid injection into or around the tendon gives short-term relief followed by worsening and a risk of rupture, so it is not recommended. Ultrasound neovascularisation does not change this, since imaging changes are also found in pain-free athletes.
+
+@cadera-rodilla|est|enfermedades/tendinopatia-rotuliana/|Monitorizar el dolor
+Q: Una jugadora de baloncesto en tratamiento por tendinopatía rotuliana pregunta cuánto dolor es aceptable durante los ejercicios de fuerza. ¿Qué se le debe responder?
+= Hasta 3 sobre 10 es aceptable si a las 24 horas la prueba de referencia no ha empeorado
+- Ningún dolor es aceptable; si aparece, debe suspender el ejercicio una semana
+- Puede tolerar cualquier dolor mientras no haya hinchazón articular
+- Hasta 7 sobre 10 es aceptable si cede con hielo tras la sesión
+X: Un dolor de hasta 3 sobre 10 durante el ejercicio es aceptable si la respuesta a las 24 horas en una prueba de referencia, como la sentadilla declinada a una pierna, no ha empeorado. Que el ejercicio duela levemente no significa que esté dañando el tendón.
+q: A basketball player being treated for patellar tendinopathy asks how much pain is acceptable during strengthening exercises. What should she be told?
+= Up to 3 out of 10 is acceptable if the reference test has not worsened 24 hours later
+- No pain is acceptable; if it appears, she should stop exercising for a week
+- She can tolerate any amount of pain as long as there is no joint swelling
+- Up to 7 out of 10 is acceptable if it settles with ice after the session
+x: Pain of up to 3 out of 10 during exercise is acceptable if the response 24 hours later on a reference test, such as the single-leg decline squat, has not worsened. Mild pain during exercise does not mean the tendon is being damaged.
+
+@hueso-infeccion-tumores|est|enfermedades/infeccion-de-protesis-articular/|Hematógena aguda
+Q: Mujer de 72 años con una prótesis de rodilla indolora desde hace tres años que, tras una infección urinaria, presenta en dos días la rodilla caliente, roja, hinchada y muy dolorosa, con fiebre. La radiografía muestra el implante bien fijado. ¿Cuál es la orientación más adecuada?
+= Infección hematógena aguda: urgencias el mismo día y valorar limpieza con retención del implante (DAIR)
+- Infección crónica: recambio programado en dos tiempos tras varios meses de antibiótico
+- Aflojamiento aséptico: control radiológico y analgésicos en atención primaria
+- Artritis por cristales: antiinflamatorios y revisión en una semana
+X: Una prótesis que iba bien y en pocos días se vuelve dolorosa, caliente y roja tras una bacteriemia sugiere infección hematógena aguda; con síntomas cortos e implante fijo, el DAIR permite conservar la prótesis si se actúa en los primeros días. El recambio se reserva para las infecciones crónicas.
+q: A 72-year-old woman with a knee replacement that has been pain-free for three years develops, after a urinary tract infection, a hot, red, swollen and very painful knee over two days, with fever. The X-ray shows a well-fixed implant. What is the most appropriate approach?
+= Acute haematogenous infection: same-day A&E and consider debridement with implant retention (DAIR)
+- Chronic infection: planned two-stage revision after several months of antibiotics
+- Aseptic loosening: radiological follow-up and analgesics in primary care
+- Crystal arthritis: anti-inflammatories and review in a week
+x: A prosthesis that was working well and becomes painful, hot and red within days after a bacteraemia suggests acute haematogenous infection; with short symptoms and a fixed implant, DAIR can save the prosthesis if done within the first few days. Revision is reserved for chronic infections.
+
+@hueso-infeccion-tumores|est|enfermedades/infeccion-de-protesis-articular/|No pautar antibióticos
+Q: Varón de 68 años operado de una prótesis de cadera hace dos semanas que acude a su centro de salud porque la herida supura. ¿Qué actitud es la correcta en atención primaria?
+= Contactar con el equipo quirúrgico o derivar a urgencias sin iniciar antibiótico empírico
+- Pautar un antibiótico oral de amplio espectro y revisar en diez días
+- Curas diarias en el centro de salud y esperar a la revisión programada
+- Pedir PCR y VSG y derivar de forma normal si están elevadas
+X: No deben pautarse antibióticos «por si acaso»: pueden enmascarar la infección, negativizar los cultivos y retrasar un DAIR que podría salvar la prótesis. Una herida que supura en las primeras semanas es una derivación urgente al equipo quirúrgico o a urgencias.
+q: A 68-year-old man who had a hip replacement two weeks ago attends his health centre because the wound is discharging. What is the correct approach in primary care?
+= Contact the surgical team or refer to A&E without starting empirical antibiotics
+- Prescribe a broad-spectrum oral antibiotic and review in ten days
+- Daily dressings at the health centre and wait for the scheduled review
+- Request CRP and ESR and make a routine referral if they are raised
+x: Antibiotics should not be prescribed 'just in case': they can mask the infection, make cultures negative and delay a DAIR that might save the prosthesis. A discharging wound in the first weeks requires urgent referral to the surgical team or A&E.
+
+@hueso-infeccion-tumores|est|enfermedades/infeccion-de-protesis-articular/|no la recomiendan de forma sistemática
+Q: Una persona con prótesis de rodilla pregunta si debe tomar antibiótico antes de cada tratamiento dental. ¿Qué indican las guías actuales (AAOS/ADA, NICE)?
+= No recomiendan la profilaxis sistemática; lo importante es una buena salud bucodental
+- Recomiendan profilaxis antes de cualquier tratamiento dental de por vida
+- Recomiendan profilaxis solo durante los diez primeros años tras la prótesis
+- Recomiendan rifampicina oral la semana previa a cada intervención dental
+X: Las guías actuales no recomiendan de forma sistemática la profilaxis antibiótica dental en personas con prótesis; sí tratar pronto las infecciones dentales y cuidar la boca. Tomar antibiótico toda la vida antes del dentista es un mito.
+q: A person with a knee replacement asks whether they should take antibiotics before every dental procedure. What do current guidelines (AAOS/ADA, NICE) say?
+= They do not recommend routine prophylaxis; good oral health is what matters
+- They recommend prophylaxis before any dental procedure for life
+- They recommend prophylaxis only during the first ten years after the replacement
+- They recommend oral rifampicin in the week before each dental procedure
+x: Current guidelines do not recommend routine dental antibiotic prophylaxis for people with joint replacements; dental infections should be treated promptly and oral health maintained. Taking antibiotics before the dentist for life is a myth.
+
+@columna|est|columna/fracturas-vertebrales-osteoporoticas/|tratar la osteoporosis
+Q: Mujer de 76 años con dolor dorsolumbar brusco tras agacharse a coger una bolsa. La radiografía lateral muestra una fractura en cuña de L1 sin afectación del muro posterior y no hay banderas rojas. Además de la analgesia y la movilización precoz, ¿qué es lo más importante a largo plazo?
+= Iniciar el estudio y tratamiento de la osteoporosis para evitar nuevas fracturas
+- Indicar una vertebroplastia en las primeras dos semanas
+- Prescribir un corsé rígido durante seis meses
+- Pautar calcitonina como analgésico durante tres meses
+X: Una fractura vertebral por fragilidad es por sí sola indicación de tratar la osteoporosis, porque el riesgo de una nueva fractura en el año siguiente es muy alto. La calcitonina ya no se recomienda por el aumento de riesgo de cáncer, y la vertebroplastia no se usa de forma sistemática.
+q: A 76-year-old woman has sudden thoracolumbar pain after bending down to pick up a bag. The lateral X-ray shows a wedge fracture of L1 without involvement of the posterior wall, and there are no red flags. Apart from analgesia and early mobilisation, what matters most in the long term?
+= Starting investigation and treatment of osteoporosis to prevent further fractures
+- Referring for vertebroplasty within the first two weeks
+- Prescribing a rigid brace for six months
+- Prescribing calcitonin as an analgesic for three months
+x: A fragility vertebral fracture is in itself an indication to treat osteoporosis, because the risk of another fracture in the following year is very high. Calcitonin is no longer recommended owing to increased cancer risk, and vertebroplasty is not used routinely.
+
+@columna|est|columna/fracturas-vertebrales-osteoporoticas/|por encima de T7
+Q: Varón de 70 años con dolor dorsal nocturno, pérdida de peso y anemia. La radiografía muestra un colapso de T4 con afectación del pedículo. ¿Qué debe sospecharse ante todo?
+= Un colapso tumoral (mieloma o metástasis) que obliga a ampliar el estudio, incluido el proteinograma
+- Una fractura osteoporótica típica que se maneja solo con analgesia y fisioterapia
+- Una fractura traumática estable que no precisa más estudios
+- Una lumbalgia mecánica con hallazgo radiológico casual
+X: No toda vértebra aplastada es osteoporótica: la afectación por encima de T7 o del pedículo, la pérdida de peso, el dolor nocturno y la anemia orientan a mieloma o metástasis, y justifican derivación preferente o urgente y proteinograma. Las fracturas osteoporóticas típicas predominan en T7-T8 y T11-L2.
+q: A 70-year-old man has night-time thoracic pain, weight loss and anaemia. The X-ray shows collapse of T4 with pedicle involvement. What should be suspected first?
+= A neoplastic collapse (myeloma or metastasis) requiring further investigation, including serum protein electrophoresis
+- A typical osteoporotic fracture managed with analgesia and physiotherapy alone
+- A stable traumatic fracture requiring no further tests
+- Mechanical back pain with an incidental radiological finding
+x: Not every collapsed vertebra is osteoporotic: involvement above T7 or of the pedicle, weight loss, night pain and anaemia suggest myeloma or metastasis and warrant priority or urgent referral and protein electrophoresis. Typical osteoporotic fractures occur mainly at T7-T8 and T11-L2.
+
+@columna|fis|columna/fracturas-vertebrales-osteoporoticas/|eviten la flexión repetida y forzada
+Q: Una fisioterapeuta educa a una mujer de 72 años con una fractura vertebral osteoporótica reciente. Según el consenso «Strong, Steady and Straight», ¿qué consejo es el adecuado?
+= Hacer ejercicio de fuerza, equilibrio y postura, evitando la flexión repetida y forzada del tronco con carga
+- Guardar reposo en cama hasta que consolide la fractura, unas 12 semanas
+- Evitar cualquier ejercicio de fuerza mientras persista algo de dolor
+- Hacer abdominales con flexión del tronco para proteger la columna
+X: El consenso recomienda ejercicio de fuerza, equilibrio y postura y evitar la flexión repetida y forzada del tronco con carga, sin renunciar a la actividad. La inmovilidad en cama hace perder músculo y hueso y aumenta el riesgo de trombosis, neumonía y delirio.
+q: A physiotherapist is educating a 72-year-old woman with a recent osteoporotic vertebral fracture. According to the 'Strong, Steady and Straight' consensus, which advice is appropriate?
+= Do strength, balance and posture exercise, avoiding repeated, forceful loaded trunk flexion
+- Stay on bed rest until the fracture heals, about 12 weeks
+- Avoid any strengthening exercise while there is still some pain
+- Do sit-ups with trunk flexion to protect the spine
+x: The consensus recommends strength, balance and posture exercise and avoiding repeated, forceful loaded trunk flexion, without giving up activity. Bed rest causes loss of muscle and bone and increases the risk of thrombosis, pneumonia and delirium.
+
+@infantil-deporte|est|infantil/paralisis-cerebral-vision-ortopedica/|porcentaje de migración de Reimers
+Q: Niño de 5 años con parálisis cerebral espástica bilateral, nivel GMFCS IV, que nunca se ha hecho una radiografía de pelvis porque «no le duele la cadera». ¿Qué actitud es la correcta?
+= Radiografía de pelvis para medir el porcentaje de migración e incluirlo en un programa de vigilancia
+- Esperar a que aparezca dolor o dificultad para sentarse antes de pedir pruebas
+- Infiltrar toxina botulínica en los aductores para prevenir la luxación sin radiografía
+- Solicitar una resonancia de cadera solo si la exploración muestra rigidez
+X: En los niveles IV-V el riesgo de desplazamiento de cadera es muy alto y la luxación es silenciosa al principio; por eso se recomiendan radiografías periódicas de pelvis midiendo el porcentaje de migración de Reimers. La toxina botulínica no previno el desplazamiento de la cadera en un ensayo con órtesis de abducción.
+q: A 5-year-old boy with bilateral spastic cerebral palsy, GMFCS level IV, has never had a pelvic X-ray because 'his hip does not hurt'. What is the correct approach?
+= A pelvic X-ray to measure the migration percentage and enrolment in a hip surveillance programme
+- Waiting for pain or difficulty sitting to appear before requesting tests
+- Injecting botulinum toxin into the adductors to prevent dislocation without an X-ray
+- Requesting a hip MRI only if examination shows stiffness
+x: At levels IV-V the risk of hip displacement is very high and dislocation is initially silent; therefore regular pelvic X-rays measuring Reimers' migration percentage are recommended. Botulinum toxin did not prevent hip displacement in a trial with abduction bracing.
+
+@infantil-deporte|est|infantil/paralisis-cerebral-vision-ortopedica/|equino aparente
+Q: Niña de 8 años con diplejía espástica que camina de puntillas; el análisis de la marcha muestra el tobillo en posición normal, con rodillas y caderas flexionadas. ¿Por qué no debe alargarse el tendón de Aquiles?
+= Porque es un equino aparente y el alargamiento del Aquiles empeoraría la marcha
+- Porque es un equino verdadero que solo responde a yesos seriados
+- Porque a esa edad el Aquiles no puede alargarse quirúrgicamente
+- Porque la rizotomía dorsal selectiva está contraindicada después
+X: En el equino aparente el tobillo está en posición normal, y son la flexión de rodillas y caderas la que hace apoyar de puntillas; alargar el Aquiles en un equino aparente o en una marcha en flexión empeora la marcha. Por eso es esencial distinguir el patrón con análisis de la marcha.
+q: An 8-year-old girl with spastic diplegia walks on tiptoe; gait analysis shows a normally positioned ankle with flexed knees and hips. Why should the Achilles tendon not be lengthened?
+= Because this is apparent equinus and Achilles lengthening would worsen her gait
+- Because this is true equinus, which responds only to serial casting
+- Because the Achilles tendon cannot be surgically lengthened at that age
+- Because selective dorsal rhizotomy would be contraindicated afterwards
+x: In apparent equinus the ankle is in a normal position, and it is the flexion of the knees and hips that makes the child walk on tiptoe; lengthening the Achilles in apparent equinus or crouch gait worsens walking. This is why identifying the pattern with gait analysis is essential.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-terapeutico/|modelo de monitorización del dolor
+Q: Hombre de 63 años con una tendinopatía aquílea crónica que, durante su programa de fuerza, refiere un dolor de 4 sobre 10 que vuelve a su nivel habitual a la mañana siguiente. Según el modelo de monitorización del dolor de Silbernagel, ¿qué debe hacer el fisioterapeuta?
+= Considerarlo aceptable (zona ámbar) y mantener la carga
+- Suspender el programa hasta que el ejercicio sea completamente indoloro
+- Reducir la carga a la mitad porque está en zona roja
+- Progresar la carga de inmediato porque está en zona verde
+X: Un dolor de 3-5 que vuelve al nivel habitual a la mañana siguiente es la zona ámbar: aceptable, manteniendo la carga. Solo se reduce si supera 5 o empeora al día siguiente; en problemas crónicos el ejercicio no tiene por qué ser indoloro.
+q: A 63-year-old man with chronic Achilles tendinopathy reports pain of 4 out of 10 during his strengthening programme, which returns to its usual level by the next morning. According to Silbernagel's pain-monitoring model, what should the physiotherapist do?
+= Consider it acceptable (amber zone) and maintain the load
+- Stop the programme until the exercise is completely pain-free
+- Halve the load because he is in the red zone
+- Progress the load immediately because he is in the green zone
+x: Pain of 3-5 that returns to the usual level by the next morning is the amber zone: acceptable, keeping the load the same. Load is reduced only if pain exceeds 5 or worsens the next day; in chronic problems exercise need not be pain-free.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-terapeutico/|Subir repeticiones y después la carga
+Q: ¿Qué dosificación orientativa del ejercicio de fuerza recomiendan el ACSM y la OMS en un programa de ejercicio terapéutico?
+= 2-3 días por semana, con cargas que permitan 8-15 repeticiones dejando 2-3 «en la recámara»
+- Todos los días, con cargas máximas hasta el fallo muscular en cada serie
+- Un día por semana, con 3 series de 30 repeticiones sin esfuerzo apreciable
+- 5-6 días por semana, alternando cargas máximas y submáximas
+X: Para la fuerza se recomiendan 2-3 días por semana con cargas que permitan 8-15 repeticiones dejando 2-3 en la recámara, progresando primero las repeticiones y después la carga en torno a un 5-10 %. Una dosis demasiado baja, sin esfuerzo, no produce adaptación.
+q: Which approximate dosage of strength exercise do the ACSM and the WHO recommend in a therapeutic exercise programme?
+= 2-3 days a week, with loads allowing 8-15 repetitions while leaving 2-3 'in reserve'
+- Every day, with maximal loads to muscle failure in every set
+- One day a week, with 3 sets of 30 repetitions without noticeable effort
+- 5-6 days a week, alternating maximal and submaximal loads
+x: For strength, 2-3 days a week is recommended with loads allowing 8-15 repetitions while leaving 2-3 in reserve, progressing repetitions first and then load by about 5-10%. Too low a dose, without effort, produces no adaptation.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-terapeutico/|Completa 3 series sin empeorar al día siguiente
+Q: En un programa de ejercicio terapéutico por fases, ¿qué criterio permite pasar de la fase de «construir capacidad» a la de carga progresiva?
+= Completar 3 series sin empeorar al día siguiente y mejorar en una prueba funcional
+- Haber cumplido seis semanas de programa, independientemente de la respuesta
+- Tener un dolor de 0 sobre 10 durante todas las sesiones
+- Alcanzar una fuerza idéntica a la del lado sano en un dinamómetro
+X: Las fases se superan por criterios: completar 3 series sin empeorar al día siguiente y mejorar en una prueba funcional, como levantarse de la silla más veces en 30 segundos. Los tiempos son solo orientativos y no exigen ausencia total de dolor.
+q: In a phased therapeutic exercise programme, which criterion allows progression from the 'building capacity' phase to the progressive loading phase?
+= Completing 3 sets without worsening the next day and improving on a functional test
+- Having completed six weeks of the programme, regardless of the response
+- Having 0 out of 10 pain during every session
+- Achieving strength identical to the unaffected side on a dynamometer
+x: Phases are passed by criteria: completing 3 sets without worsening the next day and improving on a functional test, such as more sit-to-stands in 30 seconds. Timeframes are only approximate and do not require complete absence of pain.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-la-artrosis-de-rodilla-y-cadera/|vuelve a su nivel habitual en 24 horas
+Q: Mujer de 68 años con artrosis de rodilla que empieza un programa tipo GLA:D y teme que el dolor durante los ejercicios signifique que «se está desgastando». ¿Qué regla del dolor se le explica?
+= Hasta 5 sobre 10 es aceptable si vuelve a su nivel habitual en 24 horas y no aumenta semana a semana
+- Debe parar en cuanto note cualquier dolor, porque indica daño del cartílago
+- Puede tolerar cualquier dolor mientras no tome analgésicos
+- Hasta 8 sobre 10 es aceptable si desaparece en la primera semana
+X: En GLA:D y en muchos ensayos se acepta un dolor de hasta 5 sobre 10 si vuelve al nivel habitual en 24 horas; si sigue más alto al día siguiente, se reduce la carga, no se abandona el ejercicio. El ejercicio no acelera el deterioro del cartílago.
+q: A 68-year-old woman with knee osteoarthritis is starting a GLA:D-type programme and fears that pain during the exercises means her knee is 'wearing out'. Which pain rule is explained to her?
+= Up to 5 out of 10 is acceptable if it returns to its usual level within 24 hours and does not increase week by week
+- She must stop as soon as she feels any pain, as it indicates cartilage damage
+- She can tolerate any pain as long as she does not take painkillers
+- Up to 8 out of 10 is acceptable if it disappears within the first week
+x: In GLA:D and many trials, pain of up to 5 out of 10 is accepted if it returns to the usual level within 24 hours; if it remains higher the next day, the load is reduced rather than abandoning exercise. Exercise does not accelerate cartilage deterioration.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-la-artrosis-de-rodilla-y-cadera/|en la mano contraria a la articulación afectada
+Q: Varón de 75 años con artrosis de cadera derecha que camina con dolor y quiere usar un bastón. ¿Cómo se le debe indicar que lo lleve?
+= En la mano izquierda, contraria a la cadera afectada
+- En la mano derecha, del mismo lado que la cadera afectada
+- Alternando de mano cada día para no sobrecargar el hombro
+- En cualquier mano, porque el lado no influye en la descarga
+X: Un bastón en la mano contraria a la articulación afectada descarga la cadera o la rodilla y ayuda a caminar más. Llevarlo en el mismo lado no consigue esa descarga.
+q: A 75-year-old man with right hip osteoarthritis walks with pain and wants to use a walking stick. How should he be told to use it?
+= In the left hand, opposite the affected hip
+- In the right hand, on the same side as the affected hip
+- Switching hands daily to avoid overloading the shoulder
+- In either hand, as the side makes no difference to offloading
+x: A stick held in the hand opposite the affected joint offloads the hip or knee and helps the person walk further. Holding it on the same side does not achieve this offloading.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-la-artrosis-de-rodilla-y-cadera/|pérdida de peso combinada con ejercicio
+Q: En una persona con artrosis de rodilla y sobrepeso, ¿qué estrategia demostró el ensayo IDEA que era más eficaz para el dolor y la función?
+= La pérdida de peso con dieta combinada con ejercicio
+- El ejercicio solo, sin intervención dietética
+- La dieta sola, evitando el ejercicio para no cargar la rodilla
+- Las plantillas en cuña lateral junto con una rodillera
+X: En el ensayo IDEA, una pérdida cercana al 10 % del peso con dieta y ejercicio redujo el dolor y mejoró la función más que el ejercicio solo. Las plantillas en cuña y las rodilleras tienen beneficios pequeños o inciertos.
+q: In a person with knee osteoarthritis who is overweight, which strategy did the IDEA trial show to be most effective for pain and function?
+= Diet-induced weight loss combined with exercise
+- Exercise alone, without dietary intervention
+- Diet alone, avoiding exercise so as not to load the knee
+- Lateral wedge insoles together with a knee brace
+x: In the IDEA trial, weight loss of around 10% with diet and exercise reduced pain and improved function more than exercise alone. Wedged insoles and knee braces have small or uncertain benefits.
+
+@fracturas-urgencias|est|urgencias/trombosis-venosa-y-embolia-tras-una-fractura-o-una-cirugia/|pierde utilidad
+Q: Mujer de 58 años operada hace 10 días de una prótesis de rodilla que consulta por hinchazón, dolor y calor nuevos en la pantorrilla, asimétricos respecto a la otra pierna. ¿Qué prueba es la más adecuada para confirmar o descartar una trombosis venosa profunda?
+= Ecografía-Doppler venosa de compresión
+- Dímero D como prueba única de exclusión
+- Comprobar el signo de Homans
+- Angio-TC de tórax
+X: La ecografía-Doppler de compresión es la prueba de elección para la TVP. Tras una cirugía o una fractura el dímero D casi siempre está elevado y pierde utilidad, y el signo de Homans no es fiable.
+q: A 58-year-old woman who had a knee replacement 10 days ago presents with new calf swelling, pain and warmth, asymmetrical compared with the other leg. Which test is most appropriate to confirm or exclude deep vein thrombosis?
+= Compression venous Doppler ultrasound
+- D-dimer as the sole exclusion test
+- Checking Homans' sign
+- CT pulmonary angiography
+x: Compression Doppler ultrasound is the investigation of choice for DVT. After surgery or a fracture the D-dimer is almost always raised and loses its usefulness, and Homans' sign is unreliable.
+
+@fracturas-urgencias|est|urgencias/trombosis-venosa-y-embolia-tras-una-fractura-o-una-cirugia/|factor transitorio importante
+Q: Varón de 55 años con una trombosis venosa profunda proximal confirmada tres semanas después de una fractura de tibia operada, sin otros factores de riesgo. ¿Cuál es la duración habitual de la anticoagulación?
+= Unos tres meses, por tratarse de una trombosis provocada por un factor transitorio
+- Dos semanas, hasta que desaparezca la hinchazón
+- De por vida, porque toda trombosis tras una fractura recurre
+- Solo mientras lleve medias de compresión
+X: Cuando la ETV se ha provocado por un factor transitorio importante, como una cirugía o una fractura, suele bastar con tres meses de anticoagulación; se prolonga si la causa persiste o no está clara. Una trombosis provocada por cirugía tiene un riesgo de recurrencia bajo tras completar el tratamiento.
+q: A 55-year-old man has a confirmed proximal deep vein thrombosis three weeks after surgery for a tibial fracture, with no other risk factors. What is the usual duration of anticoagulation?
+= About three months, as the thrombosis was provoked by a transient factor
+- Two weeks, until the swelling resolves
+- Lifelong, because every thrombosis after a fracture recurs
+- Only while he wears compression stockings
+x: When VTE is provoked by a major transient factor, such as surgery or a fracture, three months of anticoagulation is usually sufficient; it is extended if the cause persists or is unclear. A surgery-provoked thrombosis has a low risk of recurrence once treatment is completed.
+
+@fracturas-urgencias|fis|urgencias/trombosis-venosa-y-embolia-tras-una-fractura-o-una-cirugia/|28 días tras la prótesis de cadera
+Q: Una enfermera prepara el alta de una mujer de 70 años operada de una prótesis total de cadera y le enseña a ponerse la heparina. Según la guía NICE NG89, ¿durante cuánto tiempo aproximado se propone la profilaxis farmacológica?
+= Unos 28 días tras la prótesis de cadera
+- Solo durante el ingreso hospitalario
+- Unos 7 días, hasta retirar los puntos
+- Unos 6 meses, hasta finalizar la rehabilitación
+X: NICE NG89 propone profilaxis farmacológica durante unos 28 días tras la prótesis de cadera y unos 14 días tras la de rodilla, porque muchas trombosis aparecen después del alta. La enfermera enseña la técnica, revisa la adherencia y explica los síntomas de alarma.
+q: A nurse is preparing a 70-year-old woman for discharge after a total hip replacement and teaching her to inject heparin. According to NICE NG89, for approximately how long is pharmacological prophylaxis proposed?
+= About 28 days after hip replacement
+- Only during the hospital stay
+- About 7 days, until the stitches are removed
+- About 6 months, until rehabilitation is completed
+x: NICE NG89 proposes pharmacological prophylaxis for about 28 days after hip replacement and about 14 days after knee replacement, because many thromboses occur after discharge. The nurse teaches the technique, checks adherence and explains the warning symptoms.
+
+@pruebas-tratamientos-farmacos|est|pruebas/biopsia-osea-y-de-partes-blandas/|derivación preferente a una unidad de sarcomas
+Q: Varón de 45 años con un bulto en la cara anterior del muslo de unos 7 cm, profundo a la fascia, que ha crecido en los últimos meses. Pide que se lo quiten en la consulta de cirugía menor «porque será un lipoma». ¿Qué actitud es la correcta?
+= No extirparlo; pedir imagen y derivar de forma preferente a una unidad de sarcomas antes de cualquier biopsia
+- Extirparlo en cirugía menor y enviar la pieza a anatomía patológica
+- Hacer una punción-aspiración con aguja fina en el centro de salud
+- Vigilarlo con controles clínicos cada seis meses sin pruebas
+X: Un bulto mayor de 5 cm, profundo y que crece tiene rasgos de sospecha de sarcoma; la imagen debe hacerse antes de la biopsia y la biopsia en el centro que vaya a tratarlo. La extirpación no planificada obliga con frecuencia a una segunda cirugía más amplia y puede empeorar el pronóstico local.
+q: A 45-year-old man has a lump of about 7 cm on the front of the thigh, deep to the fascia, which has grown over recent months. He asks for it to be removed in the minor surgery clinic 'because it must be a lipoma'. What is the correct approach?
+= Do not excise it; request imaging and make a priority referral to a sarcoma unit before any biopsy
+- Excise it in minor surgery and send the specimen to pathology
+- Perform a fine-needle aspiration at the health centre
+- Monitor it clinically every six months without tests
+x: A lump larger than 5 cm, deep and growing has features suspicious of sarcoma; imaging must precede biopsy, and the biopsy should be done at the centre that will treat it. Unplanned excision often requires a second, wider operation and can worsen the local prognosis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/biopsia-osea-y-de-partes-blandas/|planifica el equipo que va a operar
+Q: ¿Por qué la biopsia de un posible sarcoma debe planificarla el mismo equipo que lo va a operar?
+= Porque el trayecto de la aguja puede sembrarse de células tumorales y debe quedar dentro de la zona que se extirpará
+- Porque solo el cirujano puede interpretar la anatomía patológica del tumor
+- Porque la biopsia percutánea con aguja gruesa está contraindicada en los sarcomas
+- Porque la biopsia debe hacerse siempre durante la cirugía definitiva
+X: Las células tumorales pueden sembrarse en el trayecto de la biopsia, por lo que debe planificarse para extirparlo después, en un solo compartimento y sin atravesar articulaciones ni paquetes vasculonerviosos. La biopsia con aguja gruesa guiada por imagen es precisamente la técnica de elección.
+q: Why should the biopsy of a possible sarcoma be planned by the same team that will operate on it?
+= Because the needle track can be seeded with tumour cells and must lie within the area to be excised
+- Because only the surgeon can interpret the tumour's pathology
+- Because percutaneous core-needle biopsy is contraindicated in sarcomas
+- Because the biopsy must always be taken during the definitive operation
+x: Tumour cells can seed along the biopsy track, so it must be planned for later excision, within a single compartment and without crossing joints or neurovascular bundles. Image-guided core-needle biopsy is in fact the technique of choice.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reconstruccion-del-ligamento-cruzado-anterior/|rehabilitar primero y operar después
+Q: Mujer de 27 años con una rotura aguda del ligamento cruzado anterior aislada, sin lesión meniscal reparable. Corre y monta en bicicleta, no practica deportes de pivote y no ha tenido fallos tras la lesión. Según los ensayos KANON y COMPARE, ¿qué estrategia es razonable?
+= Rehabilitación estructurada y reconstrucción diferida solo si la rodilla falla
+- Reconstrucción en la primera semana para evitar la artrosis
+- Inmovilización en flexión con rodillera durante seis semanas
+- Reconstrucción con aloinjerto de donante en el primer mes
+X: En la rotura aguda, rehabilitar primero y operar después si la rodilla falla es una estrategia segura: en KANON no hubo diferencias a 2 y 5 años y la mitad del grupo de rehabilitación nunca se operó. La cirugía no ha demostrado prevenir la artrosis.
+q: A 27-year-old woman has an acute isolated anterior cruciate ligament rupture, without a repairable meniscal tear. She runs and cycles, does not play pivoting sports and has had no giving way since the injury. According to the KANON and COMPARE trials, what is a reasonable strategy?
+= Structured rehabilitation with delayed reconstruction only if the knee gives way
+- Reconstruction within the first week to prevent osteoarthritis
+- Immobilisation in flexion in a knee brace for six weeks
+- Reconstruction with a donor allograft within the first month
+x: In acute rupture, rehabilitating first and operating later if the knee gives way is a safe strategy: KANON found no differences at 2 and 5 years and half of the rehabilitation group never had surgery. Surgery has not been shown to prevent osteoarthritis.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reconstruccion-del-ligamento-cruzado-anterior/|con o sin reconstrucción
+Q: ¿Qué afirmación sobre la reconstrucción del ligamento cruzado anterior y la artrosis de rodilla es correcta?
+= La rotura del LCA aumenta el riesgo de artrosis con o sin reconstrucción; la cirugía no ha demostrado prevenirla
+- La reconstrucción precoz elimina el riesgo de artrosis a largo plazo
+- La artrosis solo aparece si la rotura se trata sin cirugía
+- El injerto de isquiotibiales previene la artrosis mejor que el tendón rotuliano
+X: La rotura del LCA multiplica el riesgo de artrosis a largo plazo con o sin reconstrucción, y las lesiones asociadas de menisco y cartílago pesan mucho en ese riesgo. Prometer que la cirugía evitará la artrosis es un error frecuente.
+q: Which statement about anterior cruciate ligament reconstruction and knee osteoarthritis is correct?
+= ACL rupture increases the risk of osteoarthritis with or without reconstruction; surgery has not been shown to prevent it
+- Early reconstruction eliminates the long-term risk of osteoarthritis
+- Osteoarthritis only develops if the rupture is treated without surgery
+- A hamstring graft prevents osteoarthritis better than a patellar tendon graft
+x: ACL rupture multiplies the long-term risk of osteoarthritis with or without reconstruction, and associated meniscal and cartilage injuries weigh heavily on that risk. Promising that surgery will prevent osteoarthritis is a common mistake.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/reconstruccion-del-ligamento-cruzado-anterior/|Índices de simetría de fuerza y salto
+Q: Futbolista de 19 años operado del ligamento cruzado anterior hace 5 meses que ya no tiene dolor y quiere volver a jugar partidos. ¿Qué debe responder su fisioterapeuta?
+= Aún no: la vuelta al deporte de pivote exige unos 9 meses o más y simetría de fuerza y salto de al menos el 90 %
+- Puede volver ya, porque la ausencia de dolor indica que el injerto ha madurado
+- Puede volver si usa una rodillera, aunque no cumpla los criterios de fuerza
+- Debe esperar exactamente 6 meses, sin necesidad de pruebas funcionales
+X: La rehabilitación progresa por criterios: la vuelta al deporte exige 9 meses o más, índices de simetría de fuerza y salto de al menos el 90 % y confianza psicológica. Cada mes de retraso hasta los 9 meses reduce notablemente el riesgo de nueva lesión.
+q: A 19-year-old footballer who had an anterior cruciate ligament reconstruction 5 months ago is now pain-free and wants to return to matches. What should his physiotherapist tell him?
+= Not yet: returning to pivoting sport requires about 9 months or more and strength and hop symmetry of at least 90%
+- He can return now, because being pain-free shows the graft has matured
+- He can return if he wears a knee brace, even if he does not meet strength criteria
+- He must wait exactly 6 months, with no need for functional tests
+x: Rehabilitation progresses by criteria: return to sport requires 9 months or more, strength and hop symmetry indices of at least 90% and psychological readiness. Each month of delay up to 9 months markedly reduces the risk of re-injury.
+
+@pruebas-tratamientos-farmacos|est|farmacos/metamizol/|hemograma de inmediato
+Q: Mujer de 79 años que toma metamizol desde hace 10 días por una fractura de muñeca y acude con fiebre, escalofríos, dolor de garganta y llagas en la boca. ¿Cuál es la actitud correcta?
+= Suspender el metamizol y hacer un hemograma ese mismo día, sin esperar al resultado para retirarlo
+- Mantener el metamizol porque también baja la fiebre y pautar un antibiótico
+- Diagnosticar un resfriado y revisar en una semana si persiste la fiebre
+- Cambiar a la vía intravenosa para un mejor control del dolor y la fiebre
+X: Fiebre, dolor de garganta y llagas durante el tratamiento sugieren agranulocitosis, un efecto raro pero potencialmente mortal; la EMA indica suspender el fármaco y hacer un hemograma de inmediato. Atribuir estos síntomas a un resfriado es un error frecuente.
+q: A 79-year-old woman who has been taking metamizole for 10 days for a wrist fracture presents with fever, chills, sore throat and mouth ulcers. What is the correct approach?
+= Stop metamizole and request a full blood count the same day, without waiting for the result to stop it
+- Continue metamizole because it also lowers fever, and prescribe an antibiotic
+- Diagnose a cold and review in a week if the fever persists
+- Switch to the intravenous route for better control of pain and fever
+x: Fever, sore throat and ulcers during treatment suggest agranulocytosis, a rare but potentially fatal adverse effect; the EMA advises stopping the drug and obtaining a full blood count immediately. Attributing these symptoms to a cold is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|farmacos/metamizol/|tratamientos de corta duración
+Q: Según la nota de seguridad de la AEMPS de 2018, ¿cómo debe usarse el metamizol?
+= En tratamientos de corta duración, a la dosis mínima eficaz y con hemogramas periódicos si se prolonga
+- De forma continuada en la artrosis y la lumbalgia crónica, sin necesidad de controles
+- Preferentemente en personas mayores y en población que reside temporalmente en España
+- Solo por vía intravenosa rápida para reducir el riesgo de agranulocitosis
+X: La AEMPS recomienda tratamientos de corta duración (en general, no más de una semana) a la dosis mínima eficaz, con hemogramas periódicos si hay que prolongarlo, y extremar la precaución en mayores y en quienes no tienen un seguimiento garantizado. No es un tratamiento adecuado para el dolor crónico.
+q: According to the 2018 AEMPS safety note, how should metamizole be used?
+= In short courses, at the lowest effective dose, with periodic blood counts if prolonged
+- Continuously for osteoarthritis and chronic low back pain, without monitoring
+- Preferably in older people and in those temporarily resident in Spain
+- Only by rapid intravenous injection to reduce the risk of agranulocytosis
+x: The AEMPS recommends short courses (generally no more than a week) at the lowest effective dose, with periodic blood counts if it must be prolonged, and extra caution in older people and those without guaranteed follow-up. It is not an appropriate treatment for chronic pain.
+
+@guias-historia|est|guias/guias-de-la-fractura-de-cadera/|bloqueo de la fascia ilíaca o femoral
+Q: Mujer de 90 años con demencia avanzada que llega a urgencias con una fractura de cadera; se agita y se queja al movilizarla. Según NICE y la AAOS, ¿qué analgesia inicial se recomienda?
+= Analgesia inmediata que incluya un bloqueo nervioso de la fascia ilíaca o femoral
+- Esperar a la valoración por geriatría antes de administrar analgésicos
+- AINE intravenosos a dosis plenas como primera opción
+- Sedación con benzodiacepinas para controlar la agitación
+X: Las guías recomiendan analgesia inmediata en urgencias, también en personas con deterioro cognitivo, con bloqueo de la fascia ilíaca o femoral para aliviar el dolor y reducir opioides; probablemente reduce también el delirium. Los AINE se evitan en estas personas.
+q: A 90-year-old woman with advanced dementia arrives in A&E with a hip fracture; she becomes agitated and cries out when moved. According to NICE and the AAOS, which initial analgesia is recommended?
+= Immediate analgesia including a fascia iliaca or femoral nerve block
+- Waiting for geriatric assessment before giving any analgesics
+- Full-dose intravenous NSAIDs as first choice
+- Sedation with benzodiazepines to control the agitation
+x: Guidelines recommend immediate analgesia in A&E, including in people with cognitive impairment, with a fascia iliaca or femoral nerve block to relieve pain and reduce opioid use; it probably also reduces delirium. NSAIDs are avoided in these patients.
+
+@guias-historia|est|guias/guias-de-la-fractura-de-cadera/|no a cualquier precio
+Q: ¿Qué mostró el ensayo HIP ATTACK sobre el momento de la cirugía en la fractura de cadera?
+= Operar en unas 6 horas frente a unas 24 horas no redujo la mortalidad ni las complicaciones graves
+- Operar en las primeras 6 horas redujo a la mitad la mortalidad al año
+- Retrasar la cirugía más de 72 horas no empeoró ningún resultado
+- La cirugía nocturna urgente redujo el delirium frente a la diurna
+X: En HIP ATTACK, la cirugía acelerada (mediana de unas 6 horas) no redujo la mortalidad ni las complicaciones graves frente a unas 24 horas; apoya operar pronto, el día del ingreso o el siguiente, pero no a cualquier precio a medianoche. Los retrasos organizativos sí se asocian a peores resultados.
+q: What did the HIP ATTACK trial show about the timing of hip fracture surgery?
+= Operating at about 6 hours versus about 24 hours did not reduce mortality or major complications
+- Operating within the first 6 hours halved one-year mortality
+- Delaying surgery beyond 72 hours did not worsen any outcome
+- Urgent night-time surgery reduced delirium compared with daytime surgery
+x: In HIP ATTACK, accelerated surgery (median about 6 hours) did not reduce mortality or major complications compared with about 24 hours; it supports operating early, on the day of admission or the next, but not at any cost in the middle of the night. Organisational delays are associated with worse outcomes.
+
+@guias-historia|est|guias/guias-de-la-fractura-de-cadera/|Tornillo-placa deslizante
+Q: Varón de 82 años con una fractura trocantérea estable tras una caída en la calle. ¿Qué implante recomiendan NICE y la AAOS?
+= Tornillo-placa deslizante o clavo cefalomedular
+- Hemiartroplastia cementada
+- Tornillos canulados paralelos
+- Prótesis total de cadera no cementada
+X: En las fracturas trocantéreas estables las guías recomiendan tornillo-placa deslizante o clavo cefalomedular, reservando el clavo intramedular para las inestables y subtrocantéreas. La artroplastia es la opción de las fracturas intracapsulares desplazadas.
+q: An 82-year-old man has a stable trochanteric fracture after a fall in the street. Which implant do NICE and the AAOS recommend?
+= A sliding hip screw or a cephalomedullary nail
+- A cemented hemiarthroplasty
+- Parallel cannulated screws
+- An uncemented total hip replacement
+x: For stable trochanteric fractures, guidelines recommend a sliding hip screw or a cephalomedullary nail, reserving intramedullary nails for unstable and subtrochanteric fractures. Arthroplasty is the option for displaced intracapsular fractures.
+
+@guias-historia|est|novedades/osteointegracion-en-amputados/|enfermedad vascular periférica
+Q: Mujer de 72 años con diabetes y mala circulación, amputada por encima de la rodilla por isquemia, que pregunta por una prótesis osteointegrada porque le roza el encaje. ¿Qué se le debe explicar?
+= Su enfermedad vascular periférica es una contraindicación habitual de la osteointegración
+- Es la candidata ideal, porque la causa vascular es la indicación más estudiada
+- Puede implantarse sin cirugía en la consulta de rehabilitación
+- La osteointegración es el tratamiento habitual tras cualquier amputación en España
+X: Los candidatos habituales son adultos con amputación por traumatismo o tumor y problemas persistentes con el encaje; la enfermedad vascular periférica o la diabetes con mala circulación son contraindicaciones habituales. La experiencia en amputación de causa vascular es muy limitada.
+q: A 72-year-old woman with diabetes and poor circulation, who had an above-knee amputation for ischaemia, asks about an osseointegrated prosthesis because her socket rubs. What should she be told?
+= Her peripheral vascular disease is a usual contraindication to osseointegration
+- She is the ideal candidate, because vascular amputation is the most studied indication
+- It can be implanted without surgery in the rehabilitation clinic
+- Osseointegration is the standard treatment after any amputation in Spain
+x: Usual candidates are adults with amputation due to trauma or tumour and persistent socket problems; peripheral vascular disease or diabetes with poor circulation are usual contraindications. Experience in amputation of vascular origin is very limited.
+
+@guias-historia|est|novedades/osteointegracion-en-amputados/|Infección superficial del estoma
+Q: ¿Cuál es la complicación más frecuente de las prótesis osteointegradas en amputados?
+= La infección superficial del estoma, que suele tratarse con higiene y antibiótico oral
+- El rechazo inmunitario del titanio, que obliga a retirar el implante
+- La trombosis venosa profunda del muñón en el primer mes
+- La pérdida de la osteopercepción a los pocos meses
+X: La infección superficial del estoma es frecuente y casi siempre se resuelve con higiene y antibiótico oral; la infección profunda es menos frecuente, pero puede obligar a retirar el implante. El titanio se une al hueso vivo sin cápsula fibrosa, sin rechazo.
+q: What is the most frequent complication of osseointegrated prostheses in amputees?
+= Superficial stoma infection, usually treated with hygiene and oral antibiotics
+- Immune rejection of the titanium, requiring implant removal
+- Deep vein thrombosis of the stump in the first month
+- Loss of osseoperception within a few months
+x: Superficial stoma infection is frequent and almost always settles with hygiene and oral antibiotics; deep infection is less common but may require implant removal. Titanium bonds to living bone without a fibrous capsule, without rejection.
+
+@guias-historia|est|personajes/josep-trueta/|No suturar la herida
+Q: ¿En qué consistía el «método cerrado» con el que Josep Trueta trató las fracturas abiertas de guerra en Barcelona?
+= Cirugía precoz, limpieza y desbridamiento amplio, herida sin suturar e inmovilización con un yeso cerrado durante semanas
+- Sutura primaria hermética de la herida y cambios diarios de apósitos sin yeso
+- Amputación precoz del miembro para evitar la gangrena gaseosa
+- Tracción esquelética prolongada en cama con penicilina intravenosa
+X: El protocolo de Trueta combinaba cirugía en las primeras horas, limpieza, desbridamiento amplio, dejar la herida sin suturar y un yeso cerrado que no se cambiaba durante semanas, todo ello sin antibióticos. Su núcleo, desbridar a fondo y no cerrar una herida contaminada, sigue vigente.
+q: What was the 'closed method' that Josep Trueta used to treat open war fractures in Barcelona?
+= Early surgery, cleaning and wide debridement, leaving the wound unsutured and immobilisation in a closed plaster cast for weeks
+- Primary watertight wound closure and daily dressing changes without a cast
+- Early limb amputation to prevent gas gangrene
+- Prolonged skeletal traction in bed with intravenous penicillin
+x: Trueta's protocol combined surgery within the first hours, cleaning, wide debridement, leaving the wound unsutured and a closed cast that was not changed for weeks, all without antibiotics. Its core, thorough debridement and not closing a contaminated wound, remains valid.
+
+@guias-historia|est|personajes/josep-trueta/|shunt de Trueta
+Q: Además de su trabajo en la guerra, ¿qué aportación científica se asocia a Josep Trueta en Oxford?
+= Estudios sobre la circulación del hueso y del riñón, incluido el desvío de sangre de la corteza renal en el shock
+- La primera prótesis total de cadera cementada de baja fricción
+- La descripción del clavo intramedular bloqueado para el fémur
+- La clasificación de las fracturas abiertas según la contaminación de la herida
+X: En Oxford, Trueta describió el desvío de la sangre de la corteza renal en el shock («shunt de Trueta») y estudió la vascularización de la cabeza femoral, la epífisis y el cartílago de crecimiento, clave para entender la osteomielitis infantil y la necrosis avascular. No se le atribuye ningún implante.
+q: Apart from his wartime work, which scientific contribution is associated with Josep Trueta in Oxford?
+= Studies of bone and renal circulation, including diversion of blood away from the renal cortex in shock
+- The first cemented low-friction total hip replacement
+- The description of the locked intramedullary nail for the femur
+- The classification of open fractures according to wound contamination
+x: In Oxford, Trueta described the diversion of blood away from the renal cortex in shock (the 'Trueta shunt') and studied the blood supply of the femoral head, epiphysis and growth plate, key to understanding childhood osteomyelitis and avascular necrosis. No implant is attributed to him.
+
+@guias-historia|est|preguntas-frecuentes/sirve-el-colageno-o-la-glucosamina-para-las-articulaciones/|potenciar el efecto de la warfarina
+Q: Mujer de 69 años con artrosis de rodilla, anticoagulada con warfarina, que ha empezado a tomar glucosamina por su cuenta y presenta un INR más alto de lo habitual. ¿Qué explicación es la más probable?
+= La glucosamina puede potenciar el efecto de la warfarina y alterar el INR
+- La glucosamina reduce la absorción de la warfarina y baja el INR
+- Es una coincidencia, porque la glucosamina no tiene interacciones conocidas
+- El aumento del INR se debe a la regeneración del cartílago inducida por la glucosamina
+X: Aunque sus riesgos son pocos, la glucosamina puede potenciar el efecto de la warfarina y alterar el INR, por lo que quien toma anticoagulantes debe consultarlo. Además, ningún suplemento ha demostrado regenerar el cartílago.
+q: A 69-year-old woman with knee osteoarthritis, anticoagulated with warfarin, has started taking glucosamine on her own and has a higher INR than usual. What is the most likely explanation?
+= Glucosamine can potentiate the effect of warfarin and alter the INR
+- Glucosamine reduces warfarin absorption and lowers the INR
+- It is a coincidence, as glucosamine has no known interactions
+- The rise in INR is due to cartilage regeneration induced by glucosamine
+x: Although its risks are few, glucosamine can potentiate the effect of warfarin and alter the INR, so anyone taking anticoagulants should seek advice. Moreover, no supplement has been shown to regenerate cartilage.
+
+@guias-historia|est|preguntas-frecuentes/sirve-el-colageno-o-la-glucosamina-para-las-articulaciones/|Fuertemente desaconsejada
+Q: ¿Qué recomiendan NICE (2022), OARSI (2019) y el ACR (2019) sobre la glucosamina en la artrosis de rodilla?
+= No ofrecerla o desaconsejarla, porque los ensayos independientes no muestran un beneficio relevante
+- Ofrecerla como primera línea antes del ejercicio terapéutico
+- Ofrecerla solo en su formulación de complemento alimenticio de herbolario
+- Recomendarla de forma indefinida para frenar la pérdida de cartílago
+X: NICE recomienda no ofrecer glucosamina y el ACR la desaconseja fuertemente, igual que OARSI; solo la ESCEO acepta la formulación cristalina de prescripción. Cuanto más grande e independiente es el estudio, menor es el efecto, y lo que sí funciona es el ejercicio.
+q: What do NICE (2022), OARSI (2019) and the ACR (2019) recommend regarding glucosamine for knee osteoarthritis?
+= Not to offer it or to advise against it, because independent trials show no relevant benefit
+- To offer it as first line before therapeutic exercise
+- To offer it only as a health-food-shop food supplement
+- To recommend it indefinitely to slow cartilage loss
+x: NICE recommends not offering glucosamine and the ACR strongly advises against it, as does OARSI; only ESCEO accepts the prescription crystalline formulation. The larger and more independent the study, the smaller the effect, and what does work is exercise.

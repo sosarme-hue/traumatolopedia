@@ -430,7 +430,7 @@ S.append(("personajes", "people", [
   ("Mary McMillan", "Mary McMillan"),
   ("Frank Netter", "Frank Netter"),
   ("Andreas Vesalio", "Andreas Vesalius"),
-  ("Lluís Cervera", "Lluís Cervera")]),
+  ("Ernest Amory Codman", "Ernest Amory Codman")]),
 ]))
 S.append(("preguntas-frecuentes", "faq", [
  ("Preguntas frecuentes", "Frequently asked questions", [

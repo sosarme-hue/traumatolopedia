@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Traumatolopedia (parte 4 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote4/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/16-anatomia-del-tobillo-y-el-pie.md  → ref `anatomia/anatomia-del-tobillo-y-el-pie/`  → cat `anatomia-exploracion`  (Anatomía del tobillo y el pie)
+- src/es/sintomas/15-rigidez-articular.md  → ref `sintomas/rigidez-articular/`  → cat `fracturas-urgencias`  (Rigidez articular)
+- src/es/lesiones/13-fracturas-del-codo-en-el-adulto.md  → ref `lesiones/fracturas-del-codo-en-el-adulto/`  → cat `hombro-codo-mano`  (Fracturas del codo en el adulto)
+- src/es/lesiones/33-lesiones-del-ligamento-cruzado-posterior-y-lesiones-multiligamentosas.md  → ref `lesiones/lesiones-del-ligamento-cruzado-posterior-y-lesiones-multiligamentosas/`  → cat `cadera-rodilla`  (Lesiones del ligamento cruzado posterior y lesiones multiligamentosas)
+- src/es/enfermedades/09-bursitis-de-olecranon.md  → ref `enfermedades/bursitis-de-olecranon/`  → cat `hombro-codo-mano`  (Bursitis de olécranon)
+- src/es/enfermedades/29-fascitis-plantar.md  → ref `enfermedades/fascitis-plantar/`  → cat `tobillo-pie`  (Fascitis plantar)
+- src/es/enfermedades/49-fibromialgia-y-dolor-musculoesqueletico-cronico.md  → ref `enfermedades/fibromialgia-y-dolor-musculoesqueletico-cronico/`  → cat `hueso-infeccion-tumores`  (Fibromialgia y dolor musculoesquelético crónico)
+- src/es/infantil/01-displasia-del-desarrollo-de-la-cadera.md  → ref `infantil/displasia-del-desarrollo-de-la-cadera/`  → cat `infantil-deporte`  (Displasia del desarrollo de la cadera)
+- src/es/deporte/03-contusiones-musculares-y-miositis-osificante.md  → ref `deporte/contusiones-musculares-y-miositis-osificante/`  → cat `infantil-deporte`  (Contusiones musculares y miositis osificante)
+- src/es/fisioterapia-y-ortopedia/08-ondas-de-choque.md  → ref `fisioterapia-y-ortopedia/ondas-de-choque/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Ondas de choque)
+- src/es/fisioterapia-y-ortopedia/28-protesis-de-miembro-tras-una-amputacion.md  → ref `fisioterapia-y-ortopedia/protesis-de-miembro-tras-una-amputacion/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Prótesis de miembro tras una amputación)
+- src/es/pruebas/03-exploracion-de-la-rodilla-maniobras.md  → ref `pruebas/exploracion-de-la-rodilla-maniobras/`  → cat `anatomia-exploracion`  (Exploración de la rodilla: maniobras)
+- src/es/tratamientos/03-reduccion-cerrada-de-fracturas-y-luxaciones.md  → ref `tratamientos/reduccion-cerrada-de-fracturas-y-luxaciones/`  → cat `pruebas-tratamientos-farmacos`  (Reducción cerrada de fracturas y luxaciones)
+- src/es/tratamientos/23-vertebroplastia-y-cifoplastia.md  → ref `tratamientos/vertebroplastia-y-cifoplastia/`  → cat `pruebas-tratamientos-farmacos`  (Vertebroplastia y cifoplastia)
+- src/es/farmacos/09-anestesicos-locales.md  → ref `farmacos/anestesicos-locales/`  → cat `pruebas-tratamientos-farmacos`  (Anestésicos locales)
+- src/es/guias/09-guias-de-la-infeccion-de-protesis-articular.md  → ref `guias/guias-de-la-infeccion-de-protesis-articular/`  → cat `guias-historia`  (Guías de la infección de prótesis articular)
+- src/es/historia/05-la-traumatologia-de-guerra.md  → ref `historia/la-traumatologia-de-guerra/`  → cat `guias-historia`  (La traumatología de guerra)
+- src/es/personajes/16-ignacio-ponseti.md  → ref `personajes/ignacio-ponseti/`  → cat `guias-historia`  (Ignacio Ponseti)
+- src/es/preguntas-frecuentes/14-que-colchon-y-que-almohada-son-mejores-para-la-espalda.md  → ref `preguntas-frecuentes/que-colchon-y-que-almohada-son-mejores-para-la-espalda/`  → cat `guias-historia`  (¿Qué colchón y qué almohada son mejores para la espalda?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

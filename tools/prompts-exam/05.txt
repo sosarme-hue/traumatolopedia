@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Traumatolopedia (parte 1 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote2/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/05-musculos-tendones-y-ligamentos.md  → ref `anatomia/musculos-tendones-y-ligamentos/`  → cat `anatomia-exploracion`  (Músculos, tendones y ligamentos)
+- src/es/sintomas/04-hormigueo-y-adormecimiento-en-la-mano.md  → ref `sintomas/hormigueo-y-adormecimiento-en-la-mano/`  → cat `fracturas-urgencias`  (Hormigueo y adormecimiento en la mano)
+- src/es/lesiones/02-fracturas-abiertas.md  → ref `lesiones/fracturas-abiertas/`  → cat `fracturas-urgencias`  (Fracturas abiertas)
+- src/es/lesiones/22-esguince-del-pulgar.md  → ref `lesiones/esguince-del-pulgar/`  → cat `hombro-codo-mano`  (Esguince del pulgar (lesión del ligamento colateral cubital))
+- src/es/lesiones/42-rotura-del-tendon-de-aquiles.md  → ref `lesiones/rotura-del-tendon-de-aquiles/`  → cat `tobillo-pie`  (Rotura del tendón de Aquiles)
+- src/es/enfermedades/18-sindrome-doloroso-del-trocanter-mayor.md  → ref `enfermedades/sindrome-doloroso-del-trocanter-mayor/`  → cat `cadera-rodilla`  (Síndrome doloroso del trocánter mayor)
+- src/es/enfermedades/38-pie-diabetico-vision-ortopedica.md  → ref `enfermedades/pie-diabetico-vision-ortopedica/`  → cat `tobillo-pie`  (Pie diabético: visión ortopédica)
+- src/es/columna/08-cervicalgia.md  → ref `columna/cervicalgia/`  → cat `columna`  (Cervicalgia)
+- src/es/infantil/10-fractura-supracondilea-de-humero.md  → ref `infantil/fractura-supracondilea-de-humero/`  → cat `infantil-deporte`  (Fractura supracondílea de húmero)
+- src/es/deporte/12-conmocion-cerebral-en-el-deporte.md  → ref `deporte/conmocion-cerebral-en-el-deporte/`  → cat `infantil-deporte`  (Conmoción cerebral en el deporte)
+- src/es/fisioterapia-y-ortopedia/17-rehabilitacion-del-hombro-tras-cirugia-del-manguito-rotador.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-del-hombro-tras-cirugia-del-manguito-rotador/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación del hombro tras cirugía del manguito rotador)
+- src/es/urgencias/06-amputacion-traumatica-de-un-dedo-o-una-extremidad.md  → ref `urgencias/amputacion-traumatica-de-un-dedo-o-una-extremidad/`  → cat `fracturas-urgencias`  (Amputación traumática de un dedo o una extremidad)
+- src/es/pruebas/12-tomografia-computarizada-en-traumatologia.md  → ref `pruebas/tomografia-computarizada-en-traumatologia/`  → cat `pruebas-tratamientos-farmacos`  (Tomografía computarizada (TC) en traumatología)
+- src/es/tratamientos/12-artroscopia.md  → ref `tratamientos/artroscopia/`  → cat `pruebas-tratamientos-farmacos`  (Artroscopia)
+- src/es/tratamientos/32-complicaciones-de-la-cirugia-ortopedica.md  → ref `tratamientos/complicaciones-de-la-cirugia-ortopedica/`  → cat `pruebas-tratamientos-farmacos`  (Complicaciones de la cirugía ortopédica)
+- src/es/farmacos/18-antibioticos-en-las-infecciones-osteoarticulares.md  → ref `farmacos/antibioticos-en-las-infecciones-osteoarticulares/`  → cat `pruebas-tratamientos-farmacos`  (Antibióticos en las infecciones osteoarticulares)
+- src/es/novedades/06-inteligencia-artificial-en-la-imagen-musculoesqueletica.md  → ref `novedades/inteligencia-artificial-en-la-imagen-musculoesqueletica/`  → cat `guias-historia`  (Inteligencia artificial en la imagen musculoesquelética)
+- src/es/personajes/05-antonius-mathijsen.md  → ref `personajes/antonius-mathijsen/`  → cat `guias-historia`  (Antonius Mathijsen)
+- src/es/preguntas-frecuentes/03-necesito-una-resonancia-para-mi-dolor-de-rodilla-o-de-espalda.md  → ref `preguntas-frecuentes/necesito-una-resonancia-para-mi-dolor-de-rodilla-o-de-espalda/`  → cat `guias-historia`  (¿Necesito una resonancia para mi dolor de rodilla o de espalda?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

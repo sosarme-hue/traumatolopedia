@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Traumatolopedia (parte 2 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote4/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/14-anatomia-de-la-pelvis-y-la-cadera.md  → ref `anatomia/anatomia-de-la-pelvis-y-la-cadera/`  → cat `anatomia-exploracion`  (Anatomía de la pelvis y la cadera)
+- src/es/sintomas/13-dolor-en-la-planta-y-los-dedos-del-pie.md  → ref `sintomas/dolor-en-la-planta-y-los-dedos-del-pie/`  → cat `fracturas-urgencias`  (Dolor en la planta y los dedos del pie)
+- src/es/lesiones/11-rotura-del-manguito-rotador.md  → ref `lesiones/rotura-del-manguito-rotador/`  → cat `hombro-codo-mano`  (Rotura del manguito rotador)
+- src/es/lesiones/31-fracturas-periprotesicas.md  → ref `lesiones/fracturas-periprotesicas/`  → cat `cadera-rodilla`  (Fracturas periprotésicas)
+- src/es/enfermedades/07-epitrocleitis.md  → ref `enfermedades/epitrocleitis/`  → cat `hombro-codo-mano`  (Epitrocleitis (codo de golfista))
+- src/es/enfermedades/27-bursitis-de-la-rodilla-y-pata-de-ganso.md  → ref `enfermedades/bursitis-de-la-rodilla-y-pata-de-ganso/`  → cat `cadera-rodilla`  (Bursitis de la rodilla y pata de ganso)
+- src/es/enfermedades/47-metastasis-oseas-vision-ortopedica.md  → ref `enfermedades/metastasis-oseas-vision-ortopedica/`  → cat `hueso-infeccion-tumores`  (Metástasis óseas: visión ortopédica)
+- src/es/columna/17-coxigodinia.md  → ref `columna/coxigodinia/`  → cat `columna`  (Coxigodinia)
+- src/es/deporte/01-lesiones-deportivas-vision-general-y-prevencion.md  → ref `deporte/lesiones-deportivas-vision-general-y-prevencion/`  → cat `infantil-deporte`  (Lesiones deportivas: visión general y prevención)
+- src/es/fisioterapia-y-ortopedia/06-terapia-manual-movilizacion-y-manipulacion.md  → ref `fisioterapia-y-ortopedia/terapia-manual-movilizacion-y-manipulacion/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Terapia manual: movilización y manipulación)
+- src/es/fisioterapia-y-ortopedia/26-ortesis-ferulas-collarines-corses-y-rodilleras.md  → ref `fisioterapia-y-ortopedia/ortesis-ferulas-collarines-corses-y-rodilleras/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Órtesis: férulas, collarines, corsés y rodilleras)
+- src/es/pruebas/01-la-exploracion-del-aparato-locomotor.md  → ref `pruebas/la-exploracion-del-aparato-locomotor/`  → cat `anatomia-exploracion`  (La exploración del aparato locomotor)
+- src/es/tratamientos/01-reposo-relativo-frio-calor-y-proteccion-de-la-lesion.md  → ref `tratamientos/reposo-relativo-frio-calor-y-proteccion-de-la-lesion/`  → cat `pruebas-tratamientos-farmacos`  (Reposo relativo, frío, calor y protección de la lesión)
+- src/es/tratamientos/21-osteotomias.md  → ref `tratamientos/osteotomias/`  → cat `pruebas-tratamientos-farmacos`  (Osteotomías)
+- src/es/farmacos/07-farmacos-para-el-dolor-neuropatico-gabapentinoides-y-duloxetina.md  → ref `farmacos/farmacos-para-el-dolor-neuropatico-gabapentinoides-y-duloxetina/`  → cat `pruebas-tratamientos-farmacos`  (Fármacos para el dolor neuropático: gabapentinoides y duloxetina)
+- src/es/guias/07-guias-de-las-fracturas-abiertas-y-el-politraumatizado.md  → ref `guias/guias-de-las-fracturas-abiertas-y-el-politraumatizado/`  → cat `guias-historia`  (Guías de las fracturas abiertas y el politraumatizado)
+- src/es/historia/03-historia-del-yeso-y-la-inmovilizacion.md  → ref `historia/historia-del-yeso-y-la-inmovilizacion/`  → cat `guias-historia`  (Historia del yeso y la inmovilización)
+- src/es/personajes/14-gavriil-ilizarov.md  → ref `personajes/gavriil-ilizarov/`  → cat `guias-historia`  (Gavriil Ilizarov)
+- src/es/preguntas-frecuentes/12-las-plantillas-corrigen-el-pie-plano-de-los-ninos.md  → ref `preguntas-frecuentes/las-plantillas-corrigen-el-pie-plano-de-los-ninos/`  → cat `guias-historia`  (¿Las plantillas corrigen el pie plano de los niños?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

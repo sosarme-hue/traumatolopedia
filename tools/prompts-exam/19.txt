@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Traumatolopedia (parte 3 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote5/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/19-ergonomia-en-el-trabajo-y-en-casa.md  → ref `anatomia/ergonomia-en-el-trabajo-y-en-casa/`  → cat `anatomia-exploracion`  (Ergonomía en el trabajo y en casa)
+- src/es/sintomas/18-cojera-y-dolor-de-piernas-en-el-nino.md  → ref `sintomas/cojera-y-dolor-de-piernas-en-el-nino/`  → cat `fracturas-urgencias`  (Cojera y dolor de piernas en el niño)
+- src/es/lesiones/16-fracturas-del-antebrazo.md  → ref `lesiones/fracturas-del-antebrazo/`  → cat `hombro-codo-mano`  (Fracturas del antebrazo)
+- src/es/lesiones/36-luxacion-de-rotula.md  → ref `lesiones/luxacion-de-rotula/`  → cat `cadera-rodilla`  (Luxación de rótula)
+- src/es/enfermedades/12-dedo-en-resorte.md  → ref `enfermedades/dedo-en-resorte/`  → cat `hombro-codo-mano`  (Dedo en resorte)
+- src/es/enfermedades/32-hallux-rigidus.md  → ref `enfermedades/hallux-rigidus/`  → cat `tobillo-pie`  (Hallux rigidus)
+- src/es/columna/02-hernia-discal-lumbar.md  → ref `columna/hernia-discal-lumbar/`  → cat `columna`  (Hernia discal lumbar)
+- src/es/infantil/04-marcha-de-puntillas-y-marcha-con-los-pies-hacia-dentro.md  → ref `infantil/marcha-de-puntillas-y-marcha-con-los-pies-hacia-dentro/`  → cat `infantil-deporte`  (Marcha de puntillas y marcha con los pies hacia dentro)
+- src/es/deporte/06-sindrome-de-estres-tibial-medial.md  → ref `deporte/sindrome-de-estres-tibial-medial/`  → cat `infantil-deporte`  (Síndrome de estrés tibial medial (periostitis))
+- src/es/fisioterapia-y-ortopedia/11-hidroterapia-y-ejercicio-en-el-agua.md  → ref `fisioterapia-y-ortopedia/hidroterapia-y-ejercicio-en-el-agua/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Hidroterapia y ejercicio en el agua)
+- src/es/fisioterapia-y-ortopedia/31-adaptaciones-del-hogar-y-productos-de-apoyo.md  → ref `fisioterapia-y-ortopedia/adaptaciones-del-hogar-y-productos-de-apoyo/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Adaptaciones del hogar y productos de apoyo)
+- src/es/pruebas/06-exploracion-de-la-cadera-y-el-tobillo.md  → ref `pruebas/exploracion-de-la-cadera-y-el-tobillo/`  → cat `anatomia-exploracion`  (Exploración de la cadera y el tobillo)
+- src/es/tratamientos/06-plasma-rico-en-plaquetas.md  → ref `tratamientos/plasma-rico-en-plaquetas/`  → cat `pruebas-tratamientos-farmacos`  (Plasma rico en plaquetas)
+- src/es/tratamientos/26-injertos-oseos-y-sustitutos-oseos.md  → ref `tratamientos/injertos-oseos-y-sustitutos-oseos/`  → cat `pruebas-tratamientos-farmacos`  (Injertos óseos y sustitutos óseos)
+- src/es/farmacos/12-bisfosfonatos.md  → ref `farmacos/bisfosfonatos/`  → cat `pruebas-tratamientos-farmacos`  (Bisfosfonatos)
+- src/es/guias/12-registros-de-artroplastias.md  → ref `guias/registros-de-artroplastias/`  → cat `guias-historia`  (Registros de artroplastias)
+- src/es/historia/08-historia-de-la-fisioterapia-y-la-rehabilitacion.md  → ref `historia/historia-de-la-fisioterapia-y-la-rehabilitacion/`  → cat `guias-historia`  (Historia de la fisioterapia y la rehabilitación)
+- src/es/personajes/19-per-henrik-ling.md  → ref `personajes/per-henrik-ling/`  → cat `guias-historia`  (Per Henrik Ling)
+- src/es/preguntas-frecuentes/17-cuando-debo-ir-a-urgencias-por-un-golpe.md  → ref `preguntas-frecuentes/cuando-debo-ir-a-urgencias-por-un-golpe/`  → cat `guias-historia`  (¿Cuándo debo ir a urgencias por un golpe?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

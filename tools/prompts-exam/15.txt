@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Traumatolopedia (parte 3 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote4/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/15-anatomia-de-la-rodilla.md  → ref `anatomia/anatomia-de-la-rodilla/`  → cat `anatomia-exploracion`  (Anatomía de la rodilla)
+- src/es/sintomas/14-articulacion-hinchada.md  → ref `sintomas/articulacion-hinchada/`  → cat `fracturas-urgencias`  (Articulación hinchada)
+- src/es/lesiones/12-rotura-del-tendon-del-biceps.md  → ref `lesiones/rotura-del-tendon-del-biceps/`  → cat `hombro-codo-mano`  (Rotura del tendón del bíceps)
+- src/es/lesiones/32-rotura-del-ligamento-cruzado-anterior.md  → ref `lesiones/rotura-del-ligamento-cruzado-anterior/`  → cat `cadera-rodilla`  (Rotura del ligamento cruzado anterior)
+- src/es/enfermedades/08-atrapamiento-del-nervio-cubital-en-el-codo.md  → ref `enfermedades/atrapamiento-del-nervio-cubital-en-el-codo/`  → cat `hombro-codo-mano`  (Atrapamiento del nervio cubital en el codo)
+- src/es/enfermedades/28-osteocondritis-disecante.md  → ref `enfermedades/osteocondritis-disecante/`  → cat `cadera-rodilla`  (Osteocondritis disecante)
+- src/es/enfermedades/48-sindrome-de-dolor-regional-complejo.md  → ref `enfermedades/sindrome-de-dolor-regional-complejo/`  → cat `hueso-infeccion-tumores`  (Síndrome de dolor regional complejo)
+- src/es/columna/18-dolor-lumbar-persistente-tras-cirugia-de-columna.md  → ref `columna/dolor-lumbar-persistente-tras-cirugia-de-columna/`  → cat `columna`  (Dolor lumbar persistente tras cirugía de columna)
+- src/es/deporte/02-roturas-musculares.md  → ref `deporte/roturas-musculares/`  → cat `infantil-deporte`  (Roturas musculares (desgarros))
+- src/es/fisioterapia-y-ortopedia/07-electroterapia-ultrasonidos-y-tens.md  → ref `fisioterapia-y-ortopedia/electroterapia-ultrasonidos-y-tens/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Electroterapia, ultrasonidos y TENS)
+- src/es/fisioterapia-y-ortopedia/27-plantillas-y-calzado-terapeutico.md  → ref `fisioterapia-y-ortopedia/plantillas-y-calzado-terapeutico/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Plantillas y calzado terapéutico)
+- src/es/pruebas/02-exploracion-del-hombro-maniobras.md  → ref `pruebas/exploracion-del-hombro-maniobras/`  → cat `anatomia-exploracion`  (Exploración del hombro: maniobras)
+- src/es/tratamientos/02-inmovilizacion-yesos-ferulas-y-ortesis.md  → ref `tratamientos/inmovilizacion-yesos-ferulas-y-ortesis/`  → cat `pruebas-tratamientos-farmacos`  (Inmovilización: yesos, férulas y ortesis)
+- src/es/tratamientos/22-cirugia-de-la-columna-descompresion-y-artrodesis.md  → ref `tratamientos/cirugia-de-la-columna-descompresion-y-artrodesis/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de la columna: descompresión y artrodesis)
+- src/es/farmacos/08-corticoides-sistemicos-e-infiltrados.md  → ref `farmacos/corticoides-sistemicos-e-infiltrados/`  → cat `pruebas-tratamientos-farmacos`  (Corticoides sistémicos e infiltrados)
+- src/es/guias/08-guias-de-la-tromboprofilaxis-en-cirugia-ortopedica.md  → ref `guias/guias-de-la-tromboprofilaxis-en-cirugia-ortopedica/`  → cat `guias-historia`  (Guías de la tromboprofilaxis en cirugía ortopédica)
+- src/es/historia/04-los-rayos-x-y-la-traumatologia.md  → ref `historia/los-rayos-x-y-la-traumatologia/`  → cat `guias-historia`  (Los rayos X y la traumatología)
+- src/es/personajes/15-masaki-watanabe.md  → ref `personajes/masaki-watanabe/`  → cat `guias-historia`  (Masaki Watanabe)
+- src/es/preguntas-frecuentes/13-el-tiempo-cambia-el-dolor-de-huesos.md  → ref `preguntas-frecuentes/el-tiempo-cambia-el-dolor-de-huesos/`  → cat `guias-historia`  (¿El tiempo cambia el dolor de huesos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

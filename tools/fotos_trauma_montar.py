@@ -9,6 +9,8 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = os.path.join(R, "tools")
 keys = {l.rstrip("\n").split("|")[9] for l in open(os.path.join(R, "CATALOGO.txt"), encoding="utf-8") if not l.startswith("#") and l.count("|") >= 9}
 pool = json.load(open(os.path.join(T, "fotos_trauma_pool.json"))); pool.pop("_hechas", None)
+if os.path.exists(os.path.join(T, "fotos_trauma_pool2.json")):
+    for f, v in json.load(open(os.path.join(T, "fotos_trauma_pool2.json"))).items(): pool.setdefault(f, v)
 el = json.load(open(os.path.join(T, "fotos_trauma_eleccion.json")))
 fix = json.load(open(os.path.join(T, "fotos_trauma_autores.json"))) if os.path.exists(os.path.join(T, "fotos_trauma_autores.json")) else {}
 IMG, rem, err = {}, {}, []

@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/el-aparato-locomotor-huesos-articulaciones-musculos-y-nervios/|Dorso del pie y primer espacio
+Q: Hombre de 42 años con lumbociática que refiere hormigueo en el dorso del pie y en el primer espacio, y debilidad para extender el dedo gordo. ¿Qué raíz nerviosa es la más probablemente afectada?
+= L5
+- L3
+- L4
+- S1
+X: La raíz L5 se explora con la extensión del dedo gordo y su dermatoma es el dorso del pie y el primer espacio. S1 es el distractor más tentador, pero da flexión plantar, reflejo aquíleo y sensibilidad del borde lateral del pie.
+q: A 42-year-old man with sciatica reports tingling over the dorsum of the foot and the first web space, and weakness of great toe extension. Which nerve root is most likely affected?
+= L5
+- L3
+- L4
+- S1
+x: The L5 root is tested by great toe extension and its dermatome is the dorsum of the foot and the first web space. S1 is the most tempting distractor, but it gives plantar flexion, the ankle jerk and sensation over the lateral border of the foot.
+
+@anatomia-exploracion|est|anatomia/el-aparato-locomotor-huesos-articulaciones-musculos-y-nervios/|Trapeciometacarpiana del pulgar
+Q: Según su forma, ¿a qué tipo de articulación sinovial corresponde la articulación trapeciometacarpiana del pulgar?
+= En silla de montar
+- Esférica o enartrosis
+- Pivote o trocoide
+- Bisagra o troclear
+X: La trapeciometacarpiana está formada por dos superficies en silla encajadas, con dos ejes de movimiento y algo de rotación. La enartrosis, con tres ejes, corresponde al hombro y la cadera.
+q: By its shape, what type of synovial joint is the trapeziometacarpal joint of the thumb?
+= Saddle joint
+- Ball-and-socket joint
+- Pivot joint
+- Hinge joint
+x: The trapeziometacarpal joint is formed by two interlocking saddle-shaped surfaces, with two axes of movement and some rotation. The ball-and-socket joint, with three axes, corresponds to the shoulder and the hip.
+
+@anatomia-exploracion|est|anatomia/traumatologia-fisioterapia-enfermeria-y-atencion-primaria-quien-hace-que/|rotura tendinosa aguda
+Q: Hombre de 45 años que nota un chasquido en la pantorrilla jugando al pádel y se sospecha una rotura aguda del tendón de Aquiles, sin otros signos de gravedad. ¿Qué prioridad de derivación a traumatología corresponde?
+= Preferente, en días o pocas semanas
+- Urgente, el mismo día a urgencias
+- Normal, tras meses de ejercicio
+- Solo a fisioterapia de primaria
+X: La rotura tendinosa aguda (Aquiles, cuádriceps, bíceps distal) figura entre las derivaciones preferentes. La derivación urgente del mismo día se reserva para fractura abierta, isquemia, síndrome compartimental o cola de caballo, entre otras.
+q: A 45-year-old man feels a snap in his calf while playing padel, and an acute Achilles tendon rupture is suspected, with no other signs of severity. What priority of referral to orthopaedics is appropriate?
+= Soon, within days or a few weeks
+- Emergency, same day to A&E
+- Routine, after months of exercise
+- Only to primary care physiotherapy
+x: Acute tendon rupture (Achilles, quadriceps, distal biceps) is listed among the soon (preferential) referrals. Same-day emergency referral is reserved for open fracture, ischaemia, compartment syndrome or cauda equina syndrome, among others.
+
+@anatomia-exploracion|fis|anatomia/traumatologia-fisioterapia-enfermeria-y-atencion-primaria-quien-hace-que/|dolor creciente bajo el yeso
+Q: Una enfermera de urgencias vigila a un paciente al que se acaba de colocar un yeso de antebrazo. ¿Cuál de estos hallazgos es un signo de alarma que debe detectar?
+= Dolor creciente bajo el yeso y dedos fríos o pálidos
+- Ligero picor bajo el yeso las primeras horas
+- Sensación de peso en el brazo al levantarlo
+- Leve hinchazón que mejora al elevar el brazo
+X: Entre las funciones de enfermería está detectar signos de alarma como el dolor creciente bajo el yeso o la frialdad o palidez de los dedos. Una hinchazón leve que mejora con la elevación no indica por sí sola una complicación.
+q: An A&E nurse is monitoring a patient who has just had a forearm cast applied. Which of these findings is a warning sign she should detect?
+= Increasing pain under the cast and cold or pale fingers
+- Slight itching under the cast in the first hours
+- A feeling of heaviness in the arm when lifting it
+- Mild swelling that improves on elevating the arm
+x: Nursing roles include detecting warning signs such as increasing pain under the cast or coldness or pallor of the fingers. Mild swelling that improves with elevation does not by itself indicate a complication.
+
+@fracturas-urgencias|est|sintomas/dolor-de-huesos/|mejora mucho con antiinflamatorios
+Q: Chico de 17 años con dolor nocturno bien localizado en la tibia desde hace dos meses, que mejora mucho con antiinflamatorios. ¿Qué diagnóstico y qué prueba orientan mejor?
+= Osteoma osteoide; TC para ver el nidus
+- Dolores de crecimiento; ninguna prueba
+- Fractura por estrés; gammagrafía urgente
+- Osteomalacia; vitamina D y PTH
+X: El joven con dolor nocturno localizado que mejora mucho con antiinflamatorios es típico del osteoma osteoide, y la TC muestra el nidus característico. Los dolores de crecimiento son bilaterales, musculares y con exploración normal, no un dolor localizado en un hueso.
+q: A 17-year-old boy has had well-localised night pain in the tibia for two months that improves markedly with anti-inflammatories. Which diagnosis and which test fit best?
+= Osteoid osteoma; CT to show the nidus
+- Growing pains; no test needed
+- Stress fracture; urgent bone scan
+- Osteomalacia; vitamin D and PTH
+x: A young person with localised night pain that improves markedly with anti-inflammatories is typical of osteoid osteoma, and CT shows the characteristic nidus. Growing pains are bilateral, muscular and with a normal examination, not localised bone pain.
+
+@fracturas-urgencias|est|sintomas/dolor-de-huesos/|no verse en la gammagrafía
+Q: Varón de 68 años con dolor costal y de espalda persistente, cansancio, anemia e insuficiencia renal. ¿Qué afirmación sobre su estudio es correcta?
+= Una gammagrafía ósea normal no descarta un mieloma
+- La gammagrafía es la prueba que confirma el mieloma
+- El PSA normal basta para descartar lesiones óseas
+- La fosfatasa alcalina aislada confirma la enfermedad
+X: En el mieloma las lesiones suelen no verse en la gammagrafía; el estudio incluye hemograma, calcio, creatinina, proteinograma y cadenas ligeras libres en suero. La fosfatasa alcalina elevada con el resto normal orienta más bien a la enfermedad de Paget.
+q: A 68-year-old man has persistent rib and back pain, tiredness, anaemia and renal failure. Which statement about his work-up is correct?
+= A normal bone scan does not rule out myeloma
+- The bone scan is the test that confirms myeloma
+- A normal PSA is enough to rule out bone lesions
+- An isolated alkaline phosphatase confirms the disease
+x: In myeloma the lesions often do not show on a bone scan; the work-up includes full blood count, calcium, creatinine, protein electrophoresis and serum free light chains. A raised alkaline phosphatase with otherwise normal results points rather to Paget's disease.
+
+@fracturas-urgencias|est|sintomas/dolor-de-huesos/|fosfatasa alcalina alta
+Q: Mujer de 50 años, que apenas sale de casa y viste cubierta, consulta por dolor óseo difuso en pelvis y costillas, debilidad proximal y marcha de pato. ¿Qué patrón analítico es el esperable?
+= Fosfatasa alcalina alta, 25-hidroxivitamina D baja y PTH alta
+- Fosfatasa alcalina normal, calcio alto y PTH suprimida
+- Fosfatasa alcalina baja, vitamina D alta y fósforo alto
+- Calcio alto, creatinina alta y cadenas ligeras alteradas
+X: La osteomalacia cursa con calcio y fósforo bajos o normales-bajos, fosfatasa alcalina alta, 25-hidroxivitamina D baja y PTH alta, y pueden verse zonas de Looser. Calcio alto con insuficiencia renal y cadenas ligeras alteradas haría pensar en mieloma.
+q: A 50-year-old woman who rarely goes outdoors and dresses fully covered presents with diffuse bone pain in the pelvis and ribs, proximal weakness and a waddling gait. Which laboratory pattern is expected?
+= High alkaline phosphatase, low 25-hydroxyvitamin D and high PTH
+- Normal alkaline phosphatase, high calcium and suppressed PTH
+- Low alkaline phosphatase, high vitamin D and high phosphate
+- High calcium, high creatinine and abnormal light chains
+x: Osteomalacia presents with low or low-normal calcium and phosphate, high alkaline phosphatase, low 25-hydroxyvitamin D and high PTH, and Looser zones may be seen. High calcium with renal failure and abnormal light chains would suggest myeloma.
+
+@hombro-codo-mano|est|lesiones/fractura-de-escafoides/|inmoviliza con una férula
+Q: Varón de 24 años que cae sobre la mano extendida patinando. Tiene dolor en la tabaquera anatómica y en el tubérculo del escafoides, pero la radiografía específica es normal. ¿Cuál es la actitud correcta en atención primaria?
+= Inmovilizar con férula y completar estudio con resonancia o TC
+- Diagnosticar esguince de muñeca y dar el alta sin seguimiento
+- Indicar cirugía con tornillo percutáneo de forma inmediata
+- Repetir la misma radiografía al día siguiente y retirar la férula
+X: Muchas fracturas de escafoides no se ven el primer día; si la sospecha persiste con radiografía normal se inmoviliza con una férula y se completa el estudio, siendo la resonancia la prueba más sensible. Etiquetarlo de esguince sin imagen ni seguimiento es un error frecuente.
+q: A 24-year-old man falls on his outstretched hand while skating. He has tenderness in the anatomical snuffbox and over the scaphoid tubercle, but the dedicated scaphoid radiograph is normal. What is the correct approach in primary care?
+= Immobilise in a splint and complete imaging with MRI or CT
+- Diagnose a wrist sprain and discharge without follow-up
+- Arrange immediate percutaneous screw fixation
+- Repeat the same radiograph the next day and remove the splint
+x: Many scaphoid fractures are not visible on the first day; if suspicion persists despite a normal radiograph, the wrist is immobilised in a splint and imaging is completed, MRI being the most sensitive test. Labelling it a sprain without imaging or follow-up is a common error.
+
+@hombro-codo-mano|est|lesiones/fractura-de-escafoides/|fijar después de forma selectiva
+Q: Según el ensayo SWIFFT, ¿cuál es la estrategia recomendada en un adulto con fractura de la cintura del escafoides con desplazamiento de hasta 2 mm?
+= Yeso y fijar después de forma selectiva las que no consolidan
+- Tornillo inmediato en todos los casos para mejorar la función al año
+- Férula blanda dos semanas y movilización libre sin control de imagen
+- Injerto óseo vascularizado precoz para prevenir la pseudoartrosis
+X: En SWIFFT la cirugía inmediata no mejoró la función ni el dolor a las 52 semanas respecto al yeso y tuvo más complicaciones. El tornillo se reserva para fracturas desplazadas, del polo proximal o que no consolidan.
+q: According to the SWIFFT trial, what is the recommended strategy for an adult with a scaphoid waist fracture displaced by up to 2 mm?
+= Cast and selectively fix later those that fail to unite
+- Immediate screw fixation in all cases to improve function at one year
+- Soft splint for two weeks and free mobilisation without imaging
+- Early vascularised bone graft to prevent non-union
+x: In SWIFFT, immediate surgery did not improve function or pain at 52 weeks compared with casting and had more complications. Screw fixation is reserved for displaced, proximal pole or non-united fractures.
+
+@hombro-codo-mano|fis|lesiones/fractura-de-escafoides/|Mover los dedos
+Q: Una mujer de 30 años lleva un yeso antebraquial por una fractura no desplazada de escafoides. ¿Qué recomendación corresponde a la fase de protección de la rehabilitación?
+= Mover dedos, codo y hombro varias veces al día con la mano elevada
+- Mantener todo el miembro en reposo absoluto dentro de un cabestrillo
+- Hacer apoyos sobre la mano en la pared para ganar fuerza precoz
+- Ejercicios de prensión con masilla de resistencia alta desde el primer día
+X: Mientras dura el yeso se mueven los dedos, el codo y el hombro varias veces al día con la mano elevada; se avanza cuando hay consolidación clínica y en imagen. Los apoyos sobre la mano corresponden a la fase final, a los 3-6 meses.
+q: A 30-year-old woman is in a below-elbow cast for an undisplaced scaphoid fracture. Which advice belongs to the protection phase of rehabilitation?
+= Move the fingers, elbow and shoulder several times a day with the hand elevated
+- Keep the whole limb at complete rest in a sling
+- Do weight-bearing on the hand against a wall to gain early strength
+- Do grip exercises with high-resistance putty from day one
+x: While the cast is on, the fingers, elbow and shoulder are moved several times a day with the hand elevated; progression follows clinical and radiological union. Weight-bearing on the hand belongs to the final phase, at 3-6 months.
+
+@cadera-rodilla|est|lesiones/fracturas-de-la-meseta-tibial/|dolor desproporcionado que aumenta
+Q: Peatón de 40 años atropellado, con fractura bicondílea de la meseta tibial. A las pocas horas presenta dolor desproporcionado que aumenta al estirar pasivamente los dedos y la pierna está tensa. ¿Qué sospecha y qué actitud son correctas?
+= Síndrome compartimental agudo; urgencia quirúrgica
+- Hemartros a tensión; artrocentesis diferida en consulta
+- Trombosis venosa profunda; ecografía programada
+- Lesión del menisco externo; resonancia preferente
+X: Las fracturas de meseta, sobre todo las de energía alta, son una causa clásica de síndrome compartimental agudo, con dolor desproporcionado que aumenta con el estiramiento pasivo de los dedos; es una urgencia quirúrgica. Las lesiones meniscales son frecuentes, pero no explican este cuadro.
+q: A 40-year-old pedestrian hit by a car has a bicondylar tibial plateau fracture. A few hours later he has disproportionate pain that increases on passive stretching of the toes and the leg is tense. What is the suspected diagnosis and the correct action?
+= Acute compartment syndrome; surgical emergency
+- Tense haemarthrosis; delayed aspiration in clinic
+- Deep vein thrombosis; scheduled ultrasound
+- Lateral meniscal tear; urgent MRI
+x: Tibial plateau fractures, especially high-energy ones, are a classic cause of acute compartment syndrome, with disproportionate pain that increases on passive toe stretching; it is a surgical emergency. Meniscal injuries are common but do not explain this picture.
+
+@cadera-rodilla|est|lesiones/fracturas-de-la-meseta-tibial/|Hundimiento puro del platillo externo
+Q: Mujer de 79 años con osteoporosis que sufre una caída simple y no puede apoyar. La TC muestra una fractura de meseta tibial sin trazo de separación. ¿Qué tipo de Schatzker es el más característico de este perfil?
+= Tipo III: hundimiento puro del platillo externo
+- Tipo I: separación en cuña del platillo externo
+- Tipo IV: fractura del platillo interno
+- Tipo VI: bicondílea con separación metafisodiafisaria
+X: El tipo III, hundimiento puro del platillo externo, es típico de la persona mayor con osteoporosis. El tipo I aparece en jóvenes con hueso de buena calidad, y los tipos IV-VI son de energía alta.
+q: A 79-year-old woman with osteoporosis has a simple fall and cannot bear weight. CT shows a tibial plateau fracture with no split line. Which Schatzker type is most characteristic of this profile?
+= Type III: pure depression of the lateral plateau
+- Type I: wedge split of the lateral plateau
+- Type IV: fracture of the medial plateau
+- Type VI: bicondylar with metaphyseal-diaphyseal dissociation
+x: Type III, pure depression of the lateral plateau, is typical of the older person with osteoporosis. Type I occurs in young people with good-quality bone, and types IV-VI are high-energy injuries.
+
+@cadera-rodilla|fis|lesiones/fracturas-de-la-meseta-tibial/|volver a hundirlo
+Q: Paciente de 50 años operado con placa por una fractura de meseta tibial, que en la segunda semana pregunta al fisioterapeuta si ya puede cargar peso. ¿Qué respuesta es correcta?
+= No, la placa sujeta pero cargar antes de consolidar puede volver a hundir el fragmento
+- Sí, la placa permite carga completa inmediata en todas las fracturas
+- Sí, siempre que mantenga la rodilla inmovilizada en extensión
+- No, y además debe evitar mover la rodilla hasta retirar las muletas
+X: La placa sujeta, pero el hueso hundido necesita semanas para consolidar; los protocolos clásicos piden descarga unas 8-12 semanas, con movilización activa asistida de la rodilla desde los primeros días. Inmovilizar la rodilla es un error, porque el cartílago necesita movimiento.
+q: A 50-year-old man who had plate fixation of a tibial plateau fracture asks his physiotherapist in the second week whether he can now bear weight. What is the correct answer?
+= No, the plate holds it but loading before union may depress the fragment again
+- Yes, the plate allows immediate full weight-bearing in all fractures
+- Yes, provided the knee is kept immobilised in extension
+- No, and he must also avoid moving the knee until crutches are removed
+x: The plate holds the fracture, but the depressed bone needs weeks to unite; classic protocols require non-weight-bearing for about 8-12 weeks, with active-assisted knee mobilisation from the first days. Immobilising the knee is a mistake, because cartilage needs movement.
+
+@hombro-codo-mano|est|enfermedades/enfermedad-de-dupuytren/|autocontrol con la prueba de la mesa
+Q: Hombre de 62 años con un nódulo duro en la palma frente al anular, sin contractura, que puede apoyar la mano plana sobre la mesa. ¿Cuál es la actitud adecuada en atención primaria?
+= Explicar, autocontrol con la prueba de la mesa y revisar en 6-12 meses
+- Derivar para fasciectomía precoz y evitar que progrese
+- Pautar estiramientos intensos y férula rígida nocturna para frenarlo
+- Infiltrar corticoides de forma periódica para prevenir la contractura
+X: Se trata cuando la contractura limita, no por la mera presencia de nódulos; mientras tanto se explica el curso imprevisible y se enseña la prueba de la mesa. Las infiltraciones reducen el nódulo de forma transitoria, pero no previenen la contractura.
+q: A 62-year-old man has a hard nodule in the palm in line with the ring finger, with no contracture, and he can place his hand flat on a table. What is the appropriate primary care approach?
+= Explain, self-monitor with the tabletop test and review in 6-12 months
+- Refer for early fasciectomy to prevent progression
+- Prescribe intensive stretching and a rigid night splint to halt it
+- Give periodic corticosteroid injections to prevent contracture
+x: Treatment is indicated when the contracture limits function, not merely because nodules are present; meanwhile the unpredictable course is explained and the tabletop test is taught. Injections shrink the nodule transiently but do not prevent contracture.
+
+@hombro-codo-mano|est|enfermedades/enfermedad-de-dupuytren/|almohadillas de Garrod
+Q: ¿Cuál de estos rasgos forma parte de la diátesis de Dupuytren, que anuncia una enfermedad más agresiva y con más recidivas?
+= Almohadillas de Garrod y nódulos plantares de Ledderhose
+- Inicio después de los 70 años en una sola mano
+- Afectación aislada del dedo índice en mujeres
+- Chasquido al flexionar el dedo a la altura de la polea A1
+X: La diátesis incluye inicio antes de los 50 años, antecedentes familiares, afectación bilateral, sexo masculino y lesiones fuera de la palma como las almohadillas de Garrod o la enfermedad de Ledderhose. El chasquido en la polea A1 es propio del dedo en resorte.
+q: Which of these features is part of the Dupuytren diathesis, which predicts more aggressive disease with more recurrences?
+= Garrod's knuckle pads and Ledderhose plantar nodules
+- Onset after the age of 70 in one hand only
+- Isolated involvement of the index finger in women
+- A click on flexing the finger at the level of the A1 pulley
+x: The diathesis includes onset before 50, a family history, bilateral involvement, male sex and lesions outside the palm such as Garrod's pads or Ledderhose disease. A click at the A1 pulley is typical of trigger finger.
+
+@hombro-codo-mano|fis|enfermedades/enfermedad-de-dupuytren/|de forma selectiva
+Q: Tras una fasciectomía limitada por Dupuytren, ¿cómo se recomienda hoy usar la férula nocturna de extensión?
+= De forma selectiva, en quien pierde extensión durante la rehabilitación
+- De forma sistemática durante al menos un año en todos los pacientes
+- Nunca, porque cualquier férula empeora la rigidez de la IFP
+- Solo antes de la cirugía, para estirar la cuerda y facilitarla
+X: Un ensayo británico no encontró beneficio añadido de la férula sistemática frente a usarla solo en quien pierde extensión, por lo que hoy se indica de forma selectiva. La rehabilitación busca mantener la extensión ganada sin perder la flexión y controlar edema y cicatriz.
+q: After a limited fasciectomy for Dupuytren's disease, how is a night extension splint currently recommended?
+= Selectively, for those who lose extension during rehabilitation
+- Routinely for at least a year in every patient
+- Never, because any splint worsens PIP joint stiffness
+- Only before surgery, to stretch the cord and make it easier
+x: A British trial found no added benefit of routine splinting over splinting only those who lose extension, so it is now used selectively. Rehabilitation aims to keep the extension gained without losing flexion and to control oedema and scarring.
+
+@tobillo-pie|est|enfermedades/metatarsalgia-y-neuroma-de-morton/|Signo de Mulder
+Q: Mujer de 52 años con dolor quemante entre el tercer y el cuarto dedo, irradiado a ambos dedos y con hormigueo, que empeora con zapatos estrechos y mejora al descalzarse. Al comprimir lateralmente el antepié se nota un chasquido doloroso. ¿Cuál es el diagnóstico más probable?
+= Neuroma de Morton
+- Fractura por estrés del metatarsiano
+- Enfermedad de Freiberg
+- Síndrome del túnel tarsiano
+X: El dolor quemante en el tercer espacio irradiado a dos dedos vecinos, que mejora al descalzarse, con signo de Mulder positivo, es típico del neuroma de Morton. La fractura por estrés da dolor óseo localizado sobre la diáfisis e hinchazón dorsal tras un aumento de actividad.
+q: A 52-year-old woman has burning pain between the third and fourth toes, radiating into both toes with tingling, worse in narrow shoes and better when barefoot. Lateral compression of the forefoot produces a painful click. What is the most likely diagnosis?
+= Morton's neuroma
+- Metatarsal stress fracture
+- Freiberg's disease
+- Tarsal tunnel syndrome
+x: Burning pain in the third web space radiating into two adjacent toes, eased by removing the shoe, with a positive Mulder's sign, is typical of Morton's neuroma. A stress fracture gives localised bone pain over the shaft and dorsal swelling after an increase in activity.
+
+@tobillo-pie|fis|enfermedades/metatarsalgia-y-neuroma-de-morton/|justo detrás de las cabezas
+Q: Al adaptar una plantilla con almohadilla retrocapital a una persona con metatarsalgia mecánica, ¿dónde debe colocarse la almohadilla?
+= Justo detrás de las cabezas de los metatarsianos
+- Directamente debajo de la cabeza que más duele
+- Bajo el talón, para desplazar la carga hacia atrás
+- Bajo los dedos, para evitar que se flexionen en garra
+X: La almohadilla o barra retrocapital se coloca justo detrás de las cabezas, no debajo, para elevar y separar los metatarsianos y reducir la presión. Ponerla debajo de la zona que duele es un mito frecuente.
+q: When fitting an insole with a metatarsal pad for a person with mechanical metatarsalgia, where should the pad be placed?
+= Just behind the metatarsal heads
+- Directly under the most painful metatarsal head
+- Under the heel, to shift the load backwards
+- Under the toes, to stop them clawing
+x: The metatarsal pad or bar is placed just behind the heads, not under them, to lift and spread the metatarsals and reduce pressure. Placing it under the painful area is a common myth.
+
+@tobillo-pie|est|enfermedades/metatarsalgia-y-neuroma-de-morton/|adormecimiento permanente
+Q: Antes de indicar una neurectomía por neuroma de Morton tras meses de tratamiento conservador fallido, ¿qué secuela esperable debe explicarse al paciente?
+= Adormecimiento permanente entre los dos dedos vecinos
+- Rigidez completa del tobillo durante varios años
+- Acortamiento obligado del segundo metatarsiano
+- Pérdida definitiva de la flexión de todos los dedos
+X: La neurectomía da buenos resultados en la mayoría, pero deja un adormecimiento permanente entre los dos dedos y hay riesgo de neuroma de amputación. El acortamiento metatarsiano corresponde a la osteotomía de Weil, otra técnica para la metatarsalgia mecánica.
+q: Before recommending neurectomy for Morton's neuroma after months of failed conservative treatment, which expected sequela should be explained to the patient?
+= Permanent numbness between the two adjacent toes
+- Complete ankle stiffness for several years
+- Mandatory shortening of the second metatarsal
+- Permanent loss of flexion of all the toes
+x: Neurectomy gives good results in most people, but leaves permanent numbness between the two toes and carries a risk of stump neuroma. Metatarsal shortening corresponds to the Weil osteotomy, another procedure for mechanical metatarsalgia.
+
+@columna|est|columna/estenosis-de-canal-lumbar/|signo del carro de la compra
+Q: Hombre de 72 años con pesadez y hormigueo en ambas nalgas y piernas al caminar, que le obligan a sentarse unos minutos. Camina mejor empujando el carro de la compra, tolera bien la bicicleta y tiene pulsos pedios normales. ¿Cuál es el diagnóstico más probable?
+= Claudicación neurógena por estenosis de canal lumbar
+- Claudicación vascular por arteriopatía periférica
+- Hernia discal lumbar aguda con ciática
+- Polineuropatía periférica distal
+X: Los síntomas al estar de pie o caminar que ceden al sentarse o inclinarse, el signo del carro de la compra y la buena tolerancia a la bicicleta con pulsos normales orientan a estenosis. En la claudicación vascular el dolor cede al pararse aunque sea de pie, la bicicleta también duele y los pulsos son débiles.
+q: A 72-year-old man has heaviness and tingling in both buttocks and legs when walking, forcing him to sit down for a few minutes. He walks better pushing a shopping trolley, tolerates cycling well and has normal foot pulses. What is the most likely diagnosis?
+= Neurogenic claudication due to lumbar spinal stenosis
+- Vascular claudication due to peripheral arterial disease
+- Acute lumbar disc herniation with sciatica
+- Distal peripheral polyneuropathy
+x: Symptoms on standing or walking that ease on sitting or bending forward, the shopping trolley sign and good tolerance of cycling with normal pulses point to stenosis. In vascular claudication the pain eases on stopping even while standing, cycling also hurts and the pulses are weak.
+
+@columna|est|columna/estenosis-de-canal-lumbar/|La artrodesis no añadió beneficio
+Q: En una mujer de 70 años con estenosis lumbar sintomática que va a operarse, sin inestabilidad demostrada, ¿qué indican ensayos como el Swedish Spinal Stenosis Study?
+= La descompresión sola basta; añadir artrodesis no aporta beneficio
+- Debe asociarse siempre una artrodesis para evitar la recidiva
+- El espaciador interespinoso es superior a la descompresión
+- La infiltración epidural con corticoide evita la cirugía en la mayoría
+X: En el Swedish Spinal Stenosis Study la artrodesis no añadió beneficio, incluso con espondilolistesis, y aumentó costes y estancia; se reserva para inestabilidad demostrada o deformidad. El espaciador interespinoso no mostró ventaja y tuvo más reintervenciones.
+q: In a 70-year-old woman with symptomatic lumbar stenosis due for surgery, with no proven instability, what do trials such as the Swedish Spinal Stenosis Study show?
+= Decompression alone is enough; adding fusion brings no benefit
+- Fusion should always be added to prevent recurrence
+- The interspinous spacer is superior to decompression
+- Epidural corticosteroid injection avoids surgery in most cases
+x: In the Swedish Spinal Stenosis Study, fusion added no benefit, even with spondylolisthesis, and increased costs and length of stay; it is reserved for proven instability or deformity. The interspinous spacer showed no advantage and had more reoperations.
+
+@columna|fis|columna/estenosis-de-canal-lumbar/|andador con ruedas
+Q: Una mujer de 76 años con estenosis de canal lumbar solo puede caminar unos 200 metros seguidos y ha tenido alguna caída. ¿Qué ayuda técnica es la más adecuada?
+= Andador con ruedas, que permite caminar algo inclinada hacia delante
+- Corsé rígido lumbar en extensión para todo el día
+- Plantillas a medida para corregir la pisada
+- Silla de ruedas para evitar caminar con síntomas
+X: Un andador con ruedas o un bastón pueden ampliar mucho la distancia de marcha y reducir el riesgo de caídas; la flexión del tronco amplía el canal. Caminar por intervalos con pausas es seguro, por lo que no tiene sentido evitar la marcha.
+q: A 76-year-old woman with lumbar spinal stenosis can only walk about 200 metres at a time and has had a few falls. Which walking aid is most appropriate?
+= A wheeled walker, which lets her walk slightly bent forward
+- A rigid lumbar brace in extension for the whole day
+- Custom insoles to correct her gait
+- A wheelchair to avoid walking with symptoms
+x: A wheeled walker or a stick can greatly increase walking distance and reduce the risk of falls; trunk flexion widens the canal. Interval walking with rests is safe, so there is no point in avoiding walking.
+
+@infantil-deporte|est|infantil/enfermedad-de-perthes/|ambas caderas en dos proyecciones
+Q: Niño de 6 años que cojea desde hace tres semanas y se queja de la rodilla derecha, sin fiebre y con buen estado general. La rodilla es normal, pero la cadera derecha ha perdido rotación interna y abducción. ¿Cuál es el siguiente paso?
+= Radiografía de ambas caderas en proyección anteroposterior y axial
+- Radiografía de la rodilla derecha y plantillas
+- Tranquilizar a la familia: son dolores de crecimiento
+- Analítica de trombofilia y revisión en un año
+X: El dolor de rodilla puede ser referido desde la cadera; con cojera de más de una o dos semanas o limitación de la movilidad hay que pedir radiografía de ambas caderas en dos proyecciones ante la sospecha de Perthes. Los dolores de crecimiento no producen cojera ni limitación de la movilidad.
+q: A 6-year-old boy has been limping for three weeks and complains of right knee pain, with no fever and good general condition. The knee is normal, but the right hip has lost internal rotation and abduction. What is the next step?
+= Anteroposterior and frog-lateral radiographs of both hips
+- Radiograph of the right knee and insoles
+- Reassure the family: these are growing pains
+- Thrombophilia screen and review in a year
+x: Knee pain may be referred from the hip; with a limp lasting more than one or two weeks or restricted movement, radiographs of both hips in two views are needed when Perthes disease is suspected. Growing pains do not cause a limp or restricted movement.
+
+@infantil-deporte|est|infantil/enfermedad-de-perthes/|dio cabezas más redondas
+Q: Escolar de 9 años con enfermedad de Perthes de inicio reciente, clasificación de Herring B y buena movilidad de la cadera. Según los estudios prospectivos de Herring y Wiig, ¿qué opción ofrece mejor forma final de la cabeza femoral?
+= Osteotomía femoral o pélvica de contención
+- Órtesis de abducción tipo Atlanta durante años
+- Descarga prolongada en silla de ruedas
+- Observación sin tratamiento, como en menores de 6 años
+X: Con inicio después de los 6-8 años y afectación moderada (Herring B y B/C), la osteotomía dio cabezas más redondas que el tratamiento no quirúrgico. Las órtesis de abducción no han demostrado mejorar el resultado frente a la evolución natural.
+q: A 9-year-old boy has recent-onset Perthes disease, Herring group B, with good hip movement. According to the prospective studies by Herring and Wiig, which option gives a better final femoral head shape?
+= Femoral or pelvic containment osteotomy
+- An Atlanta-type abduction brace for years
+- Prolonged non-weight-bearing in a wheelchair
+- Observation without treatment, as in children under 6
+x: With onset after 6-8 years and moderate involvement (Herring B and B/C), osteotomy produced rounder heads than non-operative treatment. Abduction braces have not been shown to improve the outcome compared with natural history.
+
+@infantil-deporte|fis|infantil/enfermedad-de-perthes/|conservar la abducción y la rotación interna
+Q: En la fase dolorosa (necrosis y fragmentación) de un niño con Perthes, ¿cuál es el objetivo principal de la fisioterapia?
+= Calmar la sinovitis y conservar la abducción y la rotación interna
+- Fortalecer el cuádriceps con saltos y carrera en superficie dura
+- Inmovilizar la cadera en aducción para proteger la cabeza
+- Recuperar el gesto deportivo para volver pronto al fútbol
+X: En la fase dolorosa se busca calmar la sinovitis y mantener la abducción y la rotación interna con movilizaciones suaves, estiramiento de aductores, agua y bicicleta sin resistencia. La cadera rígida en aducción se descentra y pierde contención, y los impactos repetidos deben evitarse en estas fases.
+q: In the painful phase (necrosis and fragmentation) of a child with Perthes disease, what is the main aim of physiotherapy?
+= Settle the synovitis and preserve abduction and internal rotation
+- Strengthen the quadriceps with jumping and running on hard surfaces
+- Immobilise the hip in adduction to protect the head
+- Regain sport-specific skills to return to football early
+x: In the painful phase the aim is to settle the synovitis and maintain abduction and internal rotation with gentle mobilisation, adductor stretching, water exercise and unresisted cycling. A stiff hip in adduction decentres and loses containment, and repeated impact should be avoided in these phases.
+
+@infantil-deporte|est|deporte/lesiones-del-corredor/|Imagen preferente y descarga
+Q: Corredora de 27 años que prepara un maratón y ha aumentado mucho su volumen. Refiere dolor inguinal que aparece al apoyar, al caminar e incluso por la noche. ¿Qué actitud es la adecuada?
+= Sospechar fractura por estrés de alto riesgo: imagen preferente y descarga
+- Mantener la carrera aceptando un dolor de hasta 3-4 sobre 10
+- Infiltración de corticoide y vuelta progresiva a correr
+- Cambiar a zapatillas de control de pronación y seguir entrenando
+X: El dolor inguinal en carga, también nocturno, sugiere una fractura por estrés de cuello femoral, de alto riesgo, que requiere imagen preferente y descarga. El dolor tolerable de 3-4 sobre 10 se acepta en tendinopatías y dolor femororrotuliano, no en las fracturas por estrés.
+q: A 27-year-old runner training for a marathon has sharply increased her mileage. She reports groin pain on weight-bearing, on walking and even at night. What is the appropriate approach?
+= Suspect a high-risk stress fracture: urgent imaging and offloading
+- Keep running, accepting pain of up to 3-4 out of 10
+- Corticosteroid injection and gradual return to running
+- Switch to motion-control shoes and keep training
+x: Groin pain on weight-bearing, also at night, suggests a femoral neck stress fracture, a high-risk injury requiring prompt imaging and offloading. Tolerable pain of 3-4 out of 10 is accepted in tendinopathies and patellofemoral pain, not in stress fractures.
+
+@infantil-deporte|est|deporte/lesiones-del-corredor/|El factor de riesgo más consistente
+Q: En las lesiones del corredor, ¿cuál es el factor de riesgo más consistente según la evidencia disponible?
+= Haber tenido una lesión previa
+- Tener un pie pronador
+- Correr sobre asfalto en lugar de tierra
+- Usar zapatillas no elegidas según la pisada
+X: La lesión previa es el factor de riesgo más consistente, por lo que las recaídas son frecuentes. La pronación del pie no se asoció a más lesiones en principiantes con zapatilla neutra, y elegir la zapatilla según la pisada no ha demostrado prevenirlas.
+q: In running injuries, what is the most consistent risk factor according to the available evidence?
+= Having had a previous injury
+- Having a pronated foot
+- Running on tarmac rather than trails
+- Wearing shoes not chosen according to foot strike
+x: A previous injury is the most consistent risk factor, which is why recurrences are common. Foot pronation was not associated with more injuries in novices wearing neutral shoes, and choosing shoes by foot type has not been shown to prevent them.
+
+@infantil-deporte|fis|deporte/lesiones-del-corredor/|Sin dolor durante ni a las 24 horas
+Q: Un corredor recupera la carrera con intervalos de carrera suave y caminata en terreno llano tras una lesión por sobrecarga. ¿Qué criterio debe cumplir para pasar a aumentar el volumen?
+= No tener dolor durante la carrera ni a las 24 horas
+- Haber completado dos semanas de reposo absoluto previo
+- Tolerar series rápidas y cuestas sin molestias
+- Tener una resonancia sin alteraciones tendinosas
+X: En la fase de carrera-caminata se avanza cuando no hay dolor durante ni a las 24 horas; después se recupera primero la distancia y luego el ritmo, las cuestas y las series. Las alteraciones en la imagen son frecuentes en corredores sin dolor, por lo que no sirven como criterio.
+q: A runner is returning to running with intervals of easy jogging and walking on flat ground after an overuse injury. What criterion must he meet before increasing his volume?
+= No pain during running or at 24 hours
+- Having completed two weeks of complete rest beforehand
+- Tolerating fast intervals and hills without discomfort
+- Having an MRI with no tendon abnormalities
+x: In the run-walk phase, progression follows when there is no pain during or at 24 hours; distance is then regained first, followed by pace, hills and intervals. Imaging abnormalities are common in pain-free runners, so they are not a useful criterion.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-en-casa-y-telerrehabilitacion/|en menos de 24 horas
+Q: Paciente de 66 años con artrosis de rodilla que sigue un programa domiciliario de fuerza y pregunta cuánto dolor es aceptable durante los ejercicios. ¿Qué se le debe explicar?
+= Una molestia de hasta 3-4 sobre 10 que vuelve a su nivel en menos de 24 horas es aceptable
+- Cualquier molestia obliga a suspender el programa hasta la próxima revisión
+- Cuanto más dolor provoque el ejercicio, mayor será la mejoría
+- Un dolor que aumenta de un día para otro indica que debe subir la carga
+X: Una molestia leve que no supere unos 3-4 sobre 10 y vuelva a su nivel habitual en menos de 24 horas suele ser aceptable. Un dolor que va claramente a más de un día para otro indica reducir la carga y consultarlo, no aumentarla.
+q: A 66-year-old man with knee osteoarthritis is following a home strengthening programme and asks how much pain is acceptable during the exercises. What should he be told?
+= Discomfort up to 3-4 out of 10 that settles to its usual level within 24 hours is acceptable
+- Any discomfort means the programme must stop until the next review
+- The more pain the exercise causes, the greater the improvement
+- Pain that increases from one day to the next means he should increase the load
+x: Mild discomfort not exceeding about 3-4 out of 10 that returns to its usual level within 24 hours is usually acceptable. Pain that clearly worsens from one day to the next means reducing the load and seeking advice, not increasing it.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-en-casa-y-telerrehabilitacion/|junto a una encimera
+Q: Mujer de 82 años que vive sola, con caídas previas, inicia un programa domiciliario de fuerza y equilibrio tipo Otago. ¿Qué recomendación de seguridad es la más adecuada?
+= Hacer los ejercicios de equilibrio junto a una encimera o con alguien al lado
+- Evitar cualquier ejercicio de equilibrio hasta que deje de caerse
+- Hacer los ejercicios de equilibrio en el centro de la habitación, sin apoyos
+- Sustituir el programa por una aplicación sin contacto con el fisioterapeuta
+X: Las caídas durante los ejercicios de equilibrio son un riesgo real, por lo que se hacen junto a una encimera o acompañada; programas como Otago reducen las caídas. El alto riesgo de caída sin acompañante es precisamente una situación en la que la rehabilitación a distancia sin apoyo no basta.
+q: An 82-year-old woman who lives alone and has had previous falls is starting an Otago-type home strength and balance programme. Which safety advice is most appropriate?
+= Do the balance exercises next to a kitchen worktop or with someone nearby
+- Avoid all balance exercises until she stops falling
+- Do the balance exercises in the middle of the room, without support
+- Replace the programme with an app without contact with the physiotherapist
+x: Falls during balance exercises are a real risk, so they are done next to a worktop or with someone present; programmes such as Otago reduce falls. High fall risk without a companion is precisely a situation in which unsupported remote rehabilitation is not enough.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/rehabilitacion-en-casa-y-telerrehabilitacion/|con buena satisfacción y adherencia
+Q: ¿Qué mostró el ensayo PEAK (Lancet, 2024) en adultos con dolor crónico de rodilla compatible con artrosis atendidos por fisioterapeutas?
+= Las consultas por videollamada fueron no inferiores a las presenciales en dolor y función
+- La videollamada fue claramente inferior y con más efectos adversos graves
+- Solo las sesiones presenciales con terapia manual mejoraron el dolor
+- Las aplicaciones con inteligencia artificial superaron a la fisioterapia
+X: En PEAK la videollamada fue no inferior en dolor y función, con buena satisfacción y adherencia y sin efectos adversos graves. Que una aplicación tenga inteligencia artificial no demuestra que funcione; solo una minoría se ha evaluado en ensayos.
+q: What did the PEAK trial (Lancet, 2024) show in adults with chronic knee pain consistent with osteoarthritis treated by physiotherapists?
+= Video consultations were non-inferior to in-person ones for pain and function
+- Video consultations were clearly inferior with more serious adverse events
+- Only in-person sessions with manual therapy improved pain
+- Apps with artificial intelligence outperformed physiotherapy
+x: In PEAK, video consultations were non-inferior for pain and function, with good satisfaction and adherence and no serious adverse events. An app having artificial intelligence does not prove it works; only a minority have been evaluated in trials.
+
+@fracturas-urgencias|est|urgencias/politraumatizado-la-primera-hora/|hemorragia exanguinante
+Q: Motorista de 30 años tras una colisión, consciente y hablando, con un sangrado masivo y pulsátil en el muslo. Según la secuencia xABCDE del ATLS (11.ª edición), ¿qué se hace primero?
+= Controlar la hemorragia con presión directa o torniquete
+- Asegurar la vía aérea con intubación orotraqueal
+- Hacer una TC de cuerpo entero para localizar lesiones
+- Valorar el nivel de conciencia con la escala de Glasgow
+X: La secuencia xABCDE coloca el control de la hemorragia exanguinante (x) antes que la vía aérea, con presión directa, torniquete o apósitos hemostáticos. El sangrado no controlado es la principal causa de muerte evitable en las primeras horas.
+q: A 30-year-old motorcyclist after a collision is conscious and talking, with massive pulsatile bleeding from the thigh. According to the ATLS xABCDE sequence (11th edition), what is done first?
+= Control the haemorrhage with direct pressure or a tourniquet
+- Secure the airway with orotracheal intubation
+- Perform a whole-body CT to locate injuries
+- Assess the level of consciousness with the Glasgow scale
+x: The xABCDE sequence places control of exsanguinating haemorrhage (x) before the airway, using direct pressure, a tourniquet or haemostatic dressings. Uncontrolled bleeding is the main cause of preventable death in the first hours.
+
+@fracturas-urgencias|est|urgencias/politraumatizado-la-primera-hora/|centrado sobre los trocánteres mayores
+Q: Peatón atropellado, hipotenso y taquicárdico, con sospecha de fractura de pelvis inestable. ¿Cómo debe colocarse el cinturón pélvico?
+= Centrado sobre los trocánteres mayores
+- Sobre las crestas ilíacas, a la altura de la cintura
+- Sobre el abdomen, por encima del ombligo
+- Solo tras explorar la estabilidad forzando la pelvis
+X: El cinturón pélvico se centra sobre los trocánteres mayores, no sobre las crestas ilíacas, y no se debe explorar la pelvis forzándola. La fractura de pelvis inestable puede causar una hemorragia retroperitoneal masiva.
+q: A pedestrian hit by a car is hypotensive and tachycardic, with a suspected unstable pelvic fracture. How should the pelvic binder be applied?
+= Centred over the greater trochanters
+- Over the iliac crests, at waist level
+- Over the abdomen, above the umbilicus
+- Only after testing stability by springing the pelvis
+x: The pelvic binder is centred over the greater trochanters, not over the iliac crests, and the pelvis should not be sprung to test it. An unstable pelvic fracture can cause massive retroperitoneal haemorrhage.
+
+@fracturas-urgencias|est|urgencias/politraumatizado-la-primera-hora/|reduce la mortalidad global
+Q: En un politraumatizado con hemorragia importante, ¿qué demostró el ensayo CRASH-2 sobre el ácido tranexámico?
+= Administrado en las primeras 3 horas reduce la mortalidad global y por hemorragia
+- Es igual de eficaz se administre a las 2 horas o a las 8 horas
+- Solo es útil si se da después de controlar quirúrgicamente el sangrado
+- Aumenta la mortalidad cuando se administra en la primera hora
+X: CRASH-2, con más de 20.000 personas, mostró que dado en las primeras 3 horas reduce la mortalidad global y la muerte por hemorragia; el beneficio es mayor cuanto antes y desaparece o se invierte después de 3 horas.
+q: In a trauma patient with significant haemorrhage, what did the CRASH-2 trial show about tranexamic acid?
+= Given within the first 3 hours it reduces all-cause and bleeding mortality
+- It is equally effective whether given at 2 hours or at 8 hours
+- It is only useful if given after surgical control of bleeding
+- It increases mortality when given in the first hour
+x: CRASH-2, with more than 20,000 people, showed that when given within the first 3 hours it reduces all-cause mortality and death from bleeding; the benefit is greater the earlier it is given and disappears or reverses after 3 hours.
+
+@anatomia-exploracion|est|pruebas/escalas-y-cuestionarios-funcionales/|Riesgo de caídas y fragilidad
+Q: Mujer de 81 años que tarda 16 segundos en el Timed Up and Go y tiene una fuerza de prensión baja en el dinamómetro. ¿Cómo se interpreta y qué se recomienda?
+= Riesgo de caídas y fragilidad; programa de fuerza y equilibrio y revisión de fármacos
+- Resultado normal para su edad; no precisa ninguna intervención
+- Indica artrosis de cadera; solicitar resonancia de ambas caderas
+- Sugiere lumbalgia crónica; calcular el Oswestry y pautar reposo
+X: Un TUG de 12 segundos o más se considera aumento del riesgo de caídas, y la prensión baja sugiere sarcopenia; la actitud es un programa de fuerza y equilibrio y revisar los fármacos. Las escalas no diagnostican una enfermedad concreta.
+q: An 81-year-old woman takes 16 seconds on the Timed Up and Go and has low grip strength on dynamometry. How is this interpreted and what is recommended?
+= Fall risk and frailty; a strength and balance programme and medication review
+- A normal result for her age; no intervention needed
+- It indicates hip osteoarthritis; request MRI of both hips
+- It suggests chronic low back pain; calculate the Oswestry and advise rest
+x: A TUG of 12 seconds or more is considered an increased fall risk, and low grip strength suggests sarcopenia; the response is a strength and balance programme and a medication review. Scales do not diagnose a specific disease.
+
+@anatomia-exploracion|est|pruebas/escalas-y-cuestionarios-funcionales/|supera la DMCI propuesta
+Q: Un hombre con lumbalgia pasa de un Oswestry del 46 % a uno del 30 % tras ocho semanas de ejercicio terapéutico. ¿Cómo se interpreta este cambio?
+= Supera la diferencia mínima clínicamente importante; el plan funciona aunque persiste discapacidad moderada
+- No es relevante porque el Oswestry solo sirve para el diagnóstico
+- Indica empeoramiento, porque en el Oswestry más puntos es mejor
+- Es un cambio dudoso que obliga a pedir una resonancia
+X: Una mejora de 16 puntos, un 35 %, supera la DMCI propuesta para el Oswestry (unos 10 puntos o un 30 %), aunque un 30 % sigue siendo discapacidad moderada. En el Oswestry más puntuación es peor, y las escalas no diagnostican.
+q: A man with low back pain goes from an Oswestry score of 46% to 30% after eight weeks of therapeutic exercise. How is this change interpreted?
+= It exceeds the minimal clinically important difference; the plan works although moderate disability persists
+- It is not relevant because the Oswestry is only useful for diagnosis
+- It indicates worsening, because a higher Oswestry score is better
+- It is a doubtful change that requires an MRI
+x: An improvement of 16 points, 35%, exceeds the proposed MCID for the Oswestry (about 10 points or 30%), although 30% is still moderate disability. On the Oswestry a higher score is worse, and scales do not diagnose.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-del-dolor-musculoesqueletico-cronico/|No superiores a otros analgésicos
+Q: Mujer de 52 años con lumbalgia crónica de más de un año, sin banderas rojas, que pide «un analgésico más fuerte» porque el actual no le quita el dolor. ¿Qué afirmación sobre los opioides es correcta?
+= No son superiores a otros analgésicos a 12 meses y añaden riesgos
+- Son la primera línea en el dolor crónico primario según NICE
+- Mejoran la función más que el ejercicio a largo plazo
+- Pueden suspenderse de golpe sin problemas si no funcionan
+X: En el ensayo SPACE los opioides no fueron superiores a otros analgésicos a 12 meses, con riesgos de tolerancia, dependencia, caídas y sobredosis. Si ya se toman, la retirada debe ser gradual y planificada, no brusca.
+q: A 52-year-old woman with chronic low back pain for over a year, with no red flags, asks for "a stronger painkiller" because her current one does not relieve the pain. Which statement about opioids is correct?
+= They are not superior to other analgesics at 12 months and add risks
+- They are first-line in chronic primary pain according to NICE
+- They improve function more than exercise in the long term
+- They can be stopped abruptly without problems if they do not work
+x: In the SPACE trial, opioids were not superior to other analgesics at 12 months, with risks of tolerance, dependence, falls and overdose. If already being taken, withdrawal should be gradual and planned, not abrupt.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-del-dolor-musculoesqueletico-cronico/|No hay un tipo de ejercicio claramente superior
+Q: Según la revisión Cochrane de Hayden (2021) sobre lumbalgia crónica, ¿qué tipo de ejercicio debe recomendarse?
+= Cualquiera eficaz; el mejor es el que la persona disfruta y mantiene
+- Solo pilates, porque es el único con eficacia demostrada
+- Solo ejercicio en el agua, para evitar la carga sobre la columna
+- Ninguno, porque el ejercicio no mejora el dolor crónico
+X: No hay un tipo de ejercicio claramente superior: fuerza, aeróbico, pilates, yoga, taichí o agua sirven, y lo mejor es el que la persona mantiene. El ejercicio reduce el dolor y mejora la función con certeza moderada.
+q: According to Hayden's Cochrane review (2021) on chronic low back pain, which type of exercise should be recommended?
+= Any effective type; the best is the one the person enjoys and keeps doing
+- Only Pilates, because it is the only one with proven efficacy
+- Only water-based exercise, to avoid loading the spine
+- None, because exercise does not improve chronic pain
+x: No type of exercise is clearly superior: strength, aerobic, Pilates, yoga, tai chi or water exercise all work, and the best is the one the person sustains. Exercise reduces pain and improves function with moderate certainty.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-del-dolor-musculoesqueletico-cronico/|no por el dolor del día
+Q: En el principio de exposición gradual (graded activity) para el dolor musculoesquelético crónico, ¿cómo se aumenta la actividad?
+= De forma planificada, por tiempo u objetivos y no por el dolor del día
+- Solo los días en que el dolor es leve, y se descansa los demás
+- Hasta provocar una crisis de dolor para desensibilizar
+- Únicamente cuando el dolor ha desaparecido por completo
+X: La exposición gradual empieza por debajo del umbral que provoca una crisis y aumenta de forma planificada, por tiempo o por objetivos y no por el dolor del día. Esperar a que el dolor desaparezca no es realista: el objetivo es recuperar función.
+q: Under the principle of graded activity for chronic musculoskeletal pain, how is activity increased?
+= In a planned way, by time or goals and not by that day's pain
+- Only on days when pain is mild, resting on the others
+- Until a pain flare is provoked, to desensitise
+- Only once the pain has completely gone
+x: Graded activity starts below the threshold that triggers a flare and increases in a planned way, by time or by goals and not by that day's pain. Waiting for pain to disappear is unrealistic: the aim is to recover function.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-minimamente-invasiva-y-cirugia-asistida-por-robot/|implantes más precisos
+Q: Un hombre de 68 años con artrosis de rodilla pregunta si debe buscar un hospital «con robot» para su prótesis. ¿Qué dice la evidencia?
+= Mejora la precisión del implante, pero el beneficio clínico es modesto o incierto
+- Duplica la duración de la prótesis según los registros
+- Elimina la necesidad de rehabilitación tras la cirugía
+- El robot opera solo y evita los errores del cirujano
+X: Los robots consiguen implantes más precisos y mejor alineación, pero las mejoras clínicas son modestas y no está demostrado que reduzcan las revisiones; la experiencia del equipo importa más. El robot no opera solo y la rehabilitación sigue siendo imprescindible.
+q: A 68-year-old man with knee osteoarthritis asks whether he should look for a hospital "with a robot" for his knee replacement. What does the evidence say?
+= It improves implant accuracy, but the clinical benefit is modest or uncertain
+- It doubles the lifespan of the prosthesis according to registries
+- It removes the need for rehabilitation after surgery
+- The robot operates on its own and prevents surgeon error
+x: Robots achieve more accurate implants and better alignment, but clinical improvements are modest and a reduction in revisions has not been shown; the team's experience matters more. The robot does not operate alone and rehabilitation remains essential.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-minimamente-invasiva-y-cirugia-asistida-por-robot/|nervio femorocutáneo
+Q: ¿Qué inconveniente característico se asocia al abordaje anterior directo en la prótesis de cadera?
+= Más lesiones del nervio femorocutáneo, con alteración sensitiva en la cara externa del muslo
+- Más luxaciones posteriores que cualquier otro abordaje
+- Peor función al año que el abordaje posterior de forma consistente
+- Necesidad obligada de TC previa para planificar el implante
+X: El abordaje anterior directo ofrece una recuperación algo más rápida en las primeras semanas, sin diferencias consistentes al año, pero con más lesiones del nervio femorocutáneo y alteraciones de la sensibilidad en la cara externa del muslo.
+q: Which characteristic drawback is associated with the direct anterior approach for hip replacement?
+= More lateral femoral cutaneous nerve injuries, with altered sensation on the outer thigh
+- More posterior dislocations than any other approach
+- Consistently worse function at one year than the posterior approach
+- A mandatory preoperative CT to plan the implant
+x: The direct anterior approach offers a somewhat faster recovery in the first weeks, with no consistent differences at one year, but with more lateral femoral cutaneous nerve injuries and altered sensation on the outer thigh.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-osteoformadores-teriparatida-abaloparatida-y-romosozumab/|Teriparatida o abaloparatida antes que romosozumab
+Q: Mujer de 74 años con dos fracturas vertebrales recientes por fragilidad y antecedente de infarto de miocardio. Se considera de riesgo muy alto de fractura. ¿Qué tratamiento inicial es el preferente?
+= Teriparatida o abaloparatida, seguida de un antirresortivo
+- Romosozumab durante 12 meses, seguido de alendronato
+- Solo calcio y vitamina D con revisión anual
+- Bisfosfonato oral sin tratamiento osteoformador
+X: En riesgo muy alto con antecedente de infarto o ictus se prefiere teriparatida o abaloparatida antes que romosozumab, que está contraindicado tras un infarto o un ictus por su señal cardiovascular. Empezar por un osteoformador evita más fracturas que un bisfosfonato oral en este perfil.
+q: A 74-year-old woman has two recent fragility vertebral fractures and a history of myocardial infarction. She is considered at very high fracture risk. Which initial treatment is preferred?
+= Teriparatide or abaloparatide, followed by an antiresorptive
+- Romosozumab for 12 months, followed by alendronate
+- Calcium and vitamin D only, with annual review
+- An oral bisphosphonate without an anabolic agent
+x: At very high risk with a history of myocardial infarction or stroke, teriparatide or abaloparatide is preferred over romosozumab, which is contraindicated after a heart attack or stroke because of its cardiovascular signal. Starting with an anabolic agent prevents more fractures than an oral bisphosphonate in this profile.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-osteoformadores-teriparatida-abaloparatida-y-romosozumab/|continuar con un antirresortivo
+Q: Una paciente termina 24 meses de teriparatida por osteoporosis grave. ¿Qué se debe hacer a continuación?
+= Continuar con un antirresortivo, bisfosfonato o denosumab, sin interrupciones
+- Suspender todo tratamiento, porque el hueso queda curado
+- Repetir otro ciclo de 24 meses de teriparatida
+- Esperar un año sin tratamiento y repetir la densitometría
+X: Al terminar el osteoformador hay que continuar con un antirresortivo; si no, la densidad ganada se pierde en pocos meses. La teriparatida no debe repetirse más allá de la duración máxima autorizada de 24 meses.
+q: A patient completes 24 months of teriparatide for severe osteoporosis. What should be done next?
+= Continue with an antiresorptive, a bisphosphonate or denosumab, without a gap
+- Stop all treatment, because the bone is now cured
+- Repeat another 24-month course of teriparatide
+- Wait a year without treatment and repeat the bone density scan
+x: After the anabolic agent, an antiresorptive must follow; otherwise the density gained is lost within a few months. Teriparatide should not be repeated beyond its maximum authorised duration of 24 months.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-osteoformadores-teriparatida-abaloparatida-y-romosozumab/|pérdida transitoria de densidad en la cadera
+Q: ¿Por qué se desaconseja pasar directamente del denosumab a la teriparatida?
+= Porque se acompaña de una pérdida transitoria de densidad en la cadera
+- Porque ambos fármacos causan osteosarcoma en humanos
+- Porque la teriparatida está contraindicada tras cualquier antirresortivo
+- Porque provoca una hipocalcemia grave e inmediata
+X: El estudio DATA-Switch mostró que pasar del denosumab a la teriparatida se acompaña de una pérdida transitoria de densidad en la cadera. El osteosarcoma se observó en ratas con dosis muy altas, y la vigilancia en humanos no ha mostrado aumento de riesgo.
+q: Why is switching directly from denosumab to teriparatide discouraged?
+= Because it is accompanied by a transient loss of hip bone density
+- Because both drugs cause osteosarcoma in humans
+- Because teriparatide is contraindicated after any antiresorptive
+- Because it causes severe immediate hypocalcaemia
+x: The DATA-Switch study showed that switching from denosumab to teriparatide is accompanied by a transient loss of hip bone density. Osteosarcoma was seen in rats given very high doses, and surveillance in humans has shown no increased risk.
+
+@guias-historia|est|novedades/cirugia-de-protesis-en-regimen-ambulatorio/|intolerancia ortostática
+Q: En los programas de prótesis de cadera o rodilla con alta el mismo día, ¿cuál es una de las causas más frecuentes de que el paciente tenga que quedarse ingresado?
+= El mareo al levantarse por intolerancia ortostática
+- La luxación de la prótesis en las primeras horas
+- La infección precoz de la herida quirúrgica
+- La fractura periprotésica al caminar con andador
+X: Las causas más frecuentes de quedarse ingresado son el mareo al levantarse (intolerancia ortostática), las náuseas, el dolor, la retención de orina y que la persona no se sienta preparada. La infección de la herida no se manifiesta en las primeras horas.
+q: In hip or knee replacement programmes with same-day discharge, what is one of the most frequent reasons the patient has to stay in hospital?
+= Dizziness on standing due to orthostatic intolerance
+- Dislocation of the prosthesis in the first hours
+- Early surgical wound infection
+- Periprosthetic fracture while walking with a frame
+x: The most frequent reasons for staying in are dizziness on standing (orthostatic intolerance), nausea, pain, urinary retention and the person not feeling ready. Wound infection does not present in the first hours.
+
+@guias-historia|est|novedades/cirugia-de-protesis-en-regimen-ambulatorio/|Sin retención urinaria
+Q: Hombre de 61 años, ASA II, operado por la mañana de una prótesis de cadera dentro de un circuito ambulatorio. Camina con andador y tiene el dolor controlado con analgesia oral. ¿Qué otro requisito debe cumplir para el alta el mismo día?
+= Haber orinado sin retención y tener un adulto en casa las primeras 24-72 horas
+- Haber retirado el drenaje y la sonda tras 48 horas de vigilancia
+- Tener una radiografía de control a las 24 horas sin incidencias
+- Haber completado la primera sesión de fisioterapia en el gimnasio del hospital
+X: Entre los criterios de alta el mismo día figuran haber orinado sin retención urinaria y contar con un acompañante adulto en casa al menos 24-72 horas, además de constantes estables, tolerancia oral, herida seca y comprender las instrucciones. En la mayoría no se usan sondas ni drenajes.
+q: A 61-year-old man, ASA II, had a hip replacement in the morning within a day-case pathway. He walks with a frame and his pain is controlled with oral analgesia. What other requirement must he meet for same-day discharge?
+= Having passed urine without retention and having an adult at home for the first 24-72 hours
+- Having the drain and catheter removed after 48 hours of observation
+- Having an uneventful check radiograph at 24 hours
+- Having completed the first physiotherapy session in the hospital gym
+x: Same-day discharge criteria include having passed urine without retention and having an adult companion at home for at least 24-72 hours, in addition to stable vital signs, tolerating oral intake, a dry wound and understanding the instructions. Most patients have no catheters or drains.
+
+@guias-historia|est|personajes/hipocrates-y-la-reduccion-de-luxaciones/|talón descalzo en la axila
+Q: ¿En qué consiste la maniobra hipocrática de reducción de la luxación de hombro?
+= Tracción suave y sostenida del brazo con el talón descalzo del médico en la axila
+- Rotación externa, aducción y rotación interna sucesivas del brazo
+- Paciente boca abajo con el brazo colgando y un peso en la muñeca
+- Movimientos oscilatorios con el paciente sentado y relajado
+X: En la maniobra hipocrática el médico apoya el talón descalzo en la axila del paciente tumbado y tira del brazo de forma suave y sostenida. La secuencia de rotación externa, aducción y rotación interna es la maniobra de Kocher, y el paciente boca abajo con peso corresponde a Stimson.
+q: What does the Hippocratic manoeuvre for reducing a shoulder dislocation consist of?
+= Gentle, sustained traction on the arm with the doctor's bare heel in the axilla
+- Successive external rotation, adduction and internal rotation of the arm
+- Patient prone with the arm hanging and a weight at the wrist
+- Oscillating movements with the patient seated and relaxed
+x: In the Hippocratic manoeuvre the doctor places a bare heel in the axilla of the supine patient and pulls on the arm gently and steadily. External rotation, adduction and internal rotation is Kocher's manoeuvre, and the prone patient with a weight is Stimson's.
+
+@guias-historia|est|personajes/hipocrates-y-la-reduccion-de-luxaciones/|vendajes demasiado apretados
+Q: Los tratados hipocráticos advertían de la gangrena causada por vendajes demasiado apretados. ¿Con qué complicación actual se corresponde esa advertencia?
+= Síndrome compartimental
+- Pseudoartrosis
+- Osteomielitis crónica
+- Rigidez articular postraumática
+X: La gangrena por vendajes demasiado apretados es lo que hoy llamaríamos síndrome compartimental. Los mismos tratados señalaban también el mal pronóstico de las fracturas con el hueso expuesto, las actuales fracturas abiertas.
+q: The Hippocratic treatises warned of gangrene caused by bandages that were too tight. Which modern complication does that warning correspond to?
+= Compartment syndrome
+- Non-union
+- Chronic osteomyelitis
+- Post-traumatic joint stiffness
+x: Gangrene from over-tight bandages is what we would now call compartment syndrome. The same treatises also noted the poor prognosis of fractures with exposed bone, today's open fractures.
+
+@guias-historia|est|personajes/frank-netter/|Atlas of Human Anatomy
+Q: ¿Qué obra de Frank Netter, publicada en 1989, se convirtió en el atlas de referencia de facultades de medicina, fisioterapia y enfermería?
+= El Atlas of Human Anatomy
+- La Fabrica de humani corporis
+- El tratado Sobre las articulaciones
+- La Terminologia Anatomica
+X: En 1989 Netter publicó el Atlas of Human Anatomy, que reunía sus mejores láminas por regiones y se sigue actualizando. La Fabrica es la obra de Vesalio de 1543, de cuya tradición Netter es heredero.
+q: Which work by Frank Netter, published in 1989, became the reference atlas for medical, physiotherapy and nursing schools?
+= The Atlas of Human Anatomy
+- De humani corporis fabrica
+- The treatise On Joints
+- Terminologia Anatomica
+x: In 1989 Netter published the Atlas of Human Anatomy, which brought together his best plates by region and is still being updated. The Fabrica is Vesalius's 1543 work, a tradition of which Netter is an heir.
+
+@guias-historia|est|personajes/frank-netter/|variabilidad anatómica
+Q: ¿Cuál es una limitación reconocida de las láminas de Netter en la enseñanza actual?
+= Son idealizadas y no siempre reflejan la variabilidad anatómica real
+- Usan colores arbitrarios que dificultan reconocer las estructuras
+- Muestran solo patología, sin anatomía normal
+- Se basan en la imaginación del autor, sin documentación previa
+X: Sus láminas son idealizadas y no siempre reflejan la gran variabilidad anatómica, y durante décadas predominó la figura masculina y de piel clara. Es un mito que dibujara de memoria: documentaba cada lámina y la revisaban especialistas.
+q: What is a recognised limitation of Netter's plates in current teaching?
+= They are idealised and do not always reflect real anatomical variability
+- They use arbitrary colours that make structures hard to recognise
+- They show only disease, with no normal anatomy
+- They are based on the author's imagination, without prior research
+x: His plates are idealised and do not always reflect the great anatomical variability, and for decades male, light-skinned figures predominated. It is a myth that he drew from memory: he researched each plate and specialists reviewed it.

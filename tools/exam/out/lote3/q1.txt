@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/anatomia-del-codo/|mayoría de las actividades cotidianas
+Q: Según el estudio clásico de Morrey (1981), ¿qué arco de movilidad del codo basta para la mayoría de las actividades cotidianas?
+= De 30° a 130° de flexión y 50° de pronación y de supinación
+- De 0° a 150° de flexión y 80° de pronación y de supinación
+- De 45° a 100° de flexión y 30° de pronación y de supinación
+- De 10° a 90° de flexión y 70° de pronación y de supinación
+X: Morrey concluyó que la mayoría de las actividades cotidianas se hacen con 30-130° de flexión y 50° de pronosupinación, referencia para fijar objetivos realistas en rehabilitación. El arco de 0-150° corresponde al arco normal, no al funcional.
+q: According to Morrey's classic study (1981), what range of elbow motion is enough for most activities of daily living?
+= 30° to 130° of flexion and 50° of pronation and of supination
+- 0° to 150° of flexion and 80° of pronation and of supination
+- 45° to 100° of flexion and 30° of pronation and of supination
+- 10° to 90° of flexion and 70° of pronation and of supination
+x: Morrey concluded that most daily activities are performed with 30-130° of flexion and 50° of pronation and supination, the reference for setting realistic rehabilitation goals. A range of 0-150° is the normal arc, not the functional arc.
+
+@anatomia-exploracion|est|anatomia/anatomia-del-codo/|luxación posterior con fractura
+Q: Varón de 35 años que cae sobre la mano y sufre una luxación posterior del codo; la radiografía muestra además fractura de la cabeza del radio y de la apófisis coronoides. ¿Cómo se denomina esta lesión?
+= Tríada terrible del codo, muy inestable y que suele requerir cirugía
+- Pronación dolorosa, que se resuelve con una maniobra de reducción
+- Inestabilidad rotatoria posterolateral aislada, de tratamiento funcional
+- Fractura supracondílea, con riesgo de codo varo como secuela
+X: La tríada terrible es la luxación posterior con fractura de la cabeza del radio y de la coronoides; al perder estabilizadores primarios y secundarios es muy inestable y suele operarse. La inestabilidad rotatoria posterolateral depende del ligamento colateral cubital lateral y no incluye por definición esas dos fracturas.
+q: A 35-year-old man falls on his hand and sustains a posterior elbow dislocation; the X-ray also shows a fracture of the radial head and of the coronoid process. What is this injury called?
+= Terrible triad of the elbow, very unstable and usually requiring surgery
+- Pulled elbow, which resolves with a reduction manoeuvre
+- Isolated posterolateral rotatory instability, treated functionally
+- Supracondylar fracture, with a risk of cubitus varus as a sequela
+x: The terrible triad is a posterior dislocation with fractures of the radial head and the coronoid; because primary and secondary stabilisers are lost it is very unstable and usually needs surgery. Posterolateral rotatory instability depends on the lateral ulnar collateral ligament and does not by definition include those two fractures.
+
+@fracturas-urgencias|est|sintomas/dolor-de-cadera-e-ingle/|Tendones y bolsas del trocánter
+Q: Una paciente señala que le duele la cara externa de la cadera, sobre todo al tumbarse de ese lado. ¿Qué origen sugiere esta localización?
+= Tendones y bolsas del trocánter mayor
+- La propia articulación coxofemoral
+- La articulación sacroilíaca
+- El nervio femorocutáneo lateral
+X: El dolor en la cara externa suele ser tendinoso (síndrome doloroso del trocánter mayor) y empeora al tumbarse sobre ese lado. El dolor de origen intraarticular se nota sobre todo en la ingle, no en el lateral.
+q: A patient points to pain on the outer side of the hip, especially when lying on that side. What origin does this location suggest?
+= The tendons and bursae of the greater trochanter
+- The hip joint itself
+- The sacroiliac joint
+- The lateral femoral cutaneous nerve
+x: Lateral hip pain is usually tendinous (greater trochanteric pain syndrome) and worsens when lying on that side. Pain arising from inside the joint is felt mainly in the groin, not laterally.
+
+@fracturas-urgencias|est|sintomas/dolor-de-cadera-e-ingle/|Adolescente con sobrepeso
+Q: Chico de 13 años con sobrepeso que lleva tres semanas con dolor en la rodilla izquierda; camina con el pie hacia fuera y la cadera izquierda ha perdido rotación interna. ¿Cuál es la sospecha y la actitud?
+= Epifisiólisis femoral proximal; valoración urgente
+- Enfermedad de Osgood-Schlatter; reposo deportivo y control
+- Sinovitis transitoria de cadera; antiinflamatorios y revisión
+- Enfermedad de Perthes; radiografía programada en semanas
+X: El adolescente con sobrepeso, dolor en rodilla o muslo, pie hacia fuera y pérdida de rotación interna sugiere epifisiólisis femoral proximal, que es urgente; el dolor de cadera en niños se refiere a menudo a la rodilla. Perthes afecta a niños más pequeños (4-10 años).
+q: An overweight 13-year-old boy has had left knee pain for three weeks; he walks with his foot turned out and the left hip has lost internal rotation. What is the suspected diagnosis and the approach?
+= Slipped capital femoral epiphysis; urgent assessment
+- Osgood-Schlatter disease; rest from sport and follow-up
+- Transient synovitis of the hip; anti-inflammatories and review
+- Perthes disease; routine X-ray in a few weeks
+x: An overweight adolescent with knee or thigh pain, an out-toeing gait and loss of internal rotation suggests slipped capital femoral epiphysis, which is urgent; hip pain in children is often referred to the knee. Perthes disease affects younger children (4-10 years).
+
+@fracturas-urgencias|est|sintomas/dolor-de-cadera-e-ingle/|clínicamente, sin imagen
+Q: Según la guía NICE NG226 (2022), ¿cómo se diagnostica la artrosis de cadera en una persona de 45 años o más con dolor relacionado con la actividad y rigidez matutina de 30 minutos o menos?
+= Clínicamente, sin necesidad de pruebas de imagen
+- Con radiografía de pelvis obligatoria antes de tratar
+- Con resonancia magnética para graduar el cartílago
+- Con ecografía y análisis de reactantes de fase aguda
+X: NICE recomienda diagnosticar la artrosis clínicamente, sin imagen, en ese perfil; la radiografía se reserva para dudas diagnósticas, síntomas atípicos o valoración de prótesis. Además, el grado radiológico no siempre se corresponde con el dolor.
+q: According to NICE guideline NG226 (2022), how is hip osteoarthritis diagnosed in a person aged 45 or over with activity-related pain and morning stiffness of 30 minutes or less?
+= Clinically, without the need for imaging
+- With a mandatory pelvic X-ray before treatment
+- With MRI to grade the cartilage
+- With ultrasound and acute-phase reactant blood tests
+x: NICE recommends diagnosing osteoarthritis clinically, without imaging, in this profile; X-rays are reserved for diagnostic doubt, atypical symptoms or when joint replacement is being considered. Moreover, the radiographic grade does not always match the pain.
+
+@hombro-codo-mano|est|lesiones/fractura-de-clavicula/|no encontró ventajas del
+Q: En una fractura de clavícula de tratamiento conservador, ¿qué inmovilización se recomienda según la revisión Cochrane de Lenza y Faloppa (2016)?
+= Cabestrillo simple, porque el vendaje en ocho no aporta ventajas
+- Vendaje en ocho, porque reduce mejor el acortamiento del foco
+- Yeso toracobraquial, porque disminuye la pseudoartrosis
+- Ninguna inmovilización, porque retrasa la consolidación
+X: La revisión Cochrane no encontró ventajas del vendaje en ocho frente al cabestrillo, que es más cómodo y fácil de usar. Es un mito que el vendaje en ocho coloque mejor el hueso: no mejora la posición ni la consolidación.
+q: In a clavicle fracture treated conservatively, which immobilisation is recommended according to the Cochrane review by Lenza and Faloppa (2016)?
+= A simple sling, because the figure-of-eight bandage offers no advantage
+- A figure-of-eight bandage, because it better reduces shortening at the fracture
+- A thoracobrachial cast, because it reduces non-union
+- No immobilisation at all, because it delays healing
+x: The Cochrane review found no advantage of the figure-of-eight bandage over a sling, which is more comfortable and easier to use. It is a myth that the figure-of-eight positions the bone better: it improves neither alignment nor healing.
+
+@hombro-codo-mano|est|lesiones/fractura-de-clavicula/|reduce la pseudoartrosis
+Q: Repartidor de 24 años con fractura del tercio medio de la clavícula, completamente desplazada y con acortamiento importante. ¿Qué muestran los ensayos clínicos sobre la osteosíntesis con placa?
+= Reduce la pseudoartrosis, pero la función al año es parecida y tiene riesgos propios
+- Mejora claramente la función al año y no tiene complicaciones relevantes
+- No modifica la pseudoartrosis, aunque acelera la vuelta al trabajo
+- Aumenta la pseudoartrosis por la desperiostización del foco
+X: Los ensayos y la revisión Cochrane muestran que la placa reduce la pseudoartrosis (del 10-15 % a cerca del 1-3 %), pero las diferencias funcionales al año son pequeñas y hay molestias por el material, adormecimiento e infección; por eso la decisión es compartida. Afirmar que mejora claramente la función contradice la evidencia.
+q: A 24-year-old delivery driver has a fracture of the middle third of the clavicle, completely displaced and markedly shortened. What do clinical trials show about plate fixation?
+= It reduces non-union, but function at one year is similar and it has its own risks
+- It clearly improves function at one year and has no relevant complications
+- It does not change non-union rates, although it speeds up return to work
+- It increases non-union because of periosteal stripping at the fracture
+x: Trials and the Cochrane review show that plating reduces non-union (from 10-15% to about 1-3%), but functional differences at one year are small and there is hardware irritation, numbness and infection; hence the decision is shared. Claiming a clear functional benefit contradicts the evidence.
+
+@hombro-codo-mano|fis|lesiones/fractura-de-clavicula/|Movilidad casi completa y dolor leve
+Q: En la rehabilitación de una fractura del tercio medio de la clavícula, ¿qué criterio permite pasar de la fase de movilidad a la fase de fortalecimiento?
+= Movilidad del hombro casi completa con dolor leve
+- Haber cumplido dos semanas exactas desde la caída
+- Poder levantar un peso de 5 kg por encima de la cabeza
+- Desaparición completa del bulto del callo óseo
+X: En la tabla de fases, el criterio para avanzar desde la fase de movilidad (2/3-6 semanas) es una movilidad casi completa con dolor leve; después se trabaja con bandas elásticas y pesos ligeros. El bulto del callo es normal y se reduce durante meses, no es un criterio de progresión.
+q: In the rehabilitation of a middle-third clavicle fracture, which criterion allows progression from the mobility phase to the strengthening phase?
+= Almost full shoulder movement with mild pain
+- Exactly two weeks having passed since the fall
+- Being able to lift a 5 kg weight overhead
+- Complete disappearance of the callus lump
+x: In the phase table, the criterion to progress from the mobility phase (2/3-6 weeks) is almost full movement with mild pain; then work begins with elastic bands and light weights. The callus lump is normal and shrinks over months; it is not a progression criterion.
+
+@columna|est|lesiones/lesion-medular-traumatica/|sensitiva incompleta
+Q: Tras una lesión medular, la exploración ISNCSCI muestra sensibilidad conservada por debajo del nivel, incluidos los segmentos S4-S5, pero sin función motora útil. ¿Qué grado de la escala ASIA (AIS) corresponde?
+= AIS B, sensitiva incompleta
+- AIS A, completa
+- AIS C, motora incompleta
+- AIS D, motora incompleta
+X: El grado B se define por sensibilidad conservada por debajo del nivel, incluido S4-S5, sin función motora útil. El grado A exige ausencia de función sensitiva y motora en S4-S5, lo que aquí no ocurre.
+q: After a spinal cord injury, the ISNCSCI examination shows preserved sensation below the level, including segments S4-S5, but no useful motor function. Which ASIA Impairment Scale (AIS) grade applies?
+= AIS B, sensory incomplete
+- AIS A, complete
+- AIS C, motor incomplete
+- AIS D, motor incomplete
+x: Grade B is defined by preserved sensation below the level, including S4-S5, without useful motor function. Grade A requires absent sensory and motor function at S4-S5, which is not the case here.
+
+@columna|est|lesiones/lesion-medular-traumatica/|tensión baja y pulso lento
+Q: Motorista de 28 años con lesión medular C5 tras un accidente; en urgencias presenta tensión arterial baja, frecuencia cardiaca de 48 lpm y piel caliente. ¿Qué es lo más probable?
+= Shock neurogénico por pérdida del tono simpático
+- Shock hemorrágico por sangrado intraabdominal
+- Disreflexia autonómica por distensión vesical
+- Shock medular con pérdida transitoria de reflejos
+X: En lesiones por encima de T6 la pérdida del tono simpático produce tensión baja y pulso lento con piel caliente; en el shock hemorrágico el pulso es rápido y la periferia fría. El shock medular es la pérdida de reflejos, no un estado hemodinámico.
+q: A 28-year-old motorcyclist has a C5 spinal cord injury after a crash; in A&E he has low blood pressure, a heart rate of 48 bpm and warm skin. What is most likely?
+= Neurogenic shock due to loss of sympathetic tone
+- Haemorrhagic shock due to intra-abdominal bleeding
+- Autonomic dysreflexia due to bladder distension
+- Spinal shock with transient loss of reflexes
+x: In injuries above T6, loss of sympathetic tone causes low blood pressure and a slow pulse with warm skin; in haemorrhagic shock the pulse is fast and the periphery cold. Spinal shock is loss of reflexes, not a haemodynamic state.
+
+@columna|fis|lesiones/lesion-medular-traumatica/|sentar a la persona
+Q: Una enfermera atiende en casa a un hombre con tetraplejia C6 que presenta de pronto dolor de cabeza intenso, sudoración y enrojecimiento por encima de la lesión. ¿Cuál es la primera actuación?
+= Sentarlo, aflojarle la ropa y vaciar la vejiga o el recto
+- Tumbarlo con las piernas elevadas y esperar a que ceda
+- Darle un analgésico y revisarlo a las 24 horas
+- Aplicar frío en la cabeza y mantenerlo en decúbito
+X: Es una disreflexia autonómica (lesiones en T6 o por encima): hay que sentar a la persona, aflojar la ropa y vaciar vejiga o recto, y si no cede, tratamiento médico urgente. Tumbarlo con las piernas elevadas haría subir aún más la tensión.
+q: A nurse visiting a man with C6 tetraplegia at home finds he suddenly has a severe headache, sweating and flushing above the level of injury. What is the first action?
+= Sit him up, loosen his clothing and empty the bladder or rectum
+- Lay him flat with his legs raised and wait for it to settle
+- Give him a painkiller and review him in 24 hours
+- Apply cold to his head and keep him lying down
+x: This is autonomic dysreflexia (injuries at or above T6): sit the person up, loosen clothing and empty the bladder or rectum, and if it does not settle, give urgent medical treatment. Laying him flat with raised legs would push the blood pressure even higher.
+
+@hombro-codo-mano|est|enfermedades/hombro-congelado/|rotación externa pasiva
+Q: Mujer de 52 años con diabetes tipo 2 que lleva cuatro meses con dolor de hombro que la despierta por la noche y rigidez creciente; la rotación externa pasiva está reducida a menos de la mitad de la contralateral y la radiografía es normal. ¿Qué dato apoya más el diagnóstico de hombro congelado frente a una tendinopatía del manguito rotador?
+= La limitación de la movilidad pasiva, sobre todo de la rotación externa
+- La debilidad marcada al explorar la abducción contra resistencia
+- El dolor al final del arco de elevación con movilidad pasiva normal
+- La presencia de una calcificación en la radiografía
+X: En el hombro congelado se pierden la movilidad activa y la pasiva, con la rotación externa pasiva muy reducida; en la tendinopatía del manguito la movilidad pasiva se conserva. La fuerza es normal dentro del arco disponible, y la radiografía debe ser normal.
+q: A 52-year-old woman with type 2 diabetes has had shoulder pain waking her at night for four months, with increasing stiffness; passive external rotation is reduced to less than half that of the other side and the X-ray is normal. Which finding best supports frozen shoulder rather than rotator cuff tendinopathy?
+= Limitation of passive movement, especially external rotation
+- Marked weakness when testing resisted abduction
+- Pain at the end of the elevation arc with normal passive movement
+- A calcification on the X-ray
+x: In frozen shoulder both active and passive movement are lost, with passive external rotation markedly reduced; in rotator cuff tendinopathy passive movement is preserved. Strength is normal within the available range, and the X-ray should be normal.
+
+@hombro-codo-mano|est|enfermedades/hombro-congelado/|brazo bloqueado en rotación interna
+Q: Varón de 45 años con epilepsia que, tras una crisis convulsiva, presenta un hombro rígido y doloroso con el brazo bloqueado en rotación interna. ¿Qué diagnóstico hay que descartar de forma urgente antes de pensar en un hombro congelado?
+= Luxación posterior de hombro, con radiografía que incluya proyección axial
+- Tendinitis calcificante, con ecografía programada en semanas
+- Radiculopatía cervical, con resonancia de columna preferente
+- Síndrome de dolor regional complejo, con gammagrafía ósea
+X: La rigidez tras una convulsión, una descarga eléctrica o una caída obliga a descartar una luxación posterior, que se ve en la proyección axial y es una derivación urgente. Una luxación posterior pasada por alto se confunde con un hombro congelado si no se hace la radiografía.
+q: A 45-year-old man with epilepsy develops a stiff, painful shoulder with the arm locked in internal rotation after a seizure. Which diagnosis must be ruled out urgently before considering frozen shoulder?
+= Posterior shoulder dislocation, with an X-ray including an axial view
+- Calcific tendinitis, with an ultrasound scan booked within weeks
+- Cervical radiculopathy, with an urgent-priority spinal MRI
+- Complex regional pain syndrome, with a bone scan
+x: Stiffness after a seizure, an electric shock or a fall requires ruling out a posterior dislocation, which is seen on the axial view and needs same-day referral. A missed posterior dislocation is mistaken for frozen shoulder if no X-ray is taken.
+
+@hombro-codo-mano|fis|enfermedades/hombro-congelado/|dentro del dolor tolerable
+Q: En la fase dolorosa («congelándose») del hombro congelado, ¿qué tipo de ejercicio debe pautar el fisioterapeuta?
+= Movilidad suave, pendular y asistida, dentro del dolor tolerable
+- Estiramientos capsulares intensos para evitar que se congele
+- Fortalecimiento del manguito con bandas elásticas de alta resistencia
+- Reposo absoluto con cabestrillo hasta que ceda el dolor nocturno
+X: En la fase dolorosa se hacen ejercicios suaves de movilidad dentro del dolor tolerable, pendulares y asistidos, sin estiramientos agresivos, que aumentan la inflamación y el dolor. Los estiramientos más intensos se reservan para las fases rígida y de recuperación, y no se debe inmovilizar el hombro.
+q: In the painful ("freezing") phase of frozen shoulder, what type of exercise should the physiotherapist prescribe?
+= Gentle pendular and assisted mobility exercises, within tolerable pain
+- Intense capsular stretching to stop the shoulder from freezing
+- Rotator cuff strengthening with high-resistance elastic bands
+- Complete rest in a sling until the night pain settles
+x: In the painful phase, gentle mobility exercises within tolerable pain, pendular and assisted, are used without aggressive stretching, which increases inflammation and pain. Stronger stretching is reserved for the stiff and recovery phases, and the shoulder should not be immobilised.
+
+@cadera-rodilla|est|enfermedades/artrosis-de-rodilla/|Primera opción farmacológica
+Q: Según NICE, OARSI y ACR, ¿cuál es la primera opción farmacológica en la artrosis de rodilla, siempre como complemento del ejercicio y la educación?
+= Antiinflamatorios no esteroideos tópicos
+- Paracetamol pautado de forma continuada
+- Glucosamina y condroitina orales
+- Opioides potentes a dosis bajas
+X: Los AINE tópicos son la primera opción farmacológica en las guías. El paracetamol tiene una eficacia muy pequeña y NICE desaconseja su uso habitual solo; la glucosamina y la condroitina no se recomiendan.
+q: According to NICE, OARSI and ACR, what is the first-line drug option in knee osteoarthritis, always alongside exercise and education?
+= Topical non-steroidal anti-inflammatory drugs
+- Regular continuous paracetamol
+- Oral glucosamine and chondroitin
+- Low-dose strong opioids
+x: Topical NSAIDs are the first-line drug option in the guidelines. Paracetamol has very small efficacy and NICE advises against its routine use on its own; glucosamine and chondroitin are not recommended.
+
+@cadera-rodilla|est|enfermedades/artrosis-de-rodilla/|intervención de poco valor
+Q: Varón de 63 años con artrosis de rodilla grado 3 de Kellgren-Lawrence, sin bloqueos, que pide en la consulta una «limpieza» artroscópica de la rodilla. ¿Qué se le debe explicar?
+= La artroscopia de lavado y desbridamiento no está indicada porque no supera al placebo
+- La artroscopia es el paso previo obligatorio antes de una prótesis
+- La artroscopia frena la progresión si se hace en grados 2 y 3
+- La artroscopia está indicada si la resonancia muestra un menisco degenerado
+X: Los ensayos de Moseley y Kirkley no mostraron beneficio frente a cirugía simulada o fisioterapia, y NICE y el Ministerio de Sanidad la consideran de poco valor salvo bloqueo mecánico verdadero. Las roturas meniscales degeneradas en la resonancia son frecuentes también en rodillas sin dolor y no justifican la artroscopia.
+q: A 63-year-old man with Kellgren-Lawrence grade 3 knee osteoarthritis and no locking asks in clinic for an arthroscopic "clean-out" of his knee. What should he be told?
+= Arthroscopic lavage and debridement is not indicated because it is no better than placebo
+- Arthroscopy is a mandatory step before a knee replacement
+- Arthroscopy slows progression if performed at grades 2 and 3
+- Arthroscopy is indicated if the MRI shows a degenerate meniscus
+x: The Moseley and Kirkley trials showed no benefit over sham surgery or physiotherapy, and NICE and the Spanish Ministry of Health regard it as low value except for true mechanical locking. Degenerate meniscal tears on MRI are also common in painless knees and do not justify arthroscopy.
+
+@cadera-rodilla|fis|enfermedades/artrosis-de-rodilla/|vuelve a su nivel en 24 horas
+Q: Una paciente con artrosis de rodilla en un programa de ejercicio refiere dolor de 4 sobre 10 durante los ejercicios, que vuelve a su nivel habitual al día siguiente. ¿Qué debe hacer el fisioterapeuta?
+= Considerarlo aceptable y seguir progresando el programa
+- Suspender el ejercicio hasta que el dolor desaparezca del todo
+- Cambiar a ejercicios solo isométricos de forma indefinida
+- Derivarla a traumatología para valorar una prótesis
+X: En el programa, un dolor durante el ejercicio de hasta 4-5 sobre 10 que vuelve a su nivel en 24 horas es aceptable y permite progresar; un aumento leve del dolor no indica daño. Suspender el ejercicio debilita el músculo y empeora el dolor.
+q: A patient with knee osteoarthritis on an exercise programme reports pain of 4 out of 10 during the exercises, which returns to its usual level by the next day. What should the physiotherapist do?
+= Regard it as acceptable and keep progressing the programme
+- Stop the exercise until the pain has gone completely
+- Switch to isometric exercises only, indefinitely
+- Refer her to orthopaedics to consider a knee replacement
+x: In the programme, pain during exercise of up to 4-5 out of 10 that returns to its baseline within 24 hours is acceptable and allows progression; a slight increase in pain does not mean damage. Stopping exercise weakens the muscle and worsens the pain.
+
+@hueso-infeccion-tumores|est|enfermedades/osteomielitis/|prueba de referencia
+Q: Varón de 58 años con una fístula que supura de forma intermitente sobre la tibia, operada hace dos años de una fractura con clavo intramedular. ¿Qué prueba confirma la osteomielitis e identifica el germen?
+= Biopsia ósea con cultivo e histología, con varias muestras profundas
+- Cultivo del exudado superficial de la fístula
+- Proteína C reactiva y velocidad de sedimentación seriadas
+- Radiografía simple con proyecciones comparativas
+X: La biopsia ósea con cultivo e histología es la prueba de referencia y se toman varias muestras profundas. El cultivo del exudado de la fístula se correlaciona mal con el germen del hueso (salvo S. aureus) y no debe guiar por sí solo el tratamiento.
+q: A 58-year-old man has an intermittently discharging sinus over the tibia, which was operated on two years ago for a fracture fixed with an intramedullary nail. Which test confirms osteomyelitis and identifies the organism?
+= Bone biopsy with culture and histology, with several deep samples
+- Culture of the superficial discharge from the sinus
+- Serial C-reactive protein and erythrocyte sedimentation rate
+- Plain X-ray with comparative views
+x: Bone biopsy with culture and histology is the reference test, and several deep samples are taken. Culture of sinus discharge correlates poorly with the organism in the bone (except S. aureus) and should not guide treatment on its own.
+
+@hueso-infeccion-tumores|est|enfermedades/osteomielitis/|no fue inferior
+Q: ¿Qué demostró el ensayo OVIVA (2019) en adultos con infección osteoarticular?
+= Que los antibióticos orales de buena biodisponibilidad no fueron inferiores a los intravenosos
+- Que los antibióticos intravenosos redujeron a la mitad el fracaso al año
+- Que bastaban dos semanas de antibiótico tras el desbridamiento
+- Que la rifampicina en monoterapia curaba las infecciones con implantes
+X: OVIVA mostró que el tratamiento oral durante las primeras seis semanas no fue inferior al intravenoso en fracaso al año (alrededor del 13-15 % en ambos), con menos complicaciones del catéter. La rifampicina se asocia en infecciones estafilocócicas con implantes, pero nunca sola.
+q: What did the OVIVA trial (2019) show in adults with bone and joint infection?
+= That oral antibiotics with good bioavailability were non-inferior to intravenous antibiotics
+- That intravenous antibiotics halved treatment failure at one year
+- That two weeks of antibiotics after debridement were enough
+- That rifampicin monotherapy cured implant-related infections
+x: OVIVA showed that oral treatment during the first six weeks was non-inferior to intravenous treatment for failure at one year (about 13-15% in both), with fewer catheter complications. Rifampicin is added in staphylococcal implant infections, but never on its own.
+
+@hueso-infeccion-tumores|est|enfermedades/osteomielitis/|sondaje óseo
+Q: Mujer de 67 años con diabetes y neuropatía que presenta una úlcera plantar infectada de meses de evolución; al introducir una sonda estéril a través de la úlcera se toca hueso. ¿Qué indica este hallazgo?
+= Aumenta mucho la probabilidad de osteomielitis subyacente
+- Descarta la osteomielitis si la radiografía es normal
+- Indica una artropatía de Charcot sin infección ósea
+- Obliga a amputar el dedo de forma inmediata
+X: En el pie diabético, tocar hueso con una sonda estéril a través de una úlcera infectada aumenta mucho la probabilidad de osteomielitis, y junto con la radiografía y la PCR o VSG orienta el diagnóstico. Una radiografía normal no descarta la infección, porque los cambios tardan 10-14 días en verse.
+q: A 67-year-old woman with diabetes and neuropathy has an infected plantar ulcer of several months' duration; a sterile probe passed through the ulcer touches bone. What does this finding indicate?
+= It greatly increases the likelihood of underlying osteomyelitis
+- It rules out osteomyelitis if the X-ray is normal
+- It indicates Charcot arthropathy without bone infection
+- It requires immediate amputation of the toe
+x: In the diabetic foot, probing to bone through an infected ulcer greatly increases the likelihood of osteomyelitis and, together with the X-ray and CRP or ESR, guides the diagnosis. A normal X-ray does not rule out infection, because changes take 10-14 days to appear.
+
+@columna|est|columna/escoliosis-degenerativa-del-adulto/|equilibrio sagital
+Q: En la escoliosis degenerativa del adulto, ¿qué parámetro se relaciona más con el dolor y la discapacidad?
+= El equilibrio sagital, es decir, el desplazamiento del tronco hacia delante
+- El ángulo de Cobb de la curva lateral en el plano coronal
+- La edad a la que apareció la curva en la adolescencia
+- El número de vértebras incluidas en la curva coronal
+X: Lo que más se relaciona con el dolor y la discapacidad no es tanto el ángulo de la curva lateral como el equilibrio sagital: al perder la lordosis, la persona gasta mucha energía muscular para mantenerse erguida y se cansa al caminar. La forma «de novo» aparece en la edad adulta, sin escoliosis previa en la adolescencia.
+q: In adult degenerative scoliosis, which parameter is most closely related to pain and disability?
+= Sagittal balance, that is, forward displacement of the trunk
+- The Cobb angle of the lateral curve in the coronal plane
+- The age at which the curve appeared in adolescence
+- The number of vertebrae included in the coronal curve
+x: What relates most to pain and disability is not so much the angle of the lateral curve as sagittal balance: with loss of lordosis, the person spends a lot of muscular energy staying upright and tires when walking. The de novo form appears in adulthood, without previous adolescent scoliosis.
+
+@columna|est|columna/escoliosis-degenerativa-del-adulto/|andador con ruedas
+Q: Mujer de 72 años con escoliosis lumbar degenerativa de 25° y claudicación neurógena, que camina más si se apoya en el carro de la compra; no tiene déficit neurológico. ¿Qué recomendación conservadora es adecuada?
+= Ejercicio de fuerza y aeróbico, y un bastón o andador con ruedas para caminar
+- Corsé rígido durante el día de forma prolongada para corregir la curva
+- Reposo relativo en cama hasta que ceda el dolor de piernas
+- Opioides de forma indefinida y resonancias de control periódicas
+X: El ejercicio es la base del tratamiento conservador, y un bastón o un andador con ruedas permite caminar más distancia y con menos dolor (la flexión del tronco alivia la claudicación). Los corsés no corrigen la curva, no se recomiendan de forma prolongada y debilitan la musculatura.
+q: A 72-year-old woman with 25° degenerative lumbar scoliosis and neurogenic claudication walks further when leaning on a shopping trolley; she has no neurological deficit. Which conservative recommendation is appropriate?
+= Strength and aerobic exercise, plus a walking stick or wheeled walker
+- A rigid daytime brace worn long term to correct the curve
+- Relative bed rest until the leg pain settles
+- Indefinite opioids and periodic follow-up MRI scans
+x: Exercise is the basis of conservative treatment, and a stick or wheeled walker lets the person walk further with less pain (trunk flexion relieves claudication). Braces do not correct the curve, are not recommended long term and weaken the muscles.
+
+@infantil-deporte|est|infantil/torticolis-muscular-congenita/|fisioterapia precoz
+Q: Lactante de 5 semanas, primer hijo y nacido de nalgas, que inclina la cabeza a la derecha y gira la cara a la izquierda; se palpa un bulto duro e indoloro en el esternocleidomastoideo derecho. ¿Cuál es la actitud más adecuada?
+= Fisioterapia precoz con programa diario en casa, pues el bulto es una fibrosis benigna
+- Esperar sin tratamiento hasta el año, porque suele corregirse solo
+- Biopsia del bulto para descartar un tumor maligno del cuello
+- Cirugía de alargamiento del músculo en los primeros meses
+X: Es una tortícolis muscular congénita con pseudotumor del ECM, una fibrosis benigna; el tratamiento de elección es la fisioterapia precoz con programa en casa, que si empieza antes de los 3-4 meses resuelve más del 90 % de los casos. Esperar alarga el tratamiento, y la cirugía se plantea solo si persiste pasados los 12 meses.
+q: A 5-week-old baby, a first child born by breech presentation, tilts the head to the right and turns the face to the left; a hard, painless lump is felt in the right sternocleidomastoid. What is the most appropriate approach?
+= Early physiotherapy with a daily home programme, as the lump is benign fibrosis
+- Wait without treatment until the age of one, as it usually corrects itself
+- Biopsy of the lump to rule out a malignant neck tumour
+- Surgical lengthening of the muscle in the first few months
+x: This is congenital muscular torticollis with a sternocleidomastoid pseudotumour, a benign fibrosis; the treatment of choice is early physiotherapy with a home programme, which resolves over 90% of cases if started before 3-4 months. Waiting prolongs treatment, and surgery is considered only if it persists beyond 12 months.
+
+@infantil-deporte|est|infantil/torticolis-muscular-congenita/|explorar la cadera con cuidado
+Q: ¿Qué otra exploración debe hacerse siempre a un lactante diagnosticado de tortícolis muscular congénita, por su posible asociación?
+= Exploración cuidadosa de las caderas, con ecografía si hay dudas o factores de riesgo
+- Resonancia magnética cerebral para descartar un tumor de fosa posterior
+- Radiografía de tórax para descartar una malformación costal
+- Electromiograma del nervio espinal accesorio
+X: La tortícolis muscular congénita se asocia a deformidades de «empaquetamiento» intrauterino, como la displasia del desarrollo de la cadera, por lo que hay que explorar la cadera con cuidado y hacer ecografía si hay dudas. La resonancia solo se pide ante signos neurológicos o sospecha de causa no muscular.
+q: Which other examination should always be performed in a baby diagnosed with congenital muscular torticollis, because of a possible association?
+= Careful examination of the hips, with ultrasound if in doubt or if risk factors are present
+- Brain MRI to rule out a posterior fossa tumour
+- Chest X-ray to rule out a rib malformation
+- Electromyography of the spinal accessory nerve
+x: Congenital muscular torticollis is associated with intrauterine "packaging" deformities such as developmental dysplasia of the hip, so the hips must be examined carefully, with ultrasound if in doubt. MRI is requested only for neurological signs or suspicion of a non-muscular cause.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/que-es-la-fisioterapia-y-cuando-ayuda/|tolera la carga sin empeorar al día siguiente
+Q: En el esquema general de fases de la rehabilitación tras una lesión o una cirugía, ¿qué criterio permite pasar de la fase de fuerza a la de función y control?
+= Fuerza de al menos el 70-80 % del lado sano y tolerancia a la carga sin empeorar al día siguiente
+- Haber completado exactamente doce semanas desde la lesión, sea cual sea la evolución
+- Ausencia total de dolor durante cualquier ejercicio con carga
+- Fuerza simétrica del 100 % comprobada con dinamometría isocinética
+X: Se pasa de fase por criterios, no solo por calendario: para dejar la fase de fuerza se pide una fuerza de al menos el 70-80 % del lado sano y que la carga se tolere sin empeorar al día siguiente. Exigir ausencia total de dolor no es necesario, porque un dolor leve y pasajero es aceptable.
+q: In the general scheme of rehabilitation phases after an injury or surgery, which criterion allows progression from the strength phase to the function and control phase?
+= Strength of at least 70-80% of the healthy side and tolerance of load without worsening the next day
+- Exactly twelve weeks having passed since the injury, whatever the progress
+- Complete absence of pain during any loaded exercise
+- 100% symmetrical strength confirmed with isokinetic dynamometry
+x: Progression is criteria-based, not just time-based: to leave the strength phase, strength of at least 70-80% of the healthy side is required and load must be tolerated without worsening the next day. Complete absence of pain is not required, as mild, short-lived pain is acceptable.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/que-es-la-fisioterapia-y-cuando-ayuda/|no se inicia fisioterapia
+Q: Hombre de 50 años derivado a fisioterapia por lumbalgia; en la primera visita refiere que desde ayer le cuesta orinar y nota adormecida la zona genital. ¿Qué debe hacer el fisioterapeuta?
+= No iniciar el tratamiento y remitirlo para valoración médica urgente ese mismo día
+- Empezar con ejercicios suaves y reevaluar los síntomas en una semana
+- Aplicar TENS para aliviar el dolor y citarlo en 48 horas
+- Pedir una resonancia programada y comenzar la fisioterapia mientras tanto
+X: La pérdida de control de la orina y el adormecimiento genital son banderas rojas (posible cola de caballo): ante ellas no se inicia fisioterapia y hay que consultar al médico ese mismo día o acudir a urgencias. Empezar ejercicios retrasaría un diagnóstico urgente.
+q: A 50-year-old man is referred to physiotherapy for low back pain; at the first visit he reports that since yesterday he has had difficulty passing urine and numbness in the genital area. What should the physiotherapist do?
+= Not start treatment and refer him for urgent medical assessment that same day
+- Start gentle exercises and reassess the symptoms in a week
+- Apply TENS for pain relief and book him in 48 hours
+- Request a routine MRI and start physiotherapy in the meantime
+x: Loss of bladder control and genital numbness are red flags (possible cauda equina syndrome): physiotherapy is not started and the patient must see a doctor that same day or go to A&E. Starting exercises would delay an urgent diagnosis.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/que-es-la-fisioterapia-y-cuando-ayuda/|NICE desaconseja ofrecerlos
+Q: Según la guía NICE NG59, ¿qué papel tienen el TENS, los ultrasonidos y las corrientes interferenciales en la lumbalgia?
+= Ninguno: no tienen beneficio clínico demostrado y NICE desaconseja ofrecerlos
+- Son el tratamiento de primera línea en la lumbalgia crónica
+- Son útiles solos si se aplican a diario durante al menos un mes
+- Solo están indicados cuando hay dolor radicular asociado
+X: En la lumbalgia, el TENS, los ultrasonidos y las interferenciales no han demostrado beneficio clínico y NICE desaconseja ofrecerlos; las técnicas pasivas no sustituyen al ejercicio. El ejercicio y la educación son las intervenciones con pruebas más sólidas.
+q: According to NICE guideline NG59, what role do TENS, ultrasound and interferential therapy have in low back pain?
+= None: they have no proven clinical benefit and NICE advises against offering them
+- They are the first-line treatment for chronic low back pain
+- They are useful on their own if applied daily for at least a month
+- They are indicated only when there is associated radicular pain
+x: In low back pain, TENS, ultrasound and interferential therapy have shown no clinical benefit and NICE advises against offering them; passive techniques do not replace exercise. Exercise and education are the interventions with the strongest evidence.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/ejercicio-para-la-lumbalgia/|elegir según las preferencias y posibilidades
+Q: Un paciente con lumbalgia crónica inespecífica pregunta qué tipo de ejercicio es el mejor: pilates, fuerza, control motor o aeróbico. ¿Qué responde la evidencia?
+= Ninguno es claramente superior; se elige según preferencias y posibilidades
+- El control motor del transverso del abdomen es claramente el más eficaz
+- Solo el método McKenzie ha demostrado reducir el dolor
+- El ejercicio aeróbico es el único con efecto frente a no tratar
+X: La revisión Cochrane de 2021 y los metaanálisis en red muestran diferencias pequeñas e inciertas entre tipos de ejercicio, por lo que las guías aconsejan elegir según las preferencias y posibilidades de cada persona. Los ejercicios de estabilización o del transverso no son superiores a otros.
+q: A patient with chronic non-specific low back pain asks which type of exercise is best: Pilates, strength, motor control or aerobic. What does the evidence say?
+= None is clearly superior; the choice depends on preferences and circumstances
+- Transversus abdominis motor control is clearly the most effective
+- Only the McKenzie method has been shown to reduce pain
+- Aerobic exercise is the only one with an effect compared with no treatment
+x: The 2021 Cochrane review and network meta-analyses show small and uncertain differences between types of exercise, so guidelines advise choosing according to each person's preferences and circumstances. Stabilisation or transversus exercises are not superior to others.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-la-lumbalgia/|Camina 15-20 minutos
+Q: Mujer de 40 años en la fase inicial («calmar y moverse») de un programa de ejercicio para la lumbalgia. ¿Qué criterio indica que puede pasar a la fase de movilidad y control?
+= Camina 15-20 minutos, hace las tareas básicas y entiende que dolor no es daño
+- Ha desaparecido por completo el dolor lumbar durante al menos una semana
+- Levanta con técnica correcta una carga igual a su peso corporal
+- La resonancia de control muestra mejoría de la protrusión discal
+X: Para pasar de la fase 1 se pide caminar 15-20 minutos, realizar las tareas básicas aunque con algo de dolor y entender que «dolor no es daño»; se avanza por criterios, no por calendario. Esperar a que desaparezca todo el dolor no es necesario, y la imagen no guía la progresión.
+q: A 40-year-old woman is in the initial ("calm down and move") phase of an exercise programme for low back pain. Which criterion indicates she can move on to the mobility and control phase?
+= She walks for 15-20 minutes, does basic tasks and understands that hurt does not mean harm
+- Her low back pain has completely disappeared for at least a week
+- She can lift a load equal to her body weight with correct technique
+- A follow-up MRI shows improvement of the disc bulge
+x: To leave phase 1, the person should walk for 15-20 minutes, carry out basic tasks even with some pain and understand that "pain is not damage"; progression is criteria-based, not time-based. Waiting for all pain to disappear is unnecessary, and imaging does not guide progression.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-la-lumbalgia/|las fajas y las plantillas no lo hacen
+Q: Al dar el alta a un paciente tras un episodio de lumbalgia, ¿qué medida tiene pruebas de reducir el riesgo de un nuevo episodio?
+= Mantener el ejercicio, por ejemplo un programa progresivo de caminar con educación
+- Usar una faja lumbar de forma preventiva durante el trabajo
+- Llevar plantillas ortopédicas a medida en el calzado habitual
+- Recibir solo educación sobre la postura correcta, sin ejercicio
+X: El metaanálisis de Steffens (2016) mostró que el ejercicio, solo o con educación, reduce el riesgo de un nuevo episodio, mientras que la educación aislada, las fajas y las plantillas no lo hacen; en el ensayo WalkBack, caminar de forma progresiva con educación casi duplicó el tiempo hasta la recaída.
+q: When discharging a patient after an episode of low back pain, which measure has evidence of reducing the risk of a further episode?
+= Keeping up exercise, for example a progressive walking programme with education
+- Wearing a lumbar support belt preventively at work
+- Wearing custom-made orthotic insoles in everyday shoes
+- Receiving education on correct posture only, without exercise
+x: The Steffens meta-analysis (2016) showed that exercise, alone or with education, reduces the risk of a new episode, whereas education alone, belts and insoles do not; in the WalkBack trial, progressive walking with education almost doubled the time to recurrence.
+
+@fracturas-urgencias|fis|urgencias/caida-en-la-persona-mayor/|ayúdale a levantarse por etapas
+Q: Una auxiliar de ayuda a domicilio encuentra en el suelo a una mujer de 79 años que acaba de caerse; está consciente, sin dolor ni lesiones aparentes y mueve brazos y piernas. ¿Cómo debe ayudarla a levantarse?
+= Por etapas: rodar de lado, ponerse a gatas, apoyarse en una silla firme y sentarse antes de ponerse de pie
+- Tirando de los dos brazos a la vez para incorporarla cuanto antes
+- Levantándola en bloque entre dos personas y haciéndola caminar enseguida
+- Dejándola tumbada sin moverla hasta que llegue una ambulancia
+X: Si no hay lesiones y se encuentra bien, se la ayuda a levantarse paso a paso: de lado, a gatas, hacia una silla firme, adelantando la pierna más fuerte, y descansando sentada unos minutos. No se debe tirar de los brazos para levantarla.
+q: A home care assistant finds a 79-year-old woman on the floor who has just fallen; she is conscious, has no pain or apparent injury and can move her arms and legs. How should she help her get up?
+= In stages: roll onto her side, get onto all fours, lean on a sturdy chair and sit before standing
+- By pulling on both arms at once to get her up as quickly as possible
+- By lifting her as a block between two people and making her walk straight away
+- By leaving her lying without moving her until an ambulance arrives
+x: If there are no injuries and she feels well, she is helped up step by step: onto her side, onto all fours, towards a sturdy chair, bringing the stronger leg forward, and resting seated for a few minutes. Her arms should not be pulled to lift her.
+
+@fracturas-urgencias|fis|urgencias/caida-en-la-persona-mayor/|tasa de caídas en torno a un 23 %
+Q: ¿Qué intervención de prevención de caídas tiene más pruebas en personas mayores que viven en la comunidad?
+= Ejercicio progresivo de fuerza y equilibrio, mantenido durante meses
+- Suplementos de vitamina D en personas sin déficit
+- Protectores de cadera en el domicilio
+- Reposo y limitación de las salidas tras la primera caída
+X: Según la revisión Cochrane de Sherrington (2019), el ejercicio de fuerza y equilibrio reduce la tasa de caídas en torno a un 23 %; el taichí y el programa Otago también funcionan. La vitamina D no previene caídas en personas sin déficit, y la inactividad aumenta el riesgo.
+q: Which falls-prevention intervention has the strongest evidence in older people living in the community?
+= Progressive strength and balance exercise, sustained over months
+- Vitamin D supplements in people without deficiency
+- Hip protectors at home
+- Rest and limiting outings after the first fall
+x: According to the Cochrane review by Sherrington (2019), strength and balance exercise reduces the rate of falls by around 23%; tai chi and the Otago programme also work. Vitamin D does not prevent falls in people without deficiency, and inactivity increases the risk.
+
+@fracturas-urgencias|est|urgencias/caida-en-la-persona-mayor/|aunque no haya otros síntomas
+Q: Mujer de 81 años en tratamiento anticoagulante que se cae en casa y se golpea la cabeza; está orientada, sin vómitos ni dolor de cabeza. ¿Qué recomienda la guía NICE de traumatismo craneal (NG232, 2023)?
+= Hacer una TC craneal en las primeras horas aunque no haya otros síntomas
+- Observación domiciliaria y TC solo si aparecen vómitos
+- Radiografía simple de cráneo y alta si es normal
+- Suspender el anticoagulante y revisar en atención primaria en una semana
+X: En quienes toman anticoagulantes, NICE recomienda TC craneal en las primeras horas aunque no haya otros síntomas, porque la hemorragia cerebral puede manifestarse horas o días después. Esperar a que aparezcan vómitos o somnolencia retrasaría el diagnóstico.
+q: An 81-year-old woman on anticoagulants falls at home and hits her head; she is orientated, with no vomiting or headache. What does the NICE head injury guideline (NG232, 2023) recommend?
+= A CT head scan within the first few hours even without other symptoms
+- Observation at home and CT only if vomiting develops
+- A plain skull X-ray and discharge if normal
+- Stopping the anticoagulant and GP review in a week
+x: In people taking anticoagulants, NICE recommends a CT head scan within the first few hours even without other symptoms, because intracranial bleeding may appear hours or days later. Waiting for vomiting or drowsiness would delay the diagnosis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/artrocentesis-y-analisis-del-liquido-sinovial/|antes de dar antibióticos
+Q: Varón de 66 años con diabetes que acude con la rodilla derecha roja, caliente, muy dolorosa y fiebre de 38,5 °C desde ayer. ¿Cuál es el paso diagnóstico imprescindible?
+= Artrocentesis con recuento, cristales y cultivo antes de dar antibióticos
+- Iniciar antibiótico empírico y puncionar solo si no mejora en 48 horas
+- Resonancia magnética urgente antes de cualquier punción
+- Infiltrar un corticoide intraarticular para aliviar el dolor
+X: Ante la sospecha de artritis séptica la artrocentesis es obligatoria antes de dar antibióticos, porque estos negativizan el cultivo y privan del diagnóstico. Una vez tomadas las muestras, el antibiótico no debe demorarse.
+q: A 66-year-old man with diabetes presents with a red, hot, very painful right knee and a temperature of 38.5 °C since yesterday. What is the essential diagnostic step?
+= Joint aspiration for cell count, crystals and culture before giving antibiotics
+- Starting empirical antibiotics and aspirating only if no improvement within 48 hours
+- An urgent MRI scan before any aspiration
+- Injecting an intra-articular corticosteroid to relieve the pain
+x: When septic arthritis is suspected, joint aspiration is mandatory before antibiotics, because they make the culture negative and prevent the diagnosis. Once samples are taken, antibiotics should not be delayed.
+
+@pruebas-tratamientos-farmacos|est|pruebas/artrocentesis-y-analisis-del-liquido-sinovial/|Negativa intensa
+Q: En el líquido sinovial de una monoartritis del primer dedo del pie se ven, con luz polarizada, cristales en forma de aguja con birrefringencia negativa intensa. ¿Qué indican?
+= Cristales de urato monosódico, propios de la gota
+- Cristales de pirofosfato cálcico, propios de la condrocalcinosis
+- Cristales de hidroxiapatita, propios del hombro de Milwaukee
+- Cristales de colesterol, propios de derrames crónicos
+X: Los cristales de urato monosódico son en aguja y con birrefringencia negativa intensa; los de pirofosfato son romboidales con birrefringencia positiva débil o nula. Aun así, encontrar cristales no excluye una infección coexistente.
+q: In the synovial fluid from a monoarthritis of the big toe, needle-shaped crystals with strong negative birefringence are seen under polarised light. What do they indicate?
+= Monosodium urate crystals, typical of gout
+- Calcium pyrophosphate crystals, typical of chondrocalcinosis
+- Hydroxyapatite crystals, typical of Milwaukee shoulder
+- Cholesterol crystals, typical of chronic effusions
+x: Monosodium urate crystals are needle-shaped with strong negative birefringence; pyrophosphate crystals are rhomboid with weak or no positive birefringence. Even so, finding crystals does not exclude a coexisting infection.
+
+@pruebas-tratamientos-farmacos|est|pruebas/artrocentesis-y-analisis-del-liquido-sinovial/|indica una fractura intraarticular
+Q: Futbolista de 25 años cuya rodilla se hincha en pocas horas tras una entrada; al puncionarla se obtiene sangre en la que flotan gotas de grasa. ¿Qué sugiere este hallazgo?
+= Una fractura intraarticular (lipohemartros)
+- Una artritis séptica en fase precoz
+- Una crisis de gota desencadenada por el golpe
+- Un derrame mecánico por artrosis previa
+X: La sangre (hemartros) en una rodilla que se hincha en pocas horas sugiere rotura del ligamento cruzado anterior, luxación de rótula o fractura; si además flotan gotas de grasa (lipohemartros), indica una fractura intraarticular. El derrame mecánico es transparente y amarillo, no hemático.
+q: A 25-year-old footballer's knee swells within a few hours after a tackle; aspiration yields blood with floating fat droplets. What does this finding suggest?
+= An intra-articular fracture (lipohaemarthrosis)
+- Early septic arthritis
+- An attack of gout triggered by the blow
+- A mechanical effusion due to pre-existing osteoarthritis
+x: Blood (haemarthrosis) in a knee that swells within hours suggests an anterior cruciate ligament tear, patellar dislocation or fracture; if fat droplets also float on it (lipohaemarthrosis), it indicates an intra-articular fracture. A mechanical effusion is clear and yellow, not bloody.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-tobillo-codo-y-pequenas-articulaciones/|no encontró diferencias significativas
+Q: ¿Qué mostró el ensayo británico TARVA (2022) al comparar la prótesis total de tobillo con la artrodesis en la artrosis terminal de tobillo?
+= No hubo diferencias significativas en la puntuación de marcha y bipedestación al año
+- La prótesis fue claramente superior en función y en complicaciones
+- La artrodesis fue claramente superior porque no tuvo complicaciones
+- La prótesis duró más que la artrodesis según el registro británico
+X: TARVA no encontró diferencias significativas al año (ambos grupos mejoraron mucho), con complicaciones de distinto tipo: más problemas de herida y nervios en la prótesis y de consolidación en la artrodesis. Los registros muestran que las prótesis de tobillo se revisan con más frecuencia que las de cadera y rodilla.
+q: What did the British TARVA trial (2022) show when comparing total ankle replacement with arthrodesis in end-stage ankle arthritis?
+= There were no significant differences in the walking and standing score at one year
+- Replacement was clearly superior in function and complications
+- Arthrodesis was clearly superior because it had no complications
+- Replacement lasted longer than arthrodesis according to the UK registry
+x: TARVA found no significant differences at one year (both groups improved greatly), with different types of complications: more wound and nerve problems with replacement and more union problems with arthrodesis. Registries show that ankle replacements are revised more often than hip and knee replacements.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-tobillo-codo-y-pequenas-articulaciones/|no tolera cargas importantes
+Q: Mujer de 82 años con osteoporosis y una fractura muy conminuta del húmero distal que no permite una osteosíntesis fiable; se le implanta una prótesis total de codo. ¿Qué limitación debe conocer para el resto de su vida?
+= Evitar levantar pesos de más de unos pocos kilos y los esfuerzos repetidos con el brazo
+- No flexionar el codo más de 90° para no luxar la prótesis
+- Mantener una férula nocturna de forma indefinida
+- Evitar cualquier movimiento de pronación y supinación
+X: La prótesis de codo no tolera cargas importantes: se aconseja evitar levantar pesos de más de unos pocos kilos, los esfuerzos repetidos y los deportes de impacto; por eso no suele indicarse en jóvenes con trabajos manuales. En personas mayores con hueso osteoporótico ofrece buena función precoz frente a la osteosíntesis.
+q: An 82-year-old woman with osteoporosis has a highly comminuted distal humerus fracture that cannot be reliably fixed; she receives a total elbow replacement. What lifelong limitation should she be aware of?
+= Avoid lifting more than a few kilograms and repetitive strain with the arm
+- Do not bend the elbow beyond 90° to avoid dislocating the implant
+- Wear a night splint indefinitely
+- Avoid any pronation and supination movements
+x: An elbow replacement does not tolerate heavy loads: lifting more than a few kilograms, repetitive strain and impact sports should be avoided, which is why it is not usually offered to young manual workers. In older people with osteoporotic bone it gives good early function compared with fixation.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiinflamatorios-no-esteroideos/|triple amenaza
+Q: Varón de 76 años con hipertensión tratada con un IECA y un diurético, al que se pauta ibuprofeno oral por una lumbalgia. ¿Qué riesgo es especialmente importante en esta combinación?
+= Fracaso renal agudo, la llamada «triple amenaza»
+- Hepatitis tóxica grave por interacción con el diurético
+- Hipoglucemia por potenciación del IECA
+- Pérdida del efecto analgésico por el diurético
+X: La combinación de AINE con un IECA o ARA-II y un diurético es la clásica «triple amenaza» de fracaso renal agudo, porque las prostaglandinas mantienen el flujo renal cuando el riñón está «en apuros»; hay que evitarla en personas frágiles o vigilar la función renal. La toxicidad hepática de los AINE es rara.
+q: A 76-year-old man with hypertension treated with an ACE inhibitor and a diuretic is prescribed oral ibuprofen for low back pain. Which risk is particularly important with this combination?
+= Acute kidney injury, the so-called "triple whammy"
+- Severe toxic hepatitis due to interaction with the diuretic
+- Hypoglycaemia due to potentiation of the ACE inhibitor
+- Loss of analgesic effect caused by the diuretic
+x: Combining an NSAID with an ACE inhibitor or ARB and a diuretic is the classic "triple whammy" for acute kidney injury, because prostaglandins maintain renal blood flow when the kidney is under strain; it should be avoided in frail people or kidney function monitored. NSAID liver toxicity is rare.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiinflamatorios-no-esteroideos/|Perfil cardiovascular más favorable
+Q: Según los grandes metaanálisis (CNT Collaboration, 2013), ¿qué AINE mostró el perfil cardiovascular más favorable a dosis altas?
+= Naproxeno
+- Diclofenaco
+- Etoricoxib
+- Aceclofenaco
+X: En el metaanálisis del CNT Collaboration el diclofenaco, el ibuprofeno a dosis altas y los coxibs aumentaron alrededor de un tercio los eventos vasculares graves, mientras que el naproxeno a dosis altas no mostró ese aumento. El aceclofenaco, derivado del diclofenaco, comparte sus restricciones cardiovasculares.
+q: According to the large meta-analyses (CNT Collaboration, 2013), which NSAID showed the most favourable cardiovascular profile at high doses?
+= Naproxen
+- Diclofenac
+- Etoricoxib
+- Aceclofenac
+x: In the CNT Collaboration meta-analysis, diclofenac, high-dose ibuprofen and coxibs increased serious vascular events by about a third, whereas high-dose naproxen showed no such increase. Aceclofenac, derived from diclofenac, shares its cardiovascular restrictions.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiinflamatorios-no-esteroideos/|desde la semana 20
+Q: Una embarazada consulta por un esguince de tobillo y pregunta si puede tomar un antiinflamatorio oral. ¿Qué recomiendan las agencias del medicamento?
+= Evitar los AINE desde la semana 20 salvo indicación clara; contraindicados en el tercer trimestre
+- Pueden usarse sin restricciones durante todo el embarazo a dosis bajas
+- Solo están contraindicados durante el primer trimestre
+- Son preferibles a cualquier otro analgésico en el tercer trimestre
+X: Desde la semana 20 los AINE pueden reducir el líquido amniótico por afectación renal del feto y en el tercer trimestre están contraindicados por el riesgo de cierre precoz del conducto arterioso; FDA, EMA y AEMPS recomiendan evitarlos desde la semana 20 salvo indicación clara.
+q: A pregnant woman with an ankle sprain asks whether she can take an oral anti-inflammatory. What do the medicines agencies recommend?
+= Avoid NSAIDs from week 20 unless clearly indicated; contraindicated in the third trimester
+- They may be used without restriction throughout pregnancy at low doses
+- They are contraindicated only during the first trimester
+- They are preferable to any other painkiller in the third trimester
+x: From week 20, NSAIDs can reduce amniotic fluid by affecting fetal kidneys, and in the third trimester they are contraindicated because of the risk of premature closure of the ductus arteriosus; the FDA, EMA and AEMPS recommend avoiding them from week 20 unless clearly indicated.
+
+@guias-historia|est|guias/guias-de-la-lumbalgia-y-la-ciatica/|no hace falta radiografía ni resonancia
+Q: Mujer de 38 años con lumbalgia de cinco días tras mover muebles, sin dolor irradiado, fiebre, pérdida de peso ni alteraciones de esfínteres; la exploración neurológica es normal. Según las guías, ¿qué prueba de imagen está indicada?
+= Ninguna: sin señales de alarma no hace falta radiografía ni resonancia
+- Radiografía lumbar de frente y perfil para descartar una fractura
+- Resonancia lumbar para descartar una hernia discal
+- TC lumbar si el dolor no cede en una semana
+X: Sin señales de alarma no se pide radiografía ni resonancia en las primeras 6 semanas; la resonancia se reserva para sospecha de patología grave o candidatos a cirugía. Pedir imagen «para quedarse tranquilos» aumenta la ansiedad, las bajas y las intervenciones sin mejorar el dolor.
+q: A 38-year-old woman has had low back pain for five days after moving furniture, with no radiating pain, fever, weight loss or sphincter disturbance; neurological examination is normal. According to the guidelines, which imaging test is indicated?
+= None: without red flags no X-ray or MRI is needed
+- A lumbar X-ray, AP and lateral, to rule out a fracture
+- A lumbar MRI to rule out a disc herniation
+- A lumbar CT if the pain has not settled within a week
+x: Without red flags, no X-ray or MRI is requested in the first 6 weeks; MRI is reserved for suspected serious pathology or surgical candidates. Requesting imaging "for reassurance" increases anxiety, sick leave and interventions without improving pain.
+
+@guias-historia|est|guias/guias-de-la-lumbalgia-y-la-ciatica/|no halló beneficio frente a placebo
+Q: ¿Qué grupo de fármacos desaconsejan NICE NG59 y la OMS en el tratamiento de la ciática, tras ensayos como PRECISE (2017)?
+= Los gabapentinoides, como la pregabalina
+- Los AINE orales a la menor dosis eficaz
+- Los AINE tópicos en tandas cortas
+- La infiltración epidural en la ciática aguda intensa
+X: El ensayo PRECISE no halló beneficio de la pregabalina frente a placebo en la ciática y sí más efectos adversos, y NICE y la OMS desaconsejan los gabapentinoides. En cambio, NICE permite valorar una infiltración epidural en la ciática aguda e intensa, con alivio a corto plazo.
+q: Which group of drugs do NICE NG59 and the WHO advise against for sciatica, following trials such as PRECISE (2017)?
+= Gabapentinoids, such as pregabalin
+- Oral NSAIDs at the lowest effective dose
+- Topical NSAIDs in short courses
+- Epidural injection in severe acute sciatica
+x: The PRECISE trial found no benefit of pregabalin over placebo in sciatica and more adverse effects, and NICE and the WHO advise against gabapentinoids. By contrast, NICE allows an epidural injection to be considered in severe acute sciatica, with short-term relief.
+
+@guias-historia|est|guias/guias-de-la-lumbalgia-y-la-ciatica/|STarT Back
+Q: ¿Qué herramienta recomienda NICE usar desde la primera consulta para identificar a las personas con lumbalgia con más riesgo de cronificación?
+= El cuestionario STarT Back
+- La escala de Kellgren-Lawrence
+- La clasificación ASIA
+- La prueba Timed Up and Go
+X: NICE recomienda el STarT Back para estratificar el riesgo según banderas amarillas (miedo al movimiento, catastrofismo, ánimo bajo, problemas laborales): el riesgo bajo se maneja con educación y autocuidado y el medio y alto con fisioterapia, añadiendo un enfoque psicológico en el alto. La Timed Up and Go valora el riesgo de caídas.
+q: Which tool does NICE recommend using from the first consultation to identify people with low back pain at higher risk of chronicity?
+= The STarT Back questionnaire
+- The Kellgren-Lawrence scale
+- The ASIA classification
+- The Timed Up and Go test
+x: NICE recommends STarT Back to stratify risk according to yellow flags (fear of movement, catastrophising, low mood, work problems): low risk is managed with education and self-care, and medium and high risk with physiotherapy, adding a psychological approach for high risk. Timed Up and Go assesses falls risk.
+
+@guias-historia|est|novedades/nuevos-tratamientos-de-la-rotura-del-tendon-de-aquiles/|función al año fue igual
+Q: En el ensayo de Myhrvold (NEJM, 2022) sobre la rotura aguda del tendón de Aquiles, ¿qué se observó al comparar cirugía abierta, mínimamente invasiva y tratamiento conservador?
+= Función al año igual, con más re-roturas sin cirugía
+- Mejor función al año con la cirugía abierta y sin diferencias en re-roturas
+- Peor función con el tratamiento conservador y más trombosis
+- Menos re-roturas con el tratamiento conservador que con la cirugía
+X: La función (ATRS) al año fue igual en los tres grupos, pero las re-roturas fueron más frecuentes sin cirugía (6,2 % frente a 0,6 %); la técnica mínimamente invasiva tuvo más lesiones del nervio sural. Por eso las dos opciones son válidas y se eligen en decisión compartida.
+q: In the Myhrvold trial (NEJM, 2022) on acute Achilles tendon rupture, what was found when comparing open surgery, minimally invasive surgery and non-operative treatment?
+= Equal function at one year, with more re-ruptures without surgery
+- Better function at one year with open surgery and no difference in re-ruptures
+- Worse function with non-operative treatment and more thrombosis
+- Fewer re-ruptures with non-operative treatment than with surgery
+x: Function (ATRS) at one year was the same in all three groups, but re-ruptures were more frequent without surgery (6.2% versus 0.6%); the minimally invasive technique had more sural nerve injuries. Hence both options are valid and chosen through shared decision-making.
+
+@guias-historia|est|novedades/nuevos-tratamientos-de-la-rotura-del-tendon-de-aquiles/|El diagnóstico se hace en la consulta
+Q: Varón de 42 años que nota una «pedrada» en la pantorrilla jugando al pádel; camina, pero no puede ponerse de puntillas sobre ese pie, la prueba de Thompson es positiva y se palpa un hueco en el tendón. ¿Cómo se establece el diagnóstico?
+= Clínicamente: dos o más signos característicos bastan
+- Solo con resonancia magnética, imprescindible antes de tratar
+- Solo con ecografía, porque la exploración no es fiable
+- Se descarta la rotura porque el paciente puede caminar
+X: El diagnóstico es clínico: según la AAOS bastan dos o más signos (Thompson positivo, menos fuerza de flexión plantar, hueco palpable, más flexión dorsal pasiva). Hasta un 20 % se pasan por alto porque la persona puede andar, compensando con los flexores de los dedos y el tibial posterior; la ecografía es útil solo si hay dudas.
+q: A 42-year-old man feels as if he has been "hit by a stone" in the calf while playing padel; he can walk but cannot stand on tiptoe on that foot, Thompson's test is positive and a gap is felt in the tendon. How is the diagnosis established?
+= Clinically: two or more characteristic signs are enough
+- Only with MRI, which is essential before treatment
+- Only with ultrasound, because examination is unreliable
+- Rupture is ruled out because the patient can walk
+x: Diagnosis is clinical: according to the AAOS, two or more signs are enough (positive Thompson test, reduced plantar flexion strength, palpable gap, increased passive dorsiflexion). Up to 20% are missed because the person can still walk, compensating with the toe flexors and tibialis posterior; ultrasound is useful only when in doubt.
+
+@guias-historia|est|personajes/abraham-colles/|desplazamiento dorsal
+Q: ¿Qué describió el cirujano irlandés Abraham Colles en 1814, ochenta años antes del descubrimiento de los rayos X?
+= La fractura de la extremidad distal del radio con desplazamiento dorsal del fragmento
+- La fractura del radio distal con desplazamiento palmar del fragmento
+- La luxación posterior del codo con fractura de la coronoides
+- La fractura articular del radio distal con subluxación del carpo
+X: Colles describió, solo con la inspección y la palpación, la fractura del radio a unos 3-4 cm de la muñeca con el fragmento distal desplazado hacia el dorso («dorso de tenedor»). La de desplazamiento palmar es la fractura de Smith (Colles invertida), y la articular con subluxación del carpo es la de Barton.
+q: What did the Irish surgeon Abraham Colles describe in 1814, eighty years before the discovery of X-rays?
+= The fracture of the distal radius with dorsal displacement of the fragment
+- The fracture of the distal radius with volar displacement of the fragment
+- Posterior elbow dislocation with a coronoid fracture
+- The intra-articular distal radius fracture with carpal subluxation
+x: Colles described, by inspection and palpation alone, the radial fracture about 3-4 cm from the wrist with the distal fragment displaced dorsally ("dinner fork" deformity). The volarly displaced fracture is Smith's fracture (reverse Colles), and the intra-articular one with carpal subluxation is Barton's.
+
+@guias-historia|est|personajes/abraham-colles/|primera señal de osteoporosis
+Q: Mujer de 68 años que tropieza en la calle, cae sobre la mano extendida y sufre una fractura de Colles. Además de tratar la fractura, ¿qué debe plantearse?
+= Considerarla una fractura por fragilidad: estudiar la osteoporosis y ofrecer prevención secundaria
+- Nada más, porque es una fractura de alta energía sin implicaciones óseas
+- Pedir una resonancia de la muñeca contralateral para descartar fracturas ocultas
+- Indicar cirugía con placa en todos los casos por la edad de la paciente
+X: En las personas mayores la fractura de Colles es a menudo la primera señal de osteoporosis: obliga a pedir una densitometría y ofrecer prevención secundaria, por ejemplo a través de las unidades de coordinación de fracturas. Ensayos como CROSSFIRE no encontraron diferencias clínicamente importantes entre placa y yeso en mayores de 60 años.
+q: A 68-year-old woman trips in the street, falls on her outstretched hand and sustains a Colles fracture. Besides treating the fracture, what should be considered?
+= Treating it as a fragility fracture: investigate osteoporosis and offer secondary prevention
+- Nothing else, since it is a high-energy fracture with no bone implications
+- An MRI of the other wrist to rule out occult fractures
+- Plate fixation in all cases because of the patient's age
+x: In older people a Colles fracture is often the first sign of osteoporosis: it calls for a bone density scan and secondary prevention, for example through fracture liaison services. Trials such as CROSSFIRE found no clinically important differences between plating and casting in people aged 60 or over.
+
+@guias-historia|est|preguntas-frecuentes/cuando-podre-conducir-despues-de-una-fractura-o-una-protesis/|frenada de emergencia
+Q: Un paciente operado de una prótesis de rodilla derecha pregunta cuándo podrá volver a conducir. ¿Qué criterio es el decisivo?
+= Poder hacer una frenada de emergencia sin dudar ni sentir dolor intenso, sin fármacos que den sueño
+- Haber cumplido el plazo legal de 12 semanas que fija el Reglamento de Conductores
+- Haber dejado de ir a fisioterapia y tener el alta laboral
+- Haber retirado las grapas de la herida a las dos semanas
+X: No hay una fecha legal fija: lo que decide es la función, sobre todo poder hacer una frenada de emergencia, girar el volante y el cuello y no tomar fármacos que causen somnolencia. Como orientación, tras una prótesis de rodilla suele ser hacia las 4-6 semanas.
+q: A patient who has had a right knee replacement asks when he can drive again. What is the decisive criterion?
+= Being able to perform an emergency stop without hesitation or severe pain, without drowsy-making drugs
+- Having completed the legal 12-week period set by the driving regulations
+- Having finished physiotherapy and been signed fit for work
+- Having had the wound clips removed at two weeks
+x: There is no fixed legal date: what decides is function, above all being able to make an emergency stop, turn the steering wheel and neck and not take drugs that cause drowsiness. As a guide, after a knee replacement this is usually around 4-6 weeks.
+
+@guias-historia|est|preguntas-frecuentes/cuando-podre-conducir-despues-de-una-fractura-o-una-protesis/|el frenado se normalizó a las 9 semanas
+Q: Varón de 45 años operado de una fractura de tobillo derecho que conduce un coche con cambio manual. Según el estudio de Egol (2003), ¿hacia cuándo se normaliza el tiempo de frenado?
+= Hacia las 9 semanas de la cirugía, unas 6 semanas después de empezar a apoyar
+- A los pocos días, en cuanto pueda caminar con muletas
+- Hacia las 2 semanas, al retirar los puntos de la herida
+- Nunca antes de los 6 meses tras una fractura de tobillo
+X: En el estudio de Egol el frenado se normalizó a las 9 semanas de la cirugía, unas 6 semanas después de empezar a apoyar; aun así son promedios, no permisos. Con un yeso o una férula en la pierna derecha no se debe conducir.
+q: A 45-year-old man has had surgery for a right ankle fracture and drives a manual car. According to Egol's study (2003), by when does braking time return to normal?
+= Around 9 weeks after surgery, about 6 weeks after starting to bear weight
+- Within a few days, as soon as he can walk with crutches
+- Around 2 weeks, when the wound stitches are removed
+- Never before 6 months after an ankle fracture
+x: In Egol's study braking returned to normal 9 weeks after surgery, about 6 weeks after starting weight-bearing; even so, these are averages, not permissions. He should not drive with a cast or splint on the right leg.

@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Traumatolopedia (parte 4 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote1/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/04-el-cartilago-articular-y-la-membrana-sinovial.md  → ref `anatomia/el-cartilago-articular-y-la-membrana-sinovial/`  → cat `anatomia-exploracion`  (El cartílago articular y la membrana sinovial)
+- src/es/sintomas/03-dolor-de-muneca-y-mano.md  → ref `sintomas/dolor-de-muneca-y-mano/`  → cat `fracturas-urgencias`  (Dolor de muñeca y mano)
+- src/es/lesiones/01-fracturas-tipos-clasificacion-y-tratamiento.md  → ref `lesiones/fracturas-tipos-clasificacion-y-tratamiento/`  → cat `fracturas-urgencias`  (Fracturas: tipos, clasificación y tratamiento)
+- src/es/lesiones/21-lesiones-de-los-tendones-de-la-mano.md  → ref `lesiones/lesiones-de-los-tendones-de-la-mano/`  → cat `hombro-codo-mano`  (Lesiones de los tendones de la mano)
+- src/es/lesiones/41-fracturas-de-tobillo.md  → ref `lesiones/fracturas-de-tobillo/`  → cat `tobillo-pie`  (Fracturas de tobillo)
+- src/es/enfermedades/17-artrosis-de-cadera.md  → ref `enfermedades/artrosis-de-cadera/`  → cat `cadera-rodilla`  (Artrosis de cadera)
+- src/es/enfermedades/37-inestabilidad-cronica-de-tobillo.md  → ref `enfermedades/inestabilidad-cronica-de-tobillo/`  → cat `tobillo-pie`  (Inestabilidad crónica de tobillo)
+- src/es/columna/07-dolor-de-la-articulacion-sacroiliaca.md  → ref `columna/dolor-de-la-articulacion-sacroiliaca/`  → cat `columna`  (Dolor de la articulación sacroilíaca)
+- src/es/infantil/09-fracturas-en-los-ninos-y-lesiones-del-cartilago-de-crecimiento.md  → ref `infantil/fracturas-en-los-ninos-y-lesiones-del-cartilago-de-crecimiento/`  → cat `infantil-deporte`  (Fracturas en los niños y lesiones del cartílago de crecimiento)
+- src/es/deporte/11-lesiones-del-esqui-y-los-deportes-de-montana.md  → ref `deporte/lesiones-del-esqui-y-los-deportes-de-montana/`  → cat `infantil-deporte`  (Lesiones del esquí y los deportes de montaña)
+- src/es/fisioterapia-y-ortopedia/16-rehabilitacion-tras-la-reconstruccion-del-ligamento-cruzado-anterior.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-tras-la-reconstruccion-del-ligamento-cruzado-anterior/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación tras la reconstrucción del ligamento cruzado anterior)
+- src/es/urgencias/05-lesion-vascular-o-nerviosa-en-una-extremidad.md  → ref `urgencias/lesion-vascular-o-nerviosa-en-una-extremidad/`  → cat `fracturas-urgencias`  (Lesión vascular o nerviosa en una extremidad)
+- src/es/pruebas/11-resonancia-magnetica-del-aparato-locomotor.md  → ref `pruebas/resonancia-magnetica-del-aparato-locomotor/`  → cat `pruebas-tratamientos-farmacos`  (Resonancia magnética del aparato locomotor)
+- src/es/tratamientos/11-fijacion-externa.md  → ref `tratamientos/fijacion-externa/`  → cat `pruebas-tratamientos-farmacos`  (Fijación externa)
+- src/es/tratamientos/31-recuperacion-intensificada-en-protesis.md  → ref `tratamientos/recuperacion-intensificada-en-protesis/`  → cat `pruebas-tratamientos-farmacos`  (Recuperación intensificada (fast-track) en prótesis)
+- src/es/farmacos/17-acido-tranexamico-en-cirugia-ortopedica.md  → ref `farmacos/acido-tranexamico-en-cirugia-ortopedica/`  → cat `pruebas-tratamientos-farmacos`  (Ácido tranexámico en cirugía ortopédica)
+- src/es/novedades/05-farmacos-para-la-artrosis-en-busca-de-un-tratamiento-modificador.md  → ref `novedades/farmacos-para-la-artrosis-en-busca-de-un-tratamiento-modificador/`  → cat `guias-historia`  (Fármacos para la artrosis: en busca de un tratamiento modificador)
+- src/es/personajes/04-percivall-pott.md  → ref `personajes/percivall-pott/`  → cat `guias-historia`  (Percivall Pott)
+- src/es/preguntas-frecuentes/02-tengo-que-hacer-reposo-absoluto-si-me-duele-la-espalda.md  → ref `preguntas-frecuentes/tengo-que-hacer-reposo-absoluto-si-me-duele-la-espalda/`  → cat `guias-historia`  (¿Tengo que hacer reposo absoluto si me duele la espalda?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

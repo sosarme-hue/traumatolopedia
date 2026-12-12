@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Traumatolopedia (parte 3 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote2/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/07-biomecanica-cargas-palancas-y-postura.md  → ref `anatomia/biomecanica-cargas-palancas-y-postura/`  → cat `anatomia-exploracion`  (Biomecánica: cargas, palancas y postura)
+- src/es/sintomas/06-dolor-lumbar.md  → ref `sintomas/dolor-lumbar/`  → cat `fracturas-urgencias`  (Dolor lumbar)
+- src/es/lesiones/04-fracturas-por-estres.md  → ref `lesiones/fracturas-por-estres/`  → cat `fracturas-urgencias`  (Fracturas por estrés)
+- src/es/lesiones/24-esguince-cervical-y-latigazo-cervical.md  → ref `lesiones/esguince-cervical-y-latigazo-cervical/`  → cat `columna`  (Esguince cervical y latigazo cervical)
+- src/es/lesiones/44-fracturas-de-los-metatarsianos-y-lesion-de-lisfranc.md  → ref `lesiones/fracturas-de-los-metatarsianos-y-lesion-de-lisfranc/`  → cat `tobillo-pie`  (Fracturas de los metatarsianos y lesión de Lisfranc)
+- src/es/enfermedades/20-necrosis-avascular-de-la-cabeza-femoral.md  → ref `enfermedades/necrosis-avascular-de-la-cabeza-femoral/`  → cat `cadera-rodilla`  (Necrosis avascular de la cabeza femoral)
+- src/es/enfermedades/40-osteoporosis.md  → ref `enfermedades/osteoporosis/`  → cat `hueso-infeccion-tumores`  (Osteoporosis)
+- src/es/columna/10-mielopatia-cervical-degenerativa.md  → ref `columna/mielopatia-cervical-degenerativa/`  → cat `columna`  (Mielopatía cervical degenerativa)
+- src/es/infantil/12-enfermedad-de-osgood-schlatter-y-apofisitis.md  → ref `infantil/enfermedad-de-osgood-schlatter-y-apofisitis/`  → cat `infantil-deporte`  (Enfermedad de Osgood-Schlatter y apofisitis)
+- src/es/deporte/14-el-deportista-veterano-y-la-artrosis.md  → ref `deporte/el-deportista-veterano-y-la-artrosis/`  → cat `infantil-deporte`  (El deportista veterano y la artrosis)
+- src/es/fisioterapia-y-ortopedia/19-rehabilitacion-tras-una-fractura-de-cadera.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-cadera/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación tras una fractura de cadera)
+- src/es/urgencias/08-dolor-de-espalda-con-senales-de-alarma.md  → ref `urgencias/dolor-de-espalda-con-senales-de-alarma/`  → cat `fracturas-urgencias`  (Dolor de espalda con señales de alarma)
+- src/es/pruebas/14-densitometria-osea-y-frax.md  → ref `pruebas/densitometria-osea-y-frax/`  → cat `pruebas-tratamientos-farmacos`  (Densitometría ósea (DXA) y FRAX)
+- src/es/tratamientos/14-protesis-de-cadera.md  → ref `tratamientos/protesis-de-cadera/`  → cat `pruebas-tratamientos-farmacos`  (Prótesis de cadera)
+- src/es/tratamientos/34-ortogeriatria-el-anciano-con-fractura.md  → ref `tratamientos/ortogeriatria-el-anciano-con-fractura/`  → cat `pruebas-tratamientos-farmacos`  (Ortogeriatría: el anciano con fractura)
+- src/es/farmacos/20-colagenasa-y-otros-farmacos-de-uso-local.md  → ref `farmacos/colagenasa-y-otros-farmacos-de-uso-local/`  → cat `pruebas-tratamientos-farmacos`  (Colagenasa y otros fármacos de uso local)
+- src/es/novedades/08-unidades-de-coordinacion-de-fracturas.md  → ref `novedades/unidades-de-coordinacion-de-fracturas/`  → cat `guias-historia`  (Unidades de coordinación de fracturas (Fracture Liaison Services))
+- src/es/personajes/07-robert-jones.md  → ref `personajes/robert-jones/`  → cat `guias-historia`  (Robert Jones)
+- src/es/preguntas-frecuentes/05-correr-desgasta-las-rodillas.md  → ref `preguntas-frecuentes/correr-desgasta-las-rodillas/`  → cat `guias-historia`  (¿Correr desgasta las rodillas?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

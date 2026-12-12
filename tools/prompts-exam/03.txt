@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Traumatolopedia (parte 3 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/03-como-se-cura-una-fractura-la-consolidacion-osea.md  → ref `anatomia/como-se-cura-una-fractura-la-consolidacion-osea/`  → cat `anatomia-exploracion`  (Cómo se cura una fractura: la consolidación ósea)
+- src/es/sintomas/02-dolor-de-codo.md  → ref `sintomas/dolor-de-codo/`  → cat `fracturas-urgencias`  (Dolor de codo)
+- src/es/sintomas/22-deformidades-de-la-columna-y-de-las-piernas.md  → ref `sintomas/deformidades-de-la-columna-y-de-las-piernas/`  → cat `fracturas-urgencias`  (Deformidades de la columna y de las piernas)
+- src/es/lesiones/20-fracturas-de-metacarpianos-y-falanges.md  → ref `lesiones/fracturas-de-metacarpianos-y-falanges/`  → cat `hombro-codo-mano`  (Fracturas de metacarpianos y falanges)
+- src/es/lesiones/40-esguince-de-tobillo.md  → ref `lesiones/esguince-de-tobillo/`  → cat `tobillo-pie`  (Esguince de tobillo)
+- src/es/enfermedades/16-enfermedad-de-kienbock.md  → ref `enfermedades/enfermedad-de-kienbock/`  → cat `hombro-codo-mano`  (Enfermedad de Kienböck)
+- src/es/enfermedades/36-pie-cavo.md  → ref `enfermedades/pie-cavo/`  → cat `tobillo-pie`  (Pie cavo)
+- src/es/columna/06-degeneracion-discal-y-artrosis-facetaria.md  → ref `columna/degeneracion-discal-y-artrosis-facetaria/`  → cat `columna`  (Degeneración discal y artrosis facetaria)
+- src/es/infantil/08-sinovitis-transitoria-de-cadera.md  → ref `infantil/sinovitis-transitoria-de-cadera/`  → cat `infantil-deporte`  (Sinovitis transitoria de cadera)
+- src/es/deporte/10-lesiones-del-futbol.md  → ref `deporte/lesiones-del-futbol/`  → cat `infantil-deporte`  (Lesiones del fútbol)
+- src/es/fisioterapia-y-ortopedia/15-rehabilitacion-tras-una-protesis-de-cadera.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-tras-una-protesis-de-cadera/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación tras una prótesis de cadera)
+- src/es/urgencias/04-fractura-abierta-que-hacer.md  → ref `urgencias/fractura-abierta-que-hacer/`  → cat `fracturas-urgencias`  (Fractura abierta: qué hacer)
+- src/es/pruebas/10-ecografia-musculoesqueletica.md  → ref `pruebas/ecografia-musculoesqueletica/`  → cat `pruebas-tratamientos-farmacos`  (Ecografía musculoesquelética)
+- src/es/tratamientos/10-osteosintesis-placas-clavos-tornillos-y-fijadores.md  → ref `tratamientos/osteosintesis-placas-clavos-tornillos-y-fijadores/`  → cat `pruebas-tratamientos-farmacos`  (Osteosíntesis: placas, clavos, tornillos y fijadores)
+- src/es/tratamientos/30-anestesia-en-cirugia-ortopedica.md  → ref `tratamientos/anestesia-en-cirugia-ortopedica/`  → cat `pruebas-tratamientos-farmacos`  (Anestesia en cirugía ortopédica)
+- src/es/farmacos/16-anticoagulantes-orales-directos-en-traumatologia.md  → ref `farmacos/anticoagulantes-orales-directos-en-traumatologia/`  → cat `pruebas-tratamientos-farmacos`  (Anticoagulantes orales directos en traumatología)
+- src/es/novedades/04-impresion-3d-e-implantes-a-medida.md  → ref `novedades/impresion-3d-e-implantes-a-medida/`  → cat `guias-historia`  (Impresión 3D e implantes a medida)
+- src/es/personajes/03-nicolas-andry.md  → ref `personajes/nicolas-andry/`  → cat `guias-historia`  (Nicolas Andry)
+- src/es/preguntas-frecuentes/01-frio-o-calor-para-una-lesion.md  → ref `preguntas-frecuentes/frio-o-calor-para-una-lesion/`  → cat `guias-historia`  (¿Frío o calor para una lesión?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

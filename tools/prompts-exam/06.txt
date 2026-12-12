@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Traumatolopedia (parte 2 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote2/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/06-la-marcha-humana-y-el-equilibrio.md  → ref `anatomia/la-marcha-humana-y-el-equilibrio/`  → cat `anatomia-exploracion`  (La marcha humana y el equilibrio)
+- src/es/sintomas/05-dolor-de-cuello.md  → ref `sintomas/dolor-de-cuello/`  → cat `fracturas-urgencias`  (Dolor de cuello)
+- src/es/lesiones/03-fracturas-por-fragilidad.md  → ref `lesiones/fracturas-por-fragilidad/`  → cat `fracturas-urgencias`  (Fracturas por fragilidad (osteoporóticas))
+- src/es/lesiones/23-dedo-en-martillo.md  → ref `lesiones/dedo-en-martillo/`  → cat `hombro-codo-mano`  (Dedo en martillo)
+- src/es/lesiones/43-fractura-de-calcaneo.md  → ref `lesiones/fractura-de-calcaneo/`  → cat `tobillo-pie`  (Fractura de calcáneo)
+- src/es/enfermedades/19-choque-femoroacetabular-y-lesiones-del-labrum.md  → ref `enfermedades/choque-femoroacetabular-y-lesiones-del-labrum/`  → cat `cadera-rodilla`  (Choque femoroacetabular y lesiones del labrum)
+- src/es/enfermedades/39-artrosis-vision-general.md  → ref `enfermedades/artrosis-vision-general/`  → cat `hueso-infeccion-tumores`  (Artrosis: visión general)
+- src/es/columna/09-hernia-discal-cervical-y-radiculopatia-cervical.md  → ref `columna/hernia-discal-cervical-y-radiculopatia-cervical/`  → cat `columna`  (Hernia discal cervical y radiculopatía cervical)
+- src/es/infantil/11-pronacion-dolorosa.md  → ref `infantil/pronacion-dolorosa/`  → cat `infantil-deporte`  (Pronación dolorosa (codo de niñera))
+- src/es/deporte/13-la-deportista-lesiones-triada-y-deficit-energetico.md  → ref `deporte/la-deportista-lesiones-triada-y-deficit-energetico/`  → cat `infantil-deporte`  (La deportista: lesiones, triada y déficit energético (RED-S))
+- src/es/fisioterapia-y-ortopedia/18-rehabilitacion-tras-una-fractura-de-muneca.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-muneca/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación tras una fractura de muñeca)
+- src/es/urgencias/07-sospecha-de-lesion-de-la-columna-tras-un-accidente.md  → ref `urgencias/sospecha-de-lesion-de-la-columna-tras-un-accidente/`  → cat `fracturas-urgencias`  (Sospecha de lesión de la columna tras un accidente)
+- src/es/pruebas/13-gammagrafia-osea-y-pet.md  → ref `pruebas/gammagrafia-osea-y-pet/`  → cat `pruebas-tratamientos-farmacos`  (Gammagrafía ósea y PET)
+- src/es/tratamientos/13-protesis-de-rodilla.md  → ref `tratamientos/protesis-de-rodilla/`  → cat `pruebas-tratamientos-farmacos`  (Prótesis de rodilla)
+- src/es/tratamientos/33-prevencion-de-la-trombosis-en-traumatologia.md  → ref `tratamientos/prevencion-de-la-trombosis-en-traumatologia/`  → cat `pruebas-tratamientos-farmacos`  (Prevención de la trombosis en traumatología)
+- src/es/farmacos/19-profilaxis-antibiotica-en-cirugia-ortopedica-y-fracturas-abiertas.md  → ref `farmacos/profilaxis-antibiotica-en-cirugia-ortopedica-y-fracturas-abiertas/`  → cat `pruebas-tratamientos-farmacos`  (Profilaxis antibiótica en cirugía ortopédica y fracturas abiertas)
+- src/es/novedades/07-ingenieria-tisular-de-cartilago-y-menisco.md  → ref `novedades/ingenieria-tisular-de-cartilago-y-menisco/`  → cat `guias-historia`  (Ingeniería tisular de cartílago y menisco)
+- src/es/personajes/06-hugh-owen-thomas.md  → ref `personajes/hugh-owen-thomas/`  → cat `guias-historia`  (Hugh Owen Thomas)
+- src/es/preguntas-frecuentes/04-crujir-los-nudillos-produce-artrosis.md  → ref `preguntas-frecuentes/crujir-los-nudillos-produce-artrosis/`  → cat `guias-historia`  (¿Crujir los nudillos produce artrosis?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

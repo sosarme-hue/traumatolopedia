@@ -1,0 +1,15 @@
+K05 - Ernest Amory Codman (personajes/23, people/23)
+
+Verificado con búsqueda web: 337 pacientes dados de alta 1911-1916 y 123 errores publicados (A Study in Hospital Efficiency); muerte por melanoma en 1940; tumba sin lápida en Mount Auburn hasta el 22 de julio de 2014.
+
+No verificado (de memoria, formulado con prudencia):
+- Fecha exacta de edición de A Study in Hospital Efficiency (1916 o 1917/1918; se pone "1916-1917") y reedición de la Joint Commission en 1996.
+- Mes de la reunión de la caricatura del avestruz (enero de 1915) y detalles de la caricatura.
+- Año de apertura del End Result Hospital (1911) y fecha de cierre (no se da).
+- Año de la primera reparación del manguito (1909) y del primer artículo sobre bursitis subacromial (1906).
+- Fundación del Registro de Sarcomas Óseos en 1920; descripción del condroblastoma en 1931.
+- Comité de estandarización del Colegio Americano de Cirujanos (1913) y norma mínima de 1917-1918; premio Ernest Amory Codman de la Joint Commission (no se da año).
+- Gráficas de éter con Harvey Cushing en 1894.
+- Informe sobre la explosión de Halifax (1917) y servicio en el cuerpo médico en la Primera Guerra Mundial.
+- Referencias bibliográficas: páginas exactas de Neuhauser 2002 (11:104-105), Brand 2009 (467:2763-2765), Kaska y Weinstein 1998 (23:629-633), Codman 1914 (18:491-496).
+- Extensión: check.py cuenta 1557 palabras (ES), algo por encima del rango 700-1100 de la guía para personajes (incluye tablas); similar a otras fichas de personajes ya existentes.

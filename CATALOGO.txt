@@ -377,7 +377,7 @@ personajes|people|19|per-henrik-ling|per-henrik-ling|Per Henrik Ling|Per Henrik 
 personajes|people|20|mary-mcmillan|mary-mcmillan|Mary McMillan|Mary McMillan|Personajes|People|person-mary-mcmillan
 personajes|people|21|frank-netter|frank-netter|Frank Netter|Frank Netter|Personajes|People|person-frank-netter
 personajes|people|22|andreas-vesalio|andreas-vesalius|Andreas Vesalio|Andreas Vesalius|Personajes|People|person-andreas-vesalio
-personajes|people|23|lluis-cervera|lluis-cervera|Lluís Cervera|Lluís Cervera|Personajes|People|person-lluis-cervera
+personajes|people|23|ernest-amory-codman|ernest-amory-codman|Ernest Amory Codman|Ernest Amory Codman|Personajes|People|person-ernest-amory-codman
 ## PREGUNTAS-FRECUENTES (preguntas-frecuentes / faq)
 preguntas-frecuentes|faq|01|frio-o-calor-para-una-lesion|ice-or-heat-for-an-injury|¿Frío o calor para una lesión?|Ice or heat for an injury?|Preguntas frecuentes|Frequently asked questions|pregun-frio-o-calor-para-una-lesio
 preguntas-frecuentes|faq|02|tengo-que-hacer-reposo-absoluto-si-me-duele-la-espalda|should-i-rest-completely-if-my-back-hurts|¿Tengo que hacer reposo absoluto si me duele la espalda?|Should I rest completely if my back hurts?|Preguntas frecuentes|Frequently asked questions|pregun-tengo-que-hacer-reposo-abso

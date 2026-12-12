@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Traumatolopedia (parte 4 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote3/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/12-anatomia-de-la-columna-cervical.md  → ref `anatomia/anatomia-de-la-columna-cervical/`  → cat `anatomia-exploracion`  (Anatomía de la columna cervical)
+- src/es/sintomas/11-dolor-de-tobillo.md  → ref `sintomas/dolor-de-tobillo/`  → cat `fracturas-urgencias`  (Dolor de tobillo)
+- src/es/lesiones/09-fractura-del-humero-proximal.md  → ref `lesiones/fractura-del-humero-proximal/`  → cat `hombro-codo-mano`  (Fractura del húmero proximal)
+- src/es/lesiones/29-luxacion-de-cadera.md  → ref `lesiones/luxacion-de-cadera/`  → cat `cadera-rodilla`  (Luxación de cadera)
+- src/es/enfermedades/05-artrosis-de-hombro.md  → ref `enfermedades/artrosis-de-hombro/`  → cat `hombro-codo-mano`  (Artrosis de hombro)
+- src/es/enfermedades/25-sindrome-de-la-cintilla-iliotibial.md  → ref `enfermedades/sindrome-de-la-cintilla-iliotibial/`  → cat `cadera-rodilla`  (Síndrome de la cintilla iliotibial)
+- src/es/enfermedades/45-tumores-oseos-benignos.md  → ref `enfermedades/tumores-oseos-benignos/`  → cat `hueso-infeccion-tumores`  (Tumores óseos benignos)
+- src/es/columna/15-sindrome-de-cola-de-caballo.md  → ref `columna/sindrome-de-cola-de-caballo/`  → cat `columna`  (Síndrome de cola de caballo)
+- src/es/infantil/17-osteogenesis-imperfecta-y-displasias-esqueleticas.md  → ref `infantil/osteogenesis-imperfecta-y-displasias-esqueleticas/`  → cat `infantil-deporte`  (Osteogénesis imperfecta y displasias esqueléticas)
+- src/es/fisioterapia-y-ortopedia/04-fortalecimiento-y-entrenamiento-de-fuerza-en-la-rehabilitacion.md  → ref `fisioterapia-y-ortopedia/fortalecimiento-y-entrenamiento-de-fuerza-en-la-rehabilitacion/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Fortalecimiento y entrenamiento de fuerza en la rehabilitación)
+- src/es/fisioterapia-y-ortopedia/24-rehabilitacion-de-las-tendinopatias.md  → ref `fisioterapia-y-ortopedia/rehabilitacion-de-las-tendinopatias/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Rehabilitación de las tendinopatías)
+- src/es/urgencias/13-embolia-grasa.md  → ref `urgencias/embolia-grasa/`  → cat `fracturas-urgencias`  (Embolia grasa)
+- src/es/pruebas/19-analisis-de-la-marcha-y-estudio-de-la-pisada.md  → ref `pruebas/analisis-de-la-marcha-y-estudio-de-la-pisada/`  → cat `pruebas-tratamientos-farmacos`  (Análisis de la marcha y estudio de la pisada)
+- src/es/tratamientos/19-cirugia-del-menisco-sutura-y-meniscectomia.md  → ref `tratamientos/cirugia-del-menisco-sutura-y-meniscectomia/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía del menisco: sutura y meniscectomía)
+- src/es/farmacos/05-opioides-en-el-dolor-musculoesqueletico.md  → ref `farmacos/opioides-en-el-dolor-musculoesqueletico/`  → cat `pruebas-tratamientos-farmacos`  (Opioides en el dolor musculoesquelético)
+- src/es/guias/05-guias-de-la-osteoporosis-y-la-prevencion-de-fracturas.md  → ref `guias/guias-de-la-osteoporosis-y-la-prevencion-de-fracturas/`  → cat `guias-historia`  (Guías de la osteoporosis y la prevención de fracturas)
+- src/es/historia/01-historia-de-la-traumatologia-de-las-ferulas-egipcias-a-la-ao.md  → ref `historia/historia-de-la-traumatologia-de-las-ferulas-egipcias-a-la-ao/`  → cat `guias-historia`  (Historia de la traumatología: de las férulas egipcias a la AO)
+- src/es/personajes/12-john-charnley.md  → ref `personajes/john-charnley/`  → cat `guias-historia`  (John Charnley)
+- src/es/preguntas-frecuentes/10-cuanto-tarda-en-soldar-un-hueso.md  → ref `preguntas-frecuentes/cuanto-tarda-en-soldar-un-hueso/`  → cat `guias-historia`  (¿Cuánto tarda en soldar un hueso?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

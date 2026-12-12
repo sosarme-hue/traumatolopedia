@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/biomecanica-cargas-palancas-y-postura/|pie fijo en el suelo
+Q: Un esquiador de 30 años cae con la bota fija en el esquí mientras su cuerpo gira, y sufre una fractura de tibia. Según el tipo de carga, ¿qué patrón de fractura es el esperable?
+= Espiroidea, por torsión
+- Transversa con tercer fragmento en ala de mariposa, por flexión
+- Aplastamiento, por compresión axial
+- Arrancamiento de un fragmento óseo, por tracción
+X: La torsión (pie fijo en el suelo y giro del cuerpo) produce fracturas espiroideas. El ala de mariposa es típica de la flexión, como el golpe lateral de un parachoques, no del giro.
+q: A 30-year-old skier falls with the boot fixed to the ski while his body twists, sustaining a tibial fracture. Based on the type of load, which fracture pattern would be expected?
+= Spiral, due to torsion
+- Transverse with a butterfly third fragment, due to bending
+- Crush fracture, due to axial compression
+- Avulsion of a bone fragment, due to tension
+x: Torsion (foot fixed on the ground while the body turns) produces spiral fractures. The butterfly fragment is typical of bending, such as a lateral bumper impact, not of twisting.
+
+@anatomia-exploracion|fis|anatomia/biomecanica-cargas-palancas-y-postura/|mano contraria
+Q: Al enseñar a una persona con artrosis de cadera derecha a usar un bastón, ¿qué indicación es la correcta desde el punto de vista biomecánico?
+= Llevarlo en la mano izquierda, contraria a la cadera dolorosa
+- Llevarlo en la mano derecha, del mismo lado que la cadera dolorosa
+- Llevarlo en la mano dominante, sea cual sea el lado afectado
+- Alternar de mano cada día para no sobrecargar el hombro
+X: El bastón en la mano contraria actúa con un brazo de palanca enorme y reduce el trabajo del glúteo medio y la carga articular. Llevarlo en la mano del mismo lado apenas ayuda.
+q: When teaching a person with right hip osteoarthritis to use a walking stick, which instruction is biomechanically correct?
+= Hold it in the left hand, opposite the painful hip
+- Hold it in the right hand, on the same side as the painful hip
+- Hold it in the dominant hand, whichever side is affected
+- Switch hands every day to avoid overloading the shoulder
+x: A stick in the opposite hand acts with a very long lever arm and reduces gluteus medius work and joint load. Holding it on the same side barely helps.
+
+@fracturas-urgencias|est|sintomas/dolor-lumbar/|no se recomienda ninguna prueba de imagen
+Q: Mujer de 38 años con dolor lumbar mecánico de una semana tras mover muebles, sin irradiación, sin déficit neurológico ni banderas rojas. Pide una resonancia «para quedarse tranquila». ¿Cuál es la actitud adecuada?
+= No pedir imagen, explicar el buen pronóstico y aconsejar mantenerse activa
+- Solicitar una resonancia lumbar preferente para descartar hernia discal
+- Pedir una radiografía lumbar para valorar los discos
+- Indicar reposo en cama una semana y repetir la valoración
+X: En la lumbalgia sin banderas rojas no se recomienda ninguna prueba de imagen: no mejora los resultados y favorece etiquetas e intervenciones innecesarias. El reposo en cama retrasa la recuperación y la radiografía no muestra discos.
+q: A 38-year-old woman has had mechanical low back pain for one week after moving furniture, with no radiation, no neurological deficit and no red flags. She asks for an MRI "for peace of mind". What is the appropriate approach?
+= No imaging; explain the good prognosis and advise her to stay active
+- Request an urgent-priority lumbar MRI to rule out a disc herniation
+- Request a lumbar X-ray to assess the discs
+- Advise a week of bed rest and reassess
+x: In low back pain without red flags no imaging is recommended: it does not improve outcomes and encourages labels and unnecessary interventions. Bed rest delays recovery and an X-ray does not show discs.
+
+@fracturas-urgencias|est|sintomas/dolor-lumbar/|espondiloartritis axial
+Q: Varón de 27 años con dolor lumbar de cuatro meses, de inicio insidioso, que le despierta de madrugada, mejora al levantarse y con el ejercicio y no con el reposo. ¿Qué sospecha y qué actitud son las más adecuadas?
+= Espondiloartritis axial; valoración por reumatología
+- Lumbalgia inespecífica; tranquilizar y no hacer nada más
+- Hernia discal lumbar; resonancia urgente
+- Estenosis de canal lumbar; derivación a columna
+X: El dolor inflamatorio de espalda (inicio antes de los 40 años, insidioso, mejora con el ejercicio y no con el reposo, dolor nocturno) orienta a espondiloartritis axial y justifica valoración por reumatología. La estenosis de canal es propia de mayores y empeora al caminar.
+q: A 27-year-old man has had low back pain for four months, of insidious onset, waking him in the early hours, improving on getting up and with exercise but not with rest. What is the most likely diagnosis and appropriate step?
+= Axial spondyloarthritis; rheumatology assessment
+- Non-specific low back pain; reassure and do nothing further
+- Lumbar disc herniation; urgent MRI
+- Lumbar spinal stenosis; referral to the spinal team
+x: Inflammatory back pain (onset before 40, insidious, better with exercise and not with rest, night pain) points to axial spondyloarthritis and warrants rheumatology review. Spinal stenosis affects older people and worsens with walking.
+
+@fracturas-urgencias|est|sintomas/dolor-lumbar/|riesgo de cronificación
+Q: En un paciente con lumbalgia, las creencias de que el dolor significa daño, el miedo a moverse y el catastrofismo son «banderas amarillas». ¿Qué indican?
+= Riesgo de cronificación del dolor
+- Probabilidad elevada de una enfermedad grave subyacente
+- Necesidad de una resonancia magnética preferente
+- Sospecha de síndrome de cola de caballo
+X: Las banderas amarillas no indican gravedad sino riesgo de cronificación. Las banderas rojas son las que orientan a patología grave y pueden justificar imagen.
+q: In a patient with low back pain, beliefs that pain means damage, fear of movement and catastrophising are "yellow flags". What do they indicate?
+= Risk of the pain becoming chronic
+- A high probability of serious underlying disease
+- The need for an urgent-priority MRI
+- Suspected cauda equina syndrome
+x: Yellow flags do not indicate seriousness but a risk of chronicity. Red flags are the ones that point to serious pathology and may justify imaging.
+
+@fracturas-urgencias|est|lesiones/fracturas-por-estres/|dolor inguinal persistente
+Q: Corredora de 24 años que ha aumentado mucho su kilometraje para preparar un maratón y presenta dolor en la ingle al correr desde hace tres semanas, con rotación interna de cadera dolorosa. La radiografía es normal. ¿Qué actitud es la correcta?
+= Sospechar fractura por estrés del cuello femoral y remitir a urgencias el mismo día en descarga
+- Tranquilizar porque la radiografía normal descarta una fractura
+- Mantener el entrenamiento reduciendo solo la velocidad
+- Diagnosticar una pubalgia y pautar estiramientos
+X: Cualquier corredor con dolor inguinal persistente debe considerarse sospechoso de fractura por estrés del cuello femoral, de alto riesgo porque puede desplazarse y causar necrosis. La radiografía es normal en la mayoría de los casos al principio y no descarta la lesión.
+q: A 24-year-old runner who has greatly increased her mileage to prepare for a marathon has had groin pain when running for three weeks, with painful hip internal rotation. The X-ray is normal. What is the correct approach?
+= Suspect a femoral neck stress fracture and send her to A&E the same day, non-weight-bearing
+- Reassure her, as a normal X-ray rules out a fracture
+- Continue training, reducing only her speed
+- Diagnose groin pain (pubalgia) and prescribe stretches
+x: Any runner with persistent groin pain should be suspected of a femoral neck stress fracture, which is high risk because it may displace and cause necrosis. The X-ray is normal in most cases early on and does not rule it out.
+
+@fracturas-urgencias|est|lesiones/fracturas-por-estres/|prueba de elección
+Q: ¿Cuál es la prueba de imagen de elección para diagnosticar una fractura por estrés en fase precoz?
+= Resonancia magnética
+- Radiografía simple
+- Tomografía computarizada
+- Ecografía musculoesquelética
+X: La resonancia es la prueba de elección: detecta el edema precoz, gradúa la lesión y orienta el pronóstico. La radiografía es normal en la mayoría de los casos en las primeras 2-3 semanas, y la TC es poco sensible al edema.
+q: What is the imaging test of choice to diagnose an early stress fracture?
+= Magnetic resonance imaging
+- Plain X-ray
+- Computed tomography
+- Musculoskeletal ultrasound
+x: MRI is the test of choice: it detects early oedema, grades the injury and guides prognosis. X-rays are normal in most cases during the first 2-3 weeks, and CT is insensitive to oedema.
+
+@fracturas-urgencias|fis|lesiones/fracturas-por-estres/|salto suave sin dolor
+Q: En la rehabilitación de una fractura por estrés de bajo riesgo en la tibia, ¿qué criterio indica que el corredor puede pasar de la fase de carga sin impacto a la vuelta a correr?
+= Caminar 30-45 minutos a buen ritmo y hacer un salto suave sin dolor
+- Que la radiografía muestre la consolidación completa
+- Que hayan pasado exactamente dos semanas desde el diagnóstico
+- Que el edema haya desaparecido en la resonancia de control
+X: El criterio para reintroducir el impacto es funcional: caminar 30-45 minutos sin dolor y salto suave sin dolor. El edema en la resonancia puede persistir meses tras la curación, por lo que no sirve para decidir la progresión.
+q: In the rehabilitation of a low-risk tibial stress fracture, which criterion shows that the runner can progress from the non-impact loading phase to a return to running?
+= Walking briskly for 30-45 minutes and hopping gently without pain
+- The X-ray showing complete union
+- Exactly two weeks having passed since diagnosis
+- Oedema having resolved on a follow-up MRI
+x: The criterion for reintroducing impact is functional: walking 30-45 minutes without pain and a gentle hop without pain. MRI oedema may persist for months after healing, so it is not useful for deciding progression.
+
+@columna|est|lesiones/esguince-cervical-y-latigazo-cervical/|girar activamente la cabeza
+Q: Mujer de 35 años que acude a urgencias tras un alcance trasero simple a baja velocidad. Ha caminado desde el accidente, el dolor cervical empezó horas después, no tiene dolor en la línea media ni síntomas neurológicos, y gira activamente la cabeza 45° a cada lado. Según la regla canadiense de la columna cervical, ¿qué procede?
+= No pedir ninguna prueba de imagen
+- Radiografía cervical en tres proyecciones
+- Tomografía computarizada cervical
+- Resonancia magnética cervical
+X: Sin factores de alto riesgo, con factores de bajo riesgo y capaz de girar activamente la cabeza 45° a cada lado, la regla canadiense indica que no necesita imagen. La TC se reserva para cuando la imagen está indicada.
+q: A 35-year-old woman attends A&E after a simple low-speed rear-end collision. She has walked since the accident, neck pain began hours later, there is no midline tenderness or neurological symptoms, and she can actively rotate her head 45° to each side. According to the Canadian C-spine rule, what is indicated?
+= No imaging at all
+- A three-view cervical X-ray
+- A cervical CT scan
+- A cervical MRI
+x: With no high-risk factors, with low-risk factors present and able to actively rotate the head 45° each way, the Canadian rule indicates no imaging. CT is reserved for when imaging is indicated.
+
+@columna|est|lesiones/esguince-cervical-y-latigazo-cervical/|intensidad inicial del dolor
+Q: ¿Cuál de los siguientes datos predice mejor una mala evolución tras un latigazo cervical?
+= La intensidad inicial del dolor y de la discapacidad
+- La velocidad del choque y los daños del vehículo
+- La rectificación de la lordosis en la radiografía
+- El grado II de la clasificación de la Quebec Task Force
+X: Los mejores predictores de mala evolución son la intensidad inicial del dolor y la discapacidad, el estrés postraumático y el catastrofismo. La velocidad del choque, los daños del coche y los hallazgos de imagen predicen mal.
+q: Which of the following best predicts a poor outcome after a whiplash injury?
+= The initial intensity of pain and disability
+- The speed of the collision and the damage to the vehicle
+- Loss of cervical lordosis on the X-ray
+- Grade II in the Quebec Task Force classification
+x: The best predictors of a poor outcome are initial pain intensity and disability, post-traumatic stress and catastrophising. Collision speed, vehicle damage and imaging findings are poor predictors.
+
+@columna|fis|lesiones/esguince-cervical-y-latigazo-cervical/|collarín blando no está indicado
+Q: Un paciente con un latigazo cervical de grado II de tres días de evolución pregunta al fisioterapeuta si debe llevar un collarín blando. ¿Qué se le recomienda?
+= No usarlo y hacer movimientos suaves del cuello y actividad habitual adaptada
+- Llevarlo de forma continua durante dos semanas
+- Llevarlo solo por la noche hasta que desaparezca el dolor
+- Llevarlo hasta que una resonancia descarte lesiones ligamentosas
+X: El collarín blando no está indicado: inmovilizar el cuello retrasa la recuperación, y el enfoque activo precoz con ejercicios de movilidad da mejores resultados. El collarín rígido solo se usa ante sospecha de fractura hasta descartarla.
+q: A patient with a three-day-old grade II whiplash injury asks the physiotherapist whether he should wear a soft collar. What is recommended?
+= Do not use it; do gentle neck movements and adapted usual activity
+- Wear it continuously for two weeks
+- Wear it only at night until the pain resolves
+- Wear it until an MRI rules out ligament injury
+x: A soft collar is not indicated: immobilising the neck delays recovery, and an early active approach with range-of-movement exercises gives better results. A rigid collar is only used when a fracture is suspected, until it is ruled out.
+
+@tobillo-pie|est|lesiones/fracturas-de-los-metatarsianos-y-lesion-de-lisfranc/|hematoma en la planta del mediopié
+Q: Varón de 32 años que tropezó al bajar un escalón con el pie en punta. Tiene dolor en el mediopié, un hematoma en la planta y no puede ponerse de puntillas sobre ese pie. ¿Qué lesión hay que descartar y cómo?
+= Lesión de Lisfranc, con radiografías en carga comparativas y derivación en 24-48 horas
+- Esguince de tobillo, con reglas de Ottawa y vendaje funcional
+- Fractura de Jones, con radiografía oblicua y bota sin control
+- Neuroma de Morton, con ecografía programada
+X: Un hematoma en la planta del mediopié obliga a descartar una lesión de Lisfranc; las proyecciones en carga desenmascaran inestabilidades que en descarga no se ven, y la sospecha se deriva a traumatología en 24-48 horas. Hasta un 20 % se pasan por alto confundidas con un esguince.
+q: A 32-year-old man tripped going down a step with his foot pointed. He has midfoot pain, bruising on the sole and cannot stand on tiptoe on that foot. Which injury must be ruled out, and how?
+= A Lisfranc injury, with comparative weight-bearing X-rays and referral within 24-48 hours
+- An ankle sprain, using the Ottawa rules and functional strapping
+- A Jones fracture, with an oblique X-ray and a boot without follow-up
+- A Morton's neuroma, with a routine ultrasound
+x: Bruising on the sole of the midfoot means a Lisfranc injury must be excluded; weight-bearing views unmask instability not seen non-weight-bearing, and suspected cases are referred to orthopaedics within 24-48 hours. Up to 20% are initially missed as a sprain.
+
+@tobillo-pie|est|lesiones/fracturas-de-los-metatarsianos-y-lesion-de-lisfranc/|apoyo según tolerancia
+Q: ¿Cuál es el tratamiento habitual de la avulsión de la tuberosidad de la base del quinto metatarsiano (zona 1)?
+= Calzado de suela rígida, vendaje o bota, con apoyo según tolerancia
+- Yeso sin apoyo durante 6-8 semanas
+- Fijación con tornillo intramedular
+- Reposo en cama con el pie elevado durante dos semanas
+X: La zona 1 cura bien sin cirugía con calzado rígido, vendaje o bota y apoyo según tolerancia; los ensayos muestran recuperación más rápida sin inmovilización rígida. El tornillo intramedular se plantea en la fractura de Jones de deportistas.
+q: What is the usual treatment of an avulsion of the tuberosity at the base of the fifth metatarsal (zone 1)?
+= A stiff-soled shoe, bandage or boot, weight-bearing as tolerated
+- A non-weight-bearing cast for 6-8 weeks
+- Fixation with an intramedullary screw
+- Bed rest with the foot elevated for two weeks
+x: Zone 1 heals well without surgery using a stiff-soled shoe, bandage or boot and weight-bearing as tolerated; trials show faster recovery without rigid immobilisation. An intramedullary screw is considered for Jones fractures in athletes.
+
+@tobillo-pie|fis|lesiones/fracturas-de-los-metatarsianos-y-lesion-de-lisfranc/|elevaciones de talón a una pierna
+Q: En la rehabilitación de una fractura metatarsiana, ¿qué criterio permite pasar de la fase de movilidad y fuerza a la de función y deporte?
+= Realizar elevaciones de talón a una pierna sin dolor
+- Caminar con muletas sin dolor durante una semana
+- Recoger una toalla con los dedos sin molestias
+- Haber completado seis semanas de bota
+X: Según la tabla de fases, el criterio para avanzar a carrera, saltos y cambios de dirección es hacer elevaciones de talón a una pierna sin dolor. Recoger la toalla es un ejercicio de la fase de fuerza, no un criterio de progresión.
+q: In the rehabilitation of a metatarsal fracture, which criterion allows progression from the mobility and strength phase to the function and sport phase?
+= Performing single-leg heel raises without pain
+- Walking on crutches without pain for one week
+- Picking up a towel with the toes without discomfort
+- Having completed six weeks in a boot
+x: According to the phase table, the criterion for progressing to running, jumping and changes of direction is single-leg heel raises without pain. Towel scrunches are an exercise of the strength phase, not a progression criterion.
+
+@cadera-rodilla|est|enfermedades/necrosis-avascular-de-la-cabeza-femoral/|la prueba más sensible
+Q: Varón de 38 años con lupus que recibió corticoides a dosis altas hace un año y consulta por dolor en la ingle que empeora al caminar. La radiografía de cadera es normal. ¿Cuál es el siguiente paso?
+= Resonancia magnética de ambas caderas
+- Tranquilizar, porque la radiografía normal descarta la necrosis
+- Gammagrafía ósea como prueba más sensible
+- Repetir la radiografía en un año
+X: En la necrosis avascular inicial la radiografía es normal; la resonancia es la prueba más sensible y específica en fases precoces y permite estudiar la otra cadera, afectada con frecuencia. La gammagrafía es menos sensible.
+q: A 38-year-old man with lupus who received high-dose corticosteroids a year ago presents with groin pain that worsens on walking. The hip X-ray is normal. What is the next step?
+= MRI of both hips
+- Reassure him, as a normal X-ray rules out necrosis
+- A bone scan as the most sensitive test
+- Repeat the X-ray in a year
+x: In early avascular necrosis the X-ray is normal; MRI is the most sensitive and specific test in early stages and allows the other hip, frequently affected, to be studied. Bone scintigraphy is less sensitive.
+
+@cadera-rodilla|est|enfermedades/necrosis-avascular-de-la-cabeza-femoral/|Descompresión del núcleo
+Q: En una necrosis avascular de la cabeza femoral sintomática, en estadio ARCO I-II y sin colapso, ¿cuál es el procedimiento quirúrgico más utilizado?
+= Descompresión del núcleo, con o sin concentrado medular o injerto
+- Prótesis total de cadera
+- Artroscopia de lavado de la cadera
+- Hemiartroplastia cementada
+X: Antes del colapso se busca conservar la cabeza femoral; la descompresión del núcleo es el procedimiento más utilizado en los estadios I y II, con mejores resultados en lesiones pequeñas o medianas. La prótesis total es el tratamiento de elección en los estadios IIIB-IV.
+q: In symptomatic avascular necrosis of the femoral head, ARCO stage I-II without collapse, which is the most commonly used surgical procedure?
+= Core decompression, with or without bone marrow concentrate or graft
+- Total hip replacement
+- Arthroscopic washout of the hip
+- Cemented hemiarthroplasty
+x: Before collapse the aim is to preserve the femoral head; core decompression is the most used procedure in stages I and II, with better results in small or medium lesions. Total hip replacement is the treatment of choice in stages IIIB-IV.
+
+@hueso-infeccion-tumores|est|enfermedades/osteoporosis/|diagnóstico clínico
+Q: Mujer de 72 años con una fractura vertebral tras agacharse a coger una bolsa. La densitometría muestra un T-score de −2,1 en el cuello femoral. ¿Cómo debe clasificarse?
+= Osteoporosis, por la fractura vertebral por fragilidad, aunque el T-score no llegue a −2,5
+- Osteopenia, porque el T-score está entre −1 y −2,5
+- Densidad normal con una fractura casual
+- No puede diagnosticarse hasta repetir la densitometría en dos años
+X: Además de la definición densitométrica, se acepta el diagnóstico clínico: una fractura por fragilidad de cadera o vértebra indica osteoporosis aunque la densitometría no llegue al umbral. Etiquetarla de osteopenia infravaloraría su riesgo.
+q: A 72-year-old woman has a vertebral fracture after bending down to pick up a bag. Densitometry shows a femoral neck T-score of −2.1. How should she be classified?
+= Osteoporosis, because of the fragility vertebral fracture, even though the T-score does not reach −2.5
+- Osteopenia, because the T-score lies between −1 and −2.5
+- Normal density with an incidental fracture
+- No diagnosis can be made until densitometry is repeated in two years
+x: Besides the densitometric definition, a clinical diagnosis is accepted: a fragility fracture of the hip or vertebra indicates osteoporosis even if densitometry does not reach the threshold. Labelling her as osteopenic would underestimate her risk.
+
+@hueso-infeccion-tumores|est|enfermedades/osteoporosis/|efecto rebote
+Q: ¿Qué precaución específica hay que tener con el denosumab en el tratamiento de la osteoporosis?
+= No suspenderlo sin pasar a un bisfosfonato, por el efecto rebote con riesgo de fracturas vertebrales múltiples
+- No asociarlo nunca a calcio ni a vitamina D
+- Suspenderlo obligatoriamente a los 2 años por riesgo de osteonecrosis de mandíbula
+- Tomarlo en ayunas, de pie y con agua
+X: Al retirar el denosumab se produce un efecto rebote con riesgo de fracturas vertebrales múltiples, por lo que debe pasarse a un bisfosfonato. Tomar en ayunas y de pie es la norma de los bisfosfonatos orales, no del denosumab subcutáneo.
+q: What specific precaution must be taken with denosumab in the treatment of osteoporosis?
+= Do not stop it without switching to a bisphosphonate, because of a rebound effect with a risk of multiple vertebral fractures
+- Never combine it with calcium or vitamin D
+- Stop it routinely after 2 years because of the risk of jaw osteonecrosis
+- Take it fasting, upright and with water
+x: Stopping denosumab causes a rebound effect with a risk of multiple vertebral fractures, so it must be followed by a bisphosphonate. Taking it fasting and upright is the rule for oral bisphosphonates, not for subcutaneous denosumab.
+
+@hueso-infeccion-tumores|fis|enfermedades/osteoporosis/|fuerza dos o tres días por semana
+Q: Según el consenso británico Strong, Steady and Straight, ¿qué programa de ejercicio se recomienda a una persona con osteoporosis sin fracturas?
+= Fuerza progresiva dos o tres días por semana, impacto moderado la mayoría de los días y equilibrio
+- Solo natación y estiramientos, evitando cualquier carga sobre el esqueleto
+- Reposo relativo y caminar poco para no provocar fracturas
+- Ejercicio aeróbico intenso diario sin trabajo de fuerza
+X: El consenso recomienda fuerza dos o tres días por semana e impacto moderado la mayoría de los días, adaptados a cada persona, junto con equilibrio. Evitar la carga es un mito: el ejercicio adaptado y progresivo es seguro y necesario.
+q: According to the UK Strong, Steady and Straight consensus, which exercise programme is recommended for a person with osteoporosis without fractures?
+= Progressive strength training two or three days a week, moderate impact on most days, and balance work
+- Only swimming and stretching, avoiding any load on the skeleton
+- Relative rest and little walking to avoid causing fractures
+- Daily intense aerobic exercise without strength training
+x: The consensus recommends strength training two or three days a week and moderate impact on most days, tailored to each person, plus balance. Avoiding load is a myth: adapted, progressive exercise is safe and necessary.
+
+@columna|est|columna/mielopatia-cervical-degenerativa/|Torpeza de manos
+Q: Varón de 67 años con dificultad progresiva para abrocharse los botones, hormigueo en ambas manos e inestabilidad al caminar. Presenta hiperreflexia y signo de Hoffmann positivo. Le habían dicho que era un túnel carpiano bilateral. ¿Qué actitud es la correcta?
+= Sospechar mielopatía cervical degenerativa y derivar de forma preferente a columna con resonancia cervical
+- Infiltrar ambos túneles carpianos y revisar en tres meses
+- Atribuirlo a la edad y recomendar un bastón
+- Pautar manipulaciones cervicales para mejorar la movilidad
+X: La torpeza de manos con hormigueo bilateral, alteración de la marcha y signos de primera motoneurona (hiperreflexia, Hoffmann) sugieren mielopatía; procede derivación preferente con resonancia. No debe infiltrarse un túnel carpiano bilateral sin explorar reflejos, y la manipulación está contraindicada.
+q: A 67-year-old man has progressive difficulty doing up buttons, tingling in both hands and unsteadiness when walking. He has hyperreflexia and a positive Hoffmann sign. He had been told he had bilateral carpal tunnel syndrome. What is the correct approach?
+= Suspect degenerative cervical myelopathy and make a priority referral to the spinal team with a cervical MRI
+- Inject both carpal tunnels and review in three months
+- Attribute it to age and recommend a walking stick
+- Prescribe cervical manipulation to improve mobility
+x: Hand clumsiness with bilateral tingling, gait disturbance and upper motor neurone signs (hyperreflexia, Hoffmann) suggest myelopathy; priority referral with MRI is indicated. A bilateral carpal tunnel should not be injected without examining reflexes, and manipulation is contraindicated.
+
+@columna|fis|columna/mielopatia-cervical-degenerativa/|manipulación cervical de alta velocidad
+Q: En una persona con mielopatía cervical degenerativa leve en seguimiento no quirúrgico, ¿qué debe evitar el fisioterapeuta?
+= La manipulación cervical de alta velocidad
+- Los ejercicios de equilibrio estático y dinámico
+- El entrenamiento de la destreza manual
+- El uso temporal de un bastón si la marcha es insegura
+X: Las personas con compresión medular deben evitar la manipulación cervical de alta velocidad y las actividades con riesgo de caída o traumatismo cervical. El equilibrio, la destreza manual y las ayudas para la marcha forman parte de la rehabilitación.
+q: In a person with mild degenerative cervical myelopathy under non-surgical follow-up, what should the physiotherapist avoid?
+= High-velocity cervical manipulation
+- Static and dynamic balance exercises
+- Manual dexterity training
+- Temporary use of a walking stick if gait is unsafe
+x: People with spinal cord compression should avoid high-velocity cervical manipulation and activities with a risk of falls or neck trauma. Balance, manual dexterity and walking aids are part of rehabilitation.
+
+@infantil-deporte|est|infantil/enfermedad-de-osgood-schlatter-y-apofisitis/|ajustar la carga deportiva
+Q: Niño de 13 años, futbolista, en pleno estirón, con dolor y un bulto sensible bajo ambas rótulas que empeora al saltar y arrodillarse. La rodilla no está hinchada y la movilidad es completa. ¿Cuál es el manejo inicial adecuado?
+= Diagnóstico clínico, explicar que es benigno, ajustar la carga deportiva según el dolor y ejercicios de fuerza
+- Radiografía de ambas rodillas y reposo deportivo absoluto hasta que cierre el cartílago
+- Inmovilización con yeso durante cuatro semanas
+- Infiltración de corticoides en la tuberosidad tibial
+X: En el cuadro típico el diagnóstico es clínico y no hace falta radiografía; el tratamiento es educar, ajustar la carga deportiva según el dolor (no reposo absoluto) y fortalecer. El yeso y las infiltraciones de corticoides están desaconsejados.
+q: A 13-year-old footballer in his growth spurt has pain and a tender lump below both kneecaps that worsens with jumping and kneeling. The knee is not swollen and has full range of movement. What is the appropriate initial management?
+= Clinical diagnosis, explain it is benign, adjust sports load according to pain and strengthening exercises
+- X-rays of both knees and complete rest from sport until the growth cartilage closes
+- Cast immobilisation for four weeks
+- Corticosteroid injection into the tibial tuberosity
+x: In the typical picture the diagnosis is clinical and no X-ray is needed; treatment consists of education, adjusting sports load to pain (not complete rest) and strengthening. Casting and corticosteroid injections are discouraged.
+
+@infantil-deporte|est|infantil/enfermedad-de-osgood-schlatter-y-apofisitis/|arrancamiento de la tuberosidad tibial
+Q: Un adolescente de 14 años con Osgood-Schlatter conocido nota, al aterrizar de un salto, un dolor brusco con hinchazón y no puede extender la rodilla ni apoyar. ¿Qué hay que sospechar?
+= Un arrancamiento de la tuberosidad tibial, que requiere valoración urgente
+- Un brote habitual de la apofisitis, que se trata con hielo
+- Una enfermedad de Sinding-Larsen-Johansson
+- Dolores de crecimiento
+X: Un dolor brusco al saltar con incapacidad para extender la rodilla o apoyar puede ser un arrancamiento de la tuberosidad tibial, una fractura que necesita tratamiento urgente. No es la evolución habitual de la apofisitis.
+q: A 14-year-old with known Osgood-Schlatter disease feels sudden pain with swelling on landing from a jump and cannot extend the knee or bear weight. What should be suspected?
+= An avulsion fracture of the tibial tuberosity, requiring urgent assessment
+- A usual flare of the apophysitis, treated with ice
+- Sinding-Larsen-Johansson disease
+- Growing pains
+x: Sudden pain on jumping with inability to extend the knee or bear weight may be an avulsion of the tibial tuberosity, a fracture that needs urgent treatment. It is not the usual course of the apophysitis.
+
+@infantil-deporte|est|deporte/el-deportista-veterano-y-la-artrosis/|corredores de élite o competición
+Q: En el metanálisis de Alentorn-Geli (2017) sobre carrera y artrosis de cadera o rodilla, ¿qué grupo presentó la prevalencia más alta de artrosis?
+= Los corredores de élite o competición con muchos años de alto volumen
+- Los corredores recreativos
+- Las personas sedentarias
+- No hubo diferencias entre los tres grupos
+X: La artrosis apareció en el 3,5 % de los corredores recreativos, el 10,2 % de los sedentarios y el 13,3 % de los corredores de élite o competición. Los recreativos tuvieron incluso menos artrosis que los sedentarios.
+q: In the Alentorn-Geli meta-analysis (2017) on running and hip or knee osteoarthritis, which group had the highest prevalence of osteoarthritis?
+= Elite or competitive runners with many years of high volume
+- Recreational runners
+- Sedentary people
+- There were no differences between the three groups
+x: Osteoarthritis was found in 3.5% of recreational runners, 10.2% of sedentary people and 13.3% of elite or competitive runners. Recreational runners even had less osteoarthritis than sedentary individuals.
+
+@infantil-deporte|est|deporte/el-deportista-veterano-y-la-artrosis/|diagnosticar la artrosis clínicamente
+Q: Exfutbolista de 52 años con una meniscectomía antigua, dolor de rodilla al correr que mejora con el reposo y rigidez matutina de unos diez minutos. Según NICE NG226, ¿cómo se establece el diagnóstico de artrosis?
+= Clínicamente, sin necesidad de pruebas de imagen
+- Con una resonancia magnética de rodilla
+- Con una radiografía en carga obligatoria graduada con Kellgren-Lawrence
+- Con una artrocentesis diagnóstica
+X: NICE permite diagnosticar la artrosis clínicamente, sin pruebas de imagen, en mayores de 45 años con dolor relacionado con la actividad y rigidez matutina de no más de 30 minutos. La radiografía se reserva para dudas o para planificar cirugía, y la resonancia casi nunca es necesaria.
+q: A 52-year-old former footballer with an old meniscectomy has knee pain on running that eases with rest and morning stiffness lasting about ten minutes. According to NICE NG226, how is osteoarthritis diagnosed?
+= Clinically, without the need for imaging
+- With a knee MRI
+- With a mandatory weight-bearing X-ray graded using Kellgren-Lawrence
+- With a diagnostic joint aspiration
+x: NICE allows osteoarthritis to be diagnosed clinically, without imaging, in people over 45 with activity-related joint pain and morning stiffness of no more than 30 minutes. X-rays are reserved for diagnostic doubt or surgical planning, and MRI is rarely needed.
+
+@infantil-deporte|est|deporte/el-deportista-veterano-y-la-artrosis/|Artroscopia de lavado y desbridamiento
+Q: ¿Qué papel tiene la artroscopia de lavado y desbridamiento en la artrosis de rodilla del deportista veterano?
+= No está indicada, porque no supera al placebo ni al tratamiento conservador
+- Es el tratamiento de elección cuando falla el ejercicio
+- Está indicada si la resonancia muestra una rotura meniscal degenerativa
+- Retrasa de forma demostrada la necesidad de prótesis
+X: Los ensayos con cirugía simulada (Moseley) y el de Kirkley mostraron que la artroscopia no supera al placebo ni al tratamiento conservador, y la meniscectomía parcial en roturas degenerativas tampoco superó a la cirugía simulada. Las roturas meniscales degenerativas son frecuentes en rodillas sin dolor.
+q: What is the role of arthroscopic washout and debridement in knee osteoarthritis in the veteran athlete?
+= It is not indicated, as it is no better than placebo or conservative treatment
+- It is the treatment of choice when exercise fails
+- It is indicated if the MRI shows a degenerative meniscal tear
+- It has been shown to delay the need for joint replacement
+x: Sham-controlled trials (Moseley) and the Kirkley trial showed arthroscopy is no better than placebo or conservative care, and partial meniscectomy for degenerative tears did not beat sham surgery either. Degenerative meniscal tears are common in pain-free knees.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-cadera/|desde el día siguiente a la cirugía
+Q: Mujer de 86 años operada ayer de una fractura del cuello femoral con una hemiartroplastia; el cirujano permite carga completa y está estable. ¿Qué indican las guías sobre su movilización?
+= Sentarla, ponerla de pie y caminar con andador desde hoy, el día siguiente a la cirugía
+- Mantener reposo en cama una semana para proteger el implante
+- Iniciar la marcha solo cuando la radiografía muestre consolidación
+- Movilizarla con carga parcial del 20 % durante seis semanas
+X: NICE CG124 y la AAOS recomiendan levantar y caminar al paciente desde el día siguiente a la cirugía, con carga completa si la fijación lo permite. Las personas mayores no son capaces de cumplir la carga parcial y cada día de inmovilidad cuesta fuerza y autonomía.
+q: An 86-year-old woman had a hemiarthroplasty for a femoral neck fracture yesterday; the surgeon allows full weight-bearing and she is stable. What do guidelines say about her mobilisation?
+= Sit her up, stand her and walk with a frame from today, the day after surgery
+- Keep her on bed rest for a week to protect the implant
+- Start walking only when the X-ray shows union
+- Mobilise her with 20% partial weight-bearing for six weeks
+x: NICE CG124 and the AAOS recommend getting the patient up and walking from the day after surgery, with full weight-bearing if the fixation allows. Older people cannot comply with partial weight-bearing, and every day of immobility costs strength and independence.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-cadera/|sentarse y levantarse de una silla
+Q: En la fase subaguda tras una fractura de cadera, ya en casa, ¿qué ejercicio se considera el más útil porque entrena justo la fuerza que hace falta para la vida diaria?
+= Sentarse y levantarse de una silla con reposabrazos varias series al día
+- Electroestimulación del cuádriceps en la cama
+- Estiramientos pasivos de isquiotibiales
+- Bicicleta estática de alta intensidad
+X: El ejercicio estrella en casa es sentarse y levantarse de una silla, primero con ayuda de las manos y luego sin ellas. La electroestimulación tiene evidencia insuficiente y no sustituye al ejercicio activo.
+q: In the subacute phase after a hip fracture, once at home, which exercise is considered most useful because it trains exactly the strength needed for daily life?
+= Sit-to-stand from a chair with armrests, several sets a day
+- Electrical stimulation of the quadriceps in bed
+- Passive hamstring stretches
+- High-intensity static cycling
+x: The key home exercise is rising from and sitting down on a chair, first using the hands and then without them. Electrical stimulation has insufficient evidence and does not replace active exercise.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/rehabilitacion-tras-una-fractura-de-cadera/|ayuda inicial más segura
+Q: Respecto a las ayudas técnicas para la marcha tras una fractura de cadera, ¿cuál es la secuencia habitual?
+= Andador al principio, luego dos bastones o muletas y después un bastón en la mano contraria a la cadera operada
+- Bastón desde el primer día en la mano del lado operado
+- Silla de ruedas durante el primer mes y después marcha sin ayudas
+- Dos muletas con carga parcial y retirada brusca a las seis semanas
+X: El andador es la ayuda inicial más segura; luego se pasa a dos bastones o muletas y a un bastón en la mano contraria a la cadera operada. Retirar el andador demasiado pronto o mantenerlo indefinidamente por miedo son errores frecuentes.
+q: Regarding walking aids after a hip fracture, what is the usual sequence?
+= A walking frame at first, then two sticks or crutches, and then one stick in the hand opposite the operated hip
+- A stick from day one in the hand on the operated side
+- A wheelchair for the first month and then walking without aids
+- Two crutches with partial weight-bearing, stopped abruptly at six weeks
+x: The walking frame is the safest initial aid; the patient then progresses to two sticks or crutches and to one stick in the hand opposite the operated hip. Removing the frame too soon or keeping it indefinitely out of fear are common mistakes.
+
+@fracturas-urgencias|est|urgencias/dolor-de-espalda-con-senales-de-alarma/|silla de montar
+Q: Varón de 45 años con lumbociática bilateral de cuatro días que refiere dificultad nueva para orinar y que no nota el papel higiénico al limpiarse. ¿Qué debe hacerse?
+= Remitir de inmediato a urgencias hospitalarias para resonancia lumbar urgente
+- Pautar analgesia y revisar en una semana
+- Solicitar una resonancia preferente en las próximas semanas
+- Derivar a fisioterapia para ejercicios de suelo pélvico
+X: La alteración nueva de la micción con anestesia en silla de montar y ciática bilateral sugiere síndrome de cola de caballo: derivación urgente inmediata con resonancia en cualquier momento del día. Operar antes de la retención urinaria mejora la recuperación de la vejiga.
+q: A 45-year-old man with four days of bilateral sciatica reports new difficulty passing urine and cannot feel the toilet paper when wiping. What should be done?
+= Send him immediately to hospital A&E for an urgent lumbar MRI
+- Prescribe analgesia and review in a week
+- Request a priority MRI within the next few weeks
+- Refer to physiotherapy for pelvic floor exercises
+x: New urinary disturbance with saddle anaesthesia and bilateral sciatica suggests cauda equina syndrome: immediate urgent referral with MRI at any time of day. Operating before urinary retention develops improves bladder recovery.
+
+@fracturas-urgencias|est|urgencias/dolor-de-espalda-con-senales-de-alarma/|antecedente de cáncer
+Q: ¿Cuál es la bandera roja con más peso para sospechar metástasis vertebrales en una persona con dolor de espalda?
+= El antecedente de cáncer
+- La intensidad muy alta del dolor
+- La edad entre 30 y 40 años
+- El dolor que mejora con el movimiento
+X: Según la revisión de Downie, el antecedente de cáncer es la bandera roja con más peso para sospechar metástasis, que pueden aparecer años después de un cáncer de mama o próstata. La intensidad del dolor no distingue por sí sola una causa grave.
+q: What is the red flag that carries most weight for suspecting vertebral metastases in a person with back pain?
+= A history of cancer
+- Very severe pain intensity
+- Age between 30 and 40 years
+- Pain that improves with movement
+x: According to the Downie review, a history of cancer is the red flag with most weight for suspecting metastases, which may appear years after breast or prostate cancer. Pain intensity alone does not distinguish a serious cause.
+
+@fracturas-urgencias|est|urgencias/dolor-de-espalda-con-senales-de-alarma/|aneurisma de aorta
+Q: Varón de 72 años, fumador e hipertenso, con dolor lumbar brusco, intenso y desgarrador, palidez, sudor frío y mareo. ¿Cuál es la actuación correcta?
+= Llamar al 112 por sospecha de aneurisma de aorta fisurado o disección aórtica
+- Pautar antiinflamatorios por una lumbalgia mecánica aguda
+- Solicitar una radiografía lumbar preferente
+- Derivar a reumatología por dolor inflamatorio
+X: Un dolor brusco y desgarrador con mareo o sudoración en un hombre mayor fumador e hipertenso sugiere aneurisma de aorta o disección, una emergencia vital que requiere el 112. No es una lumbalgia mecánica.
+q: A 72-year-old man who smokes and has hypertension presents with sudden, severe, tearing low back pain, pallor, cold sweat and dizziness. What is the correct action?
+= Call 112 (the emergency number in Spain) for suspected leaking aortic aneurysm or aortic dissection
+- Prescribe anti-inflammatories for acute mechanical low back pain
+- Request a priority lumbar X-ray
+- Refer to rheumatology for inflammatory pain
+x: Sudden tearing pain with dizziness or sweating in an older male smoker with hypertension suggests an aortic aneurysm or dissection, a life-threatening emergency requiring 112. It is not mechanical back pain.
+
+@pruebas-tratamientos-farmacos|est|pruebas/densitometria-osea-y-frax/|se usa el Z-score
+Q: Mujer premenopáusica de 38 años con una densitometría hecha sin indicación clara. ¿Qué puntuación debe utilizarse para interpretarla?
+= El Z-score, comparando con personas de su misma edad y sexo
+- El T-score, con los mismos umbrales que en la posmenopausia
+- El FRAX sin densidad mineral ósea
+- El cambio mínimo significativo del aparato
+X: En niños, mujeres premenopáusicas y hombres menores de 50 años se usa el Z-score; diagnosticar «osteopenia» con el T-score en una mujer joven sin factores de riesgo genera ansiedad y tratamientos innecesarios.
+q: A 38-year-old premenopausal woman has had densitometry performed without a clear indication. Which score should be used to interpret it?
+= The Z-score, comparing her with people of the same age and sex
+- The T-score, with the same thresholds as after the menopause
+- FRAX without bone mineral density
+- The machine's least significant change
+x: In children, premenopausal women and men under 50 the Z-score is used; diagnosing "osteopenia" with a T-score in a young woman without risk factors causes anxiety and unnecessary treatment.
+
+@pruebas-tratamientos-farmacos|est|pruebas/densitometria-osea-y-frax/|la cadera suele ser más fiable
+Q: Una mujer de 79 años tiene artrosis lumbar avanzada y escoliosis. La densitometría da un T-score de −0,8 en la columna lumbar y de −2,7 en la cadera total. ¿Cómo debe interpretarse?
+= La columna está falsamente elevada por la artrosis; la cadera es más fiable y muestra osteoporosis
+- La densidad es normal porque la columna supera −1
+- Se promedian ambos valores y se informa como osteopenia
+- La discrepancia invalida la prueba y hay que repetirla en otro aparato
+X: La artrosis, los osteofitos y la escoliosis aumentan falsamente la DMO lumbar, por lo que en mayores de 65-70 años la cadera suele ser más fiable. La clasificación usa el valor más bajo, aquí −2,7.
+q: A 79-year-old woman has advanced lumbar osteoarthritis and scoliosis. Densitometry gives a T-score of −0.8 at the lumbar spine and −2.7 at the total hip. How should it be interpreted?
+= The spine is falsely raised by osteoarthritis; the hip is more reliable and shows osteoporosis
+- Density is normal because the spine is above −1
+- Both values are averaged and reported as osteopenia
+- The discrepancy invalidates the test and it must be repeated on another machine
+x: Osteoarthritis, osteophytes and scoliosis falsely raise lumbar BMD, so in people over 65-70 the hip is usually more reliable. Classification uses the lowest value, here −2.7.
+
+@pruebas-tratamientos-farmacos|est|pruebas/densitometria-osea-y-frax/|No tomes suplementos de calcio
+Q: ¿Qué indicación de preparación es correcta antes de una densitometría ósea por DXA?
+= No tomar suplementos de calcio el día de la prueba
+- Acudir en ayunas de al menos ocho horas
+- Suspender una semana antes toda la medicación habitual
+- Beber un litro de agua antes para llenar la vejiga
+X: No hace falta ayuno ni suspender la medicación, pero no deben tomarse suplementos de calcio el día de la prueba porque una pastilla en el intestino puede superponerse a la columna. También hay que avisar de contrastes baritados recientes.
+q: Which preparation instruction is correct before a DXA bone density scan?
+= Do not take calcium supplements on the day of the test
+- Fast for at least eight hours beforehand
+- Stop all regular medication one week before
+- Drink a litre of water beforehand to fill the bladder
+x: No fasting or stopping medication is needed, but calcium supplements should not be taken on the day because a tablet in the gut may overlap the spine. Recent barium contrast studies should also be reported.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-cadera/|acortada y girada
+Q: Varón de 70 años operado hace tres semanas de una prótesis total de cadera por vía posterior que, al agacharse a calzarse, nota un dolor intenso y queda con la pierna acortada y girada. ¿Qué debe sospecharse?
+= Luxación de la prótesis, que requiere urgencias hospitalarias
+- Trombosis venosa profunda
+- Aflojamiento aséptico tardío
+- Osificación heterotópica
+X: Una pierna acortada y girada con dolor intenso tras un movimiento sugiere luxación, más frecuente en los primeros meses y con el abordaje posterior; es motivo de derivación urgente. El aflojamiento es una causa tardía de fracaso.
+q: A 70-year-old man who had a total hip replacement via a posterior approach three weeks ago feels severe pain when bending down to put on his shoes, and his leg is left shortened and rotated. What should be suspected?
+= Dislocation of the prosthesis, requiring hospital A&E
+- Deep vein thrombosis
+- Late aseptic loosening
+- Heterotopic ossification
+x: A shortened, rotated leg with severe pain after a movement suggests dislocation, more frequent in the first months and with the posterior approach; urgent referral is needed. Loosening is a late cause of failure.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-cadera/|con no más que un bastón
+Q: Según la guía NICE de fractura de cadera, ¿a quién se debe ofrecer una prótesis total en lugar de una hemiartroplastia ante una fractura desplazada del cuello femoral?
+= A quien caminaba fuera de casa con no más que un bastón, sin deterioro cognitivo que lo impida y en condiciones médicas
+- A todas las personas mayores de 90 años
+- Solo a quienes viven en una residencia
+- A quienes tienen demencia avanzada para reducir luxaciones
+X: NICE recomienda prótesis total a quienes caminaban fuera de casa con no más que un bastón, sin deterioro cognitivo que lo impida y aptos médicamente; en el resto, hemiartroplastia, preferiblemente cementada.
+q: According to the NICE hip fracture guideline, who should be offered a total hip replacement rather than a hemiarthroplasty for a displaced femoral neck fracture?
+= Those who walked outdoors with no more than one stick, without cognitive impairment preventing it, and medically fit
+- Everyone over 90 years of age
+- Only care home residents
+- People with advanced dementia, to reduce dislocations
+x: NICE recommends total hip replacement for those who walked outdoors with no more than one stick, without cognitive impairment preventing it and medically fit; for the rest, a hemiarthroplasty, preferably cemented.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protesis-de-cadera/|nervio femorocutáneo
+Q: Una paciente nota adormecimiento en la cara anterolateral del muslo tras una prótesis de cadera por abordaje anterior directo. ¿Qué lesión es la más probable?
+= Lesión del nervio femorocutáneo
+- Lesión del nervio ciático
+- Lesión del nervio peroneo
+- Luxación posterior de la prótesis
+X: La lesión del nervio femorocutáneo, con adormecimiento del muslo, es un inconveniente característico del abordaje anterior directo. Las lesiones del ciático o del peroneo son raras y se relacionan con otros abordajes.
+q: A patient notices numbness over the anterolateral thigh after a hip replacement via the direct anterior approach. Which injury is most likely?
+= Injury to the lateral femoral cutaneous nerve
+- Sciatic nerve injury
+- Peroneal nerve injury
+- Posterior dislocation of the prosthesis
+x: Lateral femoral cutaneous nerve injury, causing thigh numbness, is a characteristic drawback of the direct anterior approach. Sciatic or peroneal nerve injuries are rare and associated with other approaches.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortogeriatria-el-anciano-con-fractura/|Atención compartida
+Q: ¿Qué modelo de atención ortogeriátrica es el más extendido y el que mejores resultados muestra?
+= La atención compartida, con traumatología y geriatría responsables a la vez desde el ingreso
+- La atención tradicional con interconsulta a medicina interna si surge un problema
+- El geriatra consultor que recomienda pero no lleva el caso
+- El ingreso directo en geriatría sin participación del traumatólogo
+X: En la atención compartida (co-gestión) ambos servicios son responsables desde el ingreso con protocolos comunes. En el modelo tradicional el geriatra llega tarde, cuando la complicación ya existe.
+q: Which orthogeriatric model of care is the most widespread and shows the best results?
+= Shared care, with orthopaedics and geriatrics jointly responsible from admission
+- Traditional care with a medical consultation if a problem arises
+- A consultant geriatrician who advises but does not manage the case
+- Direct admission to geriatrics without orthopaedic involvement
+x: In shared care (co-management) both services are responsible from admission with common protocols. In the traditional model the geriatrician arrives late, when the complication already exists.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortogeriatria-el-anciano-con-fractura/|no deben retrasar la intervención
+Q: Mujer de 89 años ingresada por fractura de cadera que toma aspirina por una cardiopatía isquémica. El anestesista propone esperar una semana para retirarla. ¿Qué es lo correcto?
+= Operar en las primeras 24-48 horas: los antiagregantes como la aspirina no deben retrasar la cirugía
+- Esperar siete días sin aspirina antes de operar
+- Pedir un ecocardiograma de rutina antes de fijar fecha
+- Optar por tratamiento conservador por la edad
+X: Las guías piden operar en las primeras 24-48 horas, y los antiagregantes no deben retrasar la intervención. Retrasar la cirugía por pruebas que no cambian la decisión y usar la edad como único criterio son errores frecuentes.
+q: An 89-year-old woman admitted with a hip fracture takes aspirin for ischaemic heart disease. The anaesthetist proposes waiting a week to stop it. What is correct?
+= Operate within 24-48 hours: antiplatelet drugs such as aspirin should not delay surgery
+- Wait seven days off aspirin before surgery
+- Request a routine echocardiogram before scheduling
+- Choose non-operative treatment because of her age
+x: Guidelines call for surgery within 24-48 hours, and antiplatelet drugs should not delay the operation. Delaying surgery for tests that do not change the decision and using age as the only criterion are common mistakes.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/ortogeriatria-el-anciano-con-fractura/|gafas y audífonos puestos
+Q: ¿Cuál de estas medidas de enfermería ayuda a prevenir el delirium en una persona mayor operada de una fractura de cadera?
+= Orientarla y mantener puestos las gafas y los audífonos, evitando sujeciones y sondas innecesarias
+- Mantener la habitación a oscuras de día para que descanse
+- Usar sujeción física nocturna para evitar caídas
+- Pautar benzodiacepinas de rutina para asegurar el sueño
+X: Las medidas eficaces son poco tecnológicas: orientar a la persona, gafas y audífonos puestos, evitar la sujeción física y las sondas innecesarias, buen control del dolor sin abuso de benzodiacepinas, sueño nocturno y presencia de la familia.
+q: Which of these nursing measures helps prevent delirium in an older person after hip fracture surgery?
+= Reorienting her and keeping her glasses and hearing aids on, avoiding restraints and unnecessary catheters
+- Keeping the room dark during the day so she can rest
+- Using physical restraint at night to prevent falls
+- Prescribing routine benzodiazepines to ensure sleep
+x: Effective measures are low-tech: reorientation, glasses and hearing aids on, avoiding physical restraint and unnecessary catheters, good pain control without overuse of benzodiazepines, night-time sleep and family presence.
+
+@pruebas-tratamientos-farmacos|est|farmacos/colagenasa-y-otros-farmacos-de-uso-local/|no está disponible en España
+Q: Un paciente con contractura de Dupuytren pregunta por la inyección de colagenasa. ¿Cuál es su situación en España según la ficha?
+= No está disponible, porque el titular dejó de comercializarla en la Unión Europea
+- Es el tratamiento de primera línea financiado en atención primaria
+- Solo se puede administrar en ensayos clínicos de fase 1
+- Está disponible pero contraindicada en la articulación metacarpofalángica
+X: El titular dejó de comercializarla en la Unión Europea por motivos comerciales, de modo que no está disponible en España; las alternativas son la aponeurotomía con aguja y la cirugía. Además, funciona mejor en la metacarpofalángica que en la interfalángica proximal.
+q: A patient with Dupuytren's contracture asks about collagenase injection. What is its status in Spain according to the article?
+= It is not available, because the marketing authorisation holder withdrew it from the European Union
+- It is the first-line treatment funded in primary care
+- It can only be given in phase 1 clinical trials
+- It is available but contraindicated at the metacarpophalangeal joint
+x: The holder stopped marketing it in the European Union for commercial reasons, so it is not available in Spain; alternatives are needle aponeurotomy and surgery. Moreover, it works better at the metacarpophalangeal than the proximal interphalangeal joint.
+
+@pruebas-tratamientos-farmacos|est|farmacos/colagenasa-y-otros-farmacos-de-uso-local/|siempre junto a fisioterapia
+Q: En un niño con parálisis cerebral y pie equino espástico, ¿cómo debe emplearse la toxina botulínica tipo A según las guías?
+= Siempre junto a fisioterapia, estiramientos y ortesis
+- Como tratamiento único, sin otras medidas
+- Solo después de la cirugía de alargamiento tendinoso
+- En inyección anual para un efecto permanente
+X: Las guías la recomiendan siempre junto a fisioterapia, estiramientos y ortesis, nunca sola. Su efecto es reversible y dura unos 3-4 meses, no es permanente.
+q: In a child with cerebral palsy and spastic equinus foot, how should botulinum toxin type A be used according to guidelines?
+= Always together with physiotherapy, stretching and orthoses
+- As the sole treatment, without other measures
+- Only after tendon-lengthening surgery
+- As an annual injection for a permanent effect
+x: Guidelines recommend it always alongside physiotherapy, stretching and orthoses, never alone. Its effect is reversible and lasts about 3-4 months, not permanent.
+
+@guias-historia|est|novedades/unidades-de-coordinacion-de-fracturas/|enfermera gestora de casos
+Q: ¿Qué profesional coordina casi siempre una unidad de coordinación de fracturas (Fracture Liaison Service)?
+= Una enfermera gestora de casos
+- El traumatólogo que operó la fractura
+- El médico de urgencias
+- El farmacéutico hospitalario
+X: Las unidades de coordinación de fracturas están coordinadas casi siempre por una enfermera gestora de casos, que identifica, estudia y sigue a las personas con fractura por fragilidad. Una limitación es que esa figura a menudo no tiene plaza estable.
+q: Which professional almost always coordinates a Fracture Liaison Service?
+= A nurse case manager
+- The orthopaedic surgeon who operated on the fracture
+- The emergency physician
+- The hospital pharmacist
+x: Fracture liaison services are almost always coordinated by a nurse case manager, who identifies, investigates and follows up people with fragility fractures. One limitation is that this role often lacks a permanent post.
+
+@guias-historia|est|novedades/unidades-de-coordinacion-de-fracturas/|Identificación, estudio e inicio
+Q: En la clasificación de Ganda (2013) de los modelos de prevención secundaria de fracturas, ¿qué caracteriza al modelo más eficaz (tipo A)?
+= Identifica, estudia e inicia el tratamiento dentro del propio servicio
+- Identifica la fractura y avisa al paciente y a su médico de familia
+- Se limita a la educación del paciente
+- Identifica y estudia, pero el tratamiento lo inicia el médico de familia
+X: El modelo A (identificación, estudio e inicio del tratamiento) fue el más eficaz; los que se limitan a informar al paciente o a su médico (tipos C y D) consiguen tasas de tratamiento mucho menores.
+q: In Ganda's classification (2013) of secondary fracture prevention models, what characterises the most effective model (type A)?
+= It identifies, investigates and starts treatment within the service itself
+- It identifies the fracture and notifies the patient and their GP
+- It is limited to patient education
+- It identifies and investigates, but treatment is started by the GP
+x: Model A (identification, investigation and initiation of treatment) was the most effective; those limited to informing the patient or their doctor (types C and D) achieve much lower treatment rates.
+
+@guias-historia|est|novedades/unidades-de-coordinacion-de-fracturas/|riesgo inminente
+Q: Mujer de 66 años que acaba de sufrir una fractura de muñeca al caer desde su propia altura. ¿Cuándo es máximo su riesgo de una nueva fractura?
+= En los primeros 1-2 años tras la fractura (riesgo inminente)
+- A partir de los diez años de la fractura
+- Solo cuando cumpla 80 años
+- El riesgo no cambia tras una primera fractura
+X: Tras una primera fractura el riesgo de otra se multiplica aproximadamente por dos y es máximo en los primeros 1-2 años, el llamado riesgo inminente. Por eso la fractura es una señal para actuar pronto.
+q: A 66-year-old woman has just sustained a wrist fracture after falling from standing height. When is her risk of a further fracture highest?
+= In the first 1-2 years after the fracture (imminent risk)
+- From ten years after the fracture
+- Only once she reaches 80
+- The risk does not change after a first fracture
+x: After a first fracture the risk of another roughly doubles and is highest in the first 1-2 years, the so-called imminent risk. That is why the fracture is a signal to act early.
+
+@guias-historia|est|personajes/robert-jones/|unión metafisodiafisaria
+Q: El epónimo «fractura de Jones», en honor a Robert Jones, se reserva hoy para una fractura del quinto metatarsiano. ¿En qué localización?
+= En la unión metafisodiafisaria de la base (zona 2)
+- En la avulsión de la apófisis estiloides (zona 1)
+- En la diáfisis distal, de trazo espiroideo
+- En el cuello, junto a la cabeza metatarsiana
+X: Hoy el epónimo se reserva para la fractura de la unión metafisodiafisaria (zona 2), con riesgo de retraso de consolidación por su pobre irrigación. La avulsión de la estiloides es mucho más benigna, y la espiroidea distal es la «fractura del bailarín».
+q: The eponym "Jones fracture", after Robert Jones, is now reserved for a fracture of the fifth metatarsal. At which site?
+= At the metaphyseal-diaphyseal junction of the base (zone 2)
+- At the avulsion of the styloid process (zone 1)
+- In the distal shaft, with a spiral pattern
+- At the neck, next to the metatarsal head
+x: The eponym is now reserved for the metaphyseal-diaphyseal junction fracture (zone 2), at risk of delayed union because of its poor blood supply. Styloid avulsion is far more benign, and the distal spiral fracture is the "dancer's fracture".
+
+@guias-historia|est|personajes/robert-jones/|en el frente, antes del traslado
+Q: ¿Cuál fue la principal aportación de Robert Jones al tratamiento de las fracturas abiertas de fémur en la Primera Guerra Mundial?
+= Impulsar que la férula de Thomas se aplicara en el frente, antes del traslado
+- Inventar la férula de Thomas
+- Introducir el enclavado intramedular
+- Generalizar la amputación precoz del miembro
+X: Jones logró que la férula de Thomas, diseñada por su tío Hugh Owen Thomas, se aplicara en el frente, antes del traslado, lo que redujo mucho la mortalidad. Atribuirle la invención de la férula es un mito.
+q: What was Robert Jones's main contribution to the treatment of open femoral fractures in the First World War?
+= Promoting the application of the Thomas splint at the front, before evacuation
+- Inventing the Thomas splint
+- Introducing intramedullary nailing
+- Making early amputation of the limb routine
+x: Jones ensured that the Thomas splint, designed by his uncle Hugh Owen Thomas, was applied at the front before transfer, greatly reducing mortality. Crediting him with inventing the splint is a myth.
+
+@guias-historia|est|preguntas-frecuentes/correr-desgasta-las-rodillas/|igual o menos artrosis
+Q: Un hombre de 45 años que corre tres veces por semana desde hace años, sin lesiones previas, pregunta si debe dejarlo porque «se le van a gastar las rodillas». ¿Qué se le responde según la evidencia?
+= Los corredores recreativos tienen igual o menos artrosis que los sedentarios, así que puede seguir corriendo
+- Debe dejar de correr, porque cada kilómetro desgasta el cartílago
+- Debe cambiar a una zapatilla específica tras un análisis de la pisada
+- Solo puede correr si se hace una resonancia anual
+X: Quienes corren por ocio tienen igual o menos artrosis de rodilla y cadera que quienes no hacen deporte, porque el cartílago se adapta a la carga. El análisis de la pisada comercial no ha demostrado prevenir lesiones.
+q: A 45-year-old man who has run three times a week for years, with no previous injuries, asks whether he should stop because "his knees will wear out". What is the evidence-based answer?
+= Recreational runners have the same or less osteoarthritis than sedentary people, so he can keep running
+- He should stop running, as every kilometre wears down the cartilage
+- He should switch to a specific shoe after a gait analysis
+- He may only run if he has an annual MRI
+x: Recreational runners have the same or less knee and hip osteoarthritis than people who do no sport, because cartilage adapts to load. Commercial gait analysis has not been shown to prevent injuries.
+
+@guias-historia|est|preguntas-frecuentes/correr-desgasta-las-rodillas/|no con los kilómetros acumulados
+Q: En la encuesta a varios miles de maratonianos de Hartwell y colaboradores (2024), ¿con qué NO se relacionó la artrosis?
+= Con los kilómetros acumulados
+- Con la edad
+- Con las lesiones o cirugías previas de rodilla
+- Con los antecedentes familiares
+X: La artrosis se relacionó con la edad, el peso, las lesiones o cirugías previas de rodilla y los antecedentes familiares, no con los kilómetros acumulados. Prevenir lesiones es más importante que limitar la distancia.
+q: In the survey of several thousand marathon runners by Hartwell and colleagues (2024), what was osteoarthritis NOT associated with?
+= Accumulated mileage
+- Age
+- Previous knee injuries or surgery
+- Family history
+x: Osteoarthritis was associated with age, weight, previous knee injuries or surgery and family history, not with accumulated kilometres. Preventing injuries matters more than limiting distance.

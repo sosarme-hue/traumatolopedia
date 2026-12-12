@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Traumatolopedia (parte 4 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote5/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/20-mochilas-pantallas-y-postura-en-ninos-y-adolescentes.md  → ref `anatomia/mochilas-pantallas-y-postura-en-ninos-y-adolescentes/`  → cat `anatomia-exploracion`  (Mochilas, pantallas y postura en niños y adolescentes)
+- src/es/sintomas/19-perdida-de-fuerza-en-un-brazo-o-una-pierna.md  → ref `sintomas/perdida-de-fuerza-en-un-brazo-o-una-pierna/`  → cat `fracturas-urgencias`  (Pérdida de fuerza en un brazo o una pierna)
+- src/es/lesiones/17-fractura-de-la-extremidad-distal-del-radio.md  → ref `lesiones/fractura-de-la-extremidad-distal-del-radio/`  → cat `hombro-codo-mano`  (Fractura de la extremidad distal del radio)
+- src/es/lesiones/37-fractura-de-rotula-y-rotura-del-aparato-extensor.md  → ref `lesiones/fractura-de-rotula-y-rotura-del-aparato-extensor/`  → cat `cadera-rodilla`  (Fractura de rótula y rotura del aparato extensor)
+- src/es/enfermedades/13-ganglion.md  → ref `enfermedades/ganglion/`  → cat `hombro-codo-mano`  (Ganglión (quiste sinovial))
+- src/es/enfermedades/33-dedos-en-garra-y-en-martillo.md  → ref `enfermedades/dedos-en-garra-y-en-martillo/`  → cat `tobillo-pie`  (Dedos en garra y en martillo)
+- src/es/columna/03-ciatica-y-radiculopatia-lumbar.md  → ref `columna/ciatica-y-radiculopatia-lumbar/`  → cat `columna`  (Ciática y radiculopatía lumbar)
+- src/es/infantil/05-piernas-arqueadas-y-rodillas-juntas.md  → ref `infantil/piernas-arqueadas-y-rodillas-juntas/`  → cat `infantil-deporte`  (Piernas arqueadas y rodillas juntas)
+- src/es/deporte/07-sindrome-compartimental-cronico-por-esfuerzo.md  → ref `deporte/sindrome-compartimental-cronico-por-esfuerzo/`  → cat `infantil-deporte`  (Síndrome compartimental crónico por esfuerzo)
+- src/es/fisioterapia-y-ortopedia/12-terapia-ocupacional.md  → ref `fisioterapia-y-ortopedia/terapia-ocupacional/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Terapia ocupacional)
+- src/es/urgencias/01-primeros-auxilios-ante-una-fractura-o-una-luxacion.md  → ref `urgencias/primeros-auxilios-ante-una-fractura-o-una-luxacion/`  → cat `fracturas-urgencias`  (Primeros auxilios ante una fractura o una luxación)
+- src/es/pruebas/07-reglas-de-ottawa-y-decision-de-pedir-radiografias.md  → ref `pruebas/reglas-de-ottawa-y-decision-de-pedir-radiografias/`  → cat `anatomia-exploracion`  (Reglas de Ottawa y decisión de pedir radiografías)
+- src/es/tratamientos/07-celulas-madre-y-terapias-biologicas-lo-que-se-sabe.md  → ref `tratamientos/celulas-madre-y-terapias-biologicas-lo-que-se-sabe/`  → cat `pruebas-tratamientos-farmacos`  (Células madre y terapias biológicas: lo que se sabe)
+- src/es/tratamientos/27-reparacion-del-cartilago-articular.md  → ref `tratamientos/reparacion-del-cartilago-articular/`  → cat `pruebas-tratamientos-farmacos`  (Reparación del cartílago articular)
+- src/es/farmacos/13-denosumab.md  → ref `farmacos/denosumab/`  → cat `pruebas-tratamientos-farmacos`  (Denosumab)
+- src/es/novedades/01-cirugia-robotica-en-protesis.md  → ref `novedades/cirugia-robotica-en-protesis/`  → cat `guias-historia`  (Cirugía robótica en prótesis)
+- src/es/historia/09-la-poliomielitis-y-la-ortopedia.md  → ref `historia/la-poliomielitis-y-la-ortopedia/`  → cat `guias-historia`  (La poliomielitis y la ortopedia)
+- src/es/personajes/20-mary-mcmillan.md  → ref `personajes/mary-mcmillan/`  → cat `guias-historia`  (Mary McMillan)
+- src/es/preguntas-frecuentes/18-que-diferencia-hay-entre-traumatologo-reumatologo-rehabilitador-y-fisioterapeuta.md  → ref `preguntas-frecuentes/que-diferencia-hay-entre-traumatologo-reumatologo-rehabilitador-y-fisioterapeuta/`  → cat `guias-historia`  (¿Qué diferencia hay entre traumatólogo, reumatólogo, rehabilitador y fisioterapeuta?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

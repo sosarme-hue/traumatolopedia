@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/anatomia-de-la-muneca-y-el-carpo/|viaja hacia el polo proximal
+Q: Varón de 24 años con una fractura del polo proximal del escafoides tras caer sobre la mano. ¿Qué explica su mayor riesgo de pseudoartrosis y necrosis?
+= El riego llega por el polo distal y la cresta dorsal y viaja de forma retrógrada
+- El escafoides es un sesamoideo sin aporte vascular propio en todo su recorrido
+- El riego llega por el polo proximal desde el ligamento escafosemilunar
+- La fila proximal recibe inserciones tendinosas que separan los fragmentos
+X: La irrigación del escafoides entra sobre todo por el polo distal y la cresta dorsal y avanza hacia el polo proximal de forma retrógrada, por lo que las fracturas proximales quedan desvascularizadas. El sesamoideo del carpo es el pisiforme, no el escafoides.
+q: A 24-year-old man has a fracture of the proximal pole of the scaphoid after falling on his hand. What explains its higher risk of non-union and necrosis?
+= The blood supply enters through the distal pole and dorsal ridge and travels retrogradely
+- The scaphoid is a sesamoid bone with no blood supply of its own along its length
+- The blood supply enters through the proximal pole from the scapholunate ligament
+- The proximal row receives tendon insertions that pull the fragments apart
+x: The scaphoid's blood supply enters mainly through the distal pole and dorsal ridge and runs towards the proximal pole retrogradely, so proximal fractures lose their blood supply. The sesamoid bone of the carpus is the pisiform, not the scaphoid.
+
+@anatomia-exploracion|est|anatomia/anatomia-de-la-muneca-y-el-carpo/|nace antes del túnel y pasa por encima
+Q: ¿Por qué en el síndrome del túnel carpiano la sensibilidad de la palma suele estar conservada?
+= Porque la rama cutánea palmar del mediano nace antes del túnel y pasa por encima
+- Porque la palma está inervada exclusivamente por la rama superficial del nervio radial
+- Porque el nervio mediano no atraviesa el túnel carpiano sino el canal de Guyon
+- Porque la compresión del túnel afecta solo a las fibras motoras del nervio mediano
+X: La rama cutánea palmar del mediano se origina proximal al túnel y discurre por encima del ligamento transverso del carpo, así que no se comprime. El canal de Guyon contiene el nervio y la arteria cubitales, no el mediano.
+q: Why is sensation over the palm usually preserved in carpal tunnel syndrome?
+= Because the palmar cutaneous branch of the median nerve arises before the tunnel and runs over it
+- Because the palm is supplied exclusively by the superficial branch of the radial nerve
+- Because the median nerve passes through Guyon's canal rather than the carpal tunnel
+- Because compression in the tunnel affects only the motor fibres of the median nerve
+x: The palmar cutaneous branch of the median nerve arises proximal to the tunnel and runs above the transverse carpal ligament, so it is not compressed. Guyon's canal contains the ulnar nerve and artery, not the median nerve.
+
+@fracturas-urgencias|est|sintomas/dolor-de-rodilla/|habitualmente por rotura del ligamento cruzado anterior
+Q: Mujer de 30 años que sufre un giro de rodilla esquiando con el pie fijo; la rodilla se hincha mucho en la primera hora. ¿Qué indica sobre todo esta hinchazón precoz?
+= Un hemartros, habitualmente por rotura del ligamento cruzado anterior
+- Un derrame sinovial reactivo típico de una rotura degenerativa de menisco
+- Una bursitis prerrotuliana por el impacto directo contra la nieve
+- Un quiste de Baker roto que diseca hacia la pantorrilla
+X: La hinchazón en las primeras 2 horas tras una lesión indica sangre en la articulación, habitualmente por rotura del cruzado anterior, luxación de rótula o fractura. El derrame reactivo de las lesiones de menisco aparece a lo largo de 12-24 horas.
+q: A 30-year-old woman twists her knee while skiing with her foot planted; the knee swells markedly within the first hour. What does this early swelling mainly indicate?
+= A haemarthrosis, usually due to rupture of the anterior cruciate ligament
+- A reactive synovial effusion typical of a degenerative meniscal tear
+- Prepatellar bursitis caused by direct impact against the snow
+- A ruptured Baker's cyst tracking down into the calf
+x: Swelling within the first 2 hours after an injury indicates blood in the joint, usually from an ACL rupture, patellar dislocation or fracture. The reactive effusion of meniscal injuries develops over 12-24 hours.
+
+@fracturas-urgencias|est|sintomas/dolor-de-rodilla/|regla de Ottawa de rodilla
+Q: Tras un traumatismo agudo de rodilla, ¿cuál de estos hallazgos indica radiografía según la regla de Ottawa?
+= Incapacidad para flexionar la rodilla 90 grados
+- Dolor a la palpación de la interlínea articular interna
+- Presencia de derrame con signo de la oleada positivo
+- Edad inferior a 18 años con práctica deportiva
+X: La regla de Ottawa indica radiografía si hay edad de 55 años o más, dolor aislado en la rótula, dolor en la cabeza del peroné, incapacidad para flexionar 90 grados o para cargar peso cuatro pasos. El dolor en la interlínea orienta a menisco, pero no forma parte de la regla.
+q: After acute knee trauma, which of these findings indicates an X-ray according to the Ottawa knee rule?
+= Inability to flex the knee to 90 degrees
+- Tenderness on palpation of the medial joint line
+- An effusion with a positive sweep test
+- Age under 18 years with sports participation
+x: The Ottawa rule indicates an X-ray for age 55 or over, isolated patellar tenderness, tenderness of the fibular head, inability to flex to 90 degrees or inability to bear weight for four steps. Joint-line tenderness suggests a meniscal lesion but is not part of the rule.
+
+@fracturas-urgencias|est|sintomas/dolor-de-rodilla/|explorar siempre la cadera
+Q: Chico de 13 años, en pleno estirón, que cojea y se queja de dolor en la rodilla desde hace tres semanas; la exploración de la rodilla es normal. ¿Qué es lo más importante a continuación?
+= Explorar la cadera, porque una epifisiólisis femoral proximal puede presentarse así
+- Pedir una resonancia de rodilla para descartar una rotura de menisco
+- Diagnosticar dolores de crecimiento y pautar reposo deportivo
+- Infiltrar la tuberosidad tibial por sospecha de Osgood-Schlatter
+X: En un niño o adolescente que cojea y se queja de la rodilla hay que explorar siempre la cadera: la epifisiólisis femoral proximal se presenta a menudo como dolor de rodilla o muslo y se diagnostica tarde. Los dolores de crecimiento son nocturnos, bilaterales y sin cojera.
+q: A 13-year-old boy in his growth spurt has been limping and complaining of knee pain for three weeks; examination of the knee is normal. What is most important next?
+= Examine the hip, because a slipped capital femoral epiphysis can present this way
+- Request a knee MRI to rule out a meniscal tear
+- Diagnose growing pains and advise rest from sport
+- Inject the tibial tuberosity for suspected Osgood-Schlatter disease
+x: In a child or adolescent who limps and complains of the knee, always examine the hip: a slipped capital femoral epiphysis often presents as knee or thigh pain and is diagnosed late. Growing pains are nocturnal, bilateral and without a limp.
+
+@hombro-codo-mano|est|lesiones/luxacion-de-hombro/|La axilar es esencial
+Q: Varón de 35 años con dolor de hombro tras una crisis convulsiva; mantiene el brazo en rotación interna y no puede girarlo hacia fuera. ¿Qué proyección radiográfica es esencial para no pasar por alto el diagnóstico?
+= La proyección axilar, para detectar una luxación posterior
+- La anteroposterior aislada, suficiente para cualquier luxación
+- La proyección de Judet, para valorar el reborde glenoideo
+- La proyección de entrada y salida, para la cabeza humeral
+X: La convulsión con el brazo bloqueado en rotación interna sugiere una luxación posterior, que se diagnostica tarde con frecuencia; la proyección axilar es esencial para no pasarla por alto. Una anteroposterior sola puede parecer casi normal.
+q: A 35-year-old man has shoulder pain after a seizure; he holds the arm in internal rotation and cannot turn it outwards. Which radiographic view is essential so as not to miss the diagnosis?
+= The axillary view, to detect a posterior dislocation
+- An isolated anteroposterior view, sufficient for any dislocation
+- The Judet view, to assess the glenoid rim
+- The inlet and outlet views, for the humeral head
+x: A seizure with the arm locked in internal rotation suggests a posterior dislocation, which is often diagnosed late; the axillary view is essential so as not to miss it. An AP view alone may look almost normal.
+
+@hombro-codo-mano|est|lesiones/luxacion-de-hombro/|no puede elevar el brazo
+Q: Mujer de 68 años a la que se redujo una luxación anterior de hombro hace 3 semanas; en la revisión en atención primaria no consigue elevar el brazo. ¿Cuál es la actitud correcta?
+= Derivar de forma preferente a traumatología con ecografía o resonancia por posible rotura del manguito
+- Atribuirlo al dolor y mantener el cabestrillo tres semanas más
+- Indicar inmovilización en rotación externa para que cicatrice el labrum
+- Derivar urgentemente para reparación de Bankart por recidiva inminente
+X: En mayores de 40 años que no elevan el brazo a las 2-3 semanas hay que descartar una rotura del manguito rotador, cuya reparación precoz mejora los resultados. Prolongar el cabestrillo en mayores favorece la rigidez y no está indicado.
+q: A 68-year-old woman had an anterior shoulder dislocation reduced 3 weeks ago; at her GP review she cannot elevate her arm. What is the correct approach?
+= Make a priority referral to orthopaedics with ultrasound or MRI for a possible rotator cuff tear
+- Attribute it to pain and keep the sling on for three more weeks
+- Prescribe immobilisation in external rotation so that the labrum heals
+- Refer as an emergency for Bankart repair because recurrence is imminent
+x: In people over 40 who cannot elevate the arm at 2-3 weeks, a rotator cuff tear must be ruled out, as early repair improves results. Prolonging the sling in older people promotes stiffness and is not indicated.
+
+@hombro-codo-mano|fis|lesiones/luxacion-de-hombro/|pruebas funcionales normales y confianza
+Q: Un jugador de balonmano de 22 años sigue tratamiento conservador tras una luxación anterior. ¿Qué criterio permite pasar de la fase de fuerza y control a la vuelta al deporte?
+= Movilidad completa, fuerza al menos del 90 % del otro lado, pruebas funcionales normales y confianza
+- Haber cumplido 3 semanas de cabestrillo sin episodios de dolor nocturno
+- Rotación externa forzada indolora aunque persista la sensación de aprensión
+- Ausencia de dolor en reposo, sin necesidad de valorar la fuerza de los rotadores
+X: La vuelta al deporte exige movilidad completa, fuerza al menos del 90 % del lado sano, pruebas funcionales normales y confianza. La aprensión persistente impide progresar incluso en fases previas.
+q: A 22-year-old handball player is undergoing conservative treatment after an anterior dislocation. Which criterion allows progression from the strength and control phase to return to sport?
+= Full range of motion, strength at least 90% of the other side, normal functional tests and confidence
+- Having completed 3 weeks in a sling without episodes of night pain
+- Painless forced external rotation even if apprehension persists
+- Absence of pain at rest, without needing to assess rotator strength
+x: Return to sport requires full range of motion, strength at least 90% of the healthy side, normal functional tests and confidence. Persistent apprehension prevents progression even in earlier phases.
+
+@cadera-rodilla|est|lesiones/fracturas-de-pelvis-y-acetabulo/|muestra fracturas del sacro que la radiografía no ve
+Q: Mujer de 82 años con osteoporosis que se cae en casa y presenta dolor de ingle y dificultad para caminar; la radiografía muestra una fractura de ramas púbicas aparentemente aislada. ¿Qué prueba está indicada?
+= Una TC, porque muestra fracturas del sacro que la radiografía no ve
+- Una gammagrafía ósea, porque la TC no detecta fracturas por insuficiencia
+- Ninguna, porque las fracturas de ramas aisladas no cambian el manejo
+- Una ecografía de cadera, para descartar un derrame articular
+X: Si el anillo pélvico se rompe en un punto casi siempre lo hace en otro, y la TC es imprescindible en la persona mayor porque muestra fracturas del sacro invisibles en la radiografía. La lesión posterior asociada cambia el pronóstico y puede requerir fijación.
+q: An 82-year-old woman with osteoporosis falls at home and has groin pain and difficulty walking; the X-ray shows an apparently isolated pubic rami fracture. Which test is indicated?
+= A CT scan, because it shows sacral fractures that the X-ray does not
+- A bone scan, because CT does not detect insufficiency fractures
+- None, because isolated rami fractures do not change management
+- A hip ultrasound, to rule out a joint effusion
+x: If the pelvic ring breaks in one place it almost always breaks in another, and CT is essential in older people because it shows sacral fractures invisible on X-ray. An associated posterior injury changes the prognosis and may require fixation.
+
+@cadera-rodilla|est|lesiones/fracturas-de-pelvis-y-acetabulo/|a la altura de los trocánteres mayores
+Q: En un politraumatizado con sospecha de fractura pélvica inestable y signos de shock, ¿cuál es la actuación correcta sobre la pelvis?
+= Colocar un cinturón pélvico a la altura de los trocánteres mayores
+- Comprimir repetidamente las crestas iliacas para comprobar la estabilidad
+- Sondar la vejiga de inmediato aunque haya sangre en el meato uretral
+- Colocar el cinturón pélvico a la altura de las crestas iliacas
+X: Ante una sospecha de fractura pélvica inestable se coloca un cinturón pélvico a la altura de los trocánteres mayores, sin maniobras repetidas de compresión, que pueden aumentar el sangrado. Si hay sangre en el meato no se sonda la vejiga a ciegas.
+q: In a polytrauma patient with a suspected unstable pelvic fracture and signs of shock, what is the correct action regarding the pelvis?
+= Apply a pelvic binder at the level of the greater trochanters
+- Repeatedly compress the iliac crests to check stability
+- Catheterise the bladder immediately even if there is blood at the urethral meatus
+- Apply the pelvic binder at the level of the iliac crests
+x: When an unstable pelvic fracture is suspected, a pelvic binder is applied at the level of the greater trochanters, without repeated compression manoeuvres, which can increase bleeding. If there is blood at the meatus, the bladder is not catheterised blindly.
+
+@cadera-rodilla|fis|lesiones/fracturas-de-pelvis-y-acetabulo/|Sentarse y levantarse en las primeras 24-48 horas
+Q: Mujer de 79 años con una fractura estable de ramas púbicas (FFP I) tratada sin cirugía. ¿Qué pauta de movilización es la adecuada en la primera fase?
+= Sentarse y levantarse en las primeras 24-48 horas y caminar con andador con carga según tolerancia
+- Reposo en cama durante tres semanas hasta que aparezca callo en la radiografía
+- Descarga completa con dos muletas durante seis semanas antes de apoyar
+- Iniciar carrera suave y saltos en cuanto desaparezca el dolor en reposo
+X: En las fracturas estables y en la mayoría de las de la persona mayor, levantarse pronto es más seguro: sentarse y levantarse en 24-48 horas y caminar con andador con carga según tolerancia. El reposo prolongado en cama es un mito que favorece complicaciones.
+q: A 79-year-old woman with a stable pubic rami fracture (FFP I) is treated without surgery. What mobilisation plan is appropriate in the first phase?
+= Sitting up and standing within the first 24-48 hours and walking with a frame, weight-bearing as tolerated
+- Bed rest for three weeks until callus appears on the X-ray
+- Non-weight-bearing with two crutches for six weeks before loading
+- Starting gentle running and jumping as soon as pain at rest disappears
+x: In stable fractures and in most fractures in older people, getting up early is safer: sitting and standing within 24-48 hours and walking with a frame, weight-bearing as tolerated. Prolonged bed rest is a myth that promotes complications.
+
+@hombro-codo-mano|est|enfermedades/tendinitis-calcificante-del-hombro/|Calcificante: reabsorción
+Q: Mujer de 45 años con dolor de hombro brusco e insoportable desde ayer, que sujeta el brazo pegado al cuerpo y tiene febrícula; la radiografía muestra un depósito nuboso y mal definido en el supraespinoso. ¿En qué fase de Uhthoff se encuentra probablemente?
+= Fase calcificante de reabsorción
+- Fase precalcificante
+- Fase calcificante de formación
+- Fase calcificante de reposo
+X: En la fase de reabsorción, células inflamatorias y vasos invaden el depósito, que se vuelve pastoso, y aparece un dolor agudo muy intenso, a veces con febrícula; el aspecto nuboso (tipo III de Gärtner) indica reabsorción. La fase de reposo da molestias mecánicas, no una crisis aguda.
+q: A 45-year-old woman has had sudden, unbearable shoulder pain since yesterday; she holds her arm against her body and has a low-grade fever. The X-ray shows a cloudy, ill-defined deposit in the supraspinatus. Which Uhthoff phase is she probably in?
+= Calcific phase, resorptive stage
+- Precalcific phase
+- Calcific phase, formative stage
+- Calcific phase, resting stage
+x: In the resorptive stage, inflammatory cells and vessels invade the deposit, which becomes paste-like, causing very intense acute pain, sometimes with low-grade fever; the cloudy appearance (Gärtner type III) indicates resorption. The resting stage causes mechanical discomfort, not an acute crisis.
+
+@hombro-codo-mano|est|enfermedades/tendinitis-calcificante-del-hombro/|No precisa derivación ni tratamiento
+Q: En una radiografía de tórax hecha por otro motivo se descubre una calcificación en el manguito rotador de un hombro que no duele. ¿Qué actitud es la correcta?
+= No precisa derivación ni tratamiento
+- Lavado ecoguiado preventivo antes de que aparezca dolor
+- Ondas de choque de alta energía para evitar la crisis aguda
+- Infiltración subacromial de corticoide y control radiológico
+X: Una calcificación sin síntomas hallada por casualidad no necesita tratamiento ni derivación, y muchas se reabsorben solas. Tratar una calcificación asintomática figura entre lo que no hay que hacer.
+q: A chest X-ray taken for another reason reveals a calcification in the rotator cuff of a shoulder that is not painful. What is the correct approach?
+= No referral or treatment is needed
+- Preventive ultrasound-guided lavage before pain develops
+- High-energy shockwave therapy to prevent an acute crisis
+- Subacromial corticosteroid injection and radiological follow-up
+x: An asymptomatic calcification found incidentally needs neither treatment nor referral, and many resorb spontaneously. Treating an asymptomatic calcification is listed among the things not to do.
+
+@hombro-codo-mano|fis|enfermedades/tendinitis-calcificante-del-hombro/|El dolor permite dormir y mover el brazo
+Q: En la fase aguda de la rehabilitación de una crisis de tendinitis calcificante, ¿qué ejercicios se indican y qué criterio permite avanzar?
+= Pendulares suaves y movilidad asistida dentro del dolor; avanzar cuando el dolor permite dormir y mover el brazo
+- Rotaciones con banda elástica y remos; avanzar cuando la fuerza es similar al otro lado
+- Cabestrillo continuo sin mover el hombro; avanzar cuando desaparezca la calcificación
+- Trabajo por encima de la cabeza y gestos deportivos; avanzar cuando tolere carga completa
+X: En los días 0-14 se buscan calmar el dolor y evitar la rigidez con pendulares suaves y movilidad asistida, manteniendo activos codo, muñeca y mano; se avanza cuando el dolor deja dormir y mover el brazo. Las bandas elásticas corresponden a la fase de fuerza progresiva, y el cabestrillo prolongado se evita.
+q: In the acute phase of rehabilitation after a calcific tendinitis crisis, which exercises are indicated and which criterion allows progression?
+= Gentle pendulum exercises and assisted movement within pain; progress when pain allows sleep and arm movement
+- Resistance-band rotations and rows; progress when strength is similar to the other side
+- Continuous sling without moving the shoulder; progress when the calcification disappears
+- Overhead work and sport-specific movements; progress when full load is tolerated
+x: In days 0-14 the aims are to settle pain and avoid stiffness with gentle pendulum exercises and assisted movement, keeping the elbow, wrist and hand active; progression comes when pain allows sleep and arm movement. Resistance bands belong to the progressive strengthening phase, and prolonged sling use is avoided.
+
+@cadera-rodilla|est|enfermedades/dolor-femororrotuliano/|no pide imagen de rutina
+Q: Chica de 17 años, corredora, con dolor difuso alrededor de la rótula al bajar escaleras y tras ver una película sentada; no hay derrame, bloqueos ni traumatismo previo. ¿Cuál es el manejo inicial adecuado en atención primaria?
+= Diagnóstico clínico sin imagen, educación, ajuste de la carga y ejercicio de cadera y rodilla
+- Resonancia magnética para valorar la condromalacia rotuliana
+- Radiografía axial de rótula y reposo deportivo absoluto durante tres meses
+- Derivación a traumatología para liberación artroscópica del retináculo lateral
+X: El dolor femororrotuliano es un diagnóstico clínico: el médico de familia no pide imagen de rutina, explica el problema y pauta carga y ejercicio. La cirugía no está indicada y la resonancia puede mostrar lesiones de cartílago también presentes en personas sin dolor.
+q: A 17-year-old female runner has diffuse pain around the kneecap when going downstairs and after sitting through a film; there is no effusion, locking or previous trauma. What is the appropriate initial management in primary care?
+= Clinical diagnosis without imaging, education, load adjustment and hip and knee exercise
+- MRI to assess chondromalacia patellae
+- A skyline patellar X-ray and complete rest from sport for three months
+- Referral to orthopaedics for arthroscopic lateral retinacular release
+x: Patellofemoral pain is a clinical diagnosis: the GP does not request routine imaging, explains the problem and prescribes load management and exercise. Surgery is not indicated, and MRI may show cartilage lesions that are also present in pain-free people.
+
+@cadera-rodilla|est|enfermedades/dolor-femororrotuliano/|es dolorosa en muchas rodillas sanas
+Q: Según la ficha, ¿qué ocurre con la prueba de Clarke en la valoración del dolor femororrotuliano?
+= No se recomienda porque es dolorosa en muchas rodillas sanas y tiene poco valor diagnóstico
+- Es la prueba de referencia, con mayor sensibilidad que la sentadilla
+- Solo es fiable si se acompaña de una resonancia que muestre condromalacia
+- Se recomienda como único criterio para indicar fisioterapia supervisada
+X: La prueba de Clarke no se recomienda: duele en muchas rodillas sanas y aporta poco. La guía JOSPT basa el diagnóstico en el dolor anterior reproducido con una sentadilla, que tiene buena sensibilidad.
+q: According to the article, what is the status of Clarke's test in assessing patellofemoral pain?
+= It is not recommended because it is painful in many healthy knees and has little diagnostic value
+- It is the reference test, with greater sensitivity than the squat
+- It is reliable only if accompanied by an MRI showing chondromalacia
+- It is recommended as the sole criterion for supervised physiotherapy
+x: Clarke's test is not recommended: it is painful in many healthy knees and adds little. The JOSPT guideline bases the diagnosis on anterior pain reproduced by a squat, which has good sensitivity.
+
+@cadera-rodilla|fis|enfermedades/dolor-femororrotuliano/|Combinar fortalecimiento de cadera y de rodilla
+Q: ¿Cómo debe plantearse el programa de ejercicio en una persona con dolor femororrotuliano?
+= Combinar fortalecimiento de cadera y de rodilla durante al menos 6 semanas, con carga progresiva
+- Estiramientos aislados del cuádriceps a diario durante dos semanas
+- Electroterapia y ultrasonidos antes de iniciar cualquier ejercicio con carga
+- Evitar las sentadillas por completo porque dañan el cartílago rotuliano
+X: Lo más recomendado es combinar fortalecimiento de cadera y rodilla, con un mínimo de 6 semanas y 2-3 sesiones semanales; muchas personas necesitan 12 semanas o más. Las sentadillas bien dosificadas forman parte del tratamiento, y la electroterapia no se recomienda.
+q: How should the exercise programme be designed for a person with patellofemoral pain?
+= Combine hip and knee strengthening for at least 6 weeks, with progressive loading
+- Isolated quadriceps stretching every day for two weeks
+- Electrotherapy and ultrasound before starting any loaded exercise
+- Avoid squats completely because they damage the patellar cartilage
+x: The most recommended approach is to combine hip and knee strengthening for at least 6 weeks, 2-3 sessions a week; many people need 12 weeks or more. Well-dosed squats are part of treatment, and electrotherapy is not recommended.
+
+@hueso-infeccion-tumores|est|enfermedades/artritis-septica/|No iniciar antibióticos antes de la artrocentesis
+Q: Varón de 74 años con gota conocida que consulta en su centro de salud por una rodilla caliente, hinchada y muy dolorosa desde hace un día, sin fiebre. ¿Cuál es la actitud correcta?
+= Derivar a urgencias el mismo día para artrocentesis, sin iniciar antes antibióticos
+- Tratar como una crisis de gota, ya que la ausencia de fiebre descarta infección
+- Infiltrar corticoide intraarticular para aliviar rápidamente el dolor
+- Iniciar un antibiótico oral y revisar en una semana
+X: Una monoartritis aguda caliente debe considerarse séptica hasta que se demuestre lo contrario, aunque haya gota conocida o no haya fiebre; no se inician antibióticos antes de la artrocentesis porque negativizan los cultivos. Infiltrar corticoide sin descartar infección está contraindicado.
+q: A 74-year-old man with known gout attends his health centre with a hot, swollen, very painful knee for one day, without fever. What is the correct approach?
+= Refer to A&E the same day for arthrocentesis, without starting antibiotics beforehand
+- Treat it as a gout attack, since the absence of fever rules out infection
+- Inject intra-articular corticosteroid to relieve the pain quickly
+- Start an oral antibiotic and review in a week
+x: An acute hot monoarthritis must be considered septic until proven otherwise, even with known gout or no fever; antibiotics are not started before arthrocentesis because they render cultures negative. Injecting corticosteroid without ruling out infection is contraindicated.
+
+@hueso-infeccion-tumores|est|enfermedades/artritis-septica/|La presencia de cristales no descarta la infección
+Q: En el líquido sinovial de una rodilla caliente se observan cristales de pirofosfato. ¿Cómo debe interpretarse?
+= La presencia de cristales no descarta la infección, que puede coexistir
+- Confirma una pseudogota y permite descartar la artritis séptica
+- Obliga a suspender el cultivo del líquido por innecesario
+- Indica que el recuento de leucocitos carece de valor diagnóstico
+X: Gota o pseudogota e infección pueden coexistir, por lo que hallar cristales no excluye una artritis séptica; el Gram y el cultivo siguen siendo necesarios. Descartar la infección por ver cristales es el error más tentador.
+q: Calcium pyrophosphate crystals are seen in the synovial fluid of a hot knee. How should this be interpreted?
+= The presence of crystals does not rule out infection, which may coexist
+- It confirms pseudogout and rules out septic arthritis
+- It means the fluid culture should be cancelled as unnecessary
+- It indicates that the leucocyte count has no diagnostic value
+x: Gout or pseudogout and infection can coexist, so finding crystals does not exclude septic arthritis; Gram stain and culture are still needed. Ruling out infection because crystals are present is the most tempting error.
+
+@hueso-infeccion-tumores|est|enfermedades/artritis-septica/|por el riesgo para la cabeza femoral
+Q: ¿En qué articulación se prefiere la artrotomía para drenar una artritis séptica del adulto, y por qué?
+= En la cadera, por el riesgo para la cabeza femoral
+- En la rodilla, porque las punciones repetidas están contraindicadas
+- En la muñeca, porque no admite lavado artroscópico
+- En el tobillo, porque el cultivo del líquido rinde poco
+X: La artrotomía se indica en la cadera por el riesgo para el riego de la cabeza femoral, en casos avanzados, con osteomielitis asociada o tras fracaso de la artroscopia. En rodilla, muñeca y tobillo pueden bastar las artrocentesis repetidas si el drenaje es eficaz.
+q: In which joint is arthrotomy preferred to drain septic arthritis in adults, and why?
+= In the hip, because of the risk to the femoral head
+- In the knee, because repeated aspirations are contraindicated
+- In the wrist, because it does not allow arthroscopic washout
+- In the ankle, because fluid culture has a low yield
+x: Arthrotomy is indicated in the hip because of the risk to the femoral head's blood supply, in advanced cases, with associated osteomyelitis or after failed arthroscopy. In the knee, wrist and ankle, repeated aspirations may suffice if drainage is effective.
+
+@columna|est|columna/hipercifosis-y-enfermedad-de-scheuermann/|al menos tres vértebras consecutivas acuñadas 5° o más
+Q: Chico de 14 años, alto para su edad, con espalda «cargada» que no se corrige al extender la espalda y una angulación brusca en el test de Adams visto de perfil. ¿Qué hallazgo radiológico confirma la enfermedad de Scheuermann según el criterio clásico de Sørensen?
+= Al menos tres vértebras consecutivas acuñadas 5° o más
+- Una única vértebra aplastada con antecedente de traumatismo
+- Vértebras normales con una curva que se corrige en hiperextensión
+- Una vértebra plana aislada con dolor nocturno que cede con AINE
+X: El criterio de Sørensen exige al menos tres vértebras consecutivas acuñadas 5° o más, a menudo con nódulos de Schmorl. En la cifosis postural las vértebras son normales y la curva es flexible; una única vértebra aplastada orienta a fractura.
+q: A 14-year-old boy, tall for his age, has a round back that does not correct on extension and a sharp angulation on the Adams test viewed from the side. Which radiological finding confirms Scheuermann's disease according to Sørensen's classic criterion?
+= At least three consecutive vertebrae wedged by 5° or more
+- A single collapsed vertebra with a history of trauma
+- Normal vertebrae with a curve that corrects in hyperextension
+- An isolated vertebra plana with night pain relieved by NSAIDs
+x: Sørensen's criterion requires at least three consecutive vertebrae wedged by 5° or more, often with Schmorl's nodes. In postural kyphosis the vertebrae are normal and the curve is flexible; a single collapsed vertebra suggests a fracture.
+
+@columna|est|columna/hipercifosis-y-enfermedad-de-scheuermann/|No sirve en la cifosis postural ni en el adulto
+Q: ¿En qué situación se plantea el corsé en la hipercifosis?
+= En la enfermedad de Scheuermann con crecimiento pendiente y curva moderada
+- En la cifosis postural flexible del adolescente para corregir el hábito
+- En la hipercifosis del adulto mayor para frenar su progresión
+- En cualquier curva superior a 30° independientemente de la edad
+X: El corsé se usa en el Scheuermann con crecimiento pendiente (en general Risser 0-3) y curvas moderadas de unos 50-75°, porque puede corregir parte del acuñamiento mientras la vértebra crece. No sirve en la cifosis postural ni en el adulto.
+q: In which situation is bracing considered in hyperkyphosis?
+= In Scheuermann's disease with growth remaining and a moderate curve
+- In flexible postural kyphosis in adolescents to correct the habit
+- In hyperkyphosis of older adults to halt its progression
+- In any curve over 30° regardless of age
+x: Bracing is used in Scheuermann's disease with growth remaining (generally Risser 0-3) and moderate curves of about 50-75°, because it can partly correct the wedging while the vertebra grows. It is not useful in postural kyphosis or in adults.
+
+@infantil-deporte|est|infantil/osteomielitis-y-artritis-septica-en-el-nino/|criterios de Kocher
+Q: Para distinguir la artritis séptica de cadera de la sinovitis transitoria se usan los criterios de Kocher. ¿Cuál de estos datos forma parte de ellos?
+= VSG mayor de 40 mm/h
+- Edad menor de 12 meses
+- Radiografía con reacción perióstica
+- Dolor nocturno de más de dos semanas
+X: Los criterios de Kocher son no apoyar la pierna, fiebre mayor de 38,5 °C, VSG mayor de 40 mm/h y leucocitos por encima de 12.000/mm³. La radiografía es normal al principio, y los cambios óseos tardan 10-14 días.
+q: Kocher's criteria are used to distinguish septic arthritis of the hip from transient synovitis. Which of these is one of them?
+= ESR greater than 40 mm/h
+- Age under 12 months
+- An X-ray showing periosteal reaction
+- Night pain lasting more than two weeks
+x: Kocher's criteria are non-weight-bearing, fever above 38.5 °C, ESR above 40 mm/h and white cell count above 12,000/mm³. The X-ray is normal at first, and bone changes take 10-14 days to appear.
+
+@infantil-deporte|est|infantil/osteomielitis-y-artritis-septica-en-el-nino/|no crece bien en los cultivos habituales
+Q: Niña de 2 años con artritis de rodilla, febrícula y análisis casi normales; el cultivo del líquido articular es negativo. ¿Qué germen se sospecha y cómo se identifica mejor?
+= Kingella kingae, mediante PCR en el líquido articular o en la garganta
+- Salmonella, mediante hemocultivos seriados durante una semana
+- Pseudomonas, mediante cultivo de una herida en la planta del pie
+- Staphylococcus aureus resistente, mediante biopsia ósea abierta
+X: Kingella kingae es la causa más frecuente en niños pequeños, produce infecciones más leves con poca fiebre y análisis casi normales y no crece bien en los cultivos habituales, por lo que se identifica con PCR. Salmonella se asocia a la drepanocitosis.
+q: A 2-year-old girl has knee arthritis, low-grade fever and almost normal blood tests; the joint fluid culture is negative. Which organism is suspected and how is it best identified?
+= Kingella kingae, by PCR on joint fluid or a throat sample
+- Salmonella, by serial blood cultures over a week
+- Pseudomonas, by culture of a wound on the sole of the foot
+- Resistant Staphylococcus aureus, by open bone biopsy
+x: Kingella kingae is the most common cause in young children, produces milder infections with little fever and almost normal tests, and does not grow well in standard cultures, so it is identified by PCR. Salmonella is associated with sickle cell disease.
+
+@infantil-deporte|est|infantil/osteomielitis-y-artritis-septica-en-el-nino/|sospechar la infección y enviar al hospital sin demora
+Q: Niño de 6 años con fiebre de 38,8 °C que desde ayer cojea y no quiere apoyar la pierna derecha. ¿Qué debe hacer el pediatra de atención primaria?
+= Enviarlo a urgencias hospitalarias el mismo día sin iniciar antibióticos orales
+- Pautar ibuprofeno y reevaluar en 48 horas como posible sinovitis transitoria
+- Iniciar un antibiótico oral en casa y pedir una radiografía ambulatoria
+- Inmovilizar la pierna con una férula y citar en traumatología en una semana
+X: El papel de atención primaria es sospechar la infección y enviar al hospital sin demora; dar antibióticos o antiinflamatorios «para ver cómo evoluciona» puede enmascarar los síntomas y retrasar el diagnóstico. Atribuir una cojera febril a una sinovitis sin descartar infección es un error.
+q: A 6-year-old boy with a temperature of 38.8 °C has been limping since yesterday and will not bear weight on his right leg. What should the primary care paediatrician do?
+= Send him to hospital A&E the same day without starting oral antibiotics
+- Prescribe ibuprofen and reassess in 48 hours as possible transient synovitis
+- Start an oral antibiotic at home and request an outpatient X-ray
+- Immobilise the leg in a splint and book an orthopaedic appointment in a week
+x: The role of primary care is to suspect infection and send the child to hospital without delay; giving antibiotics or anti-inflammatories "to see how it goes" can mask symptoms and delay diagnosis. Attributing a febrile limp to synovitis without ruling out infection is an error.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/medicina-fisica-y-rehabilitacion-el-medico-rehabilitador/|el día siguiente a la cirugía
+Q: Mujer de 84 años operada ayer de una fractura de cadera. Según la guía NICE citada en la ficha, ¿cuándo debe valorarla fisioterapia y movilizarla?
+= El día siguiente a la cirugía
+- Cuando se retiren los puntos de la herida
+- Tras dos semanas de reposo en cama
+- Cuando la radiografía muestre consolidación
+X: La guía NICE CG124 recomienda que la persona operada de fractura de cadera sea valorada por fisioterapia y movilizada el día siguiente a la cirugía, dentro de un modelo ortogeriátrico coordinado. Esperar a la consolidación o al reposo prolongado favorece las complicaciones de la inmovilidad.
+q: An 84-year-old woman had surgery for a hip fracture yesterday. According to the NICE guideline cited in the article, when should physiotherapy assess and mobilise her?
+= The day after surgery
+- When the wound sutures are removed
+- After two weeks of bed rest
+- When the X-ray shows union
+x: NICE CG124 recommends that people operated on for hip fracture are assessed by physiotherapy and mobilised the day after surgery, within a coordinated orthogeriatric model. Waiting for union or prolonged rest promotes the complications of immobility.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/medicina-fisica-y-rehabilitacion-el-medico-rehabilitador/|Marcha segura con o sin ayuda
+Q: Un paciente sigue rehabilitación intensiva en una unidad de media estancia tras un ictus. ¿Qué criterio permite pasar de esta etapa subaguda a la ambulatoria?
+= Marcha segura con o sin ayuda y un Barthel suficiente para volver a casa con apoyos
+- Haber completado un número fijo de sesiones, independientemente de la función
+- Tolerar sentarse en el borde de la cama y las transferencias con ayuda
+- Recuperar por completo la fuerza previa al ictus en ambas piernas
+X: El paso de la etapa subaguda a la ambulatoria se basa en la marcha segura, con o sin ayuda, y en un índice de Barthel suficiente para volver a casa con apoyos. Tolerar sentarse y las transferencias con ayuda es el criterio para salir de la fase aguda.
+q: A patient is undergoing intensive rehabilitation in an intermediate care unit after a stroke. Which criterion allows progression from this subacute stage to outpatient rehabilitation?
+= Safe walking with or without an aid and a Barthel score sufficient to return home with support
+- Having completed a fixed number of sessions, regardless of function
+- Tolerating sitting on the edge of the bed and assisted transfers
+- Fully recovering pre-stroke strength in both legs
+x: Progression from the subacute to the outpatient stage is based on safe walking, with or without an aid, and a Barthel index sufficient to return home with support. Tolerating sitting and assisted transfers is the criterion for leaving the acute phase.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/medicina-fisica-y-rehabilitacion-el-medico-rehabilitador/|actividades básicas de la vida diaria
+Q: ¿Qué valora el índice de Barthel que utiliza el médico rehabilitador?
+= Las actividades básicas de la vida diaria
+- Las actividades instrumentales de la vida diaria
+- La velocidad de conducción de los nervios periféricos
+- El riesgo de caídas mediante una prueba cronometrada de marcha
+X: El índice de Barthel mide las actividades básicas de la vida diaria, mientras que la escala de Lawton valora las instrumentales. El riesgo de caídas se explora con pruebas como el Timed Up and Go.
+q: What does the Barthel index used by rehabilitation physicians assess?
+= Basic activities of daily living
+- Instrumental activities of daily living
+- Peripheral nerve conduction velocity
+- Fall risk through a timed walking test
+x: The Barthel index measures basic activities of daily living, whereas the Lawton scale assesses instrumental activities. Fall risk is examined with tests such as the Timed Up and Go.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-el-dolor-de-cuello/|Mantiene el control durante 10 repeticiones
+Q: Una paciente con cervicalgia persistente está en la fase de control y activación, con ejercicios de flexión craneocervical. ¿Qué criterio permite pasar a la fase de fuerza y resistencia?
+= Mantener el control durante 10 repeticiones de unos 10 segundos sin compensaciones ni más dolor
+- Mover el cuello en todas las direcciones aunque sea con algo de dolor
+- Realizar sus tareas habituales y tener un plan de ejercicio propio
+- Haber normalizado los signos degenerativos en una nueva radiografía
+X: Para pasar de la fase de control a la de fuerza se exige mantener el control durante 10 repeticiones de unos 10 segundos sin compensaciones ni aumento del dolor. Mover el cuello en todas las direcciones es el criterio para salir de la primera fase.
+q: A patient with persistent neck pain is in the control and activation phase, doing craniocervical flexion exercises. Which criterion allows progression to the strength and endurance phase?
+= Maintaining control for 10 repetitions of about 10 seconds without compensation or increased pain
+- Moving the neck in all directions even with some pain
+- Performing usual tasks and having a personal exercise plan
+- Having normalised the degenerative signs on a new X-ray
+x: Progressing from the control phase to the strength phase requires maintaining control for 10 repetitions of about 10 seconds without compensation or increased pain. Moving the neck in all directions is the criterion for leaving the first phase.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/ejercicio-para-el-dolor-de-cuello/|si vuelve a su nivel habitual en 24 horas
+Q: ¿Qué debe explicarse al paciente sobre el dolor durante su programa de ejercicio para la cervicalgia?
+= Un aumento leve y transitorio es aceptable si vuelve a su nivel habitual en 24 horas
+- Cualquier aumento del dolor obliga a suspender el programa y llevar collarín
+- El ejercicio solo es eficaz si produce dolor intenso durante varios días
+- Debe evitar mover el cuello hasta que el dolor desaparezca por completo
+X: Un aumento leve y transitorio del dolor es aceptable si vuelve a su nivel habitual en 24 horas. El collarín prolongado debilita y retrasa la recuperación, y evitar el movimiento alimenta el miedo a mover el cuello.
+q: What should the patient be told about pain during their exercise programme for neck pain?
+= A mild, transient increase is acceptable if it returns to its usual level within 24 hours
+- Any increase in pain means stopping the programme and wearing a collar
+- Exercise is only effective if it causes severe pain for several days
+- They should avoid moving the neck until the pain has completely gone
+x: A mild, transient increase in pain is acceptable if it returns to its usual level within 24 hours. Prolonged collar use weakens and delays recovery, and avoiding movement feeds fear of moving the neck.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/ejercicio-para-el-dolor-de-cuello/|torpeza de las manos, inestabilidad al caminar
+Q: Mujer de 58 años con dolor cervical de meses que refiere torpeza creciente de las manos e inestabilidad al caminar. ¿Cuál es la actitud correcta?
+= Sospechar una mielopatía cervical y hacer un estudio médico antes de pautar ejercicio
+- Iniciar un programa de ejercicio domiciliario y revisar a las 12 semanas
+- Indicar manipulación cervical de alta velocidad para liberar la raíz
+- Atribuirlo a la artrosis cervical y recomendar una almohada ergonómica
+X: La torpeza de las manos, la inestabilidad al caminar y las alteraciones de esfínteres son signos de mielopatía cervical, situación en la que el ejercicio no sustituye al estudio médico. La «artrosis cervical» de la radiografía no suele explicar los síntomas y la almohada no es una solución.
+q: A 58-year-old woman with months of neck pain reports increasing clumsiness of the hands and unsteadiness when walking. What is the correct approach?
+= Suspect cervical myelopathy and carry out a medical work-up before prescribing exercise
+- Start a home exercise programme and review at 12 weeks
+- Prescribe high-velocity cervical manipulation to free the nerve root
+- Attribute it to cervical arthritis and recommend an ergonomic pillow
+x: Hand clumsiness, unsteady gait and sphincter disturbance are signs of cervical myelopathy, a situation in which exercise does not replace medical assessment. "Cervical arthritis" on an X-ray does not usually explain the symptoms, and a pillow is not a solution.
+
+@fracturas-urgencias|est|urgencias/mordeduras-y-heridas-de-la-mano/|se explora con la mano cerrada
+Q: Varón de 25 años con una herida de 5 mm sobre el nudillo del dedo medio; dice que se cortó al caer, aunque la noche anterior participó en una pelea. ¿Cuál es la actitud correcta?
+= Sospechar un puño contra dientes, derivar a urgencias y explorar la herida con la mano cerrada
+- Suturar la herida en el centro de salud, ya que es pequeña y limpia
+- Cerrar con tiras adhesivas y revisar solo si aparece fiebre
+- Explorar la herida con la mano abierta y extendida para ver mejor el tendón
+X: Una herida pequeña sobre el nudillo tras un puñetazo puede abrir la articulación metacarpofalángica y producir artritis séptica; se deriva con urgencia y se explora con la mano cerrada, porque al abrirla el tendón y la cápsula cortados se desplazan y la lesión queda oculta. Por eso explorarla con la mano extendida es el error más tentador.
+q: A 25-year-old man has a 5 mm wound over the knuckle of his middle finger; he says he cut it in a fall, although he was in a fight the night before. What is the correct approach?
+= Suspect a fight bite, refer to A&E and examine the wound with the fist clenched
+- Suture the wound at the health centre, as it is small and clean
+- Close it with adhesive strips and review only if fever develops
+- Examine the wound with the hand open and extended to see the tendon better
+x: A small wound over the knuckle after a punch can open the metacarpophalangeal joint and cause septic arthritis; it is referred urgently and examined with the fist clenched, because when the hand opens the cut tendon and capsule shift and the injury is hidden. That is why examining it with the hand extended is the most tempting error.
+
+@fracturas-urgencias|est|urgencias/mordeduras-y-heridas-de-la-mano/|dolor intenso al estirarlo de forma pasiva
+Q: Entre los signos de Kanavel de la tenosinovitis infecciosa de los flexores, ¿cuál es el más sensible?
+= El dolor intenso al estirar el dedo de forma pasiva
+- El dedo hinchado en forma de huso
+- La postura del dedo en ligera flexión
+- La fiebre con linfangitis hacia el brazo
+X: Los cuatro signos de Kanavel son el dedo en huso, la ligera flexión, el dolor a lo largo de la vaina y el dolor intenso a la extensión pasiva, que es el más sensible. La linfangitis indica infección, pero no es un signo de Kanavel.
+q: Among Kanavel's signs of infectious flexor tenosynovitis, which is the most sensitive?
+= Severe pain on passive extension of the finger
+- A fusiform swollen finger
+- The finger held in slight flexion
+- Fever with lymphangitis up the arm
+x: The four Kanavel signs are a fusiform finger, slight flexion, tenderness along the sheath and severe pain on passive extension, which is the most sensitive. Lymphangitis indicates infection but is not a Kanavel sign.
+
+@fracturas-urgencias|est|urgencias/mordeduras-y-heridas-de-la-mano/|amoxicilina con ácido clavulánico
+Q: Mujer de 40 años mordida hace dos horas por su gato en el dorso de la mano; hay dos punciones pequeñas que han sangrado. Además de lavar a fondo, ¿qué actuación es correcta?
+= Ofrecer profilaxis con amoxicilina y ácido clavulánico y dejar la herida sin cerrar
+- Suturar las punciones para evitar la entrada de bacterias
+- No dar antibiótico, porque las mordeduras de gato se infectan menos que las de perro
+- Esperar a tener el cultivo de la herida reciente antes de decidir el antibiótico
+X: La guía NICE NG184 recomienda profilaxis cuando una mordedura de gato rompe la piel y hace sangrar; la primera elección es amoxicilina con ácido clavulánico, y las mordeduras de la mano suelen dejarse abiertas. Las de gato se infectan con más frecuencia, y el cultivo solo se toma de heridas ya infectadas.
+q: A 40-year-old woman was bitten by her cat on the back of the hand two hours ago; there are two small puncture wounds that have bled. Besides thorough washing, what is the correct action?
+= Offer prophylaxis with amoxicillin-clavulanate and leave the wound unclosed
+- Suture the punctures to prevent bacteria entering
+- Give no antibiotic, because cat bites become infected less often than dog bites
+- Wait for a culture of the fresh wound before deciding on an antibiotic
+x: NICE NG184 recommends prophylaxis when a cat bite breaks the skin and draws blood; first choice is amoxicillin-clavulanate, and hand bites are usually left open. Cat bites become infected more often, and cultures are taken only from wounds that are already infected.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-sangre-en-patologia-osteoarticular/|conviene repetirlo a las dos a cuatro semanas
+Q: Varón de 52 años con una crisis típica de dolor e inflamación en el primer dedo del pie; el ácido úrico en sangre extraído durante la crisis es normal. ¿Cómo se interpreta?
+= Puede estar normal durante la crisis porque baja con la inflamación; conviene repetirlo a las dos a cuatro semanas
+- Descarta la gota y obliga a buscar otro diagnóstico
+- Indica que la crisis se debe a cristales de pirofosfato
+- Confirma que no necesitará tratamiento hipouricemiante en el futuro
+X: En una crisis de gota el ácido úrico puede ser normal porque baja durante la inflamación, por lo que se repite a las dos a cuatro semanas; los criterios ACR/EULAR 2015 dan más peso a los cristales de urato en el líquido articular. Un valor normal no descarta la gota.
+q: A 52-year-old man has a typical attack of pain and inflammation in the big toe; serum uric acid taken during the attack is normal. How is this interpreted?
+= It may be normal during the attack because it falls with inflammation; it should be repeated after two to four weeks
+- It rules out gout and requires another diagnosis
+- It indicates that the attack is due to calcium pyrophosphate crystals
+- It confirms that he will not need urate-lowering therapy in the future
+x: During a gout attack serum uric acid can be normal because it falls with inflammation, so it is repeated after two to four weeks; the 2015 ACR/EULAR criteria give more weight to urate crystals in joint fluid. A normal level does not rule out gout.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-sangre-en-patologia-osteoarticular/|anemia, hipercalcemia, insuficiencia renal y lesiones óseas
+Q: Ante una persona mayor con dolor óseo, anemia, hipercalcemia, insuficiencia renal y fracturas vertebrales inexplicadas, ¿qué pruebas iniciales están indicadas?
+= Proteinograma, inmunofijación y cadenas ligeras libres en suero
+- Factor reumatoide, anticuerpos anti-CCP y ANA
+- Marcadores de remodelado óseo P1NP y CTX
+- HLA-B27 y creatina cinasa
+X: La combinación de anemia, hipercalcemia, insuficiencia renal y lesiones óseas sugiere un mieloma, y las pruebas iniciales son el proteinograma, la inmunofijación y las cadenas ligeras libres. Los marcadores de remodelado sirven para seguir el tratamiento de la osteoporosis, no para diagnosticar.
+q: In an older person with bone pain, anaemia, hypercalcaemia, renal impairment and unexplained vertebral fractures, which initial tests are indicated?
+= Serum protein electrophoresis, immunofixation and serum free light chains
+- Rheumatoid factor, anti-CCP antibodies and ANA
+- Bone turnover markers P1NP and CTX
+- HLA-B27 and creatine kinase
+x: The combination of anaemia, hypercalcaemia, renal impairment and bone lesions suggests myeloma, and the initial tests are protein electrophoresis, immunofixation and free light chains. Bone turnover markers are used to monitor osteoporosis treatment, not to diagnose.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/recambio-de-protesis/|No iniciar antibiótico empírico
+Q: Varón de 76 años con una prótesis de cadera que acude a su médico de familia con fiebre y una herida que supura sobre la prótesis. ¿Qué debe hacerse?
+= Derivar el mismo día a urgencias o traumatología sin iniciar antibiótico empírico, salvo sepsis
+- Iniciar un antibiótico oral de amplio espectro y revisar en una semana
+- Infiltrar la cadera con corticoide para reducir la inflamación
+- Pedir una radiografía ambulatoria y derivar de forma normal a traumatología
+X: Una prótesis caliente, roja, con fiebre o con herida que supura es urgente; no se inicia antibiótico empírico sin muestras salvo sepsis, porque dificulta el diagnóstico de la infección. Infiltrar corticoides en una prótesis está entre lo que no hay que hacer.
+q: A 76-year-old man with a hip replacement sees his GP with fever and a discharging wound over the prosthesis. What should be done?
+= Refer the same day to A&E or orthopaedics without starting empirical antibiotics, unless there is sepsis
+- Start a broad-spectrum oral antibiotic and review in a week
+- Inject the hip with corticosteroid to reduce inflammation
+- Request an outpatient X-ray and make a routine orthopaedic referral
+x: A hot, red prosthesis with fever or a discharging wound is urgent; empirical antibiotics are not started without samples unless there is sepsis, because they hinder the diagnosis of infection. Injecting corticosteroids into a prosthesis is among the things not to do.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/recambio-de-protesis/|si nunca hubo un periodo sin dolor
+Q: Al estudiar una prótesis de rodilla dolorosa, ¿qué dato de la historia obliga a sospechar una infección o un problema técnico?
+= Que nunca hubo un periodo sin dolor desde la cirugía
+- Que el dolor apareció muchos años después, solo al empezar a andar
+- Que el dolor mejora con el reposo y empeora con la carga prolongada
+- Que la prótesis tiene más de 15 años y por eso debe cambiarse
+X: Si nunca hubo un periodo sin dolor tras la cirugía hay que sospechar infección o un problema técnico; la primera pregunta en una prótesis dolorosa siempre es si hay infección. Una prótesis que funciona bien no se cambia por el mero paso del tiempo.
+q: When investigating a painful knee replacement, which point in the history should raise suspicion of infection or a technical problem?
+= That there was never a pain-free period after surgery
+- That the pain appeared many years later, only on starting to walk
+- That the pain improves with rest and worsens with prolonged loading
+- That the prosthesis is over 15 years old and should therefore be replaced
+x: If there was never a pain-free period after surgery, infection or a technical problem should be suspected; the first question with a painful prosthesis is always whether there is infection. A well-functioning prosthesis is not replaced simply because time has passed.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/recambio-de-protesis/|Herida cerrada, marcha segura con ayuda, dolor controlado
+Q: Tras un recambio de prótesis de rodilla, el paciente está en la fase de protección (levantarse con andador, isométricos de cuádriceps, bombeo de tobillos). ¿Qué criterio permite pasar a la fase de movilidad?
+= Herida cerrada, marcha segura con ayuda y dolor controlado
+- Cargar sin cojera marcada y subir escaleras sin ayuda
+- Haber cumplido los objetivos personales de autonomía
+- Arco de movimiento completo sin ningún derrame
+X: Para salir de la fase de protección se exigen herida cerrada, marcha segura con ayuda y dolor controlado. Cargar sin cojera es el criterio de la fase de fuerza, y la rehabilitación se adapta a lo que el cirujano haya podido reconstruir.
+q: After a revision knee replacement, the patient is in the protection phase (getting up with a frame, quadriceps isometrics, ankle pumps). Which criterion allows progression to the mobility phase?
+= A closed wound, safe walking with an aid and controlled pain
+- Weight-bearing without a marked limp and climbing stairs unaided
+- Having achieved personal independence goals
+- Full range of motion with no effusion at all
+x: Leaving the protection phase requires a closed wound, safe walking with an aid and controlled pain. Weight-bearing without a limp is the criterion of the strengthening phase, and rehabilitation is adapted to what the surgeon was able to reconstruct.
+
+@pruebas-tratamientos-farmacos|est|farmacos/aine-topicos/|la opción farmacológica preferida en personas mayores
+Q: Mujer de 79 años con artrosis de rodilla, hipertensión, enfermedad renal leve y seis fármacos crónicos, que sigue con dolor pese al ejercicio. ¿Qué opción farmacológica es la preferida?
+= Un AINE tópico en la rodilla
+- Un AINE oral a dosis plena de forma continuada
+- Un opioide potente como primera línea
+- Un AINE tópico aplicado en la zona lumbar
+X: Por su escaso paso a la sangre, los AINE tópicos son la opción farmacológica preferida en personas mayores con varias enfermedades o muchos fármacos, y en la rodilla alivian de forma parecida a los orales. Aplicarlos en la espalda no sirve porque las estructuras están demasiado profundas.
+q: A 79-year-old woman with knee osteoarthritis, hypertension, mild kidney disease and six regular medicines still has pain despite exercise. Which pharmacological option is preferred?
+= A topical NSAID on the knee
+- A full-dose oral NSAID taken continuously
+- A strong opioid as first line
+- A topical NSAID applied to the lower back
+x: Because so little reaches the bloodstream, topical NSAIDs are the preferred pharmacological option in older people with several conditions or many medicines, and on the knee they relieve pain similarly to oral NSAIDs. Applying them to the back does not work because the structures are too deep.
+
+@pruebas-tratamientos-farmacos|est|farmacos/aine-topicos/|dos semanas siguientes
+Q: ¿Qué recomendación específica debe darse a quien usa ketoprofeno en gel?
+= Cubrir la zona y evitar el sol durante el tratamiento y las dos semanas siguientes
+- Aplicarlo bajo un vendaje oclusivo para aumentar su eficacia
+- Combinarlo siempre con un AINE oral para potenciar el efecto
+- Usarlo sobre piel con eccema, donde se absorbe mejor
+X: El ketoprofeno puede causar fotosensibilidad y fotoalergia, incluso semanas después, por lo que hay que cubrir la zona y evitar el sol durante el tratamiento y las dos semanas siguientes. El vendaje oclusivo aumenta la absorción y los efectos, y no debe aplicarse sobre piel dañada.
+q: What specific advice should be given to someone using ketoprofen gel?
+= Cover the area and avoid sun exposure during treatment and for the following two weeks
+- Apply it under an occlusive dressing to increase its effectiveness
+- Always combine it with an oral NSAID to boost the effect
+- Use it on eczematous skin, where it is absorbed better
+x: Ketoprofen can cause photosensitivity and photoallergy, even weeks later, so the area must be covered and sun avoided during treatment and for the following two weeks. Occlusive dressings increase absorption and side effects, and it must not be applied to damaged skin.
+
+@guias-historia|est|guias/guias-de-la-artrosis-de-rodilla-y-cadera/|sin pruebas de imagen
+Q: Varón de 62 años con dolor de rodilla relacionado con la actividad y rigidez matutina de unos 15 minutos, sin signos de alarma. Según NICE NG226, ¿cómo se diagnostica la artrosis?
+= Clínicamente, sin pruebas de imagen
+- Con una radiografía en carga obligatoria antes de tratar
+- Con una resonancia magnética para valorar los meniscos
+- Con análisis de sangre que incluyan factor reumatoide
+X: NICE NG226 permite diagnosticar la artrosis sin imagen en personas de 45 años o más con dolor relacionado con la actividad y sin rigidez matutina o con rigidez de menos de 30 minutos. La resonancia suele mostrar lesiones meniscales degenerativas que no explican el dolor.
+q: A 62-year-old man has activity-related knee pain and about 15 minutes of morning stiffness, with no red flags. According to NICE NG226, how is osteoarthritis diagnosed?
+= Clinically, without imaging
+- With a mandatory weight-bearing X-ray before treatment
+- With an MRI to assess the menisci
+- With blood tests including rheumatoid factor
+x: NICE NG226 allows osteoarthritis to be diagnosed without imaging in people aged 45 or over with activity-related pain and no morning stiffness or stiffness lasting under 30 minutes. MRI often shows degenerative meniscal lesions that do not explain the pain.
+
+@guias-historia|est|guias/guias-de-la-artrosis-de-rodilla-y-cadera/|es la diferencia más clara entre guías europeas y anglosajonas
+Q: ¿Cuál es la diferencia más clara entre las guías europeas y anglosajonas de la artrosis de rodilla?
+= El algoritmo ESCEO propone los SYSADOA de prescripción como primer escalón y NICE, OARSI y ACR no los recomiendan
+- NICE recomienda el ácido hialurónico y el algoritmo ESCEO lo desaconseja
+- OARSI considera el paracetamol de primera línea y NICE lo prefiere a los AINE tópicos
+- ACR recomienda el lavado artroscópico y las guías europeas lo rechazan
+X: El algoritmo ESCEO propone como primer escalón el sulfato de glucosamina cristalino y la condroitina de prescripción, mientras que NICE, OARSI y ACR no los recomiendan. NICE no ofrece ácido hialurónico y ninguna guía recomienda el lavado artroscópico.
+q: What is the clearest difference between European and Anglo-American guidelines on knee osteoarthritis?
+= The ESCEO algorithm proposes prescription SYSADOAs as a first step, whereas NICE, OARSI and ACR do not recommend them
+- NICE recommends hyaluronic acid and the ESCEO algorithm advises against it
+- OARSI considers paracetamol first line and NICE prefers it to topical NSAIDs
+- ACR recommends arthroscopic lavage and the European guidelines reject it
+x: The ESCEO algorithm proposes prescription crystalline glucosamine sulfate and chondroitin as a first step, whereas NICE, OARSI and ACR do not recommend them. NICE does not offer hyaluronic acid, and no guideline recommends arthroscopic lavage.
+
+@guias-historia|fis|guias/guias-de-la-artrosis-de-rodilla-y-cadera/|dos sesiones de educación y doce de ejercicio supervisado
+Q: Un fisioterapeuta de atención primaria quiere aplicar el programa danés GLA:D a pacientes con artrosis de rodilla. ¿En qué consiste?
+= Dos sesiones de educación y doce de ejercicio supervisado
+- Doce sesiones de electroterapia y ultrasonidos con reposo relativo
+- Tres infiltraciones de ácido hialurónico combinadas con masaje
+- Una sesión informativa y un folleto de estiramientos para casa
+X: El programa GLA:D, con dos sesiones de educación y doce de ejercicio supervisado, ha demostrado en decenas de miles de personas mejoras del dolor y la función. Educación y ejercicio son el núcleo del tratamiento en todas las guías.
+q: A primary care physiotherapist wants to deliver the Danish GLA:D programme to patients with knee osteoarthritis. What does it consist of?
+= Two education sessions and twelve supervised exercise sessions
+- Twelve sessions of electrotherapy and ultrasound with relative rest
+- Three hyaluronic acid injections combined with massage
+- One information session and a leaflet of stretches to do at home
+x: The GLA:D programme, with two education sessions and twelve supervised exercise sessions, has shown improvements in pain and function in tens of thousands of people. Education and exercise are the core of treatment in all guidelines.
+
+@guias-historia|est|novedades/implantes-biodegradables-y-recubiertos/|puede confundirse con un aflojamiento o una infección
+Q: En la radiografía de control de un paciente al que se fijó una osteotomía con un tornillo de magnesio aparece una zona radiotransparente alrededor del tornillo. ¿Qué explicación debe considerarse?
+= El hidrógeno liberado al degradarse el magnesio, que puede confundirse con un aflojamiento o una infección
+- Una reacción inflamatoria estéril típica del ácido poliglicólico
+- El efecto de stress shielding por la excesiva rigidez del magnesio
+- Un artefacto metálico, porque el magnesio impide valorar la radiografía
+X: Al degradarse, el magnesio libera hidrógeno, que forma zonas radiotransparentes alrededor del tornillo y puede confundirse con un aflojamiento o una infección. El stress shielding se asocia a implantes mucho más rígidos que el hueso, como el titanio, mientras que la rigidez del magnesio está más cerca de la del hueso.
+q: The follow-up X-ray of a patient whose osteotomy was fixed with a magnesium screw shows a radiolucent zone around the screw. Which explanation should be considered?
+= Hydrogen released as the magnesium degrades, which can be mistaken for loosening or infection
+- A sterile inflammatory reaction typical of polyglycolic acid
+- Stress shielding due to the excessive stiffness of magnesium
+- A metal artefact, because magnesium prevents assessment of the X-ray
+x: As it degrades, magnesium releases hydrogen, which forms radiolucent zones around the screw and can be mistaken for loosening or infection. Stress shielding is associated with implants much stiffer than bone, such as titanium, whereas magnesium's stiffness is closer to that of bone.
+
+@guias-historia|est|novedades/implantes-biodegradables-y-recubiertos/|infección profunda a los 90 días fue baja y similar
+Q: ¿Qué mostró el ensayo WHiTE 8 en la hemiartroplastia por fractura de cadera?
+= Que el cemento con dosis alta de dos antibióticos no redujo la infección profunda frente al cemento estándar
+- Que el cemento con dos antibióticos redujo a la mitad la infección profunda a los 90 días
+- Que los recubrimientos de plata eliminaron las infecciones en las prótesis tumorales
+- Que los tornillos de magnesio eran equivalentes a los de titanio en el hallux valgus
+X: En WHiTE 8, unas 4.900 personas recibieron cemento con dosis alta de gentamicina y clindamicina o cemento estándar, y la infección profunda a los 90 días fue baja y similar en ambos grupos. La equivalencia del magnesio con el titanio en el hallux valgus procede de otro estudio (Windhagen, 2013).
+q: What did the WHiTE 8 trial show in hemiarthroplasty for hip fracture?
+= That cement with high-dose dual antibiotics did not reduce deep infection compared with standard cement
+- That cement with two antibiotics halved deep infection at 90 days
+- That silver coatings eliminated infections in tumour prostheses
+- That magnesium screws were equivalent to titanium screws in hallux valgus
+x: In WHiTE 8, about 4,900 people received cement with high-dose gentamicin and clindamycin or standard cement, and deep infection at 90 days was low and similar in both groups. The equivalence of magnesium and titanium in hallux valgus comes from a different study (Windhagen, 2013).
+
+@guias-historia|est|personajes/gerhard-kuntscher/|clavo intramedular
+Q: ¿Qué aportación se atribuye a Gerhard Küntscher en noviembre de 1939 en Kiel?
+= El primer clavo intramedular de su diseño en una fractura de fémur
+- La primera placa de compresión de la escuela AO
+- El fijador externo circular para alargar huesos
+- La primera prótesis total de cadera cementada
+X: Küntscher implantó en Kiel en 1939 el primer clavo intramedular de su diseño, que estabiliza el fémur desde dentro y permite cargar pronto en lugar de pasar meses en tracción. Las placas se asocian a la escuela AO y el fijador circular a Ilizarov.
+q: What contribution is attributed to Gerhard Küntscher in November 1939 in Kiel?
+= The first intramedullary nail of his design in a femoral fracture
+- The first AO compression plate
+- The circular external fixator for bone lengthening
+- The first cemented total hip replacement
+x: In Kiel in 1939 Küntscher implanted the first intramedullary nail of his design, which stabilises the femur from within and allows early weight-bearing instead of months in traction. Plates are associated with the AO school and the circular fixator with Ilizarov.
+
+@guias-historia|est|personajes/gerhard-kuntscher/|introducir un cuerpo extraño metálico en la médula ósea
+Q: Cuando Küntscher presentó sus primeros casos en Berlín en 1940, la acogida fue hostil. ¿Qué temían sobre todo sus colegas?
+= La infección y la embolia grasa por introducir un cuerpo extraño metálico en la médula ósea
+- La rigidez de rodilla y las úlceras por presión derivadas del enclavado
+- La rotura del clavo por fatiga en las fracturas de tibia
+- La alergia al níquel de los clavos de acero inoxidable
+X: Muchos cirujanos consideraban una temeridad introducir un cuerpo extraño metálico en la médula ósea y temían sobre todo la infección y la embolia grasa. La rigidez de rodilla y las úlceras eran, en cambio, complicaciones de la tracción prolongada que el clavo pretendía evitar.
+q: When Küntscher presented his first cases in Berlin in 1940, the reception was hostile. What did his colleagues mainly fear?
+= Infection and fat embolism from inserting a metal foreign body into the medullary canal
+- Knee stiffness and pressure ulcers caused by nailing
+- Fatigue breakage of the nail in tibial fractures
+- Nickel allergy to stainless steel nails
+x: Many surgeons considered it reckless to insert a metal foreign body into the marrow and mainly feared infection and fat embolism. Knee stiffness and pressure ulcers were instead complications of the prolonged traction that the nail aimed to avoid.
+
+@guias-historia|est|preguntas-frecuentes/las-infiltraciones-danan-la-articulacion/|piden no infiltrar en ese periodo
+Q: Mujer de 70 años en lista de espera para una prótesis de rodilla, con la cirugía prevista en unas seis semanas, pide una infiltración de corticoide por un brote de dolor. ¿Qué debe tenerse en cuenta?
+= Infiltrar en los 3 meses previos a la prótesis se asocia a más infección, por lo que se pide no hacerlo
+- La infiltración previa reduce el riesgo de infección de la futura prótesis
+- No hay ningún inconveniente, porque el corticoide se elimina en 48 horas
+- Conviene sustituirla por plasma rico en plaquetas, que regenera el cartílago
+X: Varios estudios han encontrado más infección de la prótesis cuando se infiltró la rodilla o la cadera en los 3 meses previos a la cirugía, por lo que la mayoría de los cirujanos piden no infiltrar en ese periodo. El plasma rico en plaquetas no mostró diferencias frente a placebo en el ensayo RESTORE.
+q: A 70-year-old woman on the waiting list for a knee replacement, with surgery planned in about six weeks, asks for a corticosteroid injection for a flare of pain. What should be taken into account?
+= Injecting in the 3 months before a joint replacement is associated with more infection, so it should be avoided
+- A prior injection reduces the risk of infection of the future prosthesis
+- There is no drawback, because the corticosteroid is cleared within 48 hours
+- It should be replaced by platelet-rich plasma, which regenerates cartilage
+x: Several studies have found more prosthetic infection when the knee or hip was injected in the 3 months before surgery, so most surgeons ask that no injection be given in that period. Platelet-rich plasma showed no difference from placebo in the RESTORE trial.
+
+@guias-historia|est|preguntas-frecuentes/las-infiltraciones-danan-la-articulacion/|hay más recaídas que con fisioterapia o esperar
+Q: ¿Qué mostraron los ensayos de Coombes sobre la infiltración de corticoide en la epicondilitis?
+= Más alivio a las 4-6 semanas, pero peores resultados al año y más recaídas que con fisioterapia o esperar
+- Mejores resultados al año que la fisioterapia, sin recaídas
+- Ningún efecto a corto plazo, pero mejoría progresiva al año
+- Resultados idénticos a la fisioterapia en todos los plazos
+X: En la epicondilitis la infiltración alivia más a las 4-6 semanas, pero al año los resultados son peores y hay más recaídas que con fisioterapia o esperar; por eso la base de las tendinopatías es la carga progresiva. Además, el corticoide no debe inyectarse dentro de un tendón.
+q: What did Coombes's trials show about corticosteroid injection in lateral epicondylitis?
+= More relief at 4-6 weeks, but worse results at one year and more recurrences than with physiotherapy or waiting
+- Better results at one year than physiotherapy, with no recurrences
+- No short-term effect, but progressive improvement at one year
+- Results identical to physiotherapy at all time points
+x: In lateral epicondylitis the injection gives more relief at 4-6 weeks, but at one year results are worse and recurrences more frequent than with physiotherapy or waiting; hence progressive loading is the basis for tendinopathies. Moreover, corticosteroid should not be injected into a tendon.

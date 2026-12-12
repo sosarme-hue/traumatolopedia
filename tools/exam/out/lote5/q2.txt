@@ -1,0 +1,699 @@
+@anatomia-exploracion|est|anatomia/prevenir-caidas-en-las-personas-mayores/|Valoración multifactorial e intervenciones individualizadas
+Q: Hombre de 81 años que acude al centro de salud y refiere dos caídas sin lesión en el último año. Según las Guías Mundiales de prevención de caídas (2022), ¿qué le corresponde?
+= Riesgo alto: valoración multifactorial e intervenciones individualizadas
+- Riesgo bajo: solo educación y actividad física de mantenimiento
+- Riesgo intermedio: solo ejercicio de equilibrio y fuerza
+- Ninguna medida hasta que tenga una caída con lesión
+X: Dos o más caídas en el último año definen el riesgo alto, que exige valoración multifactorial e intervenciones individualizadas. El riesgo intermedio corresponde a una sola caída sin lesión con alteración de la marcha o del equilibrio.
+q: An 81-year-old man attends his health centre and reports two falls without injury in the past year. According to the World Guidelines for Falls Prevention (2022), what does he need?
+= High risk: multifactorial assessment and individualised interventions
+- Low risk: education and maintenance physical activity only
+- Intermediate risk: balance and strength exercise only
+- No action until he has a fall with injury
+x: Two or more falls in the past year define high risk, which calls for multifactorial assessment and individualised interventions. Intermediate risk applies to a single non-injurious fall with impaired gait or balance.
+
+@anatomia-exploracion|fis|anatomia/prevenir-caidas-en-las-personas-mayores/|tres horas semanales
+Q: En un programa de ejercicio para prevenir caídas, ¿qué objetivo se plantea en la fase de mantenimiento?
+= Mantener al menos tres horas semanales de ejercicio de forma indefinida
+- Suspender el ejercicio en cuanto se consiga caminar sin apoyo
+- Hacer una sola sesión semanal de estiramientos pasivos
+- Sustituir el ejercicio por un andador para evitar riesgos
+X: El beneficio del ejercicio de equilibrio y fuerza se pierde si se abandona; la fase de mantenimiento busca al menos tres horas semanales de forma indefinida. Dejarlo al alcanzar la marcha sin apoyo anula lo ganado.
+q: In an exercise programme to prevent falls, what is the goal of the maintenance phase?
+= Keep up at least three hours of exercise a week indefinitely
+- Stop exercising as soon as the person can walk unaided
+- Do a single weekly session of passive stretching
+- Replace exercise with a walking frame to avoid risks
+x: The benefit of balance and strength exercise is lost if it is abandoned; the maintenance phase aims for at least three hours a week indefinitely. Stopping once unaided walking is achieved throws away the gains.
+
+@fracturas-urgencias|est|sintomas/cojera/|glúteos medio y menor
+Q: Al observar la marcha de una persona con artrosis de cadera, la pelvis cae hacia el lado sano cuando apoya la pierna afectada. ¿Qué mecanismo explica esta marcha de Trendelenburg?
+= Debilidad o inhibición de los glúteos medio y menor
+- Debilidad de los flexores dorsales del tobillo
+- Acortamiento de la pierna afectada de más de 5 cm
+- Espasticidad por una lesión del sistema nervioso central
+X: En la marcha de Trendelenburg los abductores de la cadera (glúteos medio y menor) no sostienen la pelvis en el apoyo monopodal. La debilidad de los flexores dorsales del tobillo produce, en cambio, la marcha en estepaje.
+q: When observing the gait of a person with hip osteoarthritis, the pelvis drops towards the healthy side when weight is borne on the affected leg. What mechanism explains this Trendelenburg gait?
+= Weakness or inhibition of gluteus medius and minimus
+- Weakness of the ankle dorsiflexors
+- Shortening of the affected leg by more than 5 cm
+- Spasticity from a central nervous system lesion
+x: In Trendelenburg gait the hip abductors (gluteus medius and minimus) fail to hold the pelvis during single-leg stance. Weakness of the ankle dorsiflexors instead produces a high-stepping (foot-drop) gait.
+
+@hombro-codo-mano|est|lesiones/fractura-de-la-cabeza-del-radio/|almohadilla grasa posterior
+Q: Mujer de 45 años que cae sobre la mano extendida y tiene dolor en la cara externa del codo. La radiografía no muestra trazo de fractura, pero sí el signo de la almohadilla grasa posterior. ¿Cómo debe interpretarse?
+= Indica derrame y, tras un traumatismo, una fractura probable aunque no se vea
+- Es un hallazgo normal en adultos y descarta lesión ósea
+- Indica una epicondilitis y no requiere seguimiento
+- Obliga a operar de urgencia para fijar la cabeza del radio
+X: La almohadilla grasa posterior visible indica derrame articular y, en un adulto con traumatismo, una fractura probable aunque no se vea. No es un hallazgo normal ni indica cirugía urgente por sí mismo.
+q: A 45-year-old woman falls on her outstretched hand and has pain on the lateral side of the elbow. The X-ray shows no fracture line but does show a posterior fat pad sign. How should it be interpreted?
+= It indicates an effusion and, after trauma, a probable fracture even if not visible
+- It is a normal finding in adults and rules out bony injury
+- It indicates lateral epicondylitis and needs no follow-up
+- It mandates urgent surgery to fix the radial head
+x: A visible posterior fat pad indicates a joint effusion and, in an adult after trauma, a probable fracture even if none is seen. It is neither a normal finding nor an indication for urgent surgery in itself.
+
+@cadera-rodilla|est|lesiones/rotura-de-menisco/|Educación y ejercicio 3 meses
+Q: Hombre de 58 años con dolor de rodilla progresivo sin bloqueo; una resonancia pedida en la privada describe una rotura degenerativa del menisco interno. ¿Cuál es la primera opción terapéutica?
+= Educación y ejercicio terapéutico durante unos 3 meses
+- Meniscectomía parcial artroscópica en las próximas semanas
+- Sutura meniscal artroscópica para conservar el menisco
+- Reposo con muletas hasta que desaparezca el dolor
+X: En la rotura degenerativa sin bloqueo la primera opción es educación y ejercicio unos 3 meses; la meniscectomía no superó a la cirugía simulada en FIDELITY. La sutura se reserva para roturas traumáticas reparables en jóvenes.
+q: A 58-year-old man has progressive knee pain without locking; a privately requested MRI reports a degenerative tear of the medial meniscus. What is the first-line treatment?
+= Education and therapeutic exercise for about 3 months
+- Arthroscopic partial meniscectomy within the next few weeks
+- Arthroscopic meniscal repair to preserve the meniscus
+- Rest on crutches until the pain disappears
+x: For a degenerative tear without locking, the first choice is education and exercise for about 3 months; meniscectomy was no better than sham surgery in FIDELITY. Repair is reserved for reparable traumatic tears in young people.
+
+@hombro-codo-mano|est|enfermedades/tenosinovitis-de-de-quervain/|primer compartimento extensor
+Q: ¿Qué estructura anatómica está afectada en la tenosinovitis de De Quervain?
+= La vaina y el retináculo del primer compartimento extensor de la muñeca
+- El túnel carpiano por donde pasa el nervio mediano
+- La articulación trapeciometacarpiana del pulgar
+- El sexto compartimento extensor, del extensor cubital del carpo
+X: Se engruesan la vaina y el retináculo del primer compartimento extensor, por donde pasan el abductor largo y el extensor corto del pulgar. La articulación trapeciometacarpiana es la afectada en la rizartrosis, un diagnóstico diferencial frecuente.
+q: Which anatomical structure is affected in De Quervain's tenosynovitis?
+= The sheath and retinaculum of the first extensor compartment of the wrist
+- The carpal tunnel through which the median nerve passes
+- The trapeziometacarpal joint of the thumb
+- The sixth extensor compartment, of extensor carpi ulnaris
+x: The sheath and retinaculum of the first extensor compartment, carrying abductor pollicis longus and extensor pollicis brevis, become thickened. The trapeziometacarpal joint is affected in base-of-thumb osteoarthritis, a common differential diagnosis.
+
+@columna|est|columna/lumbalgia-inespecifica/|radiografía ni resonancia
+Q: Hombre de 38 años con dolor lumbar mecánico de 5 días tras mover muebles, sin irradiación bajo la rodilla, exploración neurológica normal y sin banderas rojas. Pide una resonancia. ¿Qué es lo adecuado?
+= No pedir imagen; tranquilizar, mantenerse activo y revisar si no mejora
+- Resonancia lumbar preferente para descartar una hernia discal
+- Radiografía lumbar para valorar la degeneración discal
+- Reposo en cama una semana y pedir imagen si persiste
+X: Sin banderas rojas no se recomienda radiografía ni resonancia: no mejora los resultados y genera hallazgos que alarman. El reposo en cama retrasa la recuperación.
+q: A 38-year-old man has had mechanical low back pain for 5 days after moving furniture, with no radiation below the knee, a normal neurological examination and no red flags. He asks for an MRI. What is appropriate?
+= No imaging; reassure, advise staying active and review if not improving
+- Urgent-soon lumbar MRI to rule out a disc herniation
+- Lumbar X-ray to assess disc degeneration
+- One week of bed rest and imaging if it persists
+x: Without red flags, neither X-ray nor MRI is recommended: it does not improve outcomes and produces alarming findings. Bed rest delays recovery.
+
+@infantil-deporte|est|infantil/pie-plano-infantil/|no necesita tratamiento
+Q: Niño de 4 años traído por sus padres porque «tiene los pies planos». No le duelen, son simétricos y el arco aparece al ponerse de puntillas. ¿Qué se recomienda?
+= Tranquilizar a la familia; no necesita tratamiento ni plantillas
+- Plantillas a medida hasta los 10 años para formar el arco
+- Zapatos correctores con contrafuerte rígido
+- Radiografía en carga y estudio de la pisada
+X: El pie plano flexible e indoloro es una variante normal que no necesita tratamiento; en el ensayo de Wenger el arco se desarrolló igual con o sin plantillas. Tampoco hacen falta radiografías ni estudios de la pisada.
+q: A 4-year-old boy is brought by his parents because he "has flat feet". They are painless and symmetrical, and the arch appears on tiptoe. What is recommended?
+= Reassure the family; no treatment or insoles are needed
+- Custom insoles until age 10 to build the arch
+- Corrective shoes with a rigid heel counter
+- Weight-bearing X-ray and a gait analysis
+x: Painless flexible flatfoot is a normal variant that needs no treatment; in Wenger's trial the arch developed equally with or without insoles. X-rays and gait studies are not needed either.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/yesos-y-ferulas-cuidados-en-casa/|por encima del nivel del corazón
+Q: Una mujer de 66 años sale de urgencias con una férula de antebrazo por una fractura de muñeca. ¿Qué consejo es el más importante para las primeras 48-72 horas?
+= Mantener la mano por encima del nivel del corazón y mover los dedos con frecuencia
+- Dejar el brazo colgando en el cabestrillo y no mover los dedos
+- Aflojar la venda de la férula por la noche para dormir mejor
+- Aplicar calor directo sobre la férula para reducir la hinchazón
+X: En la primera fase se eleva la extremidad por encima del corazón y se mueven los dedos libres unas diez veces cada hora para controlar la hinchazón. Dejar la mano colgando es un error frecuente que la aumenta.
+q: A 66-year-old woman leaves A&E with a forearm splint for a wrist fracture. What is the most important advice for the first 48-72 hours?
+= Keep the hand above the level of the heart and move the fingers often
+- Let the arm hang in the sling and keep the fingers still
+- Loosen the splint bandage at night to sleep better
+- Apply direct heat over the splint to reduce swelling
+x: In the first phase the limb is elevated above the heart and the free fingers are moved about ten times every hour to control swelling. Letting the hand hang down is a common mistake that worsens it.
+
+@guias-historia|est|historia/historia-de-la-artroscopia/|primera meniscectomía parcial artroscópica
+Q: ¿Qué aportación se atribuye a Masaki Watanabe en la historia de la artroscopia?
+= El primer artroscopio práctico (n.º 21) y la primera meniscectomía parcial artroscópica documentada
+- El primer cistoscopio con iluminación eléctrica en la punta
+- La primera serie clínica de «artroendoscopia» con un laparoscopio
+- El ensayo con cirugía simulada en la artrosis de rodilla
+X: Watanabe desarrolló en 1959 el artroscopio n.º 21 y en 1962 realizó la primera meniscectomía parcial artroscópica documentada. El cistoscopio eléctrico fue obra de Nitze y Leiter, y la serie con laparoscopio, de Bircher.
+q: What contribution is attributed to Masaki Watanabe in the history of arthroscopy?
+= The first practical arthroscope (No. 21) and the first documented arthroscopic partial meniscectomy
+- The first cystoscope with electric illumination at the tip
+- The first clinical series of "arthroendoscopy" using a laparoscope
+- The sham-surgery trial in knee osteoarthritis
+x: Watanabe developed the No. 21 arthroscope in 1959 and performed the first documented arthroscopic partial meniscectomy in 1962. The electric cystoscope was the work of Nitze and Leiter, and the laparoscope series was Bircher's.
+
+@fracturas-urgencias|est|sintomas/cojera/|apoyarse en el carro de la compra
+Q: Hombre de 72 años que tiene que pararse al caminar por dolor y hormigueo en nalgas y muslos; mejora al sentarse o inclinarse hacia delante, como al apoyarse en el carro de la compra, y tolera bien la bicicleta. Los pulsos son normales. ¿Qué sugiere?
+= Claudicación neurógena por estenosis de canal lumbar
+- Claudicación vascular por enfermedad arterial periférica
+- Artrosis de cadera con marcha antiálgica
+- Polineuropatía con marcha en estepaje
+X: El alivio al sentarse o flexionar la columna, la buena tolerancia a la bicicleta y los pulsos normales orientan a claudicación neurógena. En la vascular el dolor es en la pantorrilla, se alivia parándose de pie y los pulsos están débiles.
+q: A 72-year-old man has to stop walking because of pain and tingling in his buttocks and thighs; it eases when he sits or leans forward, as when leaning on a shopping trolley, and he tolerates cycling well. Pulses are normal. What does this suggest?
+= Neurogenic claudication due to lumbar spinal stenosis
+- Vascular claudication due to peripheral arterial disease
+- Hip osteoarthritis with an antalgic gait
+- Polyneuropathy with a high-stepping gait
+x: Relief on sitting or flexing the spine, good tolerance of cycling and normal pulses point to neurogenic claudication. In vascular claudication the pain is in the calf, eases on standing still and pulses are weak.
+
+@pruebas-tratamientos-farmacos|est|farmacos/calcio-y-vitamina-d/|de forma rutinaria
+Q: Mujer de 58 años, sana, que come variado y camina a diario, pregunta si debe tomar suplementos de vitamina D para prevenir fracturas. ¿Qué se le responde?
+= No están indicados de forma rutinaria: VITAL y D-Health no mostraron menos fracturas
+- Sí, en megadosis anuales para asegurar niveles altos todo el año
+- Sí, con calcio, porque reducen las fracturas en toda la población
+- Solo tras medir la vitamina D cada seis meses
+X: En adultos sanos los grandes ensayos (VITAL, D-Health) no encontraron menos fracturas, y no se recomienda medir la vitamina D de rutina. El beneficio aparece en personas con déficit o institucionalizadas.
+q: A healthy 58-year-old woman who eats a varied diet and walks daily asks whether she should take vitamin D supplements to prevent fractures. What is she told?
+= They are not routinely indicated: VITAL and D-Health showed no fewer fractures
+- Yes, as annual mega-doses to keep levels high all year
+- Yes, with calcium, because they reduce fractures in the whole population
+- Only after measuring vitamin D every six months
+x: In healthy adults the large trials (VITAL, D-Health) found no fewer fractures, and routine vitamin D testing is not recommended. The benefit is seen in people with deficiency or in care homes.
+
+@hombro-codo-mano|fis|lesiones/fractura-de-la-cabeza-del-radio/|movimiento activo desde los primeros días
+Q: Un paciente con una fractura de la cabeza del radio tipo I de Mason llega a fisioterapia. ¿Qué principio guía su rehabilitación?
+= Cabestrillo solo unos días y movimiento activo desde los primeros días
+- Yeso braquial durante 6 semanas antes de empezar a mover
+- Reposo completo del codo hasta comprobar la consolidación
+- Movilización pasiva forzada bajo anestesia en la primera semana
+X: En las fracturas tipo I se usa cabestrillo solo para el dolor y movimiento activo desde los primeros días; inmovilizar más de 2-3 semanas aumenta la rigidez. Forzar la movilidad va contra el principio de recuperar extensión y giro sin forzar.
+q: A patient with a Mason type I radial head fracture is referred to physiotherapy. What principle guides the rehabilitation?
+= A sling for only a few days and active movement from the first days
+- An above-elbow cast for 6 weeks before starting to move
+- Complete rest of the elbow until union is confirmed
+- Forced passive manipulation under anaesthesia in the first week
+x: In type I fractures a sling is used only for pain, with active movement from the first days; immobilising for more than 2-3 weeks increases stiffness. Forcing movement goes against the principle of regaining extension and rotation without forcing.
+
+@cadera-rodilla|est|lesiones/rotura-de-menisco/|cirugía preferente, idealmente sutura
+Q: Futbolista de 22 años que nota un giro de la rodilla con el pie apoyado y desde entonces no puede extenderla del todo. Se sospecha una rotura en asa de cubo desplazada. ¿Cuál es la actitud adecuada?
+= Cirugía preferente, intentando la sutura del menisco
+- Ejercicio supervisado 3 meses y cirugía solo si fracasa
+- Meniscectomía total abierta para evitar recidivas
+- Infiltración con corticoides y revisión en 6 meses
+X: El asa de cubo bloqueada requiere cirugía preferente, idealmente con sutura para conservar el menisco. El ejercicio como primera opción es para las roturas degenerativas sin bloqueo.
+q: A 22-year-old footballer twists his knee with the foot planted and since then cannot fully extend it. A displaced bucket-handle tear is suspected. What is the appropriate management?
+= Early (urgent-soon) surgery, attempting meniscal repair
+- Supervised exercise for 3 months and surgery only if it fails
+- Open total meniscectomy to prevent recurrence
+- Corticosteroid injection and review in 6 months
+x: A locked bucket-handle tear needs early surgery, ideally with repair to preserve the meniscus. Exercise as first line is for degenerative tears without locking.
+
+@tobillo-pie|est|enfermedades/hallux-valgus/|operar por motivos estéticos
+Q: ¿Cuál es la indicación principal de la cirugía del hallux valgus?
+= Dolor persistente que limita las actividades pese al calzado y al tratamiento conservador
+- Un ángulo de hallux valgus mayor de 15° aunque no duela
+- El deseo de mejorar el aspecto del pie
+- Prevenir que una deformidad indolora progrese
+X: Se opera el dolor que limita pese a las medidas conservadoras; no se recomienda operar por motivos estéticos ni para prevenir una deformidad que no duele. El ángulo radiológico por sí solo no es indicación.
+q: What is the main indication for hallux valgus surgery?
+= Persistent pain limiting activities despite footwear and conservative treatment
+- A hallux valgus angle above 15° even if painless
+- The wish to improve the appearance of the foot
+- Preventing progression of a painless deformity
+x: Surgery is for pain that limits activities despite conservative measures; operating for cosmetic reasons or to prevent a painless deformity is not recommended. The radiographic angle alone is not an indication.
+
+@infantil-deporte|est|deporte/pubalgia-y-dolor-inguinal-del-deportista/|Relacionada con los aductores
+Q: Futbolista de 24 años con dolor inguinal de dos meses al golpear el balón. Le duele la palpación de la inserción del aductor largo y la aducción contra resistencia. Según la clasificación de Doha, ¿qué entidad presenta?
+= Dolor inguinal relacionado con los aductores
+- Dolor inguinal relacionado con el psoas ilíaco
+- Dolor relacionado con la región inguinal
+- Dolor relacionado con la cadera
+X: La entidad aductora se define por dolor a la palpación de los aductores y con la aducción contra resistencia. La del psoas se define por dolor a su palpación bajo el ligamento inguinal y con la flexión de cadera resistida.
+q: A 24-year-old footballer has had groin pain for two months when striking the ball. Palpation of the adductor longus insertion and resisted adduction are painful. According to the Doha classification, which entity does he have?
+= Adductor-related groin pain
+- Iliopsoas-related groin pain
+- Inguinal-related groin pain
+- Hip-related groin pain
+x: The adductor entity is defined by tenderness of the adductors and pain on resisted adduction. The iliopsoas entity is defined by tenderness below the inguinal ligament and pain on resisted hip flexion.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/vendaje-funcional-y-kinesiotape/|pierde una parte importante de su sujeción
+Q: Antes de un partido, el fisioterapeuta aplica un vendaje funcional rígido de tobillo. ¿Qué ocurre con su efecto mecánico durante el ejercicio intenso?
+= Pierde una parte importante de su sujeción tras 20-30 minutos
+- Aumenta progresivamente al calentarse el esparadrapo
+- Se mantiene intacto durante 3-5 días aunque se moje
+- Desaparece por completo, incluido el efecto propioceptivo, al minuto
+X: Por el sudor y la deformación, el esparadrapo pierde buena parte de su sujeción mecánica tras 20-30 minutos, aunque el efecto sensitivo persiste algo más. La duración de 3-5 días corresponde al kinesiotape, que no sujeta.
+q: Before a match, the physiotherapist applies a rigid functional ankle taping. What happens to its mechanical effect during intense exercise?
+= It loses a large part of its support after 20-30 minutes
+- It increases progressively as the tape warms up
+- It stays intact for 3-5 days even when wet
+- It disappears completely, proprioceptive effect included, within a minute
+x: Through sweat and stretching, the tape loses much of its mechanical support after 20-30 minutes, although the sensory effect lasts somewhat longer. The 3-5 day wear applies to kinesiology tape, which does not provide support.
+
+@hombro-codo-mano|est|enfermedades/tenosinovitis-de-de-quervain/|combinada con inmovilización
+Q: Mujer de 32 años, tres meses después del parto, con dolor en el borde radial de la muñeca que empeora al levantar a su bebé; la prueba de Finkelstein reproduce el dolor. Persiste pese a modificar las tareas. ¿Qué opción ofrece mejores resultados a corto plazo?
+= Infiltración local de corticoides combinada con inmovilización del pulgar
+- Antiinflamatorios orales durante tres meses
+- Liberación quirúrgica inmediata del primer compartimento
+- Yeso cerrado de antebrazo durante seis semanas
+X: El metaanálisis de Challoumas (2023) situó la infiltración de corticoides con férula de pulgar como la mejor opción a corto plazo; la infiltración local se considera compatible con el posparto. La cirugía se reserva para el fracaso de dos infiltraciones y varios meses de tratamiento.
+q: A 32-year-old woman, three months postpartum, has pain on the radial side of the wrist that worsens when lifting her baby; Finkelstein's test reproduces the pain. It persists despite modifying tasks. Which option gives the best short-term results?
+= Local corticosteroid injection combined with thumb immobilisation
+- Oral anti-inflammatories for three months
+- Immediate surgical release of the first compartment
+- A closed forearm cast for six weeks
+x: Challoumas's meta-analysis (2023) ranked corticosteroid injection plus a thumb splint as the best short-term option; local injection is considered compatible with the postpartum period. Surgery is reserved for failure of two injections and several months of treatment.
+
+@columna|est|columna/lumbalgia-inespecifica/|posible cola de caballo
+Q: Una mujer de 45 años con dolor lumbar refiere desde ayer dificultad para orinar y adormecimiento en la zona genital y anal. ¿Qué actitud es la correcta?
+= Derivación urgente el mismo día por posible síndrome de cola de caballo
+- Antiinflamatorio y revisión en 2-6 semanas si no mejora
+- Fisioterapia normal y cuestionario STarT Back
+- Resonancia programada en las próximas semanas
+X: La retención urinaria y la anestesia genital o perianal sugieren un síndrome de cola de caballo y obligan a ir a urgencias el mismo día. La revisión a las 2-6 semanas es para la lumbalgia sin banderas rojas.
+q: A 45-year-old woman with low back pain reports difficulty passing urine and numbness in the genital and anal area since yesterday. What is the correct action?
+= Same-day emergency referral for possible cauda equina syndrome
+- An anti-inflammatory and review in 2-6 weeks if no better
+- Routine physiotherapy and the STarT Back questionnaire
+- An MRI scheduled within the next few weeks
+x: Urinary retention and genital or perianal numbness suggest cauda equina syndrome and require same-day emergency assessment. Review at 2-6 weeks is for low back pain without red flags.
+
+@anatomia-exploracion|est|pruebas/exploracion-de-la-mano-y-la-muneca/|pulgar del esquiador
+Q: Esquiador de 35 años que cae sobre el bastón y fuerza el pulgar en abducción. Tiene dolor en el borde cubital de la metacarpofalángica del pulgar. ¿Qué maniobra está indicada para valorar la lesión?
+= Estrés en valgo de la metacarpofalángica del pulgar, en extensión y a 30° de flexión
+- Prueba de Phalen durante 60 segundos
+- Maniobra de Watson presionando el tubérculo del escafoides
+- Prueba de compresión axial (grind) de la base del pulgar
+X: El pulgar del esquiador es la rotura del ligamento colateral cubital y se explora con estrés en valgo; una apertura franca sin tope sugiere rotura completa. El grind orienta a rizartrosis y Phalen, a túnel carpiano.
+q: A 35-year-old skier falls onto his pole, forcing the thumb into abduction. He has pain on the ulnar side of the thumb metacarpophalangeal joint. Which manoeuvre is indicated to assess the injury?
+= Valgus stress of the thumb MCP joint, in extension and at 30° of flexion
+- Phalen's test for 60 seconds
+- Watson's test pressing on the scaphoid tubercle
+- Axial compression (grind) test of the thumb base
+x: Skier's thumb is a tear of the ulnar collateral ligament and is examined with valgus stress; marked opening without an end point suggests a complete tear. The grind test points to base-of-thumb osteoarthritis and Phalen's to carpal tunnel syndrome.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/yesos-y-ferulas-cuidados-en-casa/|soplar aire frío con el secador
+Q: ¿Qué recomendación de enfermería es correcta para aliviar el picor bajo un yeso?
+= Soplar aire frío con el secador por el borde o golpear suavemente el yeso
+- Introducir una aguja de tejer para rascar con cuidado
+- Echar polvos de talco o crema dentro del yeso
+- Retirar parte del relleno para que la piel respire
+X: El picor es normal y se alivia con aire frío por el borde o golpeando suavemente el yeso. Meter objetos puede causar heridas que se infectan sin verse, y no deben echarse polvos ni cremas ni quitar el relleno.
+q: Which nursing advice is correct for relieving itching under a cast?
+= Blow cool air from a hairdryer around the edge or tap the cast gently
+- Insert a knitting needle to scratch carefully
+- Put talcum powder or cream inside the cast
+- Remove some of the padding so the skin can breathe
+x: Itching is normal and is relieved by cool air around the edge or by tapping the cast gently. Inserting objects can cause unseen wounds that become infected, and powders, creams or removing padding should be avoided.
+
+@cadera-rodilla|est|lesiones/rotura-de-menisco/|del menisco está vascularizada
+Q: ¿Por qué las roturas periféricas del menisco pueden suturarse y las centrales no?
+= Porque solo la periferia del menisco («zona roja») está vascularizada
+- Porque la parte central tiene más fibras circulares
+- Porque el menisco externo carece por completo de vasos
+- Porque la zona central cicatriza sola sin necesidad de sutura
+X: Solo la periferia (en torno al tercio externo) tiene vasos, por lo que puede cicatrizar; la zona blanca interna apenas está vascularizada. La parte central no cicatriza sola.
+q: Why can peripheral meniscal tears be repaired while central ones cannot?
+= Because only the periphery of the meniscus (the "red zone") is vascularised
+- Because the central part has more circumferential fibres
+- Because the lateral meniscus has no blood vessels at all
+- Because the central zone heals on its own without repair
+x: Only the periphery (roughly the outer third) has a blood supply and can therefore heal; the inner white zone is barely vascularised. The central part does not heal on its own.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/infiltraciones-con-acido-hialuronico/|por debajo de lo que el paciente nota
+Q: Según el metaanálisis de Pereira y colaboradores (BMJ, 2022), ¿qué efecto tiene el ácido hialurónico intraarticular sobre el dolor en la artrosis de rodilla?
+= Una mejoría muy pequeña, por debajo de lo que el paciente nota
+- Una mejoría grande y mantenida que retrasa la prótesis
+- Una regeneración del cartílago visible en la resonancia
+- Un efecto superior al del ejercicio terapéutico
+X: Con 169 ensayos, la diferencia frente al placebo fue muy pequeña, por debajo de la mínima diferencia clínicamente importante, y con algo más de efectos adversos graves. No hay ensayos que demuestren que retrase la prótesis ni que regenere cartílago.
+q: According to the meta-analysis by Pereira et al. (BMJ, 2022), what effect does intra-articular hyaluronic acid have on pain in knee osteoarthritis?
+= A very small improvement, below what the patient can notice
+- A large, sustained improvement that delays knee replacement
+- Cartilage regeneration visible on MRI
+- An effect greater than that of therapeutic exercise
+x: Across 169 trials, the difference from placebo was very small, below the minimal clinically important difference, with slightly more serious adverse events. No trials show it delays joint replacement or regenerates cartilage.
+
+@columna|fis|columna/lumbalgia-inespecifica/|se calma en menos de 24 horas
+Q: Durante un programa de ejercicio para la lumbalgia, el paciente pregunta si es normal notar molestias. ¿Qué criterio se le explica?
+= Una molestia moderada que se calma en menos de 24 horas es aceptable y no indica daño
+- Cualquier dolor durante el ejercicio obliga a suspenderlo una semana
+- Solo debe ejercitarse cuando no tenga ningún dolor
+- El dolor durante el ejercicio indica que la vértebra se ha desplazado
+X: En la lumbalgia el dolor durante el ejercicio no significa daño; una molestia moderada que cede en menos de 24 horas es aceptable. Esperar a no tener dolor favorece la inactividad y la cronicidad.
+q: During an exercise programme for low back pain, the patient asks whether it is normal to feel some discomfort. What criterion is explained?
+= Moderate discomfort that settles within 24 hours is acceptable and does not mean harm
+- Any pain during exercise means stopping for a week
+- He should only exercise when completely pain-free
+- Pain during exercise means a vertebra has slipped out of place
+x: In low back pain, pain during exercise does not mean harm; moderate discomfort that settles within 24 hours is acceptable. Waiting to be pain-free encourages inactivity and chronicity.
+
+@tobillo-pie|est|enfermedades/hallux-valgus/|es el factor más importante
+Q: ¿Cuál es el factor de riesgo más importante para desarrollar un hallux valgus?
+= La herencia
+- El calzado de tacón alto
+- La práctica de deportes de impacto
+- La obesidad
+X: La herencia es el factor más importante, con heredabilidad alta en el estudio de Framingham. El calzado estrecho y de tacón no es la causa única: acelera y agrava la deformidad en personas predispuestas.
+q: What is the most important risk factor for developing hallux valgus?
+= Heredity
+- High-heeled footwear
+- High-impact sport
+- Obesity
+x: Heredity is the most important factor, with high heritability in the Framingham study. Narrow, high-heeled footwear is not the sole cause: it accelerates and worsens the deformity in predisposed people.
+
+@guias-historia|est|personajes/elizabeth-kenny/|compresas calientes y húmedas
+Q: ¿En qué consistía el método de Elizabeth Kenny para la poliomielitis aguda?
+= Compresas calientes y húmedas, movilización pasiva precoz y reeducación muscular activa
+- Inmovilización prolongada con férulas y yesos para proteger los músculos
+- Transferencias tendinosas precoces en la fase aguda
+- Reposo absoluto en cama hasta la desaparición de la fiebre
+X: Kenny trató el dolor y el espasmo con compresas calientes y húmedas, movilización pasiva suave desde la fase aguda y reeducación activa. La inmovilización prolongada era precisamente la doctrina convencional a la que se oponía.
+q: What did Elizabeth Kenny's method for acute poliomyelitis consist of?
+= Hot moist packs, early passive movement and active muscle re-education
+- Prolonged immobilisation with splints and casts to protect the muscles
+- Early tendon transfers in the acute phase
+- Strict bed rest until the fever resolved
+x: Kenny treated pain and spasm with hot moist packs, gentle passive movement from the acute phase and active re-education. Prolonged immobilisation was precisely the conventional doctrine she opposed.
+
+@anatomia-exploracion|fis|anatomia/prevenir-caidas-en-las-personas-mayores/|ponerse a gatas
+Q: Al enseñar a una persona mayor a levantarse del suelo tras una caída sin lesión aparente, ¿qué secuencia se recomienda?
+= Girar de lado, ponerse a gatas, apoyarse en un mueble firme y subir una pierna primero
+- Levantarse deprisa tirando de los brazos de un familiar
+- Incorporarse de golpe hasta quedar sentado y ponerse de pie
+- Permanecer siempre en el suelo hasta que llegue una ambulancia
+X: Aprender a levantarse es parte del entrenamiento: girar de lado, ponerse a gatas y usar un mueble firme, sin prisa y comprobando antes si algo duele mucho. Quedarse más de una hora en el suelo se asocia a rabdomiólisis, úlceras y mayor mortalidad.
+q: When teaching an older person how to get up from the floor after a fall with no apparent injury, which sequence is recommended?
+= Roll onto the side, get onto hands and knees, lean on sturdy furniture and bring one leg up first
+- Get up quickly by pulling on a relative's arms
+- Sit bolt upright in one movement and then stand
+- Always stay on the floor until an ambulance arrives
+x: Learning to get up is part of the training: roll onto the side, get onto all fours and use sturdy furniture, without rushing and first checking whether anything hurts badly. Lying on the floor for over an hour is associated with rhabdomyolysis, pressure ulcers and higher mortality.
+
+@infantil-deporte|est|infantil/pie-plano-infantil/|coalición tarsiana
+Q: Niña de 11 años con pie plano doloroso en un solo pie y torceduras de tobillo repetidas; al ponerse de puntillas el arco no aparece. ¿Qué causa hay que sospechar?
+= Una coalición tarsiana
+- Un pie plano flexible fisiológico
+- Una enfermedad de Sever
+- Una hipermovilidad articular generalizada
+X: Un pie plano rígido, asimétrico, doloroso y con esguinces repetidos en un niño mayor orienta a coalición tarsiana, que requiere radiografía en carga y derivación preferente. El pie plano fisiológico es flexible e indoloro y el arco aparece de puntillas.
+q: An 11-year-old girl has a painful flatfoot on one side only and recurrent ankle sprains; the arch does not appear on tiptoe. Which cause should be suspected?
+= A tarsal coalition
+- A physiological flexible flatfoot
+- Sever's disease
+- Generalised joint hypermobility
+x: A rigid, asymmetrical, painful flatfoot with recurrent sprains in an older child points to tarsal coalition, which needs a weight-bearing X-ray and urgent-soon referral. Physiological flatfoot is flexible and painless, and the arch appears on tiptoe.
+
+@pruebas-tratamientos-farmacos|est|farmacos/calcio-y-vitamina-d/|Tomar el bisfosfonato en ayunas
+Q: Una paciente empieza alendronato oral y ya toma un suplemento de calcio. ¿Cómo deben tomarse ambos?
+= El bisfosfonato en ayunas y el calcio horas después
+- Los dos juntos en el desayuno para mejorar la absorción
+- El calcio en ayunas y el bisfosfonato justo después
+- Suspender el calcio mientras dure el tratamiento
+X: El calcio impide la absorción del bisfosfonato oral, por lo que este se toma en ayunas y el calcio horas después. No hay que suspenderlo: todos los ensayos de estos fármacos incluyeron calcio y vitamina D.
+q: A patient starts oral alendronate and already takes a calcium supplement. How should they be taken?
+= The bisphosphonate on an empty stomach and the calcium hours later
+- Both together at breakfast to improve absorption
+- The calcium on an empty stomach and the bisphosphonate straight after
+- Stop the calcium for the duration of treatment
+x: Calcium blocks absorption of oral bisphosphonates, so the bisphosphonate is taken fasting and calcium hours later. Calcium should not be stopped: all trials of these drugs included calcium and vitamin D.
+
+@fracturas-urgencias|est|sintomas/cojera/|aunque la primera radiografía sea normal
+Q: Mujer de 84 años que, tras caerse en casa, no puede apoyar la pierna y tiene dolor intenso en la ingle. La radiografía inicial no muestra fractura. ¿Qué se debe hacer?
+= Mantener la sospecha de fractura de cadera oculta y completar con resonancia o TC
+- Dar el alta con analgesia porque la radiografía descarta la fractura
+- Animarla a caminar para evitar la rigidez
+- Pautar fisioterapia ambulatoria y revisar en un mes
+X: La imposibilidad de apoyar tras una caída en una persona mayor es un signo de alarma aunque la primera radiografía sea normal; si la sospecha es alta se completa con resonancia o TC. No se debe forzar a caminar a quien no puede apoyar.
+q: An 84-year-old woman falls at home, cannot bear weight on her leg and has severe groin pain. The initial X-ray shows no fracture. What should be done?
+= Keep suspecting an occult hip fracture and complete with MRI or CT
+- Discharge with analgesia because the X-ray rules out a fracture
+- Encourage her to walk to prevent stiffness
+- Arrange outpatient physiotherapy and review in a month
+x: Inability to bear weight after a fall in an older person is a warning sign even if the first X-ray is normal; if suspicion is high, MRI or CT is performed. Someone who cannot bear weight should not be made to walk.
+
+@guias-historia|est|preguntas-frecuentes/pasar-los-arcos-del-aeropuerto-con-una-protesis-o-con-placas/|suelen activar
+Q: Un paciente con una prótesis de rodilla y otro con una placa pequeña de muñeca van a viajar en avión. ¿Qué cabe esperar en el arco detector?
+= La prótesis suele activar el arco; la placa pequeña muchas veces no
+- Ninguno de los dos implantes es detectable por el arco
+- Los dos harán sonar el arco siempre, sea cual sea su tamaño
+- El arco puede desplazar o calentar la prótesis
+X: Lo que más influye es la masa del implante: las prótesis grandes suelen activar el arco y las placas y tornillos pequeños muchas veces no. Ningún control de seguridad daña ni mueve el implante.
+q: A patient with a knee replacement and another with a small wrist plate are about to fly. What should they expect at the walk-through detector?
+= The knee replacement usually sets it off; the small plate often does not
+- Neither implant can be detected by the walk-through arch
+- Both will always set off the arch, whatever their size
+- The arch may move or heat the prosthesis
+x: The implant's mass matters most: large joint replacements usually trigger the arch, while small plates and screws often do not. No security check damages or moves the implant.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/vendaje-funcional-y-kinesiotape/|las pruebas no apoyan su uso
+Q: ¿Qué concluye la evidencia sobre el kinesiotape en el dolor musculoesquelético?
+= No es mejor que el vendaje simulado ni añade beneficio clínico importante al ejercicio
+- Drena el líquido y reduce los hematomas de forma relevante
+- Activa o inhibe músculos según el color de la cinta
+- Corrige la postura de forma duradera si se lleva varios meses
+X: La revisión de Parreira (2014) concluyó que las pruebas no apoyan su uso: no supera al vendaje simulado ni añade beneficio importante. No hay pruebas de que drene, active músculos o corrija la postura, y el color no tiene efecto.
+q: What does the evidence conclude about kinesiology tape in musculoskeletal pain?
+= It is no better than sham taping and adds no important clinical benefit to exercise
+- It drains fluid and substantially reduces bruising
+- It activates or inhibits muscles depending on the tape colour
+- It corrects posture durably if worn for several months
+x: Parreira's review (2014) concluded that the evidence does not support its use: it does not beat sham taping or add meaningful benefit. There is no evidence that it drains fluid, activates muscles or corrects posture, and colour has no effect.
+
+@hombro-codo-mano|est|lesiones/fractura-de-la-cabeza-del-radio/|Contraindicada si hay inestabilidad
+Q: En una fractura irreconstruible de la cabeza del radio, ¿cuándo está contraindicada la extirpación de la cabeza?
+= Si hay inestabilidad del codo o una lesión de Essex-Lopresti
+- Si la persona es mayor y tiene baja demanda funcional
+- Si la fractura es aislada y sin lesiones asociadas
+- Si el antebrazo gira con normalidad tras aspirar el hemartros
+X: La extirpación se reserva para fracturas aisladas en personas de baja demanda sin inestabilidad; está contraindicada si hay inestabilidad o Essex-Lopresti, en cuyo caso se prefiere una prótesis. Sin la cabeza, el radio puede ascender y causar dolor en la muñeca.
+q: In an unreconstructable radial head fracture, when is excision of the radial head contraindicated?
+= When there is elbow instability or an Essex-Lopresti injury
+- When the person is older with low functional demand
+- When the fracture is isolated with no associated injuries
+- When the forearm rotates normally after aspiration of the haemarthrosis
+x: Excision is reserved for isolated fractures in low-demand people without instability; it is contraindicated with instability or Essex-Lopresti, where a prosthesis is preferred. Without the head, the radius can migrate proximally and cause wrist pain.
+
+@infantil-deporte|fis|deporte/pubalgia-y-dolor-inguinal-del-deportista/|Fuerza aductora
+Q: En la rehabilitación de un dolor inguinal aductor, ¿qué criterio permite pasar de la fase de fuerza básica a la de fuerza avanzada y carrera?
+= Fuerza aductora de al menos el 80 % del lado sano y dolor no superior a 3/10 al día siguiente
+- Haber completado dos semanas de reposo deportivo absoluto
+- Ausencia total de edema en la resonancia del pubis
+- Poder estirar los aductores sin ninguna molestia
+X: Los criterios para avanzar se basan en función y fuerza: fuerza aductora de al menos el 80 % del lado sano y dolor de 3/10 o menos al día siguiente. El edema púbico en la resonancia es frecuente en futbolistas sin dolor.
+q: In rehabilitation of adductor-related groin pain, which criterion allows progression from the basic strength phase to the advanced strength and running phase?
+= Adductor strength of at least 80% of the healthy side and pain no higher than 3/10 the next day
+- Having completed two weeks of complete rest from sport
+- Complete absence of oedema on pubic MRI
+- Being able to stretch the adductors without any discomfort
+x: Progression criteria are based on function and strength: adductor strength of at least 80% of the healthy side and pain of 3/10 or less the next day. Pubic bone oedema on MRI is common in pain-free footballers.
+
+@tobillo-pie|est|enfermedades/hallux-valgus/|No pedir radiografías si no se va a plantear la cirugía
+Q: Mujer de 60 años con un juanete visible que no le duele y para el que no desea operarse. Pregunta si debe hacerse una radiografía. ¿Qué se le indica?
+= No es necesaria, porque solo se pide si se plantea la cirugía o hay dudas diagnósticas
+- Radiografía en carga anual para vigilar la progresión
+- Resonancia para medir el ángulo intermetatarsiano
+- TC en carga para valorar la rotación del metatarsiano
+X: Las radiografías en carga solo hacen falta si se plantea la cirugía o hay dudas diagnósticas. La deformidad sin dolor no precisa derivación: información y calzado.
+q: A 60-year-old woman has a visible bunion that does not hurt and she does not want surgery. She asks whether she should have an X-ray. What is she told?
+= It is not needed, as it is only requested if surgery is considered or the diagnosis is uncertain
+- An annual weight-bearing X-ray to monitor progression
+- An MRI to measure the intermetatarsal angle
+- A weight-bearing CT to assess metatarsal rotation
+x: Weight-bearing X-rays are only needed if surgery is being considered or the diagnosis is uncertain. A painless deformity needs no referral: information and footwear advice.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-del-pie-hallux-valgus-y-deformidades/|descartar una causa neurológica
+Q: Hombre de 45 años que consulta por un pie cavo de aparición en la edad adulta, asimétrico y progresivo, con callosidades rebeldes. ¿Qué debe hacerse antes de plantear cualquier cirugía?
+= Descartar una causa neurológica, como una neuropatía hereditaria o una lesión medular
+- Osteotomía de calcáneo inmediata para frenar la progresión
+- Plantillas durante cinco años antes de cualquier estudio
+- Infiltración con corticoides en la fascia plantar
+X: El pie cavo del adulto, sobre todo si es asimétrico o progresivo, obliga a descartar una causa neurológica antes de operar; puede requerir derivación preferente a neurología. Operar sin ese estudio puede tratar el efecto e ignorar la enfermedad de base.
+q: A 45-year-old man presents with an adult-onset cavus foot that is asymmetrical and progressive, with stubborn calluses. What must be done before considering any surgery?
+= Rule out a neurological cause, such as a hereditary neuropathy or a spinal cord lesion
+- Immediate calcaneal osteotomy to halt progression
+- Insoles for five years before any investigation
+- A corticosteroid injection into the plantar fascia
+x: Adult-onset cavus foot, especially if asymmetrical or progressive, requires a neurological cause to be ruled out before surgery; it may need urgent-soon neurology referral. Operating without this work-up may treat the effect and miss the underlying disease.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/yesos-y-ferulas-cuidados-en-casa/|estirar pasivamente los dedos
+Q: Hombre de 30 años con un yeso de pierna puesto ayer que llama por un dolor intenso y creciente que no cede con la elevación ni los analgésicos y que empeora al estirar pasivamente los dedos. ¿Qué se le aconseja?
+= Acudir a urgencias de inmediato por posible síndrome compartimental o yeso que aprieta
+- Esperar al día siguiente y tomar otra dosis de analgésico
+- Recortar él mismo el yeso con unas tijeras
+- Aplicar calor local sobre el yeso y mantener la pierna colgando
+X: El dolor creciente que no cede y empeora con el estiramiento pasivo de los dedos sugiere un síndrome compartimental, una urgencia que puede obligar a abrir el yeso o a operar en horas. Nunca debe cortarse o quitarse el yeso en casa.
+q: A 30-year-old man with a leg cast applied yesterday phones about severe, increasing pain that does not settle with elevation or painkillers and worsens on passive stretching of the toes. What is he advised?
+= Go to A&E immediately for possible compartment syndrome or a tight cast
+- Wait until tomorrow and take another dose of painkiller
+- Cut the cast himself with scissors
+- Apply heat over the cast and let the leg hang down
+x: Increasing pain that does not settle and worsens on passive stretching of the toes suggests compartment syndrome, an emergency that may require the cast to be split or surgery within hours. A cast should never be cut or removed at home.
+
+@guias-historia|est|guias/intervenciones-de-poco-valor-en-traumatologia/|No ofrecer de forma rutinaria
+Q: Tras los ensayos CSAW y FIMPACT, ¿qué recomiendan las guías sobre la descompresión subacromial aislada en el dolor subacromial?
+= No ofrecerla de forma rutinaria, porque no superó a la artroscopia simulada
+- Ofrecerla como primera línea antes del ejercicio
+- Hacerla siempre que la resonancia muestre un acromion curvo
+- Reservarla para menores de 30 años con dolor agudo
+X: CSAW y FIMPACT no hallaron beneficio clínicamente importante frente a la artroscopia simulada o diagnóstica, y las BMJ Rapid Recommendations (2019) y el NHS desaconsejan su uso rutinario. La primera línea del hombro doloroso es el ejercicio y la educación.
+q: After the CSAW and FIMPACT trials, what do guidelines recommend about isolated subacromial decompression for subacromial pain?
+= Not to offer it routinely, as it was no better than sham arthroscopy
+- Offer it as first line before exercise
+- Perform it whenever MRI shows a curved acromion
+- Reserve it for under-30s with acute pain
+x: CSAW and FIMPACT found no clinically important benefit over sham or diagnostic arthroscopy, and the BMJ Rapid Recommendations (2019) and the NHS advise against routine use. First-line care for shoulder pain is exercise and education.
+
+@infantil-deporte|est|infantil/pie-plano-infantil/|mecanismo de molinete
+Q: En la prueba de Jack se eleva pasivamente el dedo gordo del niño en carga. ¿Qué indica que el arco se eleve?
+= Que el pie es flexible, porque el arco sube por el mecanismo de molinete de la fascia plantar
+- Que existe una coalición tarsiana
+- Que el tríceps sural está acortado
+- Que hay un astrágalo vertical congénito
+X: En el pie plano flexible, al levantar el dedo gordo la fascia plantar se tensa (mecanismo de molinete) y el arco se eleva. En la coalición tarsiana y el astrágalo vertical el pie es rígido y el arco no aparece.
+q: In Jack's test, the child's big toe is passively dorsiflexed while standing. What does it mean if the arch rises?
+= The foot is flexible, because the arch rises through the windlass mechanism of the plantar fascia
+- That there is a tarsal coalition
+- That the triceps surae is shortened
+- That there is a congenital vertical talus
+x: In flexible flatfoot, lifting the big toe tightens the plantar fascia (windlass mechanism) and the arch rises. In tarsal coalition and vertical talus the foot is rigid and the arch does not appear.
+
+@hombro-codo-mano|est|enfermedades/tenosinovitis-de-de-quervain/|rama sensitiva superficial del nervio radial
+Q: ¿Cuál es una complicación característica de la liberación quirúrgica del primer compartimento en la enfermedad de De Quervain?
+= Lesión o irritación de la rama sensitiva superficial del nervio radial
+- Parálisis del nervio mediano con atrofia tenar
+- Rotura del tendón flexor largo del pulgar
+- Necrosis avascular del escafoides
+X: La rama sensitiva superficial del radial pasa sobre el primer compartimento y su lesión causa adormecimiento o dolor neuropático en el dorso del pulgar. También pueden aparecer subluxación palmar de los tendones o liberación incompleta.
+q: What is a characteristic complication of surgical release of the first compartment in De Quervain's disease?
+= Injury to or irritation of the superficial sensory branch of the radial nerve
+- Median nerve palsy with thenar wasting
+- Rupture of flexor pollicis longus
+- Avascular necrosis of the scaphoid
+x: The superficial sensory branch of the radial nerve crosses the first compartment, and injury causes numbness or neuropathic pain over the back of the thumb. Palmar subluxation of the tendons or incomplete release can also occur.
+
+@pruebas-tratamientos-farmacos|est|farmacos/calcio-y-vitamina-d/|Más caídas y más fracturas
+Q: A una mujer de 80 años le proponen sustituir su vitamina D diaria por una única dosis anual muy alta «para no olvidarla». ¿Qué mostró el ensayo de Sanders (JAMA, 2010) con esa pauta?
+= Más caídas y más fracturas que con placebo
+- Una reducción de fracturas del 40 %
+- El mismo efecto que la dosis diaria, con más comodidad
+- Menos cálculos renales que con dosis diarias
+X: Una dosis anual de 500.000 UI produjo más caídas y fracturas que el placebo; las megadosis intermitentes pueden ser perjudiciales. La reducción en torno al 40 % de fracturas de cadera corresponde al estudio de Chapuy con dosis diarias en mujeres institucionalizadas.
+q: An 80-year-old woman is offered a single very high annual dose of vitamin D instead of her daily dose "so she won't forget it". What did the Sanders trial (JAMA, 2010) show with that regimen?
+= More falls and more fractures than placebo
+- A 40% reduction in fractures
+- The same effect as the daily dose, with more convenience
+- Fewer kidney stones than with daily doses
+x: An annual dose of 500,000 IU caused more falls and fractures than placebo; intermittent mega-doses can be harmful. The roughly 40% reduction in hip fractures comes from Chapuy's study using daily doses in women in care homes.
+
+@guias-historia|est|historia/historia-de-la-artroscopia/|tuberculosis osteoarticular
+Q: ¿Qué problema clínico motivó a Kenji Takagi, en Tokio, a explorar rodillas con un cistoscopio a partir de 1918?
+= Diagnosticar precozmente la tuberculosis osteoarticular antes de que destruyera la rodilla
+- Reparar las roturas del ligamento cruzado anterior en deportistas
+- Extirpar meniscos rotos en mineros
+- Tratar las fracturas de rótula de la Primera Guerra Mundial
+X: En el Japón de comienzos del siglo XX la tuberculosis osteoarticular solía acabar en anquilosis de la rodilla, y Takagi buscaba diagnosticarla antes. La primera meniscectomía artroscópica llegó mucho después, con su discípulo Watanabe.
+q: Which clinical problem led Kenji Takagi in Tokyo to examine knees with a cystoscope from 1918 onwards?
+= Early diagnosis of osteoarticular tuberculosis before it destroyed the knee
+- Repairing anterior cruciate ligament tears in athletes
+- Removing torn menisci in miners
+- Treating patellar fractures from the First World War
+x: In early twentieth-century Japan, osteoarticular tuberculosis often ended in knee ankylosis, and Takagi sought to diagnose it earlier. The first arthroscopic meniscectomy came much later, with his pupil Watanabe.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/vendaje-funcional-y-kinesiotape/|al menos 6-12 meses
+Q: Jugadora de baloncesto de 20 años que vuelve a competir tras un esguince lateral de tobillo. ¿Durante cuánto tiempo se le aconseja usar tobillera o vendaje funcional en el deporte?
+= Durante al menos 6-12 meses, mientras completa el entrenamiento de equilibrio
+- Solo la primera semana tras el esguince
+- De por vida, aunque no haya inestabilidad
+- No se aconseja, porque aumenta las recaídas
+X: Se recomienda protección en el deporte al menos 6-12 meses tras el esguince, combinada con ejercicio de equilibrio y fuerza. Vendar de por vida una articulación sin inestabilidad es un error frecuente.
+q: A 20-year-old basketball player is returning to competition after a lateral ankle sprain. For how long is she advised to wear a brace or functional taping for sport?
+= For at least 6-12 months, while she completes balance training
+- Only for the first week after the sprain
+- For life, even without instability
+- It is not advised, as it increases recurrences
+x: Protection during sport is recommended for at least 6-12 months after the sprain, combined with balance and strength exercise. Taping a joint without instability for life is a common mistake.
+
+@anatomia-exploracion|est|pruebas/exploracion-de-la-mano-y-la-muneca/|Flexor superficial
+Q: ¿Cómo se explora de forma aislada el flexor superficial de un dedo?
+= Manteniendo extendidos los demás dedos y pidiendo doblar el dedo explorado, que flexiona la interfalángica proximal
+- Sujetando la falange media y pidiendo doblar solo la punta del dedo
+- Doblando el dedo a 90° sobre el borde de una mesa y extendiendo contra resistencia
+- Percutiendo sobre el nervio mediano en la muñeca
+X: Mantener extendidos los demás dedos bloquea el flexor profundo, de modo que la flexión de la interfalángica proximal depende del superficial. Sujetar la falange media y doblar la punta explora el flexor profundo.
+q: How is the flexor digitorum superficialis of a finger tested in isolation?
+= Holding the other fingers extended and asking the patient to bend the tested finger, which flexes at the PIP joint
+- Holding the middle phalanx and asking the patient to bend only the fingertip
+- Bending the finger to 90° over the edge of a table and extending against resistance
+- Tapping over the median nerve at the wrist
+x: Holding the other fingers extended blocks flexor digitorum profundus, so PIP flexion depends on superficialis. Holding the middle phalanx and bending the tip tests profundus.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/infiltraciones-con-acido-hialuronico/|desaconsejan con fuerza
+Q: Una persona con artrosis de cadera pregunta por una infiltración de ácido hialurónico. ¿Qué dicen los ensayos y la guía del ACR (2019)?
+= Los ensayos con placebo no muestran beneficio y el ACR lo desaconseja con fuerza en la cadera
+- Es la indicación con más evidencia, por encima de la rodilla
+- Se recomienda sin guía de imagen como primera línea
+- Sustituye al ejercicio en la artrosis de cadera avanzada
+X: En la cadera los ensayos controlados con placebo no han mostrado beneficio y el ACR lo desaconseja con fuerza; además requiere guía de imagen. La rodilla es la indicación con más estudios.
+q: A person with hip osteoarthritis asks about a hyaluronic acid injection. What do trials and the ACR guideline (2019) say?
+= Placebo-controlled trials show no benefit and the ACR strongly advises against it in the hip
+- It is the indication with most evidence, ahead of the knee
+- It is recommended without image guidance as first line
+- It replaces exercise in advanced hip osteoarthritis
+x: In the hip, placebo-controlled trials have shown no benefit and the ACR strongly advises against it; it also requires image guidance. The knee is the most studied indication.
+
+@infantil-deporte|est|deporte/pubalgia-y-dolor-inguinal-del-deportista/|ejercicio de aducción de Copenhague
+Q: ¿Qué medida preventiva redujo en torno a un 41 % la prevalencia de problemas inguinales en futbolistas en el ensayo de Harøy (2019)?
+= Añadir el ejercicio de aducción de Copenhague al calentamiento durante la temporada
+- Estirar los aductores de forma pasiva antes de cada partido
+- Llevar una faja abdominal durante los entrenamientos
+- Infiltrar la inserción aductora en pretemporada
+X: Añadir el ejercicio de aducción de Copenhague al calentamiento redujo los problemas inguinales alrededor de un 41 %. El estiramiento aislado aportó poco en los ensayos; lo que funciona es la fuerza.
+q: Which preventive measure reduced the prevalence of groin problems in footballers by about 41% in Harøy's trial (2019)?
+= Adding the Copenhagen adduction exercise to the warm-up during the season
+- Passive adductor stretching before every match
+- Wearing an abdominal binder during training
+- Injecting the adductor insertion during pre-season
+x: Adding the Copenhagen adduction exercise to the warm-up cut groin problems by around 41%. Isolated stretching contributed little in trials; what works is strength.
+
+@guias-historia|est|personajes/elizabeth-kenny/|abandonar la inmovilización prolongada
+Q: ¿Cómo valoran hoy los historiadores la aportación de Elizabeth Kenny?
+= Sus teorías eran erróneas, pero abandonar la inmovilización prolongada fue un resultado práctico correcto
+- Demostró con ensayos controlados que su método curaba la polio
+- Su método regeneraba las neuronas motoras destruidas por el virus
+- Era una religiosa que defendía la inmovilización con férulas
+X: Su explicación del «espasmo» era equivocada y nunca hubo ensayos controlados, pero el abandono de la inmovilización prolongada fue correcto y anticipó la rehabilitación moderna. Ningún tratamiento cura la polio y «Sister» era su rango de enfermería militar.
+q: How do historians assess Elizabeth Kenny's contribution today?
+= Her theories were wrong, but abandoning prolonged immobilisation was a correct practical outcome
+- She proved with controlled trials that her method cured polio
+- Her method regenerated the motor neurons destroyed by the virus
+- She was a nun who advocated immobilisation with splints
+x: Her "spasm" explanation was mistaken and there were never controlled trials, but abandoning prolonged immobilisation was right and anticipated modern rehabilitation. No treatment cures polio, and "Sister" was her military nursing rank.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-del-pie-hallux-valgus-y-deformidades/|sigue siendo la referencia
+Q: ¿Qué técnica se considera la referencia en el hallux rigidus avanzado?
+= La artrodesis de la primera articulación metatarsofalángica
+- La queilectomía aislada de los osteofitos
+- La prótesis total de la primera metatarsofalángica
+- La osteotomía de Weil de los metatarsianos menores
+X: En grados avanzados la artrodesis sigue siendo la referencia; superó a una prótesis total en el ensayo de Gibson y Thomson. La queilectomía se reserva para grados leves y moderados.
+q: Which technique is considered the reference standard in advanced hallux rigidus?
+= Arthrodesis of the first metatarsophalangeal joint
+- Isolated cheilectomy of the osteophytes
+- Total replacement of the first metatarsophalangeal joint
+- Weil osteotomy of the lesser metatarsals
+x: In advanced grades, arthrodesis remains the reference standard; it outperformed a total joint replacement in Gibson and Thomson's trial. Cheilectomy is reserved for mild to moderate grades.
+
+@guias-historia|est|guias/intervenciones-de-poco-valor-en-traumatologia/|No reduce eventos
+Q: Según las recomendaciones de poco valor, ¿qué se aconseja sobre la ecografía Doppler sistemática para buscar trombosis tras una prótesis en personas sin síntomas?
+= No hacerla de rutina, porque no reduce eventos; profilaxis adecuada y estudio solo si hay síntomas
+- Hacerla a todos los pacientes antes del alta hospitalaria
+- Repetirla cada semana durante el primer mes
+- Sustituir con ella la tromboprofilaxis farmacológica
+X: La AAOS, en Choosing Wisely, desaconseja el Doppler sistemático en personas asintomáticas porque no reduce eventos. Lo adecuado es una profilaxis correcta y estudiar solo si aparecen síntomas.
+q: According to low-value care recommendations, what is advised regarding routine Doppler ultrasound to look for thrombosis after joint replacement in people without symptoms?
+= Do not perform it routinely, as it does not reduce events; give appropriate prophylaxis and investigate only if symptomatic
+- Perform it on every patient before hospital discharge
+- Repeat it weekly during the first month
+- Use it instead of pharmacological thromboprophylaxis
+x: The AAOS, through Choosing Wisely, advises against routine Doppler in asymptomatic people because it does not reduce events. The right approach is proper prophylaxis and investigation only if symptoms appear.
+
+@guias-historia|est|preguntas-frecuentes/pasar-los-arcos-del-aeropuerto-con-una-protesis-o-con-placas/|es más sensible que el arco
+Q: Una viajera con una placa de tobillo pasa el arco sin que suene, pero el personal la revisa con el detector de mano y este sí la detecta. ¿Cómo se explica?
+= El detector de mano es más sensible que el arco
+- La placa se ha aflojado al pasar por el arco
+- El arco ha magnetizado la placa
+- El detector de mano solo detecta implantes defectuosos
+X: Los estudios coinciden en que el detector de mano es más sensible que el arco y en que la masa del implante es lo que más influye. Que el arco no suene no indica ningún fallo del implante.
+q: A traveller with an ankle plate walks through the arch without setting it off, but staff check her with a hand-held detector and it does pick up the plate. How is this explained?
+= The hand-held detector is more sensitive than the arch
+- The plate loosened while passing through the arch
+- The arch magnetised the plate
+- The hand-held detector only detects faulty implants
+x: Studies agree that the hand-held detector is more sensitive than the arch and that implant mass matters most. The arch not sounding does not indicate any implant failure.

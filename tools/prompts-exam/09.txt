@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Traumatolopedia (parte 1 de 4). Lee primero /home/user/traumatolopedia/tools/prompt-exam-trauma.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/traumatolopedia/tools/exam/out/lote3/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/anatomia/09-anatomia-del-codo.md  → ref `anatomia/anatomia-del-codo/`  → cat `anatomia-exploracion`  (Anatomía del codo)
+- src/es/sintomas/08-dolor-de-cadera-e-ingle.md  → ref `sintomas/dolor-de-cadera-e-ingle/`  → cat `fracturas-urgencias`  (Dolor de cadera e ingle)
+- src/es/lesiones/06-fractura-de-clavicula.md  → ref `lesiones/fractura-de-clavicula/`  → cat `hombro-codo-mano`  (Fractura de clavícula)
+- src/es/lesiones/26-lesion-medular-traumatica.md  → ref `lesiones/lesion-medular-traumatica/`  → cat `columna`  (Lesión medular traumática)
+- src/es/enfermedades/02-hombro-congelado.md  → ref `enfermedades/hombro-congelado/`  → cat `hombro-codo-mano`  (Hombro congelado (capsulitis adhesiva))
+- src/es/enfermedades/22-artrosis-de-rodilla.md  → ref `enfermedades/artrosis-de-rodilla/`  → cat `cadera-rodilla`  (Artrosis de rodilla)
+- src/es/enfermedades/42-osteomielitis.md  → ref `enfermedades/osteomielitis/`  → cat `hueso-infeccion-tumores`  (Osteomielitis)
+- src/es/columna/12-escoliosis-degenerativa-del-adulto.md  → ref `columna/escoliosis-degenerativa-del-adulto/`  → cat `columna`  (Escoliosis degenerativa del adulto)
+- src/es/infantil/14-torticolis-muscular-congenita.md  → ref `infantil/torticolis-muscular-congenita/`  → cat `infantil-deporte`  (Tortícolis muscular congénita)
+- src/es/fisioterapia-y-ortopedia/01-que-es-la-fisioterapia-y-cuando-ayuda.md  → ref `fisioterapia-y-ortopedia/que-es-la-fisioterapia-y-cuando-ayuda/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Qué es la fisioterapia y cuándo ayuda)
+- src/es/fisioterapia-y-ortopedia/21-ejercicio-para-la-lumbalgia.md  → ref `fisioterapia-y-ortopedia/ejercicio-para-la-lumbalgia/`  → cat `fisioterapia-rehabilitacion-ortopedia`  (Ejercicio para la lumbalgia)
+- src/es/urgencias/10-caida-en-la-persona-mayor.md  → ref `urgencias/caida-en-la-persona-mayor/`  → cat `fracturas-urgencias`  (Caída en la persona mayor)
+- src/es/pruebas/16-artrocentesis-y-analisis-del-liquido-sinovial.md  → ref `pruebas/artrocentesis-y-analisis-del-liquido-sinovial/`  → cat `pruebas-tratamientos-farmacos`  (Artrocentesis y análisis del líquido sinovial)
+- src/es/tratamientos/16-protesis-de-tobillo-codo-y-pequenas-articulaciones.md  → ref `tratamientos/protesis-de-tobillo-codo-y-pequenas-articulaciones/`  → cat `pruebas-tratamientos-farmacos`  (Prótesis de tobillo, codo y pequeñas articulaciones)
+- src/es/farmacos/02-antiinflamatorios-no-esteroideos.md  → ref `farmacos/antiinflamatorios-no-esteroideos/`  → cat `pruebas-tratamientos-farmacos`  (Antiinflamatorios no esteroideos (AINE))
+- src/es/guias/02-guias-de-la-lumbalgia-y-la-ciatica.md  → ref `guias/guias-de-la-lumbalgia-y-la-ciatica/`  → cat `guias-historia`  (Guías de la lumbalgia y la ciática)
+- src/es/novedades/10-nuevos-tratamientos-de-la-rotura-del-tendon-de-aquiles.md  → ref `novedades/nuevos-tratamientos-de-la-rotura-del-tendon-de-aquiles/`  → cat `guias-historia`  (Nuevos tratamientos de la rotura del tendón de Aquiles)
+- src/es/personajes/09-abraham-colles.md  → ref `personajes/abraham-colles/`  → cat `guias-historia`  (Abraham Colles)
+- src/es/preguntas-frecuentes/07-cuando-podre-conducir-despues-de-una-fractura-o-una-protesis.md  → ref `preguntas-frecuentes/cuando-podre-conducir-despues-de-una-fractura-o-una-protesis/`  → cat `guias-historia`  (¿Cuándo podré conducir después de una fractura o una prótesis?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de las lesiones y enfermedades más frecuentes (lumbalgia, hombro doloroso, esguince de tobillo, artrosis, fracturas por fragilidad) y a las de rehabilitación. De las 50, exactamente 10 deben ser de fisioterapia y enfermería (nivel `fis`, con la cat indicada para la ficha): ejercicio terapéutico y fases de la rehabilitación, criterios para progresar, ayudas técnicas y órtesis, cuidados del yeso, prevención de caídas, tromboprofilaxis, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/traumatolopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

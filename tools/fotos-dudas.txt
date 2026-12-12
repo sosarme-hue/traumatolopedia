@@ -1,0 +1,16 @@
+Créditos y elecciones dudosas (Traumatolopedia, fotos de las fichas)
+
+- person-percivall-pott: se usa «Portrait of Percivall Pott (1713–1788) (by George Romney).jpg». Existe en Commons otro archivo «Percivall Pott.jpg» cuya descripción habla de John Hunter (Zoffany): no se ha usado.
+- person-robert-salter: no hay retrato libre localizado; se usa el esquema de la clasificación de Salter-Harris (Salter Harris Fracture Types.svg, Llywelyn2000, CC BY-SA 4.0), que lleva números romanos.
+- person-gerhard-kuntscher: radiografía del clavo de Küntscher de 1940 (no es retrato).
+- person-antonius-mathijsen: monumento a Mathijsen en Budel (no es retrato de época).
+- person-gavriil-ilizarov: fotografía de un fijador de Ilizarov en una pierna (Pagemaker787), no retrato.
+- person-ignacio-ponseti: «José Antonio Ponseti.JPG» parece otra persona; no se ha usado.
+- Fármacos (paracetamol, AINE, corticoides, anestésicos locales, calcio y vitamina D, relajantes musculares, antibióticos, profilaxis): se usan modelos moleculares 3D; el img_alt de esas fichas describe comprimidos, jeringas o bolsas de perfusión y conviene ajustarlo.
+- Varias fichas tienen un img_alt que describe una ilustración ideal y la imagen es una radiografía o una RM real (p. ej. lesiones y síntomas): conviene revisar alt/pie si se quiere coincidencia exacta.
+- deport-roturas-musculares: «Hamstrings.gif» es un GIF animado (BodyParts3D, CC BY-SA 2.1 jp); traer.php guarda solo el primer fotograma.
+- fisiot-plantillas-y-calzado-terape (Unsplash, ThisisEngineering): técnico ortopédico fabricando una férula, no plantillas.
+- deport-vuelta-al-deporte-tras-una- (Unsplash, Michael DeMoya): piernas con manguitos de compresión y zapatillas con marca visible.
+- prueba-ecografia-musculoesqueletic (Unsplash, Elen Sher): descripción genérica «person in blue gloves operating a machine»; parece un ecógrafo.
+- sintom-dolor-de-hombro (Unsplash, Klara Kulikova): la descripción de Unsplash es solo «woman in white tank top».
+- Créditos de autor tomados del campo Artist de Commons; algunos van recortados a 200 caracteres o como «Autor desconocido».

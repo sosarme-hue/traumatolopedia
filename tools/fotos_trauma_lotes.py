@@ -16,7 +16,7 @@ def get(url):
     while True:
         try:
             d = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": b.UA}), timeout=60).read()
-            time.sleep(25); return json.loads(d)
+            time.sleep(float(os.environ.get("ESPERA", "25"))); return json.loads(d)
         except urllib.error.HTTPError as e:
             ra = int(e.headers.get("retry-after") or 30) if e.code == 429 else 30
             print(e.code, time.strftime("%H:%M:%S"), ra, flush=True); time.sleep(ra + 10)
