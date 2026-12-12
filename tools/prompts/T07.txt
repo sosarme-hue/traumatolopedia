@@ -1,0 +1,20 @@
+Eres redactor médico de Traumatolopedia (traumatolopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de traumatología, cirugía ortopédica, fisioterapia y rehabilitación, hermana de Hematopedia, Orlpedia y Oculopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/traumatolopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/traumatolopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/traumatolopedia/tools/EJEMPLO-pulmo-farmaco.md (y para el inglés, /home/user/traumatolopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («T07»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/traumatolopedia/:
+- src/es/tratamientos/25-cirugia-del-pie-hallux-valgus-y-deformidades.md + src/en/treatments/25-foot-surgery-hallux-valgus-and-deformities.md — «Cirugía del pie: hallux valgus y deformidades» / «Foot surgery: hallux valgus and deformities» (grupo: Cirugía / Surgery; img: tratam-cirugia-del-pie-hallux-valg)
+- src/es/tratamientos/26-injertos-oseos-y-sustitutos-oseos.md + src/en/treatments/26-bone-grafts-and-bone-substitutes.md — «Injertos óseos y sustitutos óseos» / «Bone grafts and bone substitutes» (grupo: Cirugía / Surgery; img: tratam-injertos-oseos-y-sustitutos)
+- src/es/tratamientos/27-reparacion-del-cartilago-articular.md + src/en/treatments/27-articular-cartilage-repair.md — «Reparación del cartílago articular» / «Articular cartilage repair» (grupo: Cirugía / Surgery; img: tratam-reparacion-del-cartilago-ar)
+- src/es/tratamientos/28-cirugia-minimamente-invasiva-y-cirugia-asistida-por-robot.md + src/en/treatments/28-minimally-invasive-and-robot-assisted-surgery.md — «Cirugía mínimamente invasiva y cirugía asistida por robot» / «Minimally invasive and robot-assisted surgery» (grupo: Cirugía / Surgery; img: tratam-cirugia-minimamente-invasiv)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia, Orlpedia y Hematopedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos, fases de rehabilitación) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (NICE, AAOS, OARSI, SECOT, SERMEF, SEIOMM, semFYC, JOSPT, BOAST, WHO…) y los estudios clave (incluidos ensayos con cirugía simulada cuando existan), con al menos dos fuentes de 2020-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta anatomía, síntoma, lesión o enfermedad, prueba, tratamiento, rehabilitación, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/traumatolopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/traumatolopedia/tools/dudas/T07.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

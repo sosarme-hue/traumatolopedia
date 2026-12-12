@@ -1,0 +1,36 @@
+Lote A05 - datos no verificados (12/12/2026). Búsquedas web hechas: 2 (NICE NG249; recomendaciones AEP de pantallas dic. 2024).
+
+17 Cuidar los huesos
+- SCOPE 2021: 22 % de mujeres y 7 % de hombres >=50 años con osteoporosis en la UE (cifra de memoria, de Kanis 2021; no comprobada la redondez exacta 22,1 / 6,6).
+- Raciones de calcio por alimento: valores orientativos de tablas de composición, no cotejados con BEDCA.
+- Renovación anual ~10 % del esqueleto; ~90 % del pico de masa ósea a los 18-20 años (NOF 2016): de memoria.
+- Hernandez 2003: +10 % de pico -> retraso de 13 años (modelo teórico), de memoria.
+- Endocrine Society 2024: grupos de suplementación empírica citados de memoria.
+- Referencia británica de calcio 700 mg/día y consejo SACN 10 µg en otoño-invierno (solo EN).
+- Paginación de las citas (SEIOMM 2022 14(1):13-33; NOF 2016; LIFTMOR; Brooke-Wavell 2022) sin comprobar.
+
+18 Prevenir caídas
+- NICE NG249 (29 abril 2025) verificado por búsqueda; no se leyó su texto completo.
+- Umbrales de las World Guidelines 2022 (velocidad <0,8 m/s, TUG >15 s): de memoria.
+- Cochrane Sherrington 2019 (-23 % tasa de caídas; taichí -19 %), Clemson 2023 (adaptación del hogar) y Hopewell 2018: cifras de memoria.
+- PreFIT: citado como Lamb SE et al. NEJM 2020;383:1848-59; autoría/paginación no comprobadas.
+- Spink 2011 BMJ (podología) y USPSTF 2024 (sin paginación): de memoria.
+- Coste para el NHS >2.300 millones de libras/año (NICE 2013): de memoria.
+- Fracturas de cadera en España: se dejó «varias decenas de miles» por no tener la cifra exacta del RNFC.
+- Ministerio de Sanidad: actualización 2022 del documento de consenso de fragilidad y punto de corte SPPB <10: de memoria.
+
+19 Ergonomía
+- EU-OSHA 2019 «tres de cada cinco trabajadores» con molestias musculoesqueléticas: de memoria.
+- España: predominio de enfermedades profesionales por agentes físicos (CEPROSS): formulado sin cifra.
+- HSE: TME entre las dos primeras causas de enfermedad laboral en Reino Unido: de memoria.
+- Shrestha 2018 (mesas regulables, «alrededor de hora y media al día menos sentado»): cifra aproximada.
+- Guía INSST: 25 kg / 15 kg como pesos de referencia: de memoria.
+- Wilke 1999 (presión discal sentado relajado no mayor que de pie): de memoria.
+
+20 Mochilas, pantallas y postura
+- Calvo-Muñoz 2013: prevalencia a lo largo de la vida ~40 %: de memoria.
+- Rodríguez-Oviedo 2012: umbral del 10 % del peso corporal: de memoria.
+- Recomendaciones AEP dic. 2024 (0 pantallas <6 años salvo videollamadas; <1 h 7-12; <2 h 13-16): confirmadas solo por prensa y web enfamilia.aeped.es, no por el artículo en Anales de Pediatría.
+- Damasceno 2018, Hresko 2016 (JBJS) y Kamper 2016: citados sin volumen/páginas por no estar seguro.
+- RCPCH 2019 y postura del UK National Screening Committee sobre cribado de escoliosis (solo EN): de memoria.
+- BrAIST 72 % frente a 48 %: de memoria (confianza alta).

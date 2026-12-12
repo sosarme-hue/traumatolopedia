@@ -1,0 +1,30 @@
+F06 - Datos no verificados con búsqueda web (redactados de memoria con fuentes conocidas; conviene comprobarlos)
+
+21 Ejercicio para la lumbalgia
+- Cifras de Hayden 2021 (Cochrane CD009790): 249 ensayos, >24.000 participantes, dolor -15/100 y función -7/100: comprobar los valores exactos y el número de participantes.
+- Paginación de Hayden J Physiother 2021;67:252-62 y de GBD 2021 LBP Lancet Rheumatol 2023;5:e316-29.
+- WalkBack (Pocovi, Lancet 2024;404:134-44): mediana 208 frente a 112 días hasta la recaída.
+- Cifra GBD: 619 millones en 2020 y ~840 millones en 2050.
+- URL de la guía OMS 2023 (who.int/publications/i/item/9789240081789): comprobar.
+- No se dio prevalencia española de lumbalgia (EESE/ENSE) por no poder confirmar la cifra exacta.
+
+22 Ejercicio para el dolor de cuello
+- GBD 2021 Neck Pain (Lancet Rheumatol 2024;6:e142-55): ~200 millones en 2020; comprobar paginación y cifra.
+- Referencia del marco IFOMPT (Rushton, JOSPT 2023;53:7-22): comprobar título exacto y páginas.
+- Paginación de Bier (Phys Ther 2018;98:162-71) y Andersen (Arthritis Rheum 2008;59:84-91).
+- Prevalencia española de dolor cervical crónico: formulada sin cifra por no poder confirmarla.
+
+23 Ejercicio para la artrosis de rodilla y cadera
+- EPISER2016 (Blanco, Reumatol Clin 2021;17:461-70): rodilla ~14 % (13,8 %) y cadera ~5 % en ≥40 años; comprobar cifras y título exacto del artículo.
+- GBD 2021 OA: 595 millones en 2020.
+- Fransen 2015: 54 ensayos, dolor -12/100, función -10/100; Fransen 2014 cadera ~8/100.
+- Skou 2015: 26 % del grupo no quirúrgico operado al año («tres de cada cuatro» no operados).
+- Posible actualización Cochrane de ejercicio en artrosis de rodilla (Lawford et al., 2024?) no citada por no poder confirmarla.
+- AAOS: edición vigente de la guía de cadera (2023) y título exacto.
+
+24 Rehabilitación de las tendinopatías
+- Incidencia de tendinopatía aquílea 2,35/1.000 (de Jonge, BJSM 2011;45:1026-8): comprobar paginación.
+- Prevalencia de epicondilitis 1-3 % (Shiri 2006 halló ~1,3 %).
+- Conclusiones de van der Vlist (BJSM 2021;55:249-56) formuladas de forma general.
+- JUMPER (Breda, BJSM 2021;55:501-9): comprobar paginación.
+- Restricción de fluoroquinolonas por AEMPS/EMA/MHRA (2018-2019): mencionada sin fecha exacta.

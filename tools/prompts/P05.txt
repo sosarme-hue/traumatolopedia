@@ -1,0 +1,20 @@
+Eres redactor médico de Traumatolopedia (traumatolopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de traumatología, cirugía ortopédica, fisioterapia y rehabilitación, hermana de Hematopedia, Orlpedia y Oculopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/traumatolopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/traumatolopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/traumatolopedia/tools/EJEMPLO-pulmo-prueba.md (y para el inglés, /home/user/traumatolopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («P05»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/traumatolopedia/:
+- src/es/pruebas/17-analisis-de-sangre-en-patologia-osteoarticular.md + src/en/tests/17-blood-tests-in-bone-and-joint-disease.md — «Análisis de sangre en patología osteoarticular» / «Blood tests in bone and joint disease» (grupo: Imagen y otras pruebas / Imaging and other tests; img: prueba-analisis-de-sangre-en-patol)
+- src/es/pruebas/18-biopsia-osea-y-de-partes-blandas.md + src/en/tests/18-bone-and-soft-tissue-biopsy.md — «Biopsia ósea y de partes blandas» / «Bone and soft tissue biopsy» (grupo: Imagen y otras pruebas / Imaging and other tests; img: prueba-biopsia-osea-y-de-partes-bl)
+- src/es/pruebas/19-analisis-de-la-marcha-y-estudio-de-la-pisada.md + src/en/tests/19-gait-analysis-and-footprint-assessment.md — «Análisis de la marcha y estudio de la pisada» / «Gait analysis and footprint assessment» (grupo: Imagen y otras pruebas / Imaging and other tests; img: prueba-analisis-de-la-marcha-y-est)
+- src/es/pruebas/20-hallazgos-de-imagen-que-no-explican-el-dolor.md + src/en/tests/20-imaging-findings-that-do-not-explain-pain.md — «Hallazgos de imagen que no explican el dolor» / «Imaging findings that do not explain pain» (grupo: Imagen y otras pruebas / Imaging and other tests; img: prueba-hallazgos-de-imagen-que-no-)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia, Orlpedia y Hematopedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos, fases de rehabilitación) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (NICE, AAOS, OARSI, SECOT, SERMEF, SEIOMM, semFYC, JOSPT, BOAST, WHO…) y los estudios clave (incluidos ensayos con cirugía simulada cuando existan), con al menos dos fuentes de 2020-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta anatomía, síntoma, lesión o enfermedad, prueba, tratamiento, rehabilitación, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/traumatolopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/traumatolopedia/tools/dudas/P05.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

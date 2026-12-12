@@ -1,0 +1,35 @@
+Lote C02 - datos no verificados del todo (revisar)
+
+05 Espondilolisis y espondilolistesis
+- Kalichman 2009 (Spine): prevalencias en TC de Framingham "~11 % lisis, algo más del 11 % listesis" de memoria; confirmar cifras exactas.
+- Fredrickson 1984: 4,4 % a los 6 años y ~6 % en adultos (de memoria).
+- Klein 2009: ~84 % buen resultado con tratamiento conservador (de memoria).
+- Panteliadis 2016: confirmar revista (Global Spine J) y paginación.
+- Alqarni 2015 (Phys Ther Sport): confirmar volumen y páginas.
+- Möller y Hedlund 2000: citado como Spine 2000;25:1711-5, confirmar.
+- Tiempos de vuelta al trabajo tras reparación de pars/artrodesis (4-8 semanas; 6-12 meses trabajo físico/contacto): orientativos, sin fuente única.
+- NASS guía de espondilolistesis degenerativa: 2.ª ed. 2014 (publicada en Spine J 2016); confirmar si hay versión posterior.
+
+06 Degeneración discal y artrosis facetaria
+- Tabla Brinjikji 2015: valores a los 50 años (80 %, 60 %, 25 %, 18 %) reconstruidos de memoria; confirmar con la tabla original.
+- Proporción de dolor facetario (10-40 %) y discogénico: formulado de forma vaga a propósito.
+- OMS 2023: no se detallan sus recomendaciones concretas a favor/en contra; comprobar si se quiere añadir.
+- 249 ensayos en la Cochrane de Hayden 2021 (de memoria).
+- Ensayos SMART (2018) e INTRACEPT (2019) de ablación basivertebral: citados sin referencia completa; sin dato de situación en España.
+- Kalichman 2008 Spine 33:2560-5 (artrosis facetaria): confirmar paginación.
+
+07 Dolor de la articulación sacroilíaca
+- Proporción de dolor sacroilíaco en lumbalgia crónica (10-25 %): rango aproximado de la literatura con bloqueos.
+- Laslett 2005: sensibilidad ~90 % y especificidad ~80 % con ≥3 pruebas positivas; cifras redondeadas.
+- Prevalencia de espondiloartritis axial "algo menos del 1 % en Europa": aproximada.
+- Fortin y Falco 1997 (Am J Orthop): confirmar referencia.
+- Polly 2016 (INSITE, Int J Spine Surg 10:28) y Dengler 2019 (iMIA, JBJS Am 101:400-11): confirmar paginación.
+- NICE MTG39 (2018) iFuse: confirmar si sigue vigente o se ha actualizado.
+- Tiempos tras fusión sacroilíaca: orientativos.
+
+08 Cervicalgia
+- Cifras GBD 2021 neck pain (203 millones en 2020; 269 millones en 2050; +32,5 %): verificadas con búsqueda web.
+- España: la Encuesta Europea de Salud en España sobre dolor cervical crónico se cita sin cifra porque no pude verificarla.
+- Prevalencia anual 30-50 % y 2-11 % con limitación (Task Force 2008, Hogg-Johnson): de memoria.
+- "Alrededor de la mitad sigue con molestias o recurrencias a 1 año o más": aproximado (Carroll/Task Force 2008).
+- URL de NICE CKS neck pain non-specific: comprobar que es la vigente.

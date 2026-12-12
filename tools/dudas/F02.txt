@@ -1,0 +1,37 @@
+F02 — Datos no verificados (diciembre 2026)
+
+05 Educación en dolor y movimiento
+- Siddall B et al. Pain 2022;163(1):e20-e30: citado de memoria (volumen/páginas sin comprobar).
+- RESTORE (Kent P, Lancet 2023;401:1866-77): n=492 y páginas de memoria.
+- RESOLVE (Bagg, JAMA 2022): efecto ~0,6/10 a las 18 semanas, de memoria.
+- PREVENT (Traeger, JAMA Neurol 2019): n=202 de memoria.
+- Ashar 2022 (terapia de reprocesamiento del dolor): se omitieron cifras a propósito.
+- Guía OMS 2023 de lumbalgia crónica primaria: citada sin URL (no comprobada la dirección exacta).
+- Programas grupales/escuelas de espalda en servicios autonómicos: formulado de forma genérica, sin verificar comunidades concretas.
+
+06 Terapia manual
+- Ensayo MOA (Abbott JH, 2013): resultado (sin efecto aditivo claro de la combinación) de memoria; no citado en Fuentes.
+- Rubinstein BMJ 2019: "47 ensayos, más de 9.000 participantes" de memoria.
+- Paige JAMA 2017: mejora de ~10/100 de memoria.
+- Proporción de efectos adversos leves ("hasta la mitad en algunos estudios"): formulado de forma aproximada.
+- Marco IFOMPT (Rushton, JOSPT 2023;53(1):7-22): confirmado por búsqueda (PMID 36099171).
+- NICE NG226 sobre terapia manual solo junto al ejercicio: confirmado por búsqueda.
+- Regulación en España de osteopatía/quiropráctica (no reguladas como profesiones sanitarias independientes): conocimiento general, no comprobado en BOE.
+
+07 Electroterapia, ultrasonidos y TENS
+- NICE NG226 "no ofrecer" TENS, ultrasonidos, interferenciales, láser, onda corta pulsada y NMES en artrosis: confirmado por búsqueda.
+- ACR 2019 (Kolasinski 2020) desaconseja TENS: el grado (fuerte o condicional) no se ha comprobado; se dejó sin grado.
+- meta-TENS (Johnson, BMJ Open 2022): "unos 24.000 participantes" de memoria.
+- Números Cochrane (CD011890, CD009169, CD003132) y páginas de Palmer 2014, Stevens-Lapsley 2012 y Stausholm 2019 de memoria.
+- Frecuencias de TENS (80-120 Hz; 2-4 Hz): valores orientativos habituales.
+- Tendencia de las unidades españolas a reducir la aparatología: formulado de forma genérica, sin fuente concreta.
+
+08 Ondas de choque
+- Charles R et al. Front Immunol 2023: existencia confirmada por búsqueda, pero el título exacto, volumen y páginas no; se citó descriptivamente.
+- Koc TA et al. JOSPT 2023;53(12):CPG1-CPG39: referencia de memoria; no verificado el grado de recomendación de las ondas de choque (formulado como "contempla entre las opciones").
+- Primera litotricia en Múnich en 1980 y autorización FDA "a principios de los 2000": de memoria.
+- Postura de NICE (procedimientos intervencionistas, evidencia inconsistente con consentimiento y auditoría): formulado de forma general, sin números de IPG.
+- Número de impulsos (1.500-3.000) y pautas (3-5 sesiones): orientativos.
+- Efecto reductor de la anestesia local: formulado como "algunos estudios sugieren".
+- Disponibilidad en el SNS: genérica, sin datos por comunidad.
+- URL de ISMST (shockwavetherapy.org) no comprobada.

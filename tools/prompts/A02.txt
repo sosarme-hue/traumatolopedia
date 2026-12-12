@@ -1,0 +1,21 @@
+Eres redactor médico de Traumatolopedia (traumatolopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de traumatología, cirugía ortopédica, fisioterapia y rehabilitación, hermana de Hematopedia, Orlpedia y Oculopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/traumatolopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/traumatolopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/traumatolopedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/traumatolopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («A02»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/traumatolopedia/:
+- src/es/anatomia/05-musculos-tendones-y-ligamentos.md + src/en/anatomy/05-muscles-tendons-and-ligaments.md — «Músculos, tendones y ligamentos» / «Muscles, tendons and ligaments» (grupo: Cómo funciona el aparato locomotor / How the musculoskeletal system works; img: anatom-musculos-tendones-y-ligamen)
+- src/es/anatomia/06-la-marcha-humana-y-el-equilibrio.md + src/en/anatomy/06-human-gait-and-balance.md — «La marcha humana y el equilibrio» / «Human gait and balance» (grupo: Cómo funciona el aparato locomotor / How the musculoskeletal system works; img: anatom-la-marcha-humana-y-el-equil)
+- src/es/anatomia/07-biomecanica-cargas-palancas-y-postura.md + src/en/anatomy/07-biomechanics-loads-levers-and-posture.md — «Biomecánica: cargas, palancas y postura» / «Biomechanics: loads, levers and posture» (grupo: Cómo funciona el aparato locomotor / How the musculoskeletal system works; img: anatom-biomecanica-cargas-palancas)
+- src/es/anatomia/08-anatomia-del-hombro.md + src/en/anatomy/08-anatomy-of-the-shoulder.md — «Anatomía del hombro» / «Anatomy of the shoulder» (grupo: Anatomía por regiones / Regional anatomy; img: anatom-anatomia-del-hombro)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia, Orlpedia y Hematopedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, criterios de derivación, comparación de tratamientos, fases de rehabilitación) y el recuadro «En resumen» / «In brief».
+- Las fichas de anatomía por regiones llevarán una lámina anatómica de calidad (la pone otro agente): escribe para estudiantes y pacientes a la vez, con tablas de huesos, articulaciones, ligamentos, músculos (acción e inervación), anatomía de superficie, biomecánica y una sección «Correlación clínica» enlazada a las lesiones y enfermedades de esa región.
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (NICE, AAOS, OARSI, SECOT, SERMEF, SEIOMM, semFYC, JOSPT, BOAST, WHO…) y los estudios clave (incluidos ensayos con cirugía simulada cuando existan), con al menos dos fuentes de 2020-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta anatomía, síntoma, lesión o enfermedad, prueba, tratamiento, rehabilitación, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/traumatolopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/traumatolopedia/tools/dudas/A02.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

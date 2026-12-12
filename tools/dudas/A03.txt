@@ -1,0 +1,35 @@
+Lote A03 — datos no verificados con búsqueda web (citados de memoria; revisar)
+
+09 Anatomía del codo
+- Edades CRITOE (1-3-5-7-9-11 años): orientativas, varían según la fuente y el sexo.
+- Arcos normales de movimiento y ángulo de carga (10-15°): cifras aproximadas de manuales; varían entre fuentes.
+- Reparto de carga humerorradial 60 % / humerocubital 40 %: cifra clásica de estudios biomecánicos, no localizada la referencia original.
+- Shiri 2006: prevalencia de epicondilitis lateral 1,3 %; en el texto se da el rango habitual «1-3 %».
+- Stoneback 2012: 5,21 por 100.000 personas-año (redondeado a «unos 5»).
+- Kapandji y Rockwood (10.ª ed.): citados sin año de edición por no tenerlo seguro.
+
+10 Anatomía de la muñeca y el carpo
+- Parámetros radiográficos del radio distal (22-23°, 10-12°, 11-12 mm) y ángulo escafosemilunar 30-60°: valores de manual, con variaciones entre fuentes.
+- Escafoides «en torno a dos tercios de las fracturas carpianas»: cifra habitual de revisión (rango publicado ~60-70 %).
+- Palmar menor ausente en «alrededor del 15 %»: varía mucho según poblaciones.
+- Ryu 1991: 40° flexión / 40° extensión / ~40° de arco de inclinación, de memoria.
+- Court-Brown 2006: 17,5 % de fracturas del adulto (redondeado a 17 %); Atroshi 1999: ~3,8 % clínica, 2,7 % con EMG («cerca del 3-4 %»).
+- Protectores de muñeca en snowboard/patinaje reducen fracturas: basado en ensayos y metaanálisis conocidos, sin cita concreta en la ficha.
+- AAOS CPG de túnel carpiano: año 2024 recordado, no verificado.
+
+11 Anatomía de la mano
+- «El pulgar aporta cerca del 40 % de la función de la mano» (AMA Guides): de memoria.
+- Arcos de movimiento de MCF/IFP/IFD y de CMC 4.ª-5.ª: aproximados.
+- Fuerza en la base del pulgar «varias veces» la de la punta: formulado de forma imprecisa a propósito (estudios biomecánicos clásicos, sin cifra).
+- Crujir los nudillos no se asocia a artrosis: basado en estudios observacionales pequeños; no citados en Fuentes.
+
+12 Anatomía de la columna cervical
+- VERIFICADO con búsqueda: GBD 2021 Neck Pain (Lancet Rheumatol 2024;6:e142-55), 203 millones en 2020.
+- Rangos de movilidad cervical y contribución C1-C2 (~50 % de la rotación): aproximados, varían entre fuentes.
+- Arteria vertebral entra en C6 «en la gran mayoría» (~90 % según series anatómicas): no cuantificado en el texto.
+- Intervalo atlas-odontoides < 3 mm en adultos: valor clásico.
+- Radhakrishnan 1994: C7 como raíz más afectada, de memoria.
+- Nakashima 2015: protrusiones discales en ~87 % de asintomáticos (en el texto, «la mayoría»).
+- NICE NG232 (2023): TC como primera prueba de imagen cervical en adultos tras traumatismo craneal; recordado, no releído.
+- Peso de la cabeza 4-5 kg: cifra habitual aproximada.
+- No se ha incluido cifra española de dolor cervical (Encuesta Europea de Salud INE 2020) por no poder verificarla.

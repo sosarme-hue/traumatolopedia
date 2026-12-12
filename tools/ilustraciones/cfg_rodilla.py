@@ -1,0 +1,42 @@
+# Rodilla derecha (OpenStax 917 Knee Joint): (a) corte sagital, (b) meseta tibial con meniscos, (c) vista anterior.
+# Espacio de diseño: 960 px de ancho (la fuente de 1920 px se escala sola).
+CFG = {"ref_w": 960, "font": 11.5, "margin": (40, 0, 30, 0), "erase_pad": 1.5, "line_w": 0.8, "labels": [
+    # (a)
+    {"erase": [[0, 0, 52, 22]], "align": "r", "es": "Fémur", "en": "Femur"},
+    {"erase": [[0, 60, 66, 100]], "align": "r", "es": "Cápsula\narticular", "en": "Joint\ncapsule"},
+    {"erase": [[0, 104, 68, 162]], "align": "r", "es": "Ligamento\ncruzado\nposterior", "en": "Posterior\ncruciate\nligament"},
+    {"erase": [[0, 168, 56, 208], [0, 188, 76, 209]], "align": "r", "es": "Menisco\nlateral", "en": "Lateral\nmeniscus"},
+    {"erase": [[0, 216, 68, 274]], "align": "r", "es": "Ligamento\ncruzado\nanterior", "en": "Anterior\ncruciate\nligament"},
+    {"erase": [[0, 282, 42, 304]], "align": "r", "es": "Tibia", "en": "Tibia"},
+    {"erase": [[338, 10, 508, 50]], "align": "l", "es": "Tendón del\ncuádriceps", "en": "Quadriceps\ntendon"},
+    {"erase": [[338, 64, 484, 86]], "align": "l", "es": "Bolsa suprarrotuliana", "en": "Suprapatellar bursa"},
+    {"erase": [[338, 96, 392, 118]], "align": "l", "es": "Rótula", "en": "Patella"},
+    {"erase": [[338, 120, 464, 142]], "align": "l", "es": "Bolsa prerrotuliana", "en": "Prepatellar bursa"},
+    {"erase": [[338, 146, 450, 168]], "align": "l", "es": "Cavidad sinovial", "en": "Synovial cavity"},
+    {"erase": [[338, 174, 464, 196]], "align": "l", "es": "Menisco lateral", "en": "Lateral meniscus"},
+    {"erase": [[338, 202, 430, 242]], "align": "l", "es": "Cuerpo adiposo\ninfrarrotuliano", "en": "Infrapatellar\nfat pad"},
+    {"erase": [[338, 244, 430, 284]], "align": "l", "es": "Bolsa\ninfrarrotuliana", "en": "Infrapatellar\nbursa"},
+    {"erase": [[338, 288, 464, 310]], "align": "l", "es": "Tendón rotuliano", "en": "Patellar tendon"},
+    {"erase": [[80, 330, 416, 352]], "align": "c", "es": "(a) Corte sagital de la rodilla derecha", "en": "(a) Sagittal section through the right knee"},
+    # (b)
+    {"erase": [[498, 10, 622, 50]], "align": "r", "es": "Ligamento\ncruzado anterior", "en": "Anterior\ncruciate ligament"},
+    {"erase": [[720, 24, 782, 42]], "align": "c", "es": "Anterior", "en": "Anterior", "w": "b"},
+    {"erase": [[870, 42, 960, 114]], "align": "l", "es": "Cartílago\narticular\n(cóndilo tibial\nlateral)", "en": "Articular\ncartilage\n(lateral tibial\ncondyle)"},
+    {"erase": [[498, 84, 628, 138]], "align": "r", "es": "Cartílago articular\n(cóndilo tibial\nmedial)", "en": "Articular cartilage\n(medial tibial\ncondyle)"},
+    {"erase": [[498, 200, 622, 220]], "align": "r", "es": "Menisco medial", "en": "Medial meniscus"},
+    {"erase": [[870, 216, 944, 254]], "align": "l", "es": "Menisco\nlateral", "en": "Lateral\nmeniscus"},
+    {"erase": [[790, 270, 918, 308]], "align": "l", "es": "Ligamento cruzado\nposterior", "en": "Posterior cruciate\nligament"},
+    {"erase": [[518, 330, 944, 368]], "align": "c", "es": "(b) Meseta tibial derecha vista desde arriba:\nmeniscos e inserciones de los ligamentos cruzados", "en": "(b) Superior view of the right tibia showing\nthe menisci and cruciate ligaments"},
+    # (c)
+    {"erase": [[0, 396, 114, 434]], "align": "r", "es": "Músculo\ncuádriceps", "en": "Quadriceps\nfemoris muscle"},
+    {"erase": [[0, 450, 114, 504]], "align": "r", "es": "Tendón del\ncuádriceps", "en": "Quadriceps\ntendon"},
+    {"erase": [[0, 524, 112, 562]], "align": "r", "es": "Retináculo\nrotuliano lateral", "en": "Lateral patellar\nretinaculum"},
+    {"erase": [[0, 576, 124, 614]], "align": "r", "es": "Ligamento colateral\nlateral (peroneo)", "en": "Lateral (fibular)\ncollateral ligament"},
+    {"erase": [[0, 660, 50, 682]], "align": "r", "es": "Peroné", "en": "Fibula"},
+    {"erase": [[338, 458, 392, 480]], "align": "l", "es": "Rótula", "en": "Patella"},
+    {"erase": [[338, 506, 448, 544]], "align": "l", "es": "Retináculo\nrotuliano medial", "en": "Medial patellar\nretinaculum"},
+    {"erase": [[338, 564, 450, 602]], "align": "l", "es": "Ligamento colateral\nmedial (tibial)", "en": "Medial (tibial)\ncollateral ligament"},
+    {"erase": [[338, 620, 462, 642]], "align": "l", "es": "Tendón rotuliano", "en": "Patellar tendon"},
+    {"erase": [[338, 660, 380, 682]], "align": "l", "es": "Tibia", "en": "Tibia"},
+    {"erase": [[130, 710, 356, 732]], "align": "c", "es": "(c) Vista anterior de la rodilla derecha", "en": "(c) Anterior view of the right knee"},
+]}

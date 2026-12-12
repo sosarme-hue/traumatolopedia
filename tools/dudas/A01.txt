@@ -1,0 +1,31 @@
+Lote A01 - datos no verificados del todo (12/12/2026). Solo se hizo 1 búsqueda web (SCOPE 2021 España).
+
+01 El aparato locomotor (ES/EN)
+- Cifra OMS 1.710 millones con trastornos musculoesqueléticos: de la nota descriptiva OMS (2022) basada en GBD 2019 / Cieza 2020; no reconsultada.
+- GBD 2021 lumbalgia: 619 millones en 2020 y 843 millones en 2050 (Ferreira, Lancet Rheumatol 2023;5:e316-29): cifras y paginación de memoria.
+- GBD 2021 artrosis: 595 millones en 2020 (Steinmetz, Lancet Rheumatol 2023;5:e508-22): paginación de memoria.
+- Encuesta Europea de Salud en España 2020: se citó sin cifras concretas a propósito (no verificadas).
+- Número de huesos del recién nacido (270-300) y proporción de masa muscular (30-40 %): valores de manual, orientativos.
+- Edición y editorial de Kapandji (6.ª ed. ES / 7.ª ed. EN) y Hoppenfeld en castellano: no comprobadas.
+
+02 El hueso (ES/EN)
+- SCOPE 2021 España (22,6 % mujeres y 6,8 % hombres >=50 años; ~2,9 millones; probabilidad de fractura de cadera 12,1 % y 4,0 %): verificado en búsqueda (informe de país IOF); la cifra total (2.945.000) venía de una infografía de lectura difícil.
+- "Alrededor de una cuarta parte de la masa ósea en los 2-3 años del estirón" y "60-80 % genético": valores de revisión (Weaver 2016), formulados de forma aproximada.
+- Pérdida ósea de astronautas 1-1,5 %/mes (Lang 2004): de memoria.
+- Guía SEIOMM 2022 (Rev Osteoporos Metab Miner 2022): año y revista sin verificar.
+- Robling & Bonewald, Annu Rev Physiol 2020;82:485-506: paginación de memoria.
+- "Uno de cada cinco hombres >50 tendrá una fractura osteoporótica": cifra clásica de la IOF, no reconsultada.
+
+03 Consolidación ósea (ES/EN)
+- GBD 2019 fracturas: 178 millones de fracturas nuevas en 2019 (Lancet Healthy Longev 2021;2:e580-92): de memoria.
+- Mills 2017 (Acta Orthop 88:434-9, riesgo 1,9 % por fractura) y Zura 2016 (JAMA Surg, 4,9 %): cifras y paginación de memoria.
+- Wildemann B et al., Nat Rev Dis Primers 2021;7:57: referencia de memoria.
+- Tabla de tiempos de consolidación: órdenes de magnitud de manual (orientativos), no de una fuente única.
+- Rockwood and Green 10.ª ed.: editores y año sin comprobar (se citó sin año).
+- Umbrales de deformación de Perren (<2 %, 2-10 %, >10 %): valores clásicos de memoria.
+
+04 Cartílago articular y membrana sinovial (ES/EN)
+- EPISER 2016: artrosis de rodilla sintomática ~14 % en >=40 años: de memoria; referencia bibliográfica imprecisa (falta revista/año exacto de la publicación del resultado).
+- EN: "Versus Arthritis estima unos 10 millones con artritis en Reino Unido": de memoria.
+- Proporciones de composición del cartílago y cortes de leucocitos del líquido sinovial: valores de manual, orientativos.
+- Alentorn-Geli 2017 JOSPT 47:373-90; Kawchuk 2015; deWeber 2011; Smith 2011; Sophia Fox 2009: paginación de memoria.

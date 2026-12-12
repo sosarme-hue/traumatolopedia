@@ -1,0 +1,35 @@
+F05 — Datos no verificados del todo (revisar antes de publicar)
+
+17 Rehabilitación del hombro tras cirugía del manguito rotador (ES/EN)
+- Guía AAOS 2025 (confirmada por búsqueda: publicada en agosto de 2025, sustituye a la de 2019); no se pudo leer el texto completo: la frase sobre movilización precoz/retrasada procede del comunicado de prensa.
+- Mazuquin B et al., PLoS One 2021;16:e0252137: número de artículo citado de memoria.
+- Littlewood C et al., RaCeR pilot, Clin Rehabil 2021;35:829-39: volumen y páginas de memoria. No sé el estado actual del ensayo definitivo RaCeR 2 (se describe como «en estudio»).
+- Kukkonen 2015 (JBJS 97:1729-37) y Moosmayer 2019 (JBJS 101:1050-60): páginas de memoria.
+- Umbral «fuerza de rotadores 70-80 % del lado sano» y plazos de conducción/trabajo: orientativos, de práctica clínica habitual, sin fuente única.
+- Kisner, Ejercicio terapéutico, 7.ª ed.: año de la edición española (2019) y editorial no comprobados.
+
+18 Rehabilitación tras una fractura de muñeca (ES/EN)
+- CROSSFIRE (Lawson A et al.): revista JAMA Surg 2021;156:229-37 citada de memoria (podría ser otra referencia).
+- DRAFFT2 (Costa ML et al., BMJ 2022): citado sin número de artículo por no estar seguro.
+- AAOS 2020 distal radius: la frase sobre movilidad precoz tras fijación estable y sobre la vitamina C está resumida de memoria; comprobar redacción exacta de la guía.
+- BOAST distal radial fractures 2017: título y año de memoria.
+- Existe un ensayo de 2024 en Physiotherapy (mayores de 60, fisioterapia supervisada frente a ejercicios en casa, seguimiento a 2 años) y una revisión sistemática de 2025, localizados por búsqueda pero sin acceso a resultados: no se citan; solo se alude a «estudios posteriores en mayores de 60 años» en la misma dirección (verificar).
+- Rangos de movilidad «funcional» (30-40°) orientativos.
+- Referencia SEIOMM citada de forma genérica (edición vigente sin comprobar).
+
+19 Rehabilitación tras una fractura de cadera (ES/EN)
+- Edad media RNFC 86-87 años y >75 % mujeres: de memoria de los informes del RNFC.
+- NHFD «alrededor de 70 000 fracturas al año» en Reino Unido: cifra aproximada no comprobada.
+- Mortalidad al año (~1 de cada 4) y «la mitad no recupera su nivel de marcha»: cifras generales de la literatura, formuladas de forma aproximada.
+- Handoll 2021 (CD007125, n.º 11) y Fairhall 2022 (CD001704, n.º 9): números de fascículo de memoria.
+- Magaziner 2019 JAMA 322:946-56 y Latham 2014 JAMA 311:700-8: páginas de memoria.
+- Montero-Odasso 2022 Age Ageing 51:afac205: número de artículo de memoria.
+- NICE CG124: «movilización el día siguiente» y «carga sin restricciones» se citan como recomendaciones de la actualización 2023; verificar redacción.
+
+20 Rehabilitación del esguince de tobillo (ES/EN)
+- «Hasta alrededor del 40 %» desarrolla inestabilidad crónica (Gribble 2016): cifra aproximada habitual en la literatura.
+- CAST 2009: la mejora a 3 meses se atribuye a la férula/bota por debajo de la rodilla frente a venda tubular; el resultado exacto por brazo (yeso, Aircast, bota Bledsoe) se ha simplificado.
+- Hupperets 2009: reducción «significativa» de recaídas (sin cifra para no inventarla).
+- Waterman 2010 (2,15/1 000 personas-año): redondeado a «unos 2».
+- Sensibilidad Ottawa 98-99 % (Bachmann 2003): aproximada.
+- Afirmación sobre autoderivación a fisioterapia en el NHS «en muchas zonas»: genérica.

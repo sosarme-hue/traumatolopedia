@@ -1,0 +1,33 @@
+Lote C01 - datos no verificados del todo (12/12/2026)
+
+01 Lumbalgia inespecífica / Non-specific low back pain
+- Prevalencia en España: "en torno al 14 %" de dolor lumbar crónico diagnosticado por un médico (EESE 2020). Sale de una búsqueda (informe del Ministerio, 13,69 %); no se ha comprobado en la tabla original del INE. Otras encuestas (ENSE 2017) dan cifras más altas según la definición.
+- "Recaídas frecuentes en el año siguiente": se dejó sin cifra a propósito; los estudios dan valores muy distintos (un tercio o más).
+- "Entre un 10 y un 20 % evoluciona a dolor persistente con impacto": cifra orientativa de las revisiones; no se ha comprobado con una fuente concreta.
+- Porcentajes del triaje (90 % inespecífica, 5-10 % radicular, <1-2 % grave): cifras clásicas de las guías y revisiones, redondeadas.
+- Revisión del BMJ 2013 sobre banderas rojas (Downie y cols.): se cita sin ponerla en Fuentes; comprobar autores si se quiere añadir.
+- Cochrane AINE en lumbalgia aguda "2020" (van der Gaag): el año no se ha comprobado; no está en Fuentes.
+- La recomendación «No hacer» de semFYC (no pedir imagen en lumbalgia sin signos de alarma): conocida, pero no se ha comprobado el texto exacto vigente.
+
+02 Hernia discal lumbar / Lumbar disc herniation
+- Porcentajes de reabsorción por tipo (13 %, 41 %, 70 %, 96 %) del metaanálisis de Chiu 2015: citados de memoria; conviene comprobarlos en el artículo.
+- Hernia como causa del 85-90 % de las ciáticas e incidencia anual de ciática del 1-5 %: cifras habituales de las revisiones; sin comprobar.
+- Recidiva tras microdiscectomía del 5-15 %: intervalo orientativo de las series.
+- Sensibilidad y especificidad de Lasègue (~90 %) y Lasègue cruzado (~90 % de especificidad), revisión Cochrane 2010: valores aproximados.
+- Plazos de vuelta al trabajo (2-4 semanas en trabajo sedentario, 6-12 en trabajo físico) y al deporte: orientativos, de la práctica clínica, sin una fuente única.
+- Paginación de Lurie 2014 (Spine 39:3-16) y de Gadjradj BMJ 2022 (e065846): comprobar.
+
+03 Ciática y radiculopatía lumbar / Sciatica and lumbar radiculopathy
+- Fritz 2021 (Ann Intern Med 174:8-17): el resultado se describe como una mejoría "algo mayor" de la discapacidad a un año; comprobar el tamaño del efecto y el periodo exacto.
+- Ropper y Zafonte, NEJM 2015;372:1240-8: comprobar la paginación.
+- NICE TA159 (estimulación medular, 2008): comprobar si sigue vigente o si se ha actualizado.
+- "Los cambios del electromiograma tardan unas 3 semanas en aparecer": dato clásico, sin una fuente concreta.
+
+04 Estenosis de canal lumbar / Lumbar spinal stenosis
+- Jensen 2020: 11 % en la población general, 25 % en atención primaria y 29 % en consultas especializadas (comprobado con una búsqueda en el resumen).
+- Kalichman 2009 (Framingham): "alrededor del 20 % con un canal relativamente estrecho" (de memoria, 22,5 % relativa y 7,3 % absoluta); comprobar.
+- Johnsson 1992, historia natural: se formuló de forma cualitativa (la mayoría permanece igual); de memoria, ~70 % igual, ~15 % mejor y ~15 % peor; comprobar la cita (Clin Orthop Relat Res 1992;(279):82-6).
+- Suri 2010 (JAMA): se nombran los rasgos con mayor razón de verosimilitud sin dar cifras; comprobar el orden.
+- Kreiner 2013 (guía NASS, Spine J 13:734-43): comprobar si hay una edición más reciente.
+- Plazos tras la descompresión (alta en 1-3 días, trabajo sedentario en 4-6 semanas): orientativos.
+- "Una de las indicaciones más frecuentes de cirugía de columna en mayores de 65 años": afirmación general, sin una cifra.

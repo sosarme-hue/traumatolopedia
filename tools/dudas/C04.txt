@@ -1,0 +1,37 @@
+DUDAS Y DATOS NO VERIFICADOS - LOTE C04 (12-12-2026)
+
+13 Hipercifosis y enfermedad de Scheuermann (ES/EN)
+- Damborg 2006: prevalencia 2,8 % y heredabilidad ~74 % citadas de memoria; no comprobado el tamaño exacto de la muestra (">12.000 gemelos") ni el predominio masculino.
+- Rangos de indicación de corsé (Risser 0-3, 50-75°) y de cirugía (>70-80°): orientativos, varían entre autores; no proceden de una guía concreta.
+- "En torno a un tercio pierde parte de la corrección tras el corsé": tomado de una revisión de Bone & Joint (vista solo en un resumen de búsqueda).
+- Revisión J Clin Med 2025 (PMID 40566021): no se comprobaron autores ni volumen; citada solo por título y PMID.
+- Ponzano 2021 (Arch Osteoporos 16:140, doi 10.1007/s11657-021-00998-3): DOI confirmado por búsqueda; volumen/número de artículo y autores secundarios no verificados (se citan como "et al.").
+- Prevalencia de hipercifosis en mayores (20-40 %): cifra habitual en la literatura (Kado), no comprobada en la fuente original.
+- Murray 1993: detalles (32 años de seguimiento, función pulmonar reducida solo >100°) de memoria.
+- Tiempos de vuelta a clase/deporte tras artrodesis: orientativos, no de una guía.
+
+14 Fracturas vertebrales osteoporóticas (ES/EN)
+- SCOPE 2021: cifra de España (~285.000 fracturas por fragilidad/año) y del Reino Unido ("más de medio millón", solo en la versión inglesa) no verificadas.
+- Ensayo japonés 2019 corsé rígido frente a blando (Kato y cols.): no se pudo confirmar la revista; se menciona en el texto sin cita formal.
+- Reducciones de fractura vertebral de FIT, HORIZON (~70 %) y FREEDOM (68 %), y VERO (5,4 % frente a 12,0 %): de memoria.
+- Clasificación OF (DGOU 2018): descripción de los grados resumida de memoria.
+- Restricción de la calcitonina por la EMA (2012): de memoria.
+- Tiempos de vuelta al trabajo (4-8 semanas) orientativos.
+
+15 Síndrome de cola de caballo (ES/EN)
+- Incidencia (1-3/100.000 clásica; "hasta ~7/100.000" en series recientes): rango no verificado.
+- "2-6 % de las hernias operadas": dato de series antiguas, no comprobado.
+- "Menos de una de cada cinco resonancias por sospecha confirman compresión": aproximado, no verificado con una fuente concreta.
+- Vía GIRFT 2023 y objetivo de resonancia en <4 h desde la solicitud: confirmados por búsqueda (fuentes secundarias). Las "tarjetas de aviso" para pacientes se citan de memoria.
+- Woodfield 2023 (eClinicalMedicine): volumen y número no verificados; el carácter escocés de la cohorte y la conclusión de que los síntomas referidos por pacientes superan a los registrados por clínicos se deducen del título/recuerdo.
+- Estándares BASS/SBNS 2018: año de memoria.
+- Recuperación vesical "hasta 2 años" y tiempos de vuelta al trabajo: orientativos.
+- Afirmación de que el SCC es una causa frecuente de reclamaciones en el Reino Unido: conocida, sin cita concreta.
+
+16 Infecciones de la columna (ES/EN)
+- Thavarajasingam 2023 (Sci Rep): cifras (21 estudios, ~11.000 pacientes, mortalidad 8 % frente a 13 %, recaída 15 % frente a 21 %) confirmadas por búsqueda; volumen y páginas no verificados (se cita con enlace PMC).
+- Issa 2018 (2,9 a 5,4/100.000, EE. UU.): cifras confirmadas por búsqueda; referencia bibliográfica (Clin Spine Surg 31:E102-8) de memoria.
+- Proporciones (S. aureus ~50 %, hemocultivos positivos ~50 %, rentabilidad de la biopsia ~50 %, fiebre en algo más de la mitad, recaída ~10 %, localización lumbar >50 %): aproximadas, de la literatura general (IDSA 2015, Zimmerli 2010), no verificadas una a una.
+- Duración del tratamiento de la tuberculosis vertebral (9-12 meses) y de la brucelosis vertebral (≥3 meses): de memoria; la guía de la OMS 2022 no se ha consultado para esta indicación concreta.
+- Park 2016: conclusiones (≥8 semanas en SARM, abscesos no drenados, insuficiencia renal terminal) de memoria.
+- No se encontró una guía española específica (SEIMC u otra) sobre espondilodiscitis.

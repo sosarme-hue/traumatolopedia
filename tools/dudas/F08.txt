@@ -1,0 +1,31 @@
+DUDAS F08 (datos no verificados con certeza; revisar antes de publicar)
+
+29 Bastones, muletas, andadores y sillas de ruedas (ES/EN)
+- Jones A et al. Ann Rheum Dis 2012;71(2):172-9 (ensayo del bastón en artrosis de rodilla): autores, paginación y detalle del resultado (dos meses, aumento inicial del gasto energético) citados de memoria.
+- Stevens JA et al. J Am Geriatr Soc 2009: cifra de unas 47.000 personas mayores al año atendidas en urgencias de EE. UU. por caídas con andadores y bastones, de memoria.
+- Informe mundial OMS/UNICEF 2022: rango de acceso "menos del 10 % ... cerca del 90 %" formulado de forma aproximada (el informe cita hasta un 3 % en algunos países).
+- Orden SCB/45/2019: título abreviado/parafraseado en la referencia; no se comprobó qué ayudas para la marcha (andadores) figuran en el catálogo común ni en cada catálogo autonómico (se ha formulado como "varía entre comunidades").
+- Afirmación de que los programas estructurados de entrenamiento en silla de ruedas mejoran destreza y seguridad: basada en conocimiento general (Wheelchair Skills Program), sin cita concreta.
+- Descarga que proporciona un bastón: se dejó sin cifra (las fuentes clásicas hablan de 15-25 % del peso, no verificado).
+- Ajustes de altura (pliegue de muñeca, 15-30º de flexión de codo, 2-3 dedos bajo la axila): referencias prácticas clásicas (Bradley 2011; Van Hook 2003).
+
+30 Yesos y férulas: cuidados en casa (ES/EN)
+- DRAFFT2 (BMJ 2022;376:e068041): autores (Costa, Achten, Ooms...) y número de artículo de memoria; resultado resumido sin cifras.
+- AIM (Willett, JAMA 2016;316(14):1455-63): paginación de memoria; resultado (equivalencia a 6 meses, menos infecciones, más pérdida de reducción) resumido.
+- FORCE (Perry, Lancet 2022;400:39-47): "casi mil niños" (≈965) de memoria.
+- CAST (Lamb, Lancet 2009): duración de la inmovilización "unos diez días" de memoria.
+- Zee AA et al. Cochrane 2017 CD006681: número/año de la versión vigente no comprobados.
+- NICE NG89: fecha de última actualización no comprobada (citada como "2018, actualizada").
+- BOAST de síndrome compartimental: citado sin año (edición 2014, posible actualización no comprobada).
+- AAOS OrthoInfo "Care of casts and splints": citado sin URL por no tener la dirección exacta.
+- Normas de aerolíneas sobre yesos recientes: formulado de forma genérica.
+
+31 Adaptaciones del hogar y productos de apoyo (ES/EN)
+- Cochrane Clemson 2023 (CD013258): una búsqueda confirmó año, 22 estudios y 8.463 participantes; la magnitud "en torno a una cuarta parte" (RaR ≈0,74) y el mayor efecto en alto riesgo proceden de memoria.
+- Pighills AC et al. J Am Geriatr Soc 2011;59(1):26-33: resultado (reducción con terapeuta ocupacional, no con evaluador no especializado) de memoria.
+- CAPABLE (Szanton, JAMA Intern Med 2019;179(2):204-11): paginación de memoria.
+- NICE NG249 (2025) "Falls: assessment and prevention..." : número y año no verificados en esta sesión (sustituye a CG161).
+- Smith TO et al. Cochrane 2016 CD010815: año/volumen de memoria.
+- EDAD 2020 (INE, 2022): 4,38 millones de personas con discapacidad; "la movilidad es la limitación más frecuente" de memoria.
+- Ley de Propiedad Horizontal (art. 10, obras de accesibilidad obligatorias para >70 años o discapacidad, con límite de coste): formulado sin cifras del límite.
+- Reino Unido: adaptaciones menores y equipamiento hasta 1.000 £ gratuitos en Inglaterra tras valoración (Care and Support regulations) y Disabled Facilities Grant: de memoria.

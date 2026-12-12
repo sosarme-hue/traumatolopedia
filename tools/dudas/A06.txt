@@ -1,0 +1,17 @@
+A06 — Dudas y datos no verificados
+
+Ficha: Traumatología, fisioterapia, enfermería y atención primaria: quién hace qué (ES anatomia/21 + EN anatomy/21)
+
+- Jordan KP et al. 2010 (BMC Musculoskelet Disord 2010;11:144): cifra «uno de cada siete adultos consulta al año por problema musculoesquelético regional» (~14 %) citada de memoria; no verificada. Autores secundarios y paginación también de memoria.
+- Cieza A et al. Lancet 2020;396:2006-17: cifras 2.400 millones (necesidad de rehabilitación) y ~1.710 millones con trastornos musculoesqueléticos, de memoria; no verificadas en el texto original (el volumen puede figurar como 2021).
+- Resolución WHA76.6 (2023) «Strengthening rehabilitation in health systems»: número de resolución no verificado.
+- Bicker G et al. 2024 (síntesis narrativa sobre fisioterapeutas de primer contacto): localizado en el repositorio de Keele; no se comprobó la revista ni la lista completa de autores.
+- Abuhl, Ehrmantraut, Wolden, Phys Ther 2025 (metaanálisis fisioterapia de primer contacto): visto solo en un resultado de búsqueda; no se leyeron título exacto ni resultados. Citado sin título literal ni DOI.
+- Duración de las especialidades MIR (COT 5 años; MFyR, Reumatología y Radiodiagnóstico 4 años) de memoria. No se dio la duración de MFyC por posible ampliación reciente.
+- Situación formativa actual de la especialidad de Medicina de la Educación Física y del Deporte en España: no verificada; se dejó como «formación específica».
+- «Algunas comunidades ensayan el acceso directo a fisioterapia» y «algunas comunidades incluyen al podólogo en la atención al pie diabético»: afirmaciones genéricas no comprobadas comunidad por comunidad.
+- Registro Nacional de Fracturas de Cadera: año de inicio (2017) de memoria; entidad promotora no indicada.
+- Estrategia en Enfermedades Reumáticas y Musculoesqueléticas del SNS: año 2022 de memoria.
+- BOAST «The care of the older or frail orthopaedic trauma patient»: título y año no verificados; citado sin año.
+- Grigoryan 2014 (J Orthop Trauma 2014;28:e49-55) y Hill 2011 (Lancet 2011;378:1560-71): referencias de memoria, con alta confianza.
+- Se eliminó la mención al RD 954/2015 sobre prescripción enfermera para ajustar la extensión (no por dudas).

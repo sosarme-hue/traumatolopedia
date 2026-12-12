@@ -1,0 +1,31 @@
+Lote F01 - datos no verificados del todo (12-12-2026)
+
+01 Qué es la fisioterapia y cuándo ayuda
+- Cifra de 71.638 fisioterapeutas colegiados en 2024 (INE, EPSC 2024): tomada de una tabla autonómica que reproduce el dato del INE; no se comprobó en la tabla nacional original.
+- Cieza et al., Lancet 2020;396:2006-17: 2.410 millones con necesidad de rehabilitación y unos 1.710 millones por trastornos musculoesqueléticos (de memoria, no reverificado).
+- World Physiotherapy: definición parafraseada de su policy statement; no se comprobó la redacción vigente ni la URL (se citó sin enlace).
+- Guía OMS 2023 de lumbalgia crónica primaria: citada sin URL.
+- Inclusión de la «rehabilitación básica» en la cartera de atención primaria del RD 1030/2006: de memoria.
+- Duración de la valoración (45-60 min) y bloque habitual de 4-12 sesiones: orientativos, sin fuente concreta.
+
+02 Medicina física y rehabilitación
+- Orden SCO/846/2008 (programa formativo MFR): número y fecha de memoria.
+- Orden SCB/45/2019 (catálogo común de prestación ortoprotésica): título exacto y fecha no verificados; citada de forma genérica.
+- Que la foniatría forma parte de la especialidad de MFR en España: de memoria.
+- Handoll 2021 (Cochrane CD007125): resumen del resultado («probablemente reduce mala evolución») de memoria.
+- Resolución WHA76.6 (2023) sobre rehabilitación: número de resolución de memoria.
+- URL de la SERMEF (sermef.es) no comprobada.
+
+03 Ejercicio terapéutico
+- Hayden 2021: «más de 200 ensayos» (recuerdo 249) y magnitud del efecto expresada de forma genérica.
+- Fransen 2015: efecto «comparable a los AINE», de memoria.
+- Skou 2015 NEJM: «solo una minoría se operó durante el primer año» (recuerdo en torno al 26 %).
+- Dosis orientativas (tabla FITT) adaptadas de ACSM 2011 y OMS 2020, no copiadas literalmente.
+- Paginación/números de varios artículos (Geneen 2017, Jordan 2010, Howe 2011, Bidonde 2017, Slade 2016) de memoria.
+
+04 Fortalecimiento y entrenamiento de fuerza
+- Declaración de posición ACSM 2026 (Phillips et al., MSSE, abril de 2026): confirmada por la nota de prensa del ACSM; volumen y páginas desconocidos (citada sin ellos). El contenido de la tabla de dosis no procede literalmente de ella.
+- Lauersen 2014 («menos de un tercio»; lesiones por sobrecarga «casi a la mitad») y van Dyk 2019 («hasta un 51 %»): de memoria.
+- Grindem 2016: interpretación resumida, sin cifras.
+- Esquema BFR 30-15-15-15 y 20-40 % del máximo (Patterson 2019): de memoria.
+- Stevens-Lapsley 2012 (Phys Ther 92:210-26) y Rice & McNair 2010: referencias de memoria.

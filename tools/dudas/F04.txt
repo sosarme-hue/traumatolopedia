@@ -1,0 +1,32 @@
+LOTE F04 — Datos no verificados o verificados solo parcialmente (12-12-2026)
+Búsquedas web usadas: 1 (ensayo PEAK, Lancet 2024: confirmado diseño, n=394, no inferioridad en dolor y función, DOI 10.1016/S0140-6736(23)02630-2).
+
+13 Rehabilitación en casa y telerrehabilitación (ES/EN)
+- VERITAS (Prvu Bettger, JBJS Am 2020;102:101-9): citado de memoria; "menos costes y menos reingresos" según recuerdo del resumen, no comprobado.
+- Seron 2021 (Phys Ther 101:pzab053), Cottrell 2017, Dario 2017, Cox 2021 (CD013040), Laver 2020 (CD010255), Sherrington 2019 (CD012424), Jack 2010: referencias de memoria (páginas/códigos sin comprobar).
+- España: existencia de "equipos móviles de rehabilitación" en AP (Andalucía) citada como ejemplo genérico sin nombrar comunidad; oferta de telerrehabilitación pública descrita de forma general, sin cifras.
+- RD 1030/2006: BOE núm. 222 de 16-09-2006 (de memoria).
+- EN, Reino Unido: autoderivación a fisioterapia MSK y equipos de rehabilitación comunitaria descritos de forma genérica.
+
+14 Rehabilitación tras una prótesis de rodilla (ES/EN)
+- CORKA (Barker, BMJ 2020;368:m232): referencia de memoria; resultado "sin diferencias relevantes al año" según recuerdo.
+- Guía APTA (Jette, Phys Ther 2020;100:1603-31): grado de las recomendaciones (prehabilitación débil, ejercicio fuerte, NMES, MPC) de memoria.
+- Adie 2012 Cochrane crioterapia (CD007911) y Artz 2015 (BMC Musculoskelet Disord 16:15): de memoria.
+- Tabla de grados de flexión necesarios para actividades: valores orientativos de la literatura biomecánica clásica, sin fuente única.
+- Tasa de infección "alrededor del 1 % o algo menos": aproximación genérica de registros.
+- EN: "NJR registra unas 100.000 prótesis primarias de rodilla al año en años sin pandemia": cifra aproximada de memoria; enlace reports.njrcentre.org.uk no comprobado.
+- Tiempos de conducción y vuelta al trabajo: orientativos, sin fuente concreta.
+
+15 Rehabilitación tras una prótesis de cadera (ES/EN)
+- Gromov 2015 (Acta Orthop 86:463-8) y Peak 2005 (JBJS Am 87:247-53): páginas de memoria.
+- Minns Lowe 2009 (BMC Musculoskelet Disord 10:98) y Coulter 2013 (J Physiother 59:219-26): de memoria.
+- Diferencias entre vías de abordaje (anterior más rápida las primeras semanas, sin diferencias a los 3 meses): formulado de forma prudente, sin cita concreta.
+- No se dan cifras de luxación por falta de verificación (se dice "una minoría").
+- Hidroterapia "beneficios similares al ejercicio en seco": sin cita concreta.
+
+16 Rehabilitación tras la reconstrucción del LCA (ES/EN)
+- Guía Aspetar (Kotsifaki, BJSM 2023;57:500-14): referencia de memoria; criterios numéricos de la tabla (cuádriceps ≥70-80 % para correr, ≥90 % para volver) son los habituales en la literatura, no copiados literalmente de la guía.
+- Failla 2016 (AJSM 44:2608-14), Perriman 2018 (JOSPT 48:552-66), Arundale 2023 (JOSPT 53:CPG1-34), Webster 2008 (Phys Ther Sport 9:9-15): de memoria.
+- Guía AAOS ACL 2022: afirmación sobre la rodillera postoperatoria (sin beneficio) de memoria.
+- Programa domiciliario con pocas sesiones supervisadas "resultados similares en algunas personas": sin cita concreta (revisiones de supervisión frente a domicilio de 2021, no citadas por no poder confirmar la referencia).
+- Restricción de flujo sanguíneo: descrita como "en investigación" sin cita.

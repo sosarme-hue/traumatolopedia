@@ -1,0 +1,31 @@
+F03 — Datos no verificados del todo (12-12-2026)
+
+09 Punción seca y técnicas invasivas
+- Sánchez-Infante J et al. Phys Ther 2021;101(3):pzab070: referencia comprobada, pero no pude leer las cifras agrupadas; el texto resume su conclusión de forma genérica (efecto sobre todo a corto plazo). Coautores después del segundo, de memoria.
+- Navarro-Santana 2020 (J Clin Med 9:3300) comprobado; el trabajo «posterior del mismo grupo (2021)» sobre punción combinada en cervicalgia no tiene referencia completa en Fuentes.
+- Brady 2014: cifras (más de 7.000 punciones, ~1 de cada 5 con efectos leves, ningún grave) de memoria.
+- Koc 2023 (JOSPT heel pain): confirmado que incluye la punción seca; el grado exacto de la recomendación no se pudo verificar en el texto publicado (no se cita el grado).
+- Gómez-Chiguano 2021 Pain Med 22(5):1055-71 y Liu 2018 Arch Phys Med Rehabil 99(1):144-52: volumen y páginas de memoria.
+- Calibre de agujas (0,16-0,30 mm) y reconocimiento del CGCFE como técnica propia: dato general, sin documento concreto citado.
+
+10 Vendaje funcional y kinesiotape
+- Pérdida de sujeción del esparadrapo «tras 20-30 minutos» y elongación del kinesiotape «40-60 %»: cifras orientativas de uso común, sin fuente concreta.
+- Metanálisis de 2019 (seis ensayos, kinesiotape frente a simulado en lumbalgia; PMID 31076093): no se identificó el primer autor, por eso no figura en Fuentes.
+- Revisión de 2025 en dolor miofascial: citada en el texto sin referencia completa.
+- Guía JOSPT 2019 de dolor femororrotuliano: el texto dice que «admite» el vendaje a corto plazo con ejercicio; no se verificó la redacción ni el grado exactos.
+- Vuurberg 2018 BJSM 52(15):956 y Martin 2021 JOSPT 51(4):CPG1-80: paginación de memoria.
+
+11 Hidroterapia y ejercicio en el agua
+- Xu et al., Clin Rehabil 2023: confirmados el título y los resultados principales (22 estudios); no se verificaron las iniciales del primer autor ni volumen y páginas (se citan sin ellos).
+- Bartels 2016 Cochrane: «13 ensayos y unas 1.200 personas», de memoria.
+- Porcentajes de carga en inmersión (Harrison y Bulstrode 1987): aproximados; la referencia (Physiother Pract 3(2):60-3) es de memoria.
+- Liebs 2012: el resultado (beneficio en cadera, no en rodilla) es de memoria.
+- Posicionamiento de OARSI 2019 y ACR 2019 sobre el ejercicio acuático formulado de forma genérica (no se verificó el grado de recomendación).
+- Plazo de 2-3 semanas para entrar en la piscina tras la cirugía: orientativo.
+
+12 Terapia ocupacional
+- Clemson 2023 Cochrane (22 estudios, 8.463 personas): confirmado. Montero-Odasso 2022: recomienda la valoración del hogar «idealmente por un terapeuta ocupacional», según recuerdo; no verificado palabra por palabra.
+- Guía AAOS 2024 de túnel carpiano: no se verificó el grado de la recomendación sobre la férula (formulado de forma genérica).
+- Hammond y Freeman 2001 Rheumatology 40(9):1044-51 y OTPF-4 (Am J Occup Ther 2020;74 Suppl 2): referencias de memoria.
+- Año de la definición de la WFOT (2012): de memoria.
+- No se encontró un dato fiable sobre el número de terapeutas ocupacionales ni sobre su presencia en atención primaria en España; se describe de forma cualitativa.

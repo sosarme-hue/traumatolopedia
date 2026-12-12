@@ -1,0 +1,32 @@
+Lote A02 — datos no verificados con la fuente original (redactados de memoria o formulados de forma prudente)
+
+05 Músculos, tendones y ligamentos
+- «El músculo supone alrededor del 40 % del peso corporal de un adulto joven»: cifra de manual, sin fuente concreta citada.
+- Prevalencia de sarcopenia «aprox. 10-27 %» atribuida a Petermann-Rocha 2022 (J Cachexia Sarcopenia Muscle 13:86-99): comprobar el rango exacto y la paginación.
+- Paginación de Magnusson y Kjaer, J Physiol 2019;597:1283-98, y de Thorborg 2017 (BJSM 51:562-71): no comprobada.
+- Restricción de fluoroquinolonas por la EMA: citada sin URL ni nombre exacto del documento (PRAC 2018, decisión de la CE 2019).
+- Kisner (Ejercicio terapéutico): no se indica edición en castellano.
+
+06 La marcha humana y el equilibrio
+- Porcentajes de las subfases de Perry (0-10, 10-30, 30-50, 50-60, 60-73, 73-87, 87-100 %) y parámetros espaciotemporales (velocidad 1,2-1,4 m/s, cadencia 100-120 pasos/min, longitud del paso 0,6-0,8 m): valores orientativos de manual.
+- Punto de corte del TUG ≥ 12 s (STEADI, CDC): de memoria.
+- Muertes por caídas de la OMS (684.000/año, nota de 2021): comprobar si hay una nota descriptiva más reciente con cifras actualizadas.
+- Documento de consenso del Ministerio de Sanidad sobre fragilidad y caídas (2014, actualización 2022): título exacto no comprobado.
+- NICE NG249 (abril de 2025, sustituye a CG161): verificado con una búsqueda web.
+
+07 Biomecánica
+- Cargas articulares (cadera ~2,5 veces el peso corporal al caminar, Bergmann 2001; rodilla ~2,5-3 veces, Kutzner 2010) y presión discal ~0,5 MPa de pie (Wilke 1999): cifras de memoria, redondeadas.
+- Messier 2005: reducción de la carga en la rodilla de unas 4 unidades por unidad de peso perdida (en el original en libras); paginación no comprobada.
+- Nordin y Frankel, 5.ª ed. (2021), y Kapandji (edición): no comprobados.
+- Verbeek 2011, Cochrane CD005958: comprobar si hay una actualización posterior.
+- Afirmación sobre el «cuello de móvil» y el colchón de firmeza intermedia: formulada de forma general, sin cita concreta.
+
+08 Anatomía del hombro
+- Prevalencia puntual del dolor de hombro del 7-26 % (Luime 2004): de memoria.
+- Superficie de la glena de 1/4 a 1/3 de la cabeza; el rodete aumenta la profundidad «alrededor de la mitad»; retroversión humeral de 20-30°: cifras de manual.
+- Hettrich 2010: la circunfleja posterior aportaría la mayor parte del riego de la cabeza humeral (en torno al 64 % en el original, cifra no citada en el texto).
+- Tempelhof 1999: roturas del manguito en ~13 % de las personas de 50-59 años y >50 % de las mayores de 80 (en sujetos sin síntomas): de memoria.
+- Zacchilli y Owens 2010: incidencia de 23,9/100.000 personas-año, redondeada a «unas 24».
+- Ediciones: Netter 8.ª ed. (2023), Rockwood and Matsen's The Shoulder 6.ª ed. (2022), Kapandji 6.ª ed.: no comprobadas.
+- Amplitudes articulares normales: orientativas (varían según la fuente: AAOS, Hoppenfeld).
+- Extensión: las fichas superan el rango de 1.300-2.100 palabras de la guía (sobre todo la 08, por las tablas que pide el encargo para la anatomía regional).
