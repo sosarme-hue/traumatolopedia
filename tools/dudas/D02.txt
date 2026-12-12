@@ -1,0 +1,40 @@
+Lote D02 - datos no verificados del todo (12/12/2026). Se hicieron 3 búsquedas web: Esteve 2020 (pubalgia, verificado), Frandsen 2025 (corredor, verificado: BJSM 2025;59:1203-10, HR 1,64/1,52/2,28) y revisiones recientes del SCCE (Vogels 2020, revisión 2022 de 2 frente a 4 compartimentos, metaanálisis Elsenosy 2024).
+
+05 Pubalgia y dolor inguinal del deportista (ES/EN)
+- Hölmich 1999 (Lancet;353:439-43): proporciones de vuelta al deporte sin dolor formuladas de forma aproximada ("en torno a dos tercios" frente a "una de cada ocho"); cifras exactas y paginación de memoria.
+- Werner 2019 (UEFA): "en torno al 14 %" de lesiones con baja y rango 12-16 % del recuadro: de memoria.
+- Harøy 2019: 652 jugadores y reducción del 41 % de la prevalencia: de memoria (cifra conocida, no reconsultada); paginación 150-7 sin verificar.
+- Paajanen 2011 (Surgery;150:99-107): título y paginación de memoria.
+- Thorborg JOSPT 2018;48:239-49 y HAGOS BJSM 2011;45:478-91: paginación de memoria.
+- Reiman 2020 y Kemp 2020 (Zurich 2018, BJSM 2020;54): paginación de memoria.
+- UK FASHIoN (Lancet 2018;391:2225-35): paginación de memoria.
+- EN: frase sobre el Reino Unido sin cifras (no hay datos poblacionales verificados).
+
+06 Síndrome de estrés tibial medial (ES/EN)
+- Lopes 2012: incidencia 13,6-20 % y prevalencia 9,5 %: de memoria.
+- Yates y White 2004: 35 % en reclutas de la Marina australiana: de memoria.
+- Winters 2020, Unfallchirurg 123(Suppl 1):15-9: existencia y paginación no verificadas.
+- Moen 2012 (SMARTT 4:12) y Rompe 2010 (AJSM 38:125-32): datos de memoria.
+- Newman 2013, Hamstra-Wright 2015, Reinking 2017: factores de riesgo resumidos de memoria; Reinking 2017 citado en el texto pero no en la lista de fuentes.
+- Escala de Fredericson (grados 0-4) resumida; la ampliación de Nattiv 2013 no se detalla.
+
+07 Síndrome compartimental crónico por esfuerzo (ES/EN)
+- Proporción de SCCE entre deportistas con dolor de pierna por esfuerzo (15-30 %, "entre una sexta y una cuarta parte"): orientativa, de memoria, varía mucho según la serie.
+- Aumento del volumen muscular "hasta un 20 %" con el ejercicio: cifra clásica de manual, no verificada.
+- Vogels 2020 (Scand J Med Sci Sports 2020;30:1827-45): título y paginación de memoria; la búsqueda confirmó una revisión de 2020 de 68 estudios y 3.783 pacientes y otra de Vogels 2020 sobre la fisiopatología, pero no se comprobó cuál es cuál.
+- Revisión 2022 de 2 frente a 4 compartimentos (J Foot Ankle Surg): se cita sin primer autor (la búsqueda daba "Weiss, Vogels et al.", sin confirmar), con el enlace a PubMed 35337738.
+- Elsenosy 2024 (Cureus): se cita sin iniciales del autor, con el enlace a PMC.
+- Waterman 2013 (JBJS Am 95:592-6): "casi la mitad con síntomas persistentes o recurrentes", de memoria.
+- Isner-Horobeti 2013 (AJSM 41:2558-66): título exacto no verificado.
+- Diebal 2012 (AJSM 40:1060-7): paginación de memoria.
+- Campbell 14.ª ed. (Azar y Beaty, 2021): editores y año de memoria.
+
+08 Lesiones del corredor (ES/EN)
+- Encuesta de Hábitos Deportivos en España: se cita sin cifra concreta a propósito (no verificada).
+- Kakouris 2021 (J Sport Health Sci 10:513-22): citado sin cifras concretas; paginación de memoria.
+- Taunton 2002: "dolor femororrotuliano como diagnóstico más frecuente" de memoria.
+- Pedisic 2020 (27 %, 30 %, 23 %): de memoria.
+- Alentorn-Geli 2017 (3,5 %, 10,2 %, 13,3 %): de memoria.
+- Chan 2018 (AJSM 46:388-95), Fokkema 2019 (BJSM 53:1479-85), Lauersen 2014, Buist 2008, Nielsen 2014: paginación de memoria.
+- Koc TA, JOSPT 2023;53:CPG1-39 (fascitis plantar, revisión 2023): paginación de memoria.
+- Tiempos de recuperación por lesión: orientativos, de manual.

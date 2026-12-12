@@ -1,0 +1,42 @@
+Lote D03 - datos no verificados del todo (12/12/2026). Búsquedas web: 2 (epidemiología del pádel; epidemiología del esquí).
+
+09 Lesiones del tenis y el pádel (ES/EN)
+- Dahmen J et al., BMJ Open Sport Exerc Med 2023;9:e001607 (3 lesiones/1.000 h de entrenamiento, 8/1.000 partidos, prevalencia 40-95 %, codo > rodilla > hombro > lumbar): verificado en búsqueda.
+- Abrams 2012 (0,04-3,0 lesiones/1.000 h): de memoria, no reconsultado; paginación de memoria.
+- Prevalencia de epicondilalgia lateral 1-3 % (Shiri 2006: ~1,3 %): orientativa.
+- "Alrededor de 9 de cada 10 mejoran en un año": historia natural descrita en ensayos (Bisset 2006, Coombes 2013), cifra aproximada.
+- Lucado AM et al. JOSPT 2022;52(12):CPG1-CPG111 y Karjalainen TV et al. Cochrane 2021 (cirugía del dolor lateral de codo): referencias de memoria; Cochrane citada sin número.
+- Oja 2017 (deportes de raqueta y mortalidad, en torno a -47 %): se dejó sin cifra.
+- Pádel entre los deportes más practicados en España (Encuesta de Hábitos Deportivos): sin cifra concreta a propósito.
+- Paginaciones de Coombes 2013 (JAMA 309:461-9), Kroslak 2018 (AJSM 46:1106-13), Pluim 2006, Martin 2021 JOSPT: de memoria.
+
+10 Lesiones del fútbol (ES/EN)
+- UEFA ECIS (8,0/1.000 h; 27,5 partido; 4,1 entrenamiento) y Ekstrand 2023 (isquiotibiales 24 %): de memoria, coherentes con la literatura.
+- Waldén 2016 (65 % en la élite a los 3 años tras LCA): de memoria.
+- Riesgo de LCA en jugadoras "dos a tres veces": formulado como rango aproximado.
+- Askling 2013 (28 frente a 51 días): de memoria.
+- FIFA 11+: reducción ~1/3 (Soligard 2008) y ~40 % (Thorborg 2017): de memoria; páginas de Thorborg (51:562-71) no comprobadas.
+- van Dyk 2019 (BJSM 53:1362-70), Harøy 2019 (53:150-7, ~40 %): paginación de memoria.
+- Reurink 2014 NEJM 370:2546-7 es una carta (correspondencia) con el resultado del ensayo; citado así.
+- Noya Salces 2014 (J Sports Sci 32:1263-70): citado sin cifras.
+- Ueda 2023 Lancet Public Health 8:e256-65: paginación de memoria.
+- Limitación del cabeceo infantil en Inglaterra, Escocia y EE. UU.: descrita de forma genérica.
+
+11 Lesiones del esquí y los deportes de montaña (ES/EN)
+- Descenso de 5-8 a 1-3 lesiones por 1.000 días de esquí: coherente con la búsqueda (revisión reciente cita 0,5-3,0) y con Davey 2019; cifra aproximada.
+- Snowboard "aproximadamente el doble" en algunos registros: registro noruego 2000-02 (2,3 frente a 1,1/1.000 días) visto en búsqueda; en otros registros la diferencia es menor.
+- Flørenes 2009 (>30 lesiones por 100 deportistas de Copa del Mundo y temporada; la búsqueda mostró 36,2-36,7): paginación (43:973-8) de memoria.
+- Sulheim 2006 JAMA (-60 % lesión craneal) y Russell 2010 CMAJ (-35 %): de memoria.
+- McIntosh SE et al., guía de congelación de la Wilderness Medical Society "2024 update": no confirmado que exista la actualización de 2024 (seguro existe la de 2019); citado sin volumen ni páginas. Temperatura de recalentamiento 37-39 °C: de memoria.
+- Schöffl V et al. "Climbing Medicine: A Practical Guide", Springer 2022: año de memoria.
+- Rodilla = "aproximadamente un tercio" de las lesiones del esquiador: aproximado.
+
+12 Conmoción cerebral en el deporte (ES/EN)
+- Patricios 2023 (BJSM 57:695-711): paginación de memoria. Echemendia SCAT6 citado sin páginas.
+- Parámetros de la estrategia de vuelta al deporte de Ámsterdam (55 % y 70 % de FC máxima, aumento ≤ 2 puntos y < 1 h, pasos de ≥ 24 h, la mayoría < 1 mes): de memoria.
+- "Menos de uno de cada diez pierde el conocimiento": cifra clásica aproximada.
+- Guía británica para el deporte no profesional (2023), regla de no competir antes del día 21: de memoria; autoría institucional (DCMS / Sport and Recreation Alliance) aproximada.
+- Rugby profesional inglés: conmoción como lesión más frecuente en partido "desde hace más de una década": de memoria (informes PRISP), sin cifras.
+- Macnow 2021 (JAMA Pediatr 175:1124-31), Leddy 2019 (173:319-25), Thomas 2015, Schneider 2014, Emery 2010, Katz 2021: paginaciones de memoria.
+- Biomarcadores GFAP/UCH-L1: situación regulatoria descrita de forma genérica ("autorizados en algunos países").
+- Sustituciones adicionales por conmoción en el fútbol (IFAB, desde 2021): descrito sin fecha en el texto.

@@ -1,0 +1,38 @@
+Lote S03 - datos no verificados del todo (12/12/2026). No se hizo ninguna búsqueda web; todo citado de memoria.
+
+09 Dolor de rodilla / Knee pain
+- Peat 2001 (Ann Rheum Dis 60:91-7): "una de cada cuatro personas mayores de 55 años con dolor de rodilla persistente al año": cifra recordada, comprobar redacción exacta.
+- EPISER2016 (~14 % artrosis de rodilla sintomática; Reumatol Clin 2021;17:461-70): tomado de la ficha de artrosis de rodilla del proyecto, no comprobado de nuevo.
+- Sensibilidad de la regla de Ottawa de rodilla "98-99 %" (Bachmann, Ann Intern Med 2004;140:121-4): aproximada.
+- Sihvonen BJSM 2020;54:1332-9 (FIDELITY a 5 años): paginación de memoria.
+- Pérdida de peso del 5-10 % con mejoría del dolor: orientativo (NICE NG226 / OARSI), sin cifra exacta de un ensayo.
+- EN: frase "knee osteoarthritis is one of the leading reasons for musculoskeletal GP consultations" en el Reino Unido: cualitativa, sin fuente concreta.
+
+10 Rodilla que falla o se bloquea / Knee giving way or locking
+- Felson 2007 (Framingham): "más de uno de cada diez" con fallos de rodilla en los meses previos; recuerdo ~12 % en 3 meses, no comprobado.
+- Nevitt 2016 (MOST, Arthritis Care Res 68:1089-97): título y paginación de memoria.
+- Sanders 2016 AJSM 44:1502-7: 68,6 por 100.000 personas-año redondeado a 69; de memoria.
+- Fithian 2004 AJSM 32:1114-21: 5,8/100.000 general y 29/100.000 entre 10 y 17 años ("unas cinco veces más"); de memoria.
+- Benjaminse 2006 JOSPT (Lachman ~85 % sensibilidad, ~94 % especificidad; pivot shift muy específico): valores aproximados.
+- KANON: "alrededor de la mitad del grupo de rehabilitación no llegó a operarse" a 5 años (recuerdo ~51 % con reconstrucción diferida): aproximado.
+- COMPARE (BMJ 2021;372:n375): "ventaja pequeña a los 2 años, de relevancia clínica discutida": resumen de memoria del resultado.
+- Sihvonen Ann Intern Med 2016;164:449-55 (análisis secundario de síntomas mecánicos): referencia de memoria.
+- Guía AAOS de LCA 2022: existencia recordada, título exacto sin comprobar.
+- "Muchos equipos no permiten volver antes de unos 9 meses" tras reconstrucción: práctica habitual, sin cita concreta.
+
+11 Dolor de tobillo / Ankle pain
+- Waterman 2010 JBJS Am 92:2279-84: 2,15 por 1.000 personas-año (redondeado a "unos 2 por 1.000"); de memoria.
+- Bachmann BMJ 2003: sensibilidad "cercana al 98 %"; uso en niños desde 5-6 años: orientativo (metaanálisis pediátrico de Dowling 2009 no citado).
+- Artrosis de tobillo postraumática en el 70-80 % (Saltzman 2005 Iowa Orthop J 25:44-6; Valderrabano 2009 CORR 467:1800-6): porcentajes y paginación de memoria.
+- CAST (Lamb, Lancet 2009): yeso por debajo de la rodilla ~10 días; de memoria.
+- Hupperets BMJ 2009;339:b2684: reducción de recaídas "alrededor de un tercio" (recuerdo 35 %).
+- ROAST: el título dice "2019 consensus statement" pero se publicó en BJSM 2018;52:1304-10; comprobar.
+- NICE NG19: se cita sin año de última actualización.
+- Tiempos de vuelta a la actividad (1-6 semanas) y "una parte notable con molestias o nuevos esguinces al año": orientativos.
+
+12 Dolor en el talón / Heel pain
+- "Alrededor de una de cada diez personas lo presentará en algún momento de su vida": estimación clásica muy repetida, sin fuente primaria comprobada (por eso no se ha incluido en Fuentes).
+- Rasenberg BJGP 2019;69:e801-8: no se dan cifras de incidencia por no recordarlas con seguridad; lista de autores de memoria.
+- Grosor de la fascia >4 mm en ecografía: umbral habitual en la literatura, no comprobado en la guía JOSPT 2023.
+- Ondas de choque con "beneficio moderado" y PRP con "evidencia de baja certeza": valoración general, no extraída literalmente de la guía JOSPT 2023.
+- Asociación de fractura de calcáneo con fracturas lumbares: se da sin porcentaje.

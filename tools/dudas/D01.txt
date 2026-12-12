@@ -1,0 +1,32 @@
+Lote D01 - datos no verificados del todo (12/12/2026). Búsquedas web: 2 (consenso de Londres sobre isquiotibiales 2023, verificado; revisiones recientes de miositis osificante, sin resultados de 2020-2026).
+
+01 Lesiones deportivas: visión general y prevención (ES/EN)
+- Encuesta de Hábitos Deportivos en España 2022: «algo más de la mitad» de mayores de 15 años practicó deporte en el último año (recuerdo ~57 %, no comprobado; se dejó sin cifra exacta). En la EN se menciona Sport England Active Lives sin cifras.
+- Ekstrand BJSM 2011 (8,0 lesiones/1.000 h; ~50 lesiones por temporada en 25 jugadores; partido frente a entrenamiento 5-7 veces): de memoria.
+- Lauersen BJSM 2014 «menos de un tercio» (RR ~0,32 para fuerza): de memoria.
+- Soligard BMJ 2008 FIFA 11+ «alrededor de un tercio» de reducción: de memoria.
+- Sensibilidad de Ottawa de tobillo ~98 % (Bachmann BMJ 2003): de memoria.
+- Impellizzeri 2020, IJSPP 15:907-13: paginación de memoria.
+- Brukner & Khan 5.ª ed. 2017 (vol. 1; vol. 2 2019).
+
+02 Roturas musculares (ES/EN)
+- Porcentajes UEFA por músculo (37/23/19/13 %) y 31 % de lesiones musculares, ~15 por temporada: de memoria (Ekstrand AJSM 2011).
+- Bayer NEJM 2017 (carta): 2 frente a 9 días, ~3 semanas menos (63 frente a 83 días): de memoria.
+- Tiempos orientativos por grado BAMIC: aproximaciones propias a partir de la literatura, sin fuente única.
+- Pollock BJSM 2016;50:305-10 y Valle Sports Med 2017;47:1241-53: paginación de memoria.
+- Järvinen 2007 Best Pract Res Clin Rheumatol 21:317-31: de memoria.
+
+03 Contusiones musculares y miositis osificante (ES/EN)
+- Incidencia de miositis ~9 % (Ryan AJSM 1991, West Point): de memoria.
+- Aronen 2006 (flexión 120°, vuelta media ~3,5 días): de memoria; se formuló como «pocos días».
+- Clasificación de Jackson y Feagin 1973 (umbrales 90° y 45°) y tiempos de recuperación orientativos: de memoria.
+- Walczak, Johnson, Howe JAAOS 2015;23:612-22 y Beiner & Jokl CORR 2002: referencias de memoria.
+- No se encontró ninguna fuente específica de 2020-2026 sobre contusión/miositis; las fuentes de 2020 citadas (Dubois 2020, Bahr 2020) son generales.
+
+04 Lesiones de isquiotibiales (ES/EN)
+- Consenso de Londres partes 1-3 (BJSM 2023;57:254-65, 266-77, 278-91): verificado en la búsqueda (partes 1 y 3; parte 2, Plastow, paginación deducida 266-77).
+- «De alrededor del 12 % a cerca del 24 %» (Ekstrand BJSM 2023): el 24 % está en el título; el 12 % inicial es de memoria.
+- Askling BJSM 2013: 28 frente a 51 días: de memoria.
+- Petersen AJSM 2011: se formuló sin cifras (recuerdo ~70 % menos lesiones nuevas y ~85 % menos recaídas).
+- Indicación quirúrgica de avulsión (dos tendones con retracción > 2 cm o tres tendones) y vuelta tras cirugía en 4-6 meses: práctica habitual, sin cifra de una fuente concreta.
+- Inervación: porción corta del bíceps por la división peronea; resto por la tibial (anatomía estándar).

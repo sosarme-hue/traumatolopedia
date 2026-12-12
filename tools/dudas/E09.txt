@@ -1,0 +1,42 @@
+Lote E09 — datos no verificados del todo (12-12-2026)
+
+33 Dedos en garra y en martillo
+- Prevalencia: no se da cifra concreta (no recuerdo con seguridad los datos de Dunn 2004 ni de Framingham); formulado de forma general.
+- Frey 1993 (encuesta AOFAS a mujeres): resultados formulados de forma cualitativa («la gran mayoría»); cifras exactas (88 %, 80 %) no comprobadas.
+- Coughlin, Dorris y Polk 2000 (Foot Ankle Int 21:94-104) y Nery 2012 (Foot Ankle Int 33:301-11): referencias de memoria; coautores de Nery (Mann TS) sin comprobar.
+- Gradación clínica de la inestabilidad de la 2.ª MTF (grados 0-4): resumen aproximado de Coughlin/Nery; los descriptores exactos pueden variar.
+- Wei 2020 (J Orthop Surg) y Butler 2023 (Foot Ankle Orthop, resumen de congreso): tomados de resultados de búsqueda; iniciales de autores, título exacto de Wei y volumen/páginas no verificados (citados sin ellos).
+- Shirzad 2011 (JAAOS 19:505-14): de memoria.
+- URL de OrthoInfo «Hammer toe»: no comprobada.
+- Plazos de recuperación (aguja 4-6 semanas, trabajo, conducción, deporte): orientativos de práctica clínica.
+
+34 Metatarsalgia y neuroma de Morton
+- Thomas 2011 (Pain): prevalencia de dolor de pie «~24 %» en ≥45 años, de memoria.
+- Bencardino 2000 (AJR): «alrededor de un tercio de asintomáticos con imagen de neuroma», de memoria; páginas sin comprobar.
+- Xu 2015 (Clin Radiol): sensibilidad «en torno al 90 %» para ecografía y RM, aproximada.
+- Thomson 2013 (JBJS Am) y Lizano-Díez 2017 (FAI): resultados de memoria y confirmados solo parcialmente en el resumen de búsqueda; coautores no verificados del todo.
+- Revisión sistemática de 2021 (PubMed 34478534): autores y revista no identificados; se cita por título y PMID.
+- Gurdezi 2013: «muchas personas recayeron a los 5 años» (no se da porcentaje; recuerdo ~29 % sin síntomas, no comprobado).
+- Resultados de la neurectomía («3 de cada 4 o más»): cifra aproximada de series, sin fuente única.
+- El primer metatarsiano carga «alrededor de un tercio»: dato biomecánico clásico, aproximado.
+- URL de NICE CKS «Morton's neuroma»: no comprobada.
+
+35 Pie plano del adulto y disfunción del tibial posterior
+- Kohls-Gatzoulis 2009: 3,3 % de mujeres >40 años, de memoria.
+- Alvarez 2006: «la gran mayoría evitó la cirugía» (no se da porcentaje exacto).
+- Kulig 2009: el grupo excéntrico mejoró más; confirmado por el resumen de búsqueda.
+- de Cesar Netto 2020 (editorial FAI 41:1269-71) y páginas de Myerson 2020 (1271-6): de memoria.
+- Bluman 2007 (Foot Ankle Clin 12:233-49): de memoria.
+- NCT07756372: ensayo registrado sin fecha visible; se menciona como «en marcha».
+- URL de OrthoInfo «Adult acquired flatfoot»: no comprobada.
+- Plazos postoperatorios y de conducción: orientativos.
+
+36 Pie cavo
+- «~10 % de la población»: cifra clásica muy citada (Manoli 2005), sin fuente epidemiológica primaria.
+- Nagai 2006: 78 % de CMT en cavovaros bilaterales, de memoria.
+- Skre 1974: prevalencia de CMT 1/2.500, clásica.
+- Burns 2005, 2006 y Cochrane 2007: de memoria (coautores y páginas).
+- Pfeffer 2020 (consenso CMT, FAI) y Jordà-Gómez 2021 (RECOT): tomados de resultados de búsqueda; título exacto de Pfeffer, volumen y páginas sin verificar (citados sin ellos).
+- Qin 2022 (J Clin Med 11:3679): confirmado por búsqueda.
+- Inclinación del calcáneo >30° como signo de componente posterior: umbral habitual, varía entre autores.
+- URL de OrthoInfo «Cavus foot»: no comprobada.

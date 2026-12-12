@@ -1,0 +1,30 @@
+Lote I01 — datos no verificados del todo (búsqueda web limitada)
+
+01 Displasia del desarrollo de la cadera
+- AAOS CPG DDH: la web de la AAOS indica publicación 2014 y versión de marzo de 2022; no queda claro si es actualización completa o reedición. Citada como «2014, revisada en 2022».
+- Kuitunen et al., JAMA Netw Open 2022;5(8):e2227638: referencia citada de memoria (número de artículo sin comprobar); la conclusión se formula de forma prudente.
+- Cifras de inestabilidad al nacer (1-1,5 %), luxación (1-2/1.000), 75-80 % niñas, ~60 % cadera izquierda: cifras clásicas de revisiones, sin fuente única comprobada.
+- Recomendaciones PrevInfad (AEPap): no verificada la fecha de la última actualización; citada como «versión vigente».
+- NIPE (NHS): plazos (ecografía en 2 semanas si exploración anormal; 6 semanas si factores de riesgo) citados de memoria.
+- Narayanan 2015 (clasificación IHDI) y Rosendahl 2010: páginas citadas de memoria.
+
+02 Pie zambo
+- «Más de 100.000 niños al año en el mundo»: cifra habitual en la literatura de la Global Clubfoot Initiative, no comprobada con fuente primaria.
+- Paterson et al. 2024 (revisión de alcance sobre adherencia a la férula): revista no comprobada; se cita el repositorio de James Cook University.
+- Escala de Pirani: no localizada la referencia original publicada; citada de forma genérica.
+- Porcentaje de tenotomías (>80 %) y número medio de yesos (5-7): datos habituales de series, sin cifra única verificada.
+- Smythe 2017, Ganesan 2017 (número de artículo e0178299), Dimeglio 1995: datos bibliográficos citados de memoria.
+
+03 Pie plano infantil
+- Pfeiffer 2006: porcentajes por sexo (52 % / 36 %) y por edad (54 % a los 3 años, 24 % a los 6) citados de memoria.
+- Molina-García et al., Children 2023: autores secundarios y número de artículo no verificados (citado como «et al.» y volumen 10(2)).
+- Prevalencia de coalición tarsiana (~1 %) y astrágalo vertical (~1/10.000): cifras orientativas.
+- Afirmación sobre la artrorrisis subastragalina usada en España: formulada de forma general.
+
+04 Marcha de puntillas y pies hacia dentro
+- Engström & Tedroff, JBJS Am 2018;100(8):640-7 (historia natural hasta los 10 años): referencia citada de memoria; la proporción que deja de caminar de puntillas se formula sin cifra.
+- Consenso Delphi BSCOS/APCP, Bone Joint J 2024;106-B(10): autores y páginas no comprobados.
+- Caserta et al., Cochrane 2019 CD012363: citado de memoria.
+- Fabry 1973 y Rerucha 2017: datos bibliográficos citados de memoria.
+- Valores de anteversión femoral (30-40° al nacer, ~15° en el adulto) y edades orientativas de cirugía (8-10 años): datos clásicos de manuales.
+- Afirmación de que la marcha con los pies hacia dentro leve podría favorecer la velocidad en carrera: basada en estudios pequeños, formulada con cautela.

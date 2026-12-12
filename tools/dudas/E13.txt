@@ -1,0 +1,19 @@
+E13 — Datos no verificados del todo (12-12-2026)
+
+== 49 Fibromialgia y dolor musculoesquelético crónico (ES/EN) ==
+- Prevalencia EPISER 2016 (Font Gayà, Clin Exp Rheumatol 2020;38 Suppl 123(1):47-52): cifra 2,45 % de memoria; la búsqueda confirmó el artículo pero no la cifra. En el texto va como «alrededor del 2,4-2,5 %».
+- Relación mujer/hombre (9:1 con ACR 1990; 2-3:1 con ACR 2010-2016): orientativa, de memoria.
+- «Neuropatía de fibra fina en cerca de la mitad en algunos estudios» (metaanálisis Grayston 2019, no citado): formulado de forma imprecisa a propósito.
+- Paginación/volumen sin comprobar: Bernardy 2018 Cochrane (citado sin número), Bidonde 2017 CD012700, Kosek 2021 Pain 162:2629-34, Goebel 2021 JCI 131:e144201, Rivera 2006 Reumatol Clin 2 Supl 1:S55-66, Cieza (Lancet 2020;396:2006-17; publicado en línea en dic. 2020).
+- Que la EMA no autorizó pregabalina, duloxetina ni milnaciprán para fibromialgia (rechazos/retirada 2008-2010): de memoria, consistente con fichas técnicas.
+- Detalle de EULAR 2017 (fuerte a favor solo el ejercicio; débil a favor tramadol, pregabalina, amitriptilina, duloxetina; fuerte en contra opioides potentes y corticoides) y de NICE NG193 (no iniciar gabapentinoides, AINE, paracetamol, opioides; considerar antidepresivos y acupuntura): de memoria.
+- Ensayo de taichí (Wang, BMJ 2018): 226 participantes, de memoria.
+
+== 50 Hipermovilidad articular (ES/EN) ==
+- Prevalencia de hipermovilidad generalizada 10-20 % y del SED vascular (1/50.000-200.000): rangos orientativos.
+- Demmler 2019 (Gales): 194,2 por 100.000, de memoria.
+- Nuevos criterios del Consorcio Internacional: la Ehlers-Danlos Society anunciaba publicación en Am J Med Genet el 1-2 dic 2026 (tipos monogénicos) y en marzo de 2027 (tipos hiperlaxos); no pude confirmar si ya se han publicado. En el texto se dice «anunciada» y se recomienda comprobar los criterios vigentes.
+- Tofts LJ et al. Orphanet J Rare Dis 2023;18:104: autores y paginación de memoria (artículo localizado en la búsqueda, DOI 10.1186/s13023-023-02717-2 aparecía; no lo incluí).
+- Bulbena A et al. Psychiatry Res 1993;46:59-68: referencia de memoria.
+- Menor eficacia de anestésicos locales en SEDh: descrita en series pequeñas; formulado como «se ha descrito en algunos casos».
+- Peores resultados de la cirugía estabilizadora en TEH/SEDh y posible artrosis precoz: evidencia limitada, formulado con prudencia.

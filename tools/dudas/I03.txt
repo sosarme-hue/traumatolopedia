@@ -1,0 +1,43 @@
+Lote I03 - datos no verificados del todo (12/12/2026)
+
+09 Fracturas en los niños y lesiones del cartílago de crecimiento / Fractures in children and growth plate injuries
+- CRAFFT (Perry, Lancet 2026;407:1538-48; 750 niños de 4-10 años, 49 hospitales del Reino Unido): comprobado por búsqueda; no se leyeron las cifras del resultado principal, solo la conclusión (yeso no inferior, menos complicaciones y menor coste).
+- FORCE (Perry, Lancet 2022;400:39-47): el tamaño muestral (965) se cita de memoria.
+- Landin 1983 (42 % niños / 27 % niñas antes de los 16 años), Rennie 2007 (20,2/1.000/año) y Hedström 2010 (unas 20/1.000): de memoria; comprobar paginación.
+- Peterson 1994 (alrededor del 18 % fisarias) y el intervalo 15-30 %: de memoria; el tipo II "alrededor de 3 de cada 4" es aproximado.
+- Poonai CMAJ 2014;186:1358-63 (ibuprofeno frente a morfina oral): de memoria.
+- Bae 2001 (las "tres A"): paginación sin comprobar.
+- Reglas de Ottawa validadas en niños "a partir de unos 5-6 años": aproximado.
+- Tiempos de inmovilización (3-6 semanas MS, 4-8 MI), sobrecrecimiento femoral ~1 cm y límite de 7-10 días para reducir una fisaria: orientativos de manuales, sin fuente única.
+- No se encontró un BOAST específico de fracturas infantiles en general; no se cita.
+- Ediciones de Rockwood and Wilkins y Tachdjian: citadas como "edición vigente", sin año.
+
+10 Fractura supracondílea de húmero / Supracondylar humerus fracture
+- Guía AAOS 2011 (publicada en JAAOS 2012): comprobada como versión vigente en la web de la AAOS; la paginación 20:328-30 es de memoria.
+- BOAST "Supracondylar fractures of the humerus in children": su existencia y la revisión de 2020 no se pudieron confirmar por búsqueda; se cita como "versión vigente" sin año.
+- Zhao 2021 (J Orthop Surg Res, doi 10.1186/s13018-021-02505-3; RR ~4,4 de lesión cubital con agujas cruzadas): comprobado por búsqueda; número de artículo no comprobado, se omite.
+- Babal 2010 (lesión nerviosa ~11 %, interóseo anterior la más frecuente, ~5.000 niños): cifras de memoria.
+- Pulso ausente en tipo III "5-20 %", codo flotante "hasta un 5 %", 50-70 % de las fracturas de codo infantil, 95-98 % en extensión: intervalos orientativos de la literatura.
+- Spencer JBJS Am 2010 (recuperación progresiva de la movilidad) y Schmale JBJS Am 2014 (fisioterapia sin beneficio): de memoria; las cifras exactas de recuperación se han evitado.
+- Skaggs y Mirzayan 1999 (almohadilla grasa y fractura oculta): de memoria; no se da porcentaje.
+- Cheng 2001 (J Pediatr Orthop B 10:63-7) y Leitch 2006 (JBJS Am 88:980-5): paginación de memoria.
+- Afirmación de que una espera de horas en tipo III bien perfundidas no aumenta las complicaciones: basada en estudios recordados (p. ej., Mehlman 2001), no citados expresamente.
+- Recomendación de no usar camas elásticas en menores de 6 años "por varias sociedades pediátricas": formulada de forma genérica.
+
+11 Pronación dolorosa / Pulled elbow
+- No se encontraron ensayos ni revisiones de 2020-2026 (búsqueda realizada); las fuentes clínicas más recientes son de 2017. Solo se citan manuales en su "edición vigente".
+- Bexkens 2017 (Am J Emerg Med 35:159-63; 7 ensayos, 701 niños, RR 0,34): el metaanálisis y la cifra se confirmaron por búsqueda (PMID 27836316), pero autores, revista y paginación son de memoria.
+- Cochrane Krul 2017 (CD007759, 8 ensayos pequeños, baja calidad): comprobado por búsqueda; número 7 del volumen de memoria.
+- Recurrencia "uno de cada cuatro o cinco", predominio en niñas y brazo izquierdo, tiempo de recuperación de 5-15 minutos: aproximados de series clásicas (Schunk 1990, Teach 1996; citas de memoria).
+- "Signo en J" ecográfico: descrito en la literatura; no se ha comprobado el autor original.
+- Macias Pediatrics 1998;102:e10: de memoria.
+
+12 Enfermedad de Osgood-Schlatter y apofisitis / Osgood-Schlatter disease and apophysitis
+- Neuhaus 2021 (13 estudios, 2 ensayos) y Rathleff 2020 (Orthop J Sports Med, doi 10.1177/2325967120911106): confirmados por búsqueda. La revista y paginación de Neuhaus (Phys Ther Sport 2021;49:178-87) son de memoria. De Rathleff no se dan cifras de vuelta al deporte (no verificadas); 51 participantes, de memoria.
+- Protocolo SOGOOD (BMC Sports Sci Med Rehabil 2024): visto en la búsqueda; autores no comprobados.
+- De Lucena 2011 (9,8 %, 956 adolescentes) y Kujala 1985 (21 % frente a 4,5 %): de memoria.
+- Bilateralidad 20-30 %, persistencia en la edad adulta "en torno a uno de cada diez": orientativos de series clásicas.
+- Wiegerinck 2016 (J Pediatr Orthop 36:152-7) y James 2016 (BJSM 50:1268-75): de memoria.
+- Pihlajamäki 2009 (JBJS Am 91:2350-8) y Bergeron 2015 (BJSM 49:843-51): de memoria.
+- Umbral de dolor aceptable "2-3 sobre 10" del modelo de monitorización del dolor: orientativo.
+- Edades de las distintas apofisitis: intervalos orientativos de manuales.

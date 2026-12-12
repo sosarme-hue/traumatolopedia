@@ -1,0 +1,36 @@
+Lote S02 - datos no verificados del todo (12/12/2026). Búsquedas web: 3 (EESE 2020 dolor lumbar/cervical; GBD 2021 neck pain; EPISER2016 cadera).
+
+05 Dolor de cuello (ES/EN)
+- Verificado en búsqueda: GBD 2021 Neck Pain (Lancet Rheumatol 2024;6(3):e142-55): 203 millones en 2020, 269 millones en 2050, pico 45-74 años.
+- Verificado en búsqueda: EESE 2020 dolor cervical crónico 11,33 % (población de 15 años o más, «diagnosticado por un médico y padecido en los últimos 12 meses»); el denominador 15+ se dedujo del diseño de la encuesta, no del fragmento leído.
+- Paginación de Corp N et al. (Eur J Pain 2021;25:275-95), Wainner 2003, Fehlings 2017 (Global Spine J suplemento) y Côté/OPTIMa 2016: de memoria.
+- Peso de la cabeza (4-5 kg) y «mejoría en 4-6 semanas en la mayoría»: valores orientativos de manual.
+- NICE CKS «Neck pain – non-specific»: se cita sin año de última revisión (no comprobado); URL de memoria.
+
+06 Dolor lumbar (ES/EN)
+- Verificado en búsqueda: EESE 2020 dolor lumbar crónico 13,69 %.
+- GBD 2021 Low Back Pain (619 millones en 2020; 843 millones en 2050; Lancet Rheumatol 2023;5:e316-29): de memoria (coincide con lotes previos A01).
+- Henschke 2009 (>1.100 pacientes, <1 % patología grave, mayoría fracturas): de memoria.
+- Brinjikji 2015 (degeneración discal 37 % a los 20 años, >90 % a los 80; protrusión en cerca de un tercio de jóvenes): de memoria, formulado de forma aproximada.
+- Recomendaciones negativas de la OMS 2023 (tracción, corsés, TENS, ultrasonidos) y NICE NG59: de memoria; URL de la guía OMS (9789240081789) no comprobada.
+- George SZ et al. JOSPT 2021;51(11):CPG1-60: paginación de memoria.
+- «Ciática en torno al 5 % de las lumbalgias»: cifra orientativa de revisiones.
+
+07 Dolor que baja por la pierna (ES/EN)
+- «Alrededor del 90 % de las ciáticas por hernia discal» (Ropper y Zafonte, NEJM 2015): de memoria.
+- Chiu 2015 (regresión espontánea en ~2/3 de hernias, más en extruidas/secuestradas): de memoria.
+- Devillé 2000 (Lasègue sensibilidad ~90 %; elevación cruzada más específica): de memoria.
+- Peul 2007: «cerca de cuatro de cada diez del grupo conservador acabaron operándose» (recuerdo 39 %): de memoria.
+- NICE NG59 (actualización 2020) desaconseja gabapentinoides, otros antiepilépticos, corticoides orales y benzodiacepinas para la ciática: de memoria.
+- Konstantinou y Dunn 2008 (rango de prevalencia ~1,2 % a 43 %): de memoria.
+- Lurie J, Tomkins-Lane C. BMJ 2016;352:h6234: referencia de memoria.
+
+08 Dolor de cadera e ingle (ES/EN)
+- Verificado en búsqueda: EPISER2016 artrosis de cadera sintomática 5,13 % (Reumatol Clin 2021;17(8):461-70).
+- GBD 2021 artrosis 595 millones en 2020 (Lancet Rheumatol 2023;5:e508-22): de memoria.
+- Fractura de cadera en España «decenas de miles al año, edad media > 80 años» (RNFC): formulado de forma deliberadamente imprecisa; no se comprobó la cifra anual.
+- LEAP 2018: resultados a 52 semanas formulados con prudencia (ventaja sobre la espera; frente a la infiltración no se afirma).
+- Grimaldi A et al. Sports Med 2015;45:1107-19 y Reiman MP et al. BJSM 2013;47:893-902: referencias de memoria.
+- NICE CG124 (RM si radiografía normal; TC si no hay RM en 24 h) y año de actualización 2023: de memoria.
+- URL de la guía AAOS de artrosis de cadera 2023: de memoria.
+- No se mencionan ensayos con cirugía simulada en choque femoroacetabular por no poder verificarlos.

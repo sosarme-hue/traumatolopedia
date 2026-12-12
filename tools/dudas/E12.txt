@@ -1,0 +1,52 @@
+Lote E12 - datos no verificados del todo (12/12/2026). No se hizo ninguna búsqueda web; todo de memoria/manuales.
+
+45 Tumores óseos benignos (ES/EN)
+- Fibroma no osificante en "uno de cada tres" niños: cifra clásica de manual (30-40 %), no reconsultada.
+- Osteocondroma ~un tercio de tumores benignos extirpados (Hakim et al., J Bone Oncol 2015;4:37-41): referencia y paginación de memoria.
+- Hemangioma vertebral ~1 de cada 10 adultos: cifra clásica (10-12 %), no reconsultada.
+- Tumores óseos malignos primarios < 0,2 % de todos los cánceres: cifra habitual, no reconsultada.
+- Riesgo de condrosarcoma en osteocondroma solitario (<1 %) y en osteocondromatosis múltiple ("pequeño porcentaje"): formulado de forma imprecisa a propósito.
+- Grosor de casquete cartilaginoso 1,5-2 cm como umbral de sospecha: valor de revisión, aproximado.
+- Radiofrecuencia del osteoma osteoide ~90 % de curación (Rosenthal, Radiology 2003;229:171-5): paginación de memoria.
+- Ensayo de Wright 2008 (JBJS Am 90:722-30) quiste óseo simple: paginación de memoria.
+- Recidiva del tumor de células gigantes "1 de cada 5-10" tras curetaje con adyuvantes: rango aproximado de series.
+- Chawla 2013 (Lancet Oncol 14:901-8) y 2019 (Lancet Oncol 20:1719-29): paginación de memoria. Mayor recidiva con denosumab preoperatorio: según series retrospectivas, formulado sin cifra.
+- Choi & Ro, Adv Anat Pathol 2021;28:119-38: paginación de memoria.
+- Tiempos de recuperación: orientativos, de práctica clínica, sin fuente única.
+
+46 Sarcomas óseos y de partes blandas (ES/EN)
+- "10-15 % de los cánceres infantiles y adolescentes" (hueso + partes blandas): estimación aproximada, no verificada.
+- Incidencia europea 4-5/100 000 partes blandas y <1/100 000 óseos (RARECARE, Stiller 2013 Eur J Cancer 49:684-95): de memoria.
+- Conservación del miembro en ~9 de cada 10: cifra habitual en centros de referencia, no reconsultada.
+- Supervivencias (osteosarcoma 60-70 % / 20-30 % metastásico; Ewing 65-75 %; partes blandas ~2/3): aproximadas a partir de ESMO 2021, no reconsultadas.
+- "Más del 80 % fallecía antes de la quimioterapia" en osteosarcoma: cifra histórica clásica.
+- Brennan 2022 Lancet 400:1513-21 (EE2012); Marina 2016 Lancet Oncol 17:1396-408; O'Sullivan 2002 Lancet 359:2235-41; Rosenberg 1982 Ann Surg 196:305-15; Dangoor 2016 y Gerrand 2016 (Clin Sarcoma Res): paginaciones de memoria. Puede existir una actualización más reciente de las guías británicas de sarcomas óseos (no comprobado).
+- NICE NG12: criterios (ecografía en 2 semanas para bulto que crece; radiografía en 48 h en niños) de memoria; la guía tuvo actualizaciones (no comprobado el año exacto de la última).
+- No se dan cifras españolas de incidencia; GEIS citado sin guía concreta.
+
+47 Metástasis óseas (ES/EN)
+- "Cerca de 300 000 cánceres nuevos al año en España (SEOM)": de memoria; se citó la publicación sin año.
+- Afectación ósea 65-75 % en mama/próstata avanzados y ~1/3 en pulmón (Coleman 2006): de memoria.
+- 30-50 % de destrucción para ser visible en radiografía: cifra clásica.
+- Mirels: puntuaciones y umbrales verificados de memoria (clásico).
+- SINS 0-6 / 7-12 / 13-18: de memoria (clásico).
+- Patchell 2005: 84 % frente a 57 % caminaban: de memoria.
+- NICE NG234 (2023) sustituye a CG75: año de memoria.
+- Chow 2012 Clin Oncol 24:112-24; Stopeck 2010 JCO 28:5132-9; Fizazi 2011 Lancet 377:813-22: paginaciones de memoria.
+- Campbell KL et al. JCO Oncol Pract 2022;18:e697-709 (consenso de ejercicio en metástasis óseas): referencia de memoria.
+- BOA "Metastatic bone disease: a guide to good practice" 2015: año de la última revisión no comprobado.
+- Frase del Reino Unido sobre proporción de fracturas patológicas por metástasis: formulada sin cifra.
+
+48 Síndrome de dolor regional complejo (ES/EN)
+- Incidencias de Sandroni 2003 (5,46/100 000) y de Mos 2007 (26,2/100 000): de memoria, redondeadas.
+- Proporción tras fractura de radio distal ("<1 % a un solo dígito alto"): formulada de forma imprecisa a propósito.
+- Tipo I ~90 % de los casos: cifra habitual, no reconsultada.
+- Sensibilidad 99 % / especificidad 68 % de Budapest (Harden 2010): de memoria.
+- Consenso de Valencia (Goebel, Pain 2021;162:2346-8): paginación de memoria.
+- Ferraro et al. Cochrane 2023 (sin número de artículo) y Lancet Neurol 2024;23:522-33: de memoria.
+- Bean et al. J Pain 2014;15:677-90: año y paginación de memoria.
+- Vitamina C: postura actual de AAOS 2020 (radio distal) no comprobada; se formuló como "beneficio incierto".
+- Varenna 2013 Rheumatology 52:534-42; Kemler 2000 NEJM 343:618-24; Goebel 2017 Ann Intern Med 167:476-83; Oerlemans 1999 Pain 83:77-83; Moseley 2004 Pain 108:192-8; Ekrol 2014 JBJS Am 96:1451-9; Zollinger 1999 y 2007: paginaciones de memoria.
+
+General
+- Las fichas superan el rango 1.700-2.500 palabras de la guía (unas 3.000-3.600 según check.py), en línea con otras fichas ya publicadas; se recortaron los enlaces internos a 18 por ficha.

@@ -1,0 +1,36 @@
+Lote S01 - datos no verificados del todo (12/12/2026). Búsquedas web: 2 (DRAFFT2 en BMJ 2022; actualización 2025 de la guía AAOS del manguito rotador). Ambas confirmadas.
+
+01 Dolor de hombro / Shoulder pain (ES/EN)
+- Luime 2004 (prevalencia puntual 7-26 %) y Linsell 2006 (consulta anual ~2,4 %, incidencia ~1,5 %): cifras y paginación de memoria, formuladas como "en torno al 2-2,5 %".
+- "Tercer motivo de consulta musculoesquelética tras la espalda y la rodilla o el cuello": afirmación clásica de revisiones (Mitchell BMJ 2005), no verificada con dato español.
+- "Más de dos tercios de los casos en primaria son dolor del manguito": orden de magnitud de revisiones, sin fuente única.
+- Pronóstico "alrededor de la mitad sigue con molestias a los 6 meses": de memoria (revisiones de cohortes de primaria tipo Kuijpers 2004), no citada.
+- Paavola 2021 (BJSM 55:99-107), Rangan UK FROST (Lancet 396:977-89), ProFHER (JAMA 313:1037-47), Kulkarni BESS/BOA 2015 (Shoulder Elbow 7:135-43), Lewis JOSPT 2015 (45:923-37): paginación de memoria.
+- AAOS rotator cuff 2025: existencia y fecha (agosto 2025) verificadas; el contenido concreto sobre reparación en roturas traumáticas agudas está resumido de forma general, no leído en el documento.
+- Frecuencia de roturas asintomáticas del manguito con la edad: formulada sin cifra.
+
+02 Dolor de codo / Elbow pain (ES/EN)
+- Shiri 2006 (1,3 % lateral, 0,4 % medial, pico 45-54): de memoria, bastante segura.
+- Appelboam BMJ 2008 (prueba de extensión del codo): resultado formulado de forma cualitativa sin sensibilidad ni VPN exactos.
+- Karjalainen 2021 Cochrane CD010951 (PRP y sangre autóloga en dolor lateral de codo): autores, año y número de memoria; verificar coautores.
+- Kroslak y Murrell 2018 (AJSM 46:1106-13), O'Driscoll 2007 (AJSM 35:1865-9), Smidt 2002 (Lancet 359:657-62), Vaquero-Picado 2016 (EFORT Open Rev 1:391-7): paginación de memoria.
+- Lucado JOSPT 2022;52(12):CPG1-111: paginación de memoria; recomendaciones resumidas de forma general.
+- Atrapamiento cubital como "segunda neuropatía por compresión más frecuente": afirmación habitual de revisiones.
+
+03 Dolor de muñeca y mano / Wrist and hand pain (ES/EN)
+- DRAFFT2: verificado (BMJ 2022, doi 10.1136/bmj-2021-068041; 13 % del grupo yeso precisó cirugía por pérdida de reducción).
+- DRAFFT (BMJ 2014;349:g4807) y SWIFFT (Lancet 2020;396:390-401): paginación de memoria.
+- AAOS distal radius 2020: afirmación "en mayores de 65 la cirugía no ofrece ventaja funcional a largo plazo en muchas fracturas" resumida de memoria.
+- NICE NG38: recomendación de RM como primera prueba en sospecha de escafoides con radiografía normal, de memoria.
+- EULAR mano 2018 (Kloppenburg, ARD 2019;78:16-24) y artritis precoz 2016 (Combe, ARD 2017;76:948-59; derivación en 6 semanas): de memoria.
+- EN: carpal tunnel como "prescribed disease" en Reino Unido por herramientas vibratorias (PD A12): de memoria, no verificado.
+- Prevalencia de cambios radiográficos de artrosis de mano: formulada sin cifra.
+
+04 Hormigueo y adormecimiento en la mano / Tingling and numbness in the hand (ES/EN)
+- Atroshi 1999 (2,7 %), Radhakrishnan 1994 (83,2/100.000/año, pico 50-54): de memoria, bastante seguras.
+- INSTINCTS (Chesterton, Lancet 2018;392:1423-33): resultado "la infiltración actuó más rápido a las 6 semanas" de memoria.
+- Caliandro 2016 (descompresión simple frente a transposición): conclusión de memoria.
+- Fehlings 2017 (AO Spine, Global Spine J 7(3 Suppl):70S-83S) y Davies BMJ 2018;360:k186: paginación de memoria.
+- Blanpied JOSPT 2017;47(7):A1-A83: paginación de memoria.
+- Distribución de raíces (C7 la más frecuente) y territorios sensitivos: conocimiento anatómico estándar, variable entre personas.
+- Neuropatía por exceso de vitamina B6 y descenso de B12 con metformina: conocidos, sin cita específica.

@@ -1,0 +1,25 @@
+Lote I05 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web (setrusumab ORBIT/COSMIC; ACR Appropriateness Criteria de maltrato).
+
+17 Osteogénesis imperfecta y displasias esqueléticas (ES/EN)
+- Verificado: ORBIT y COSMIC (setrusumab) no alcanzaron el objetivo principal de fracturas; comunicado del 29/12/2025; sí mejoraron la DMO.
+- Prevalencia OI 1/10.000-20.000 y 85-90 % COL1A1/COL1A2: de memoria (Forlino 2016, Marom 2020).
+- Acondroplasia 4,6/100.000 (Foreman 2020) y ~80 % de novo: de memoria; paginación de Foreman (182:2297-316) sin comprobar.
+- Nosología 2023: "más de 700 entidades en 41 grupos" y paginación (191:1164-209) de memoria.
+- Prevalencia conjunta de displasias (~1/4.000-5.000) y estimación de casos anuales en España (15-30) y Reino Unido (30-70): cálculos aproximados.
+- Existencia de CSUR del SNS para displasias esqueléticas: no comprobado (formulado de forma genérica). Servicio altamente especializado de OI en Inglaterra: de memoria.
+- Vosoritida: +1,57 cm/año frente a placebo (redondeado a 1,6) y autorización de la Comisión Europea en 2021: de memoria. Se eliminó la mención a NICE (acuerdo de acceso gestionado) por no poder confirmarla.
+- Talla adulta media en acondroplasia (125-130 cm) y edad de marcha (18-24 meses): valores de manual.
+- Cormier-Daire 2021 (Orphanet J Rare Dis 16:333), Savarirayan 2022 (Nat Rev Endocrinol 18:173-89), Dwan 2016 Cochrane, Glorieux 1998, Sillence 1979: referencias de memoria; paginación no reverificada.
+- Apley 10.ª ed. 2018: edición/año de memoria.
+
+18 Maltrato infantil: fracturas que hacen sospechar (ES/EN)
+- Kemp 2008: probabilidad de maltrato en fracturas costales 0,71; las de húmero y fémur se dejaron como "intermedias" a propósito por no recordar las cifras con seguridad.
+- OMS: "casi 3 de cada 4 niños de 2-4 años (300 millones)": nota descriptiva; año de actualización no comprobado (citada sin año).
+- TEN-4-FACESp (Pierce 2021): sensibilidad 95,6 % y especificidad 87,1 % de memoria (redondeadas a ~96 % y 87 %).
+- Sheets 2013 (lesiones centinela): se citó sin cifra (recuerdo ~27,5 %).
+- Guía RCR/SCoR: edición 2017 citada como "revisión vigente"; TC craneal en todos los menores de 1 año y serie de control a los 11-14 días: de memoria. ACR Appropriateness Criteria: año de la última revisión no confirmado (citado como "edición vigente").
+- NICE CG89 (2009, actualizada 2017) y NG76 (2017): fechas de memoria.
+- RUMI: titularidad ministerial actual no comprobada (se dejó "de ámbito estatal"). Teléfono 116 111 (Fundación ANAR) de memoria.
+- LOPIVI (deber de comunicación cualificado, art. 16) y LO 1/1996 (art. 13): de memoria; BOE núm. 134 de 5/6/2021 de memoria.
+- Protocolo básico de intervención del Observatorio de la Infancia 2014 y Working Together to Safeguard Children 2023: de memoria.
+- Kleinman, Diagnostic Imaging of Child Abuse 3.ª ed. 2015: edición/año de memoria.

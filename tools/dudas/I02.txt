@@ -1,0 +1,34 @@
+Lote I02 - Datos no verificados (redactor I02, 12-12-2026)
+Nota general: el acceso a PubMed/PMC (ncbi.nlm.nih.gov) no estaba permitido en la sesión; las referencias se citan de memoria salvo lo indicado. Hice 3 búsquedas web en total.
+
+== 05 Piernas arqueadas y rodillas juntas (ES/EN)
+- Prevalencia de XLH "alrededor de 1/20.000": cifra habitual en la literatura, no comprobada en la fuente.
+- Haffner D et al. Nat Rev Nephrol 2019;15:435-55: volumen/páginas de memoria. La "actualización de 2025" de las recomendaciones de XLH no está verificada (creo que existe en Nat Rev Nephrol 2025); se cita sin datos bibliográficos.
+- Ángulo de Drennan: umbrales <10° / >16° son los habituales (Feldman y Schoenecker 1993); referencia citada es Levine y Drennan 1982 (páginas 1158-63 de memoria).
+- Umbrales orientativos de distancia intercondílea >6 cm e intermaleolar >8 cm: criterio práctico de manuales, no de una guía concreta.
+- Autorización de burosumab por la EMA en 2018 (condicional): de memoria.
+- Tachdjian's Pediatric Orthopaedics 6.ª ed.: no consigno año (2020-2021) por no estar seguro.
+- No encontré fuentes clínicas específicas 2020-2026 más allá de Lovell & Winter 2020 y las recomendaciones XLH 2025 (no verificadas).
+
+== 06 Enfermedad de Perthes (ES/EN)
+- BOSS Perthes (Perry DC et al., Bone Joint J 2022;104-B(4):510-8, DOI 10.1302/0301-620X.104B4.BJJ-2021-1708.R1): verificado por búsqueda (371 niños, 396 caderas, 18 meses). NO pude obtener la incidencia anual, por eso no la cito. La frase sobre "variabilidad entre hospitales" es una inferencia razonable del diseño, no comprobada en el resumen.
+- Descenso de incidencia y relación con privación en el Reino Unido (Perry 2012, Arthritis Rheum): de memoria, sin cifras.
+- Herring 2004 (JBJS Am 86:2103-20 y 2121-34) y Wiig 2008 (JBJS Br 90:1364-71, 368 pacientes): páginas de memoria.
+- McAndrew y Weinstein 1984 (JBJS Am 66:860-9): "aprox. la mitad con artrosis incapacitante a los 40-50 años" de memoria.
+- Loder y Skopelja 2011 (0,4-29/100.000): de memoria.
+- Bilateralidad 10-15 % y razón 4-5:1: cifras habituales de manuales.
+
+== 07 Epifisiólisis femoral proximal (ES/EN)
+- BOSS SCFE (Perry DC et al., Bone Joint J 2022;104-B(4)): verificado por búsqueda: 486 niños, 513 caderas, 18 meses, incidencia 3,34/100.000 de 6-18 años, variabilidad en el manejo de la cadera contralateral. Páginas no confirmadas (cito sin páginas).
+- No encontré un documento BOAST específico de epifisiólisis; no se cita.
+- Lehmann 2006 (10,8/100.000; J Pediatr Orthop 26:286-90), Southwick 1967, Ziebarth 2009, Novais 2012, Peck 2017 (Am Fam Physician): datos bibliográficos de memoria.
+- Proporción bilateral al diagnóstico ("una de cada cinco") y edades medias por sexo: cifras aproximadas habituales.
+- Tiempos de rehabilitación (4-6 semanas de muletas, vuelta al deporte 3-6 meses): orientativos, varían según centro.
+
+== 08 Sinovitis transitoria de cadera (ES/EN)
+- Incidencia 76/100.000 (Krul 2010, Fam Pract 27:166-70): de memoria; cifra y páginas no verificadas.
+- Riesgo acumulado ~3 % (Landin 1987): de memoria.
+- Recurrencia 4-17 % y paso a Perthes 1-3 %: cifras de series antiguas, aproximadas.
+- Kermond 2002: medianas 2 frente a 4,5 días, de memoria.
+- Probabilidades de Kocher 1999 confirmadas en búsqueda (0,2/3/40/93/99,6 %).
+- Fuentes 2020-2026: solo Lovell & Winter 2020 y NICE CKS (revisión vigente sin fecha confirmada). No encontré guías recientes específicas (búsqueda sin resultados de guías 2023-2024).

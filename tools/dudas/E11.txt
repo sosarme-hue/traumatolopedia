@@ -1,0 +1,41 @@
+Lote E11 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web: ensayo ZiPP (Paget; confirmado diseño, registro ISRCTN11616770, informe NIHR 2024 y supresión prolongada de marcadores; NO se pudo confirmar el resultado primario sobre nuevas lesiones, por eso se formula sin cifras) y existencia de una guía IDSA 2025 de infección protésica (no se encontró; se cita IDSA 2013 y la CPG de AAOS 2019/2020).
+
+41 Enfermedad ósea de Paget (ES/EN)
+- Prevalencia española ~1 % en mayores de 55 años (estudio nacional de los años noventa) y foco de Vitigudino "varias veces superior": de memoria; no se citó el estudio nacional por no recordar autores/año con seguridad.
+- Descenso de prevalencia en Vitigudino (Corral-Gudino y cols.): de memoria, sin referencia concreta.
+- Cooper 1999 (J Bone Miner Res 14:192-7) y cifra de hasta 5 % en el noroeste de Inglaterra en los setenta: de memoria.
+- SQSTM1 en ~40 % familiares y ~10 % esporádicos; 15-40 % con familiar afectado; 70-90 % asintomáticos; avance ~1 cm/año en huesos largos; osteosarcoma <1 %: cifras clásicas de revisiones.
+- PRISM (Langston 2010; >1.300 participantes, ~3 años) y PRISM-EZ (Tan 2017, J Bone Miner Res 32:1165-73): paginación de memoria.
+- Reid 2005 NEJM 353:898-908; Cochrane Corral-Gudino 2017 CD004956; Gennari 2019 Calcif Tissue Int 104:483-500: identificadores de memoria.
+- Restricción de la calcitonina por la EMA en 2012 (riesgo de cáncer): de memoria (fecha muy probable 2012).
+- Recomendación de la guía 2019 sobre bisfosfonatos antes de cirugía programada: formulada con prudencia.
+
+42 Osteomielitis (ES/EN)
+- Kremers 2015 (21,8/100.000 personas-año; J Bone Joint Surg Am 97:837-45): de memoria.
+- Infección relacionada con la fractura 1-2 % en cerradas y >20-30 % en IIIB: orden de magnitud de revisiones del consenso FRI, no reconsultado.
+- "Una de cada cinco infecciones del pie diabético" con osteomielitis (IWGDF/IDSA 2023): de memoria; volumen/páginas de Senneville 2023 no comprobados (se cita sin ellos).
+- Gariani 2021 (Clin Infect Dis 73:e1539-45): paginación de memoria; la recomendación de ~3 semanas tras resección en IWGDF/IDSA 2023 se formuló de forma aproximada.
+- OVIVA: fracaso ~13-15 % en ambos brazos; Li 2019 NEJM 380:425-36 de memoria.
+- Metsemakers 2020 (Arch Orthop Trauma Surg 140:1013-27), Cierny 2003 (CORR 414:7-24), McNally y Nagarajah 2010 (Orthop Trauma 24:416-29): identificadores de memoria.
+- Número de muestras (≥5) y suspender antibiótico ~2 semanas antes de la biopsia: recomendaciones habituales de los consensos, formuladas como orientativas.
+- Rockwood and Green 10.ª ed.: se cita sin año.
+
+43 Artritis séptica (ES/EN)
+- Incidencias 2-10 y 30-70/100.000 (Mathews 2010 Lancet 375:846-55): de memoria.
+- Rutherford 2016 (incidencia casi duplicada 1998-2013, ~8/100.000; Rheumatology 55:2176-80): cifra y paginación de memoria.
+- Mortalidad 5-15 %, poliarticular 10-20 %, secuelas hasta un tercio, fiebre ausente en un tercio a la mitad, Gram positivo ~50 %, hemocultivos positivos en un tercio a la mitad: cifras orientativas de revisiones.
+- Margaretten 2007 (LR+ ~7-8 para >50.000/mm3): de memoria (LR+ 7,7).
+- Gjika 2019 (Ann Rheum Dis 78:1114-21) y estudios del mismo grupo con pautas más cortas en la mano: de memoria.
+- McBride 2020 (Clin Infect Dis 70:271-9) y Earwood 2021 (Am Fam Physician 104:589-97): identificadores de memoria.
+- Salter 1981 (CORR 159:223-47): de memoria.
+- Guía británica de la articulación caliente (Coakley 2006): sigue citándose como referencia; no se comprobó si existe una actualización posterior.
+
+44 Infección de prótesis articular (ES/EN)
+- Incidencia 1-2 % primarias y 3-5 % recambios; cultivo negativo 5-15 %; éxito del DAIR "la mitad a tres cuartas partes": cifras orientativas de revisiones.
+- Zmistowski 2013 (J Bone Joint Surg Am 95:2177-84): el título habla de mortalidad al año; la comparación de la mortalidad a cinco años con cánceres frecuentes procede de la literatura asociada y se formuló con prudencia ("en algunos estudios").
+- DATIPO (410 pacientes; persistencia ~18 % frente a ~9 %) e INFORM (BMJ 2022;379:e071281; sin diferencias a 18 meses, mejor función precoz en un tiempo): de memoria.
+- Umbrales EBJIS (>3.000 leucocitos/µL, >80 % neutrófilos): de memoria, presentados como simplificación.
+- AAOS CPG de PJI 2019 con resumen en JAAOS 2020: se cita sin autores ni páginas.
+- NJR "más de 200.000 procedimientos al año" (solo EN) y "decenas de miles" de prótesis al año en España: orden de magnitud.
+- Recomendación AAOS/ADA (criterios de uso apropiado 2016) y NICE de no hacer profilaxis dental sistemática: de memoria.
+- Ariza 2017 (SEIMC, Enferm Infecc Microbiol Clin 35:189-95) y Tande y Patel 2014 (Clin Microbiol Rev 27:302-45): identificadores de memoria.

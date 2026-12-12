@@ -1,0 +1,40 @@
+Lote S05 - datos no verificados del todo (12/12/2026). Solo 1 búsqueda web (guía/consenso de cojera infantil en Reino Unido).
+
+17 Cojera / Limping
+- Mahlknecht 2013 (PLoS One 8:e69627): ~32 % de 60-97 años con marcha alterada, >50 % en >80 años: de memoria.
+- Verghese 2006 (J Am Geriatr Soc 54:255-61): cifras y reparto neurológico/no neurológico aproximados, de memoria.
+- Studenski 2011 JAMA 305:50-8 (nueve cohortes): de memoria.
+- NICE NG249 (Falls, 2025): número y año de memoria (sustituye a CG161).
+- ESC 2024 enfermedad arterial periférica (Mazzolai, Eur Heart J 2024;45:3538-700): paginación de memoria.
+- Katz JAMA 2022;327:1688-99 (estenosis lumbar): paginación de memoria.
+- Apley and Solomon 10.ª ed.: año 2017 o 2018 (se citó 2018).
+
+18 Cojera y dolor de piernas en el niño / Limping and leg pain in children
+- Fischer y Beattie 1999: incidencia 1,8/1.000 menores de 14 años: de memoria.
+- Prevalencia de dolores de crecimiento (10 % a >30 %): rango formulado de forma amplia a propósito.
+- Kocher 1999: probabilidades (<1 %, 40 %, 93 %, >99 %) de memoria (0,2 %/3 %/40 %/93,1 %/99,6 % en el original).
+- Caird 2006: PCR >2 mg/dL como predictor: de memoria.
+- Consenso británico de infección musculoesquelética infantil (Bone Jt Open 2023, PMID 37399098): verificado que existe y que se hizo con un Delphi de miembros de BSCOS; autores y paginación no comprobados (se citó como BSCOS sin páginas).
+- NICE CKS "Limp in children": fecha de la última revisión no comprobada (citada sin año).
+- Woods 2021 (J Pediatric Infect Dis Soc 10:801-44) y Saavedra-Lozano 2015 (An Pediatr 82:273.e1-10): paginación de memoria.
+- Tachdjian 6.ª ed. 2021 (Herring): año de memoria.
+- Radiografía de fractura del niño que empieza a andar visible a los 10-14 días: dato de manual.
+
+19 Pérdida de fuerza / Weakness in an arm or a leg
+- GBD 2021 ictus: 11,9 millones de ictus nuevos en 2021 (Lancet Neurol 2024;23:973-1003): de memoria.
+- España: "más de 100.000 ictus al año" (estimación de la SEN, formulada a la baja); Reino Unido: ~100.000 al año (Stroke Association): no reconsultados.
+- Guillain-Barré 1-2/100.000/año: cifra clásica.
+- NICE NG128: año de la última actualización (2022) sin comprobar.
+- NICE NG234 (2023): recomendación de RM urgente de toda la columna formulada en general (los plazos exactos no se citan).
+- van Doorn 2023 (Eur J Neurol 30:3646-74), Fehlings 2017 (Global Spine J), Carolus 2019 (Dtsch Arztebl Int 116:347-54): paginación de memoria.
+- GIRFT National suspected cauda equina pathway 2023: enlace a la web general de GIRFT, no a la página concreta.
+- Regeneración nerviosa ~1 mm/día: dato de manual.
+
+20 Dolor de huesos / Bone pain
+- SCOPE 2021 España ~3 millones con osteoporosis: verificado por otro redactor (lote A01); no reconsultado.
+- Coleman 2006: metástasis óseas en ~2/3 del cáncer de mama y próstata avanzados (rango clásico 65-75 %).
+- Sarcomas óseos <1 % de todos los cánceres: formulado de forma amplia (real ~0,2 %).
+- Foco de Paget de Vitigudino (Salamanca): conocido en la literatura española; no reconsultado.
+- NICE NG12: radiografía muy urgente en 48 h para niños y jóvenes con dolor o hinchazón ósea inexplicados (de memoria; NG12 ha tenido varias actualizaciones).
+- NICE NG35: año de actualización (2018) sin comprobar.
+- Coleman ESMO 2020 (Ann Oncol 31:1650-63), Ralston 2019 (JBMR 34:579-604), Riancho SEIOMM 2022 (Rev Osteoporos Metab Miner 14:13-33), Munns 2016, Rajkumar 2014, Straube Cochrane 2015, Warden JOSPT 2014: paginación y títulos de memoria.

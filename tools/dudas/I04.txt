@@ -1,0 +1,46 @@
+Lote I04 - datos no verificados del todo (12/12/2026). Se hicieron 3 búsquedas web: guía APTA de TMC 2024 (Sargent, Pediatr Phys Ther 2024;36(4):370-421, verificada), revisión de alcance de O'Keeffe en Pediatrics 2022 (verificada, DOI 10.1542/peds.2021-052578) y guía PIDS/IDSA de artritis bacteriana 2023 (verificada, J Pediatric Infect Dis Soc 2024;13(1):1-59, doi 10.1093/jpids/piad089). Lo demás procede de memoria.
+
+13 Dolores de crecimiento (ES/EN)
+- Atribución del término a Marcel Duchamp en 1823: dato clásico de las revisiones, no reconsultado.
+- Evans y Scutter 2004: 36,9 % en 1.445 niños de 4-6 años; tamaño muestral de memoria.
+- Horquilla de prevalencia 3-50 % (Uziel y Hashkes 2007): aproximada (la revisión da 2,6-49,4 %).
+- Jones 2006 (Pediatrics): combinación dolor nocturno + leucocitos bajos + plaquetas en el límite bajo; formulado sin cifras de corte.
+- Uziel 2010 (seguimiento a 5 años): resultado formulado de forma cualitativa; paginación de memoria.
+- Champion 2012, Viswanathan 2008, Baxter 1988, Pavone 2019, Lehman 2017: volumen y páginas de memoria.
+- Autores tras el tercero de O'Keeffe 2022 (Montgomery L): no comprobado.
+
+14 Tortícolis muscular congénita (ES/EN)
+- Detalles de la escala de 8 grados de la APTA: presentada de forma simplificada a propósito; las 28 recomendaciones de 2024 no se pudieron leer (texto de pago).
+- "Tercer problema congénito más frecuente": afirmación habitual en la literatura, no verificada.
+- Chen 2005 (3,92 %; Arch Phys Med Rehabil 2005;86:2199-203) y su título exacto: de memoria.
+- Cheng 2000 (J Pediatr Surg, 1.086 casos): referencia de memoria.
+- Cheng 2001: "la gran mayoría con resultado bueno o excelente" y "más del 90 % sin cirugía si tratamiento precoz": formulado sin cifra exacta del estudio; factores pronósticos (masa, déficit >30°, inicio tardío) sí son los conocidos.
+- Stellwagen 2008: 16 % de recién nacidos con asimetría, de memoria.
+- Indicaciones quirúrgicas (persistencia >12 meses, déficit >15° tras 6 meses de fisioterapia) y criterios de alta (diferencia <=5°, revisión a los 3-12 meses): de la guía 2018 de memoria.
+- "Hasta un 10-20 % de tortícolis del lactante no son musculares": cifra orientativa de revisiones, no verificada.
+- Tachdjian 6.ª ed. 2022: año de edición no comprobado.
+- Tamber 2016 (CNS, casco): páginas de memoria.
+
+15 Osteomielitis y artritis séptica en el niño (ES/EN)
+- Incidencias (2-13/100.000 osteomielitis, Dartnell 2012; 4-10/100.000 artritis séptica): la segunda es una cifra orientativa de varias series.
+- Calvo 2016 (estudio multicéntrico español) y documento SEIP-SERPE-SEOP 2015: autores y paginación de memoria; la baja proporción de SARM en España se formula sin cifra.
+- Antibióticos empíricos en España (cefalosporinas de 1.ª-2.ª generación o cloxacilina): formulación general sin dosis; no se comprobó el texto exacto del consenso.
+- Kocher 1999: probabilidades (<1 % / >99 %) redondeadas de memoria (original: 0,2 % con 0 criterios y 99,6 % con 4).
+- Keren 2015: "más de 2.000 niños" (2.060 de memoria).
+- Peltola 2009 y 2010, Odio 2003: datos de memoria.
+- Duraciones recomendadas por las guías (2-3 semanas artritis, 3-4 osteomielitis): aproximadas.
+- NICE NG143: inclusión de "no apoyar/no usar una extremidad" y "hinchazón de extremidad o articulación" en el semáforo, de memoria; año de actualización (2021) no comprobado.
+- Vuelta al deporte en 4-8 semanas: orientativo, sin fuente concreta.
+
+16 Parálisis cerebral: visión ortopédica (ES/EN)
+- McIntyre 2022 (1,6 y 3,4 por 1.000) y Sellier 2016 (1,90 a 1,77 por 1.000): de memoria; título exacto de Sellier no comprobado.
+- "1 de cada 400 nacimientos" en Reino Unido (EN): cifra divulgativa habitual, no verificada.
+- Soo 2006: 35 % global, 0 % GMFCS I y ~90 % GMFCS V, de memoria.
+- CPUP: reducción de luxaciones de ~8 % a <1 % (Hägglund 2005 y 2014): aproximado.
+- Umbrales del porcentaje de migración (30 %, 40-50 %): orientativos; varían entre guías.
+- NICE y la rizotomía dorsal selectiva (IPG373, 2010): citada sin número en el texto; recomendación formulada de forma general.
+- NICE NG62 y vigilancia de cadera: formulado de forma general.
+- Thomason 2011, Graham 2008, Rodda y Graham 2001, Rosenbaum 2002: datos y páginas de memoria.
+- "Aproximadamente dos de cada tres caminan" y "~80 % espástica": cifras orientativas de registros.
+- "El análisis de la marcha modifica la indicación en una proporción importante": sin cifra a propósito.
+- CPIPS (vigilancia de cadera en Reino Unido, EN): mencionado sin detalles.
