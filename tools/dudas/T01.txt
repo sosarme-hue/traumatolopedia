@@ -1,0 +1,34 @@
+Lote T01 - datos no verificados del todo (12/12/2026). No se hizo ninguna búsqueda web: todo se citó de memoria y se formuló con prudencia donde había dudas.
+
+01 Reposo relativo, frío, calor y protección (ES/EN)
+- RICE atribuido a Gabe Mirkin (1978) y su rectificación posterior: dato divulgado ampliamente, no reconsultado.
+- Bleakley 2004 (Am J Sports Med 32:251-61): "22 ensayos", de memoria.
+- Bleakley 2006 (BJSM 40:700-5), pauta intermitente 10+10 min: resultado y paginación de memoria.
+- Kwiecien y McHugh, Eur J Appl Physiol 2021;121:2125-42 y Wang y Ni, World J Clin Cases 2021;9:4116-22: paginación de memoria.
+- Bayer et al., N Engl J Med 2017;377:1300-1 (carta; rehabilitación a los 2 días frente a 9 días): se dijo "varias semanas antes" sin cifra exacta; paginación sin verificar.
+- Jones, Lamdin, Dalziel, Cochrane 2020 CD007789: conclusiones resumidas de memoria.
+- French 2006 Cochrane (faja de calor, evidencia moderada): de memoria.
+
+02 Inmovilización (ES/EN)
+- FORCE (Lancet 2022;400:39-47): "casi mil niños" (recuerdo 965); paginación sin verificar.
+- DRAFFT2 (BMJ 2022;376:e068041), UKSTAR (Lancet 2020;395:441-8), SWIFFT (Lancet 2020;396:390-401), AIM (JAMA 2016;316:1455-63), POT-KAST/POT-CAST (NEJM 2017;376:515-25): volúmenes/páginas de memoria.
+- AIM: "más consolidaciones en mala posición radiológica y menos problemas de herida": resultado resumido de memoria.
+- Duraciones de inmovilización de la tabla: orientativas, de manual.
+- Prestación ortoprotésica: se citó de forma genérica el RD 1030/2006 sin precisar la orden del catálogo.
+
+03 Reducción cerrada (ES/EN)
+- CROSSFIRE (Lawson, JAMA Surg 2021;156:229-37): paginación de memoria.
+- Sayegh 2009 (JBJS Am 91:2775-82, FARES): se omitió la tasa de éxito exacta.
+- Handoll 2002 Cochrane (bloqueo del hematoma frente a Bier): conclusión resumida de memoria.
+- Liavaag 2011 (JBJS Am 93:897-904): paginación de memoria.
+- Rockwood & Green 10.ª ed.: editores y año no verificados (se citó sin año). BOAST ankle fractures 2016: año de memoria; se quitó la URL.
+- Límites radiológicos aceptables del radio distal (3 mm, 10°, 2 mm): valores clásicos de manual/AAOS, orientativos.
+- Ventana de 6 horas en la luxación de cadera: dato clásico de manual.
+
+04 Infiltraciones con corticoides (ES/EN)
+- Deyle 2020 (NEJM 382:1420-9): "156 personas" de memoria.
+- Kompel 2019 (Radiology 293:656-63): se evitó dar el porcentaje (recuerdo ~8 %), solo "una minoría".
+- Atroshi 2013 (Ann Intern Med 159:309-17): menos cirugía al año que placebo; cifras omitidas a propósito.
+- Richardson 2019 (JBJS Am 101:112-8): asociación con infección si la infiltración es <3 meses antes de la prótesis; de memoria.
+- AAOS knee OA 2021 (3.ª ed.) y AAOS carpal tunnel 2024: grado exacto de recomendación no verificado.
+- Frecuencia máxima de infiltraciones (cada 3 meses, 3-4 al año): práctica habitual, presentada como tal.

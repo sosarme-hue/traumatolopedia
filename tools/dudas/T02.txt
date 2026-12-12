@@ -1,0 +1,41 @@
+Lote T02 - datos no verificados del todo (12/12/2026). Solo se hizo 1 búsqueda web (guía OMS 2023 de lumbalgia crónica primaria).
+
+05 Infiltraciones con ácido hialurónico (ES/EN)
+- Pereira TV, BMJ 2022;378:e069722: 169 ensayos y 21.163 participantes, RR de efectos adversos graves ~1,5: de memoria.
+- Rutjes 2012 (89 ensayos, >12.000 personas) y paginación de Ann Intern Med 2012;157:180-91: de memoria.
+- Rangos de peso molecular (0,5-1,5 MDa bajo; hilanos varios millones): orientativos.
+- OARSI 2019: recomendación condicional a favor en rodilla (nivel exacto 1A/1B no indicado a propósito).
+- ACR 2019: condicional en contra en rodilla y pulgar, fuerte en contra en cadera: de memoria.
+- Financiación en España (producto sanitario, variable por comunidades, a menudo pagado por el paciente): formulado de forma genérica, sin verificar.
+- Reino Unido: "generalmente no se ofrece en el NHS" deducido de NICE NG226.
+- Origen de la viscosuplementación atribuido a Endre Balazs (años setenta): de memoria.
+
+06 Plasma rico en plaquetas (ES/EN)
+- AEMPS 2013: PRP como medicamento de uso humano de fabricación no industrial; requisitos resumidos de memoria; URL genérica a aemps.gob.es.
+- NICE IPG637 (2019) PRP en artrosis de rodilla: número y año de memoria; recomendación "solo investigación o medidas especiales" sin reconsultar.
+- AAOS 2021 PRP "limited" strength: de memoria.
+- ACR 2019 "fuerte en contra" de PRP: de memoria.
+- PATH-2 (Keene, BMJ 2019;367:l6132; 230 personas): de memoria.
+- Hamilton B, BJSM 2015;49:943-50 y Reurink NEJM 2014;370:2546-7: paginación de memoria.
+- Karjalainen Cochrane 2021 CD010951 (número de volumen 9 sin verificar).
+- La Agencia Mundial Antidopaje retiró el PRP de la lista prohibida en 2011: de memoria.
+- Concentración de plaquetas 2-6 veces y volumen de sangre 10-60 ml: orientativos.
+
+07 Células madre y terapias biológicas (ES/EN)
+- Mautner, Nat Med 2023;29:3120-6 (480 personas; BMAC, SVF y cordón umbilical frente a corticoide): paginación de memoria.
+- Ensayos españoles de Lamo-Espinosa (Clínica Universidad de Navarra) citados sin año ni revista (no verificados). Vega A, Transplantation 2015;99:1681-90: de memoria.
+- Caso Invossa (TissueGene-C): aprobado en Corea 2017, licencia revocada 2019: de memoria.
+- AAOS 2021 sobre células madre: formulado de forma genérica ("sin recomendación favorable").
+- ISSCR Guidelines 2021, RD 477/2014, Reglamento 1394/2007: de memoria.
+- NICE TA477 (2017) implante de condrocitos autólogos: de memoria.
+- Kuriyan NEJM 2017;376:1047-53: de memoria.
+- Reino Unido: regulación por la MHRA formulada de forma genérica.
+
+08 Tratamiento del dolor musculoesquelético crónico (ES/EN)
+- Guía OMS 2023: verificado en búsqueda que recomienda en contra del uso habitual de opioides y contempla los AINE; la postura sobre paracetamol es confusa en las fuentes y se omitió a propósito.
+- NICE NG193 (2021): lista de lo que desaconseja de memoria.
+- Cifras GBD 2021 (619 y 595 millones en 2020) y paginación de Lancet Rheumatol 2023: de memoria.
+- Cieza, Lancet 2020;396:2006-17 (1.710 millones): de memoria.
+- Breivik 2006 (~19 % en Europa, 15 países) y Fayaz 2016 (un tercio a la mitad en Reino Unido): de memoria.
+- España: no se dio cifra de prevalencia de dolor crónico por no poder verificarla.
+- Hayden Cochrane 2021 (~249 ensayos), Kent RESTORE Lancet 2023;401:1866-77 (492 personas), Ashar JAMA Psychiatry 2022;79:13-23, Krebs SPACE JAMA 2018;319:872-82, Mathieson NEJM 2017;376:1111-20, Juch MINT JAMA 2017;318:68-81, Machado BMJ 2015;350:h1225, Kamper BMJ 2015;350:h444, Treede Pain 2019;160:19-27: referencias de memoria (paginación sin verificar).

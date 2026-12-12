@@ -1,0 +1,24 @@
+Lote T09 - datos no verificados del todo (12/12/2026). Solo se hizo 1 búsqueda web (primer informe del RNFC).
+
+33 Prevención de la trombosis en traumatología (ES/EN)
+- Duraciones orientativas (cadera 28-35 días, rodilla 10-14 días, fractura de cadera ~1 mes; artroscopia >90 min): de NICE NG89 y ACCP 2012, de memoria; NG89 "actualizada en 2019" no reconsultado.
+- Cifra "cerca de la mitad" con TVP flebográfica sin profilaxis (Geerts, Chest 2008) y ETV sintomática "del orden del 1-2 %" con profilaxis: formuladas de forma aproximada.
+- EPCAT II (0,64 % frente a 0,70 %; 3.424 pacientes), CRISTAL (3,45 % frente a 1,82 %; ~9.700 pacientes; JAMA 2022;328:719-27), PREVENT CLOT (>12.000 pacientes; TVP 2,5 % frente a 1,7 %; NEJM 2023;388:203-13), PEP (>13.000; reducción ~un tercio; Lancet 2000;355:1295-302), POT-KAST/POT-CAST (NEJM 2017;376:515-25): cifras y paginación de memoria.
+- GAPS (BMJ 2020;369:m1309; ~1.900 pacientes): de memoria.
+- ICM-VTE 2022 (J Bone Joint Surg Am): citado sin volumen ni páginas a propósito.
+- Jenny JY et al., Eur J Anaesthesiol 2018;35:123-9 (guía europea de anestesia, parte ortopédica): paginación de memoria.
+- Cochrane Zee 2017 (HBPM en inmovilización de la pierna): año de la versión vigente no comprobado.
+- Escala TRiP(cast): se menciona sin cita (estudios holandeses de Nemeth y colaboradores; referencia exacta no verificada).
+- Inhibidores del factor XI (abelacimab, milvexian, osocimab), fase 2 en prótesis de rodilla 2020-2022: formulado sin cifras.
+- Situación en España: bemiparina y enoxaparina "las más prescritas" y que la aspirina no tiene indicación de tromboprofilaxis en ficha técnica española: conocimiento general, no comprobado en CIMA.
+- No se citó una guía SECOT específica de tromboprofilaxis porque no se pudo verificar su edición vigente.
+
+34 Ortogeriatría: el anciano con fractura (ES/EN)
+- RNFC primer informe (7.208 pacientes, 54 hospitales, 86,7 años, 75,4 % mujeres, 36,4 % deterioro cognitivo, demora media 75,7 h, estancia 10,9 días, mortalidad al mes 7,1 %): verificado en búsqueda (resumen PubMed 31625534). La referencia bibliográfica (Sáez-López P et al., Rev Esp Salud Pública 2019;93:e201910072) es de memoria. "La demora media ha bajado en informes siguientes" (66 h en 2018, nota de prensa de la Comunidad de Madrid).
+- Origen de la ortogeriatría (Irvine y Devas, Hastings, años cincuenta-sesenta) y primeras unidades españolas en los noventa: de memoria.
+- Pronóstico: mortalidad al año 20-30 %; recuperación en 3-6 meses: valores clásicos, formulados como rango.
+- Delirium "entre una quinta parte y más de un tercio": rango aproximado.
+- Grigoryan 2014 (reducción de mortalidad hospitalaria ~40 %, RR ~0,60), Van Heghe 2022 (Calcif Tissue Int 2022;110:162-84), Handoll Cochrane 2021, Neuburger Med Care 2015;53:686-91, Dreinhöfer Injury 2018;49:1393-7, RAGA JAMA 2022;327:50-8: paginación de memoria.
+- HIP ATTACK (mediana 6 h frente a 24 h), Marcantonio 2001 (reducción ~un tercio), HORIZON-RFT (reducción ~un tercio de fracturas clínicas): de memoria.
+- Proyección mundial "duplicación hacia 2050": formulada sin cifra concreta.
+- EN: NHFD "unos 70.000 casos al año" en Inglaterra, Gales e Irlanda del Norte; Best Practice Tariff con cirugía en 36 h: de memoria.

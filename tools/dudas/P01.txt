@@ -1,0 +1,27 @@
+Lote P01 — datos no verificados del todo (ficha por ficha). Búsquedas web usadas: 2 (guía AAOS manguito 2025; metaanálisis Sokal 2022 LCA).
+
+01 La exploración del aparato locomotor
+- Cifra OMS «1.710 millones de personas con trastornos musculoesqueléticos» (hoja informativa 2022): de memoria; confirmar la URL exacta de la hoja (who.int/news-room/fact-sheets/detail/musculoskeletal-conditions).
+- Error de medición del goniómetro «en torno a 5 grados»: orientativo, sin fuente concreta citada.
+- Punto de corte de Beighton en adultos (≥5) varía según consensos (2017 hEDS: ≥5 adultos hasta 50 años, ≥4 mayores); formulado de forma general.
+- Referencia MRC 1976 citada como «Aids to the examination of the peripheral nervous system» (HMSO): título y año de memoria.
+
+02 Exploración del hombro
+- Hegedus 2012: Neer y Hawkins dados como rango aproximado (sens. 70-80 %, esp. ~60 %); no se comprobaron las cifras exactas.
+- Park 2005: «probabilidad >90 % de rotura completa con arco doloroso + brazo caído + debilidad en RE» de memoria (publicado 91 %).
+- Farber 2006: especificidad alta de aprensión/recolocación, sin cifra exacta.
+- AAOS 2025 confirmada (publicada 18-08-2025, aaos.org/rccpg2025); no se revisó su contenido sobre exploración.
+- Kulkarni 2015 (BESS/BOA): no comprobado si hay versión actualizada posterior.
+
+03 Exploración de la rodilla
+- Sokal 2022 (KSSTA) confirmado por búsqueda (Lachman 81/85, cajón 83/85, pivot 55/94, lever 83/91); páginas no verificadas (citado sin páginas).
+- Rango de precisión de las maniobras meniscales (55-80 %) aproximado (Hegedus 2007 y otras).
+- Guía AAOS LCA 2022: citada sin URL.
+- Umbral de apertura >10 mm para grado III del colateral: orientativo.
+
+04 Exploración de la columna
+- Devillé 2000: Lasègue sens. ~91 %, esp. ~26 %; Lasègue cruzado esp. ~88 %: de memoria (formulado «en torno a»).
+- Rubinstein 2007: Spurling «muy específica, sensibilidad variable», sin cifras.
+- GIRFT «National Suspected Cauda Equina Syndrome Pathway» 2023: título y año de memoria.
+- Rupp 2021 (ISNCSCI revisada 2019): volumen/páginas de memoria.
+- «Nueve de cada diez lumbalgias en AP son inespecíficas»: cifra habitual en guías, sin fuente única citada.

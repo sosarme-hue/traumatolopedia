@@ -1,0 +1,35 @@
+Lote P04 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web: umbrales EBJIS 2021 de líquido sinovial en prótesis (verificados: probable >1.500/µL o >65 % PMN; confirmada >3.000/µL o >80 % PMN o alfa-defensina +) y umbrales FRAX de la guía SEIOMM 2022 (no se encontraron; por eso no se dan cifras de umbral españolas; cita de la guía Rev Osteoporos Metab Miner 2022;14(1):13-33 confirmada).
+
+13 Gammagrafía ósea y PET (ES/EN)
+- Dosis efectivas (gammagrafía ~3-4 mSv; PET-TC FDG 10-20 mSv en total; fondo natural España 2-3 mSv/año; Reino Unido ~2,7 mSv): valores orientativos de memoria, no reconsultados.
+- proPSMA (302 pacientes; exactitud 92 % frente a 65 %): de memoria; paginación 395:1208-16 no reconsultada.
+- Captación periprotésica normal 1-2 años (más en rodilla): cifra clásica, varía según series.
+- Lactancia (Tc-99m difosfonatos sin interrupción o breve; FDG unas horas): formulación genérica, sin cifra concreta de la EANM/ICRP.
+- Senneville 2023 IWGDF/IDSA: volumen y páginas no comprobados (se cita sin ellos). Autores de Signore 2019, Jamar 2013 y Van den Wyngaert 2016: de memoria.
+- ACR Appropriateness Criteria: citados sin año de las revisiones concretas.
+
+14 Densitometría ósea y FRAX (ES/EN)
+- USPSTF 2025 (cribado en mujeres ≥65 y posmenopáusicas más jóvenes con riesgo; evidencia insuficiente en hombres): de memoria; citado sin volumen ni páginas.
+- FRAXplus (2023) y la lista de ajustes que permite: de memoria.
+- Infraestimación del riesgo por FRAX España en cohortes españolas: formulación prudente, sin citar estudio concreto.
+- SCOOP (≈12.500 mujeres, reducción de fracturas de cadera ≈28 %): de memoria; paginación no reconsultada.
+- ISCD 2023 Official Positions (URL iscd.org/official-positions-2023/): URL no comprobada.
+- Dosis de DXA 0,001-0,01 mSv y LSC típico 3-5 % en columna: valores orientativos.
+- Resumen del enfoque SEIOMM 2022 en la tabla: descrito de forma general, no contrastado con el texto completo.
+- Autores de la guía SEIOMM 2022 (Riancho, Peris, González-Macías, Pérez-Castrillón): de memoria.
+
+15 Electromiograma y conducción nerviosa (ES/EN)
+- AAOS CPG túnel carpiano 2024: existencia según la GUIA; su postura sobre el electrodiagnóstico formulada de forma genérica, no comprobada.
+- Padua 2023 Lancet Neurol 22(3):255-267: de memoria.
+- Preston y Shapiro 4.ª ed. 2020: año de edición de memoria.
+- Gold Coast 2020 (Shefner, Clin Neurophysiol 131:1975-8): de memoria.
+- Efecto de la temperatura (1,5-2,5 m/s por °C), velocidades normales orientativas (>50 brazos, >40 piernas), ventana quirúrgica 3-6 meses: valores de libro, no reconsultados.
+- Documento de posición AANEM: citado sin año ni revista.
+
+16 Artrocentesis y líquido sinovial (ES/EN)
+- Margaretten 2007 (LR 28, 7,7 y 0,32): de memoria.
+- Gram positivo en «alrededor de la mitad»: formulación aproximada (series 30-60 %).
+- Riesgo de artritis séptica iatrógena («uno de cada varios miles a decenas de miles»): formulación imprecisa a propósito.
+- Abhishek 2023 Ann Rheum Dis 82(10):1248-57 y Pascual 2011 Curr Opin Rheumatol 23(2):161-9: paginación de memoria.
+- ICM 2018: umbrales concretos no se dan (solo «parecidos» y «más altos en las primeras semanas»).
+- Guía BSR/BOA del hombro caliente 2006: no se comprobó si hay actualización posterior.

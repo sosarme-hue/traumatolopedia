@@ -1,0 +1,36 @@
+Lote U03 - datos no verificados del todo (12/12/2026). Solo se hizo 1 búsqueda web (Guías mundiales de caídas 2022: confirma que priorizan la velocidad de la marcha y el TUG como alternativa; NO se confirmaron los puntos de corte, por eso no se dan cifras).
+
+09 Articulación roja, caliente y con fiebre (ES/EN)
+- Mortalidad hospitalaria "cercana al 10 %" en la artritis séptica del adulto (Mathews, Lancet 2010): de memoria.
+- Degradación del cartílago en 24-48 h en modelos experimentales: dato clásico, no reconsultado.
+- Prevalencia de gota en España "en torno al 2 %" (EPISER 2016): recuerdo un 2,4 %; formulado de forma aproximada. Referencia del informe EPISER (SER, 2018) sin comprobar año/editorial.
+- Kuo 2015 (gota UK 2,49 % en 2012) y Rutherford 2016 (incidencia casi duplicada 1998-2013): de memoria, paginación incluida.
+- Cociente de probabilidad ~7-8 para leucocitos >50.000/µL (Margaretten 2007): de memoria.
+- Paginación de McNally (EBJIS, Bone Joint J 2021;103-B:18-25) y Richette (EULAR 2016, Ann Rheum Dis 2017;76:29-42): de memoria.
+
+10 Caída en la persona mayor (ES/EN)
+- Cifra España ">40.000 fracturas de cadera al año" y edad media ~85 años: estimación prudente (RNFC/CMBD), no verificada. NHFD Reino Unido ~70.000/año: de memoria.
+- "Una de cada diez caídas produce lesión importante" y ">90 % de fracturas de cadera por caída": valores clásicos, no reconsultados.
+- Fleming y Brayne, BMJ 2008: formulado de forma cualitativa (mayoría no pudo levantarse, ~un tercio >1 h).
+- Mortalidad al año de la fractura de cadera 20-30 %: rango de series internacionales, de memoria.
+- NICE NG232 (2023): TC en las primeras horas (8 h) en personas con anticoagulantes; recomendación de memoria.
+- USPSTF 2024 (vitamina D no previene caídas) en JAMA: se citó sin volumen/páginas.
+- STOPPFall (Seppala, Age Ageing 2021;50): sin páginas.
+- Documento de consenso del Ministerio de Sanidad sobre fragilidad y caídas (2014): existe una actualización posterior (¿2022?) no comprobada.
+- Sherrington Cochrane 2019 (reducción 23 % de la tasa de caídas): de memoria; bastante seguro.
+
+11 Mordeduras y heridas de la mano (ES/EN)
+- Tasas de infección (perro 5-25 %, gato hasta 50 %): rangos de revisiones, formulados como aproximados.
+- Medeiros y Saconato (Cochrane 2001): 2 % frente a 28 % en mordeduras de la mano, de memoria.
+- 4,5 millones de mordeduras de perro/año en EE. UU. (CDC/OMS): de memoria.
+- Criterios de profilaxis de NICE NG184 resumidos de memoria (zonas y personas de alto riesgo).
+- Situación de la rabia en España (Ceuta y Melilla, lisavirus en murciélagos): conocida, sin fecha de último caso.
+- Referencias sin verificar: Ellis AFP 2014;90:239-43; WHO WER 2018;93:201-20; título exacto del documento "Vacunación en población adulta" (2018) y del protocolo RENAVE de rabia; edición de Green's Operative Hand Surgery (8.ª) sin año.
+- Regeneración nerviosa ~1 mm/día y 12 semanas para carga plena tras reparación de flexor: valores de manual.
+
+12 Trombosis venosa y embolia (ES/EN)
+- Incidencia de ETV 1-2/1.000/año y "tercera enfermedad cardiovascular": valores clásicos.
+- EPCAT II (0,64 % frente a 0,70 %), POT-CAST (1,4 % frente a 1,1 %) y POT-KAST (0,7 % frente a 0,4 %), CRISTAL (3,45 % frente a 1,82 %), PREVENT CLOT (>12.000 pacientes, muerte no inferior): cifras de memoria, bastante seguras; paginaciones de memoria.
+- Paginación de ASH 2019 (Blood Adv 3:3898-944), ASH 2020 (4:4693-738), ACCP 2012 (e278S-325S), Wells 2003 (349:1227-35), SOX (383:880-8), ADJUST-PE (311:1117-24): de memoria.
+- Duraciones de NICE NG89 (28 días cadera, 14 días rodilla) y "aproximadamente un mes" tras fractura de cadera: de memoria.
+- Escala TRiP(cast): citada sin referencia por no estar seguro de revista y año.

@@ -1,0 +1,34 @@
+T04 — Datos no verificados del todo (12-12-2026)
+
+13 Prótesis de rodilla
+- Frecuencias de complicaciones (infección 1-2 %, TEV sintomática 1-2 %, rigidez ~5 %, mortalidad 90 días <0,5 %): orientativas, de memoria de revisiones y registros; sin fuente única comprobada.
+- NICE NG157: solo se cita la recomendación de ácido tranexámico; no se ha comprobado el texto exacto de las recomendaciones sobre prótesis parcial o recubrimiento rotuliano (no se mencionan).
+- NJR: «unos 100.000 procedimientos de rodilla al año» (solo ficha inglesa), cifra aproximada no comprobada en el último informe.
+- Afirmación de que los programas en casa dan resultados similares a la fisioterapia presencial en muchas personas: formulada de forma genérica, sin citar un ensayo concreto.
+- Páginas de Skou 2015, Evans 2019, TOPKAT 2019, CRISTAL 2022, Bourne 2010 y Beswick 2012 citadas de memoria.
+- No hay cifra española de número anual de prótesis (RNAE): se omitió deliberadamente.
+
+14 Prótesis de cadera
+- Luxación 1-2 %, infección 0,5-1 %: orientativas.
+- NICE CG124 (actualizada 2023): criterios para prótesis total en fractura parafrasados de memoria.
+- HEALTH 2019 (casi 1.500 pacientes) y WHITE 5 2022: resultados resumidos de memoria; páginas no comprobadas.
+- «Los registros asocian el vástago cementado a menos fracturas periprotésicas precoces en personas mayores»: formulación general, sin cifra.
+- NJR «más de 100.000 procedimientos de cadera al año»: aproximada.
+- Evans 2019 cadera (Lancet 393:647-54): páginas de memoria.
+
+15 Prótesis de hombro
+- PROFHER-2: no se pudieron localizar sus resultados publicados (búsqueda solo devolvió protocolo y registro ISRCTN); en la ficha solo se menciona su diseño, sin resultados. Conviene completar cuando se confirmen.
+- Recomendación AAOS 2020 (total anatómica preferible a hemiartroplastia con manguito íntegro): de memoria; no se citó NICE NG157 para esta cuestión por no haber podido verificar el texto.
+- «La invertida es ya el tipo más implantado en NJR y AOANJRR»: tendencia conocida, sin cifra comprobada.
+- NJR registra hombros desde 2012 (ficha inglesa): de memoria.
+- Supervivencia «la mayoría siguen funcionando a los 10 años»: deliberadamente imprecisa.
+- Edición de Rockwood and Matsen's The Shoulder (6.ª, 2022) y cita de Boileau 2005 (JSES 14 supl.): de memoria.
+
+16 Prótesis de tobillo, codo y pequeñas articulaciones
+- TARVA (Ann Intern Med 2022;175:1648-57; unas 300 personas): datos y páginas de memoria; descripción de complicaciones por grupo formulada de forma general.
+- McKee 2009 (JSES 18:3-12): resultado y conversión intraoperatoria resumidos de memoria.
+- Baumhauer 2016 (implante sintético de hidrogel) y «series posteriores con fracasos»: formulación prudente; no se citan las series concretas.
+- Wajon 2015 Cochrane CD004631: de memoria.
+- Limitación de carga en prótesis de codo expresada como «unos pocos kilos» (no se dan cifras de 1 kg/5 kg por no poder verificarlas).
+- No se dan tasas de revisión numéricas de tobillo, muñeca ni codo por falta de verificación.
+- Green's Operative Hand Surgery 8.ª ed. 2022: de memoria.

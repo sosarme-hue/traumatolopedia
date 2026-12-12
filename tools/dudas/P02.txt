@@ -1,0 +1,37 @@
+Lote P02 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web: (1) estándar de fractura de escafoides sospechada: no se encontró BOAST específico; existe un estándar de la British Society for Surgery of the Hand (BSSH), cuyo año no se pudo confirmar (se cita sin año); (2) metaanálisis de las reglas de Ottawa: confirmadas las cifras de Beckenkamp et al. (BJSM, 66 estudios; sensibilidad 99,4 %, especificidad 35,3 %); hay un metaanálisis de 2022 en BMC Musculoskelet Disord en adultos que no se citó porque no se pudo ver su resultado.
+
+05 Exploración de la mano y la muñeca (ES/EN)
+- Cifras de Phalen/Tinel/Durkan (sensibilidad y especificidad en torno al 65-75 %): orientativas, de memoria (MacDermid y Wessel 2004); paginación de esa revisión no reconsultada.
+- Tay 2007 (signo de la fóvea): «alta sensibilidad» sin cifra; referencia (J Hand Surg Am 32:438-44) de memoria.
+- Watson positivo en «hasta un tercio» de muñecas sanas laxas: dato clásico de memoria.
+- NICE NG38 (2016): recomendación de valorar la RM como primera prueba tras una radiografía inicial en la sospecha de fractura de escafoides; redacción de memoria.
+- AAOS CPG túnel carpiano 2024: año y contenido general (apoyo a escalas clínicas, EMG en casos seleccionados) de memoria; URL de la AAOS no comprobada.
+- Paginación de Graham 2006, Parvizi 1998 y Watson 1988: de memoria.
+- Valores goniométricos y discriminación de dos puntos (5-6 mm): valores de referencia clásicos aproximados.
+
+06 Exploración de la cadera y el tobillo (ES/EN)
+- Criterios ACR de Altman 1991 para la artrosis de cadera: descritos de forma general; referencia de memoria.
+- Trendelenburg mantenido 30 s útil en la tendinopatía glútea (Grimaldi 2017): mencionado sin cita por no recordar con seguridad la revista.
+- Reiman 2015 (BJSM 49:811): paginación de memoria.
+- AAOS 2009 rotura del Aquiles (dos o más hallazgos clínicos): de memoria; no se comprobó si hay actualización.
+- AAOS CPG artrosis de cadera 2023: año de memoria.
+- Utilidad orientativa de squeeze, Kleiger, Windlass y Thompson: formulación cualitativa, sin cifras.
+
+07 Reglas de Ottawa (ES/EN)
+- «Alrededor del 15 %» de radiografías de tobillo con fractura en los estudios originales: de memoria.
+- Bachmann 2003 (27 estudios, reducción del 30-40 %) y Bachmann 2004 rodilla (sensibilidad 98-99 %, especificidad ~50 %): de memoria.
+- Dowling 2009 (98,5 % en niños): confirmado en la búsqueda; edad mínima «unos 5-6 años» aproximada.
+- Stiell 2003 NEJM: sensibilidades 99,4 % y 90,7 % de memoria.
+- NICE NG232 (2023) y NG41 (2016) usan la regla canadiense en adultos y la TC: de memoria.
+- NICE CG124 (actualizada 2023): RM si sospecha con radiografía normal, TC si no hay RM en 24 h: de memoria.
+- Dosis de radiación y radiación natural (2-3 mSv/año en España y Reino Unido): órdenes de magnitud aproximados, sin fuente concreta citada.
+- Low Risk Ankle Rule pediátrica: mencionada sin cita (Boutis, CMAJ, año no comprobado).
+
+08 Escalas y cuestionarios funcionales (ES/EN)
+- Ostelo 2008 (10 puntos ODI, 5 Roland-Morris, 30 %) y Farrar 2001 (2 puntos o 30 %): de memoria.
+- Bandas del Oswestry y estructura de cada escala (número de ítems y rangos): de memoria.
+- TUG ≥12 s (CDC STEADI); umbrales EWGSOP2 (prensión <27/16 kg; 5 levantamientos >15 s; marcha ≤0,8 m/s): de memoria.
+- Programa PROM del NHS desde 2009: de memoria.
+- «Las guías NICE desaconsejan usar puntuaciones como barrera única para derivar a prótesis»: recuerdo de CG177/NG226, formulación prudente; no reconsultado.
+- Kovacs 2002 (versión española del Roland-Morris) y Fairbank 2000: paginación de memoria. Existencia de versiones validadas en castellano de WOMAC, DASH y KOOS: de memoria, sin cita.
+- Montero-Odasso 2022 (número de artículo afac205): de memoria.

@@ -1,0 +1,30 @@
+T08 — Datos no verificados (o verificados solo de forma parcial)
+
+29 Prepararse para una cirugía ortopédica
+- «Fumar duplica aproximadamente el riesgo de problemas de herida e infección»: orden de magnitud habitual en la literatura; no se comprobó una cifra concreta.
+- «Hasta un tercio de las personas que van a una prótesis tienen anemia»: rango habitual de las series (15-35 %); no verificado con una fuente concreta.
+- Umbral de HbA1c del CPOC (69 mmol/mol, 8,5 %) y fecha de la actualización de 2023: de memoria.
+- Informe OMS 2020 «Tobacco and postsurgical outcomes»: citado sin URL.
+- Recomendaciones sobre agonistas de GLP-1: formuladas de forma general porque han cambiado (2023-2024).
+- Vía RICA: edición 2021 verificada (PDF del Ministerio); la actualización 2026 en Rev Esp Anestesiol Reanim se cita sin autores, volumen ni páginas.
+- Páginas de PAUSE (JAMA Intern Med 2019;179:1469-78), BRIDGE, Bode 2010 y Joshi 2023: de memoria.
+
+30 Anestesia en cirugía ortopédica
+- RAGA: «unas 950 personas» (aproximado).
+- NAP3: «2-4 por 100.000» de daño permanente (estimaciones optimista y pesimista), de memoria.
+- Memtsoudis 2013 (Anesthesiology 118:1046-58) y Lalonde 2014 (Hand Clin 30:1-6): referencias de memoria.
+- PROSPECT rodilla (Eur J Anaesthesiol 2022;39:743-57) verificada por búsqueda; PROSPECT cadera (Anger 2021) de memoria.
+- Afirmación de que AAOS 2021 y NICE CG124 recomiendan bloqueo nervioso en fractura de cadera: de memoria (NICE sí lo recoge desde la actualización de 2014).
+
+31 Recuperación intensificada
+- Estancia mediana «unos 2 días» en las series danesas de Husted/Kehlet: de memoria, formulado de forma aproximada.
+- Retirada de grapas «hacia los 10-15 días»: orientativo.
+- Kehlet 2020 (Anaesthesia 75 Suppl 1:e54-61) y Husted 2012 (Acta Orthop Suppl 83(346):1-39): referencias de memoria.
+- Recomendación de la AAOS 2022 en contra de la movilización pasiva continua: de memoria.
+
+32 Complicaciones de la cirugía ortopédica
+- Infección de prótesis primaria «1-2 %» y lesión del nervio ciático/peroneo «por debajo del 1 %»: cifras habituales de la literatura, sin fuente concreta citada.
+- CRISTAL: 3,45 % frente a 1,82 % (de memoria; comprobar).
+- Evans 2019: 82 % rodillas y 58 % caderas a 25 años (de memoria).
+- Beswick 2012: rangos 10-34 % (rodilla) y 7-23 % (cadera), de memoria.
+- Páginas de VISION 2017 (JAMA 317:1642-51) y Parvizi 2018 (J Arthroplasty 33:1309-14): de memoria.

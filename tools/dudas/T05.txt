@@ -1,0 +1,32 @@
+Lote T05 - datos no verificados del todo (12/12/2026). Búsquedas web: 3 (INFORM, ACL SNNAP, guía AAOS manguito 2025).
+
+17 Recambio de prótesis (ES/EN)
+- INFORM (Blom et al.): la búsqueda confirmó diseño (140 pacientes, Reino Unido y Suecia, WOMAC a 18 meses) pero no el artículo de resultados; se cita como BMJ 2022 sin volumen ni DOI (de memoria). Resultado "sin diferencias a 18 meses, un tiempo mejora antes" de memoria.
+- Evans 2019 (58 % caderas y 82 % rodillas a 25 años) y Bayliss 2017 (aprox. 1 de cada 3 en varones 50-54 en rodilla): cifras y paginación de memoria.
+- Dolor persistente tras prótesis de rodilla 10-20 %: formulado como rango amplio (Beswick 2012).
+- Mortalidad al año de la revisión por infección/fractura "comparable a algunas fracturas de cadera": formulado de forma cualitativa.
+- RNAE: no se comprobó su cobertura actual; se describe como incompleta sin cifras.
+- Informe GIRFT y redes de revisión del NHS: referencia genérica, sin año.
+
+18 Reconstrucción del LCA (ES/EN)
+- ACL SNNAP: verificado (Lancet 2022;400:605-15, 316 pacientes). No se dan tamaños de efecto.
+- KANON a 5 años: "aproximadamente la mitad" del grupo de rehabilitación operado (de memoria, ~51 %).
+- COMPARE: "cerca de la mitad" con reconstrucción diferida y ventaja pequeña a 2 años: de memoria.
+- STABILITY (11 % frente a 4 % de rotura del injerto), Ardern 2014 (81/65/55 %), Wiggins 2016 (15 % y 23 %): de memoria; paginación sin comprobar.
+- Kotsifaki 2023 (guía Aspetar, BJSM 2023;57:500-14): páginas sin comprobar. Diermeier 2020 (Panther): paginación de memoria.
+- La guía AAOS de LCA 2022 se cita sin URL.
+
+19 Cirugía del menisco (ES/EN)
+- Englund 2008 (19 % mujeres 50-59 hasta más de la mitad de varones 70-90): de memoria, formulado de forma aproximada.
+- FIDELITY a 5 años (BJSM 2020;54:1332-9) y "algo más de progresión radiológica de artrosis en el grupo operado": de memoria.
+- METEOR "cerca de un tercio cruzó a cirugía": de memoria (~30 %).
+- Nepple 2012 (aprox. 23 % de fracasos de sutura a ≥5 años): formulado como "una de cada cuatro".
+- Paginación de los consensos ESSKA 2016/2019: de memoria.
+
+20 Reparación del manguito rotador (ES/EN)
+- Guía AAOS 2025: verificado que se publicó en agosto de 2025 y sustituye a la de 2019; no se leyó el texto completo, así que no se citan recomendaciones concretas.
+- Minagawa 2013 (≈1 de cada 5 con rotura completa, ≈2/3 asintomáticas): de memoria.
+- Moosmayer 10 años (JBJS 2019;101:1050-60) y Kukkonen 2015 (JBJS 2015;97:1729-37): paginación de memoria.
+- Metaanálisis movilización precoz frente a inmovilización: se describen de forma cualitativa sin citar uno concreto.
+- START:REACTS (Lancet 2022;399:1954-63) y GRASP (Lancet 2021;398:416-28): paginación de memoria.
+- Rockwood and Matsen's The Shoulder 5.ª ed. (2017): edición sin comprobar.

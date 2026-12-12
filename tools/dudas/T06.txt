@@ -1,0 +1,31 @@
+T06 — Datos no verificados (12-12-2026)
+
+21 Osteotomías / Osteotomies
+- Supervivencia de la osteotomía tibial alta a 10 años ("en torno a tres de cada cuatro", series y registros nórdicos): formulado de forma aproximada, sin cita concreta verificada.
+- Postura de la guía AAOS 2021 (artrosis de rodilla, no artroplastia) sobre la osteotomía tibial alta ("puede plantearse, evidencia limitada"): no comprobada literalmente.
+- Lerch TD et al., CORR 2017: título exacto y paginación (475:1154-68) no verificados; la cifra "un tercio a los 30 años" sí procede del título conocido.
+- Steppacher 2008 (CORR 466:1633-44, ~60 % a 20 años): de memoria, no comprobado en línea.
+- Tiempos de descarga y de vuelta al trabajo: orientativos, de manuales, sin fuente única.
+
+22 Cirugía de la columna / Spinal surgery
+- Gadjradj PS et al., BMJ 2022: se cita sin número de artículo (no verificado).
+- Paginación de Bailey NEJM 2020, Austevoll NEJM 2021, Försth y Ghogawala NEJM 2016: de memoria.
+- Frecuencias orientativas de complicaciones (infección 1-4 %, recidiva de hernia 5-15 %): rangos habituales de series, sin cita única.
+- Variabilidad geográfica de las tasas de artrodesis en España: afirmación general, sin dato cuantitativo verificado.
+- Referencia al programa GIRFT en la versión inglesa: general, sin cita.
+
+23 Vertebroplastia y cifoplastia
+- No se encontraron resultados publicados de VERTOS V (fracturas crónicas, NCT01963039); no se menciona.
+- Hinde K et al., Radiology 2020;295:96-103: referencia de memoria, no verificada en línea.
+- Guía SEIOMM 2022: no se ha comprobado el texto exacto sobre vertebroplastia/cifoplastia ("casos seleccionados con dolor persistente"); referencia bibliográfica sin volumen ni páginas.
+- Afirmación de que la calcitonina ya no se recomienda en Europa (EMA 2012, riesgo de cáncer con uso prolongado): de memoria.
+- Número de Cochrane 2018 (issue 11) y paginación del resto de ensayos: de memoria.
+
+24 Cirugía de la mano
+- Retirada de Xiapex (colagenasa) en la UE en 2020 a petición del titular: de memoria; enlace EMA genérico. Disponibilidad en Reino Unido no verificada (se indica "consultar disponibilidad local").
+- DISC (Dias, NEJM 2024): cifras verificadas por búsqueda (672 participantes; complicaciones 2 % vs 5 %; reintervención 8 % vs 1,7 %); volumen y páginas no verificados.
+- INSTINCTS (Chesterton, Lancet 2018;392:1423-33): verificado; el resultado (inyección mejor que férula a 6 semanas) es de memoria.
+- Nanchahal (RIDD), Lancet Rheumatol 2022, y Jerosch-Herold, BMC Musculoskelet Disord 2011: citados sin volumen ni páginas.
+- Prevalencia del túnel carpiano 3-4 % (Atroshi 1999): de memoria (2,7 % con confirmación neurofisiológica; 3,8 % clínico).
+- Éxito >90 % de la liberación abierta del dedo en resorte e infección ≤1 %: cifras habituales de series, sin cita única.
+- Afirmación de que no hay ensayos con cirugía simulada publicados para la liberación del túnel carpiano: no comprobada exhaustivamente (formulada con "que se sepa").

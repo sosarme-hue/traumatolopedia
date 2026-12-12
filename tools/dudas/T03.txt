@@ -1,0 +1,30 @@
+T03 - Datos no verificados del todo (12-12-2026)
+
+09 Radiofrecuencia y bloqueos
+- Busse JW et al. BMJ 2025;388:e079970 (guía) y e079971 (metaanálisis en red): verificados por búsqueda; título exacto del metaanálisis citado de forma descriptiva.
+- Cifra de punción dural ~1 % (1,4 % según resúmenes de la guía de 2025): redondeada.
+- van Tilburg 2016 (Bone Joint J 98-B:1526-33) y Cohen 2008 (Anesthesiology 109:279-88): páginas de memoria.
+- Oliveira 2020 y Maas 2015 (Cochrane): citados sin número de artículo.
+- Umbrales de bloqueo positivo (50-80 %) y temperatura de RF (80-90 °C): valores habituales, no comprobados en la fuente.
+- Ablación del nervio basivertebral: formulado de forma genérica, sin ensayos concretos.
+
+10 Osteosíntesis
+- Atribución del término a Albin Lambotte (principios del s. XX) y fecha de Küntscher (1939): de memoria.
+- Infección 1-2 % en fracturas cerradas y "el tabaco duplica aproximadamente el riesgo de pseudoartrosis": cifras orientativas de la literatura, sin fuente única citada.
+- FixDT (JAMA 2017;318:1767-76), SPRINT (JBJS Am 2008;90:2567-78), COTS 2007 (JBJS Am 89:1-10): páginas de memoria.
+- Rockwood and Green 10.ª ed.: año de edición no confirmado (citado sin año).
+- RNFC / NHFD: citados de forma genérica (informes anuales).
+
+11 Fijación externa
+- Ensayo FIXIT (METRC): existe (búsqueda), pero no pude confirmar sus resultados ni la revista; se cita sin resultados.
+- COTS 2006 (meseta tibial bicondílea, JBJS Am 88:2613-23): resumen del resultado de memoria (resultados finales similares, recuperación inicial algo más rápida con fijador).
+- Pape HC et al. JAAOS 2009;17:541-9: referencia de memoria.
+- Consenso RCN de cuidado de clavos: citado sin año (probablemente 2010-2011).
+- Ilizarov CORR 1989 (238:249-81 y 239:263-85): de memoria.
+- Índice de consolidación "1-2 meses por cm" y latencia: orientativos.
+- Superioridad del clavo frente al fijador monolateral en tibia: formulado de forma general ("en las revisiones disponibles").
+
+12 Artroscopia
+- Complicaciones graves "por debajo del 1 % en la rodilla en grandes registros": orientativo.
+- FAIT (BMJ 2019;364:l185): número de artículo de memoria.
+- No se afirma que la artroscopia en artrosis figure en el listado "No hacer" de SECOT (no verificado); se enlaza a la ficha de intervenciones de poco valor.

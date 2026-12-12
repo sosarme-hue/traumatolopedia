@@ -1,0 +1,39 @@
+Lote U01 — datos no verificados del todo (revisar)
+
+01 Primeros auxilios ante una fractura o una luxación
+- ERC Guidelines 2025: First Aid (Djärv et al., Resuscitation 2025;215:110752): confirmado que existe (búsqueda), pero NO he leído su texto sobre fracturas anguladas; afirmo que mantiene el enfoque de 2021 (no enderezar, inmovilizar). Verificar.
+- AHA/Cruz Roja Americana 2024 Guidelines for First Aid (Circulation 2024): citado sin volumen ni páginas.
+- GBD 2019 fracturas: 178 millones de fracturas nuevas en 2019 (+33 % frente a 1990); el detalle de las localizaciones más frecuentes (rótula/tibia/tobillo, cúbito/radio) es de memoria.
+- «La luxación de hombro es la luxación de gran articulación más frecuente en urgencias»: dato clásico, sin fuente concreta citada.
+- Manual de primeros auxilios de Cruz Roja Española: citado genéricamente (edición vigente).
+
+02 Politraumatizado: la primera hora
+- ATLS 11.ª edición: confirmada su presentación en 2025 con secuencia xABCDE (búsqueda, nota ACS de septiembre de 2025).
+- Cifra española de fallecidos en tráfico «en torno a 1.700-1.800 a 30 días» en años recientes (DGT): aproximada, de memoria.
+- OMS: 4,4 millones de muertes por lesiones al año (~8 %): de memoria (nota descriptiva «Injuries and violence»).
+- PATCH-Trauma (NEJM 2023): formulado sin cifras exactas a propósito.
+- UK-REBOA (JAMA 2023;330:1862-71) y Newgard 2022 (J Trauma Acute Care Surg 93:e49-e60): páginas de memoria.
+- Vallier 2013 (J Orthop Trauma 27:543-51), criterio de «primeras 36 horas»: de memoria.
+- EN: afirmación sobre TARN (gran parte del trauma grave en Inglaterra y Gales son personas mayores con caídas desde su altura) y «rehabilitation prescription» en los major trauma centres: de memoria.
+
+03 Síndrome compartimental agudo
+- BOAST compartment syndrome: confirmado (búsqueda) que es de 2014 actualizada en julio de 2025, con dos incisiones/cuatro compartimentos, plástica en 24 h y revisión antes de 72 h, revaluación a los 30 min tras liberar vendajes y ausencia de consenso en el pie. La URL (boa.ac.uk/resource/boast-10-pdf.html) procede del resultado de búsqueda; no abierta.
+- Nathanson MH et al. Regional analgesia for patients at risk of acute compartment syndrome: joint guidance. Anaesthesia 2021: título y año de memoria, sin volumen ni páginas. Verificar.
+- McQueen 2000: incidencia ~3/100.000 (7,3 hombres, 0,7 mujeres), ~un tercio tras fractura de diáfisis tibial: de memoria.
+- Frecuencia de SCA en fracturas diafisarias de tibia «2-10 %»: rango aproximado de varias series.
+- Ulmer 2002: sensibilidad 13-19 %, especificidad ~97 %: de memoria.
+- Umbral de isquemia muscular 4-6 h / 6-8 h: dato clásico aproximado.
+- StatPearls (Torlincasi, Lopez, Waseem) «actualizado en 2023»: año de actualización no comprobado.
+
+04 Fractura abierta: qué hacer
+- Court-Brown 2012 (Injury 43:891-7): incidencia ~30,7/100.000/año y orden falanges > tibia > radio distal, de memoria.
+- Tasas de infección por tipo de Gustilo: rangos orientativos de memoria; formulados como aproximados.
+- Lack 2015: umbral de 66 minutos, de memoria.
+- BOAST Open fractures: citada sin año (edición vigente); recomendaciones (antibiótico en 1 h, no irrigar en urgencias, foto, apósito húmedo) de memoria.
+- Aqueous-PREP (Lancet 2022) y PREPARE (NEJM 2024): citados sin volumen ni páginas; el resultado «sin diferencias claras en fracturas abiertas» es de memoria.
+- Metsemakers 2020 (Arch Orthop Trauma Surg 140:1013-27): páginas de memoria.
+- Recomendaciones del Ministerio de Sanidad sobre profilaxis antitetánica (ES) y guía de la UKHSA (EN): citadas genéricamente.
+- Trueta en Oxford e influencia en la Segunda Guerra Mundial (EN): hecho histórico conocido, sin fuente citada en la ficha.
+
+General
+- Las fichas españolas superan algo el rango de 1.700-2.500 palabras (unas 2.900-3.200 palabras de texto, sin contar las fuentes).

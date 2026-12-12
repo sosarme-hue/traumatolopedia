@@ -1,0 +1,21 @@
+U04 - Datos no verificados (12-12-2026)
+
+== urgencias/13-embolia-grasa (ES) / emergencies/13-fat-embolism (EN) ==
+- Fecha de la descripción de Zenker: se dan 1861 y 1862 según la fuente; puse «a comienzos de la década de 1860». Von Bergmann 1873 y Gurd 1970: de memoria.
+- Mortalidad «entre el 5 y el 15 %» y petequias «en el 20-50 %»: rangos de revisiones narrativas; no los comprobé con una fuente concreta.
+- Foramen oval permeable «en una de cada cuatro personas»: dato clásico de autopsias, no comprobado de nuevo.
+- Lempert 2021 (J Clin Med 10:2733): cifras 7,9 % -> 1,7 %, 4,6 % bilateral y 3,3 % patológicas sacadas del resumen que dio la búsqueda; volumen/página «2733» de memoria.
+- Timon 2021 (Malays Orthop J 15(1):1-11): rango «<1 % a >10 %» parafraseado de forma general; paginación de memoria.
+- Puntuaciones de Schonfeld y criterios de Lindeque resumidos sin umbrales numéricos exactos (se omitieron a propósito).
+- Paginación de Schonfeld 1983, Lindeque 1987, Bederman 2009, Pape 2009, Griffiths 2015 y Rothberg 2019: de memoria, sin DOI.
+- Menos riesgo en fracturas abiertas: idea clásica, evidencia débil.
+
+== urgencias/14-cuando-un-yeso-aprieta-demasiado (ES) / emergencies/14-when-a-cast-is-too-tight (EN) ==
+- Garfin 1981: los porcentajes exactos de reducción de la presión (abrir, separar, cortar el algodón) no los recordaba con seguridad; se describen de forma cualitativa.
+- McQueen 2000: unos 3/100.000/año, diez veces más en varones, pico <35 años, tibia en alrededor de un tercio y radio distal en segundo lugar; de memoria.
+- Umbral de presión diferencial (diastólica - compartimental) < 30 mmHg: práctica habitual; McQueen 2013 citado como apoyo, paginación de memoria.
+- BOAST de síndrome compartimental: cité la edición de 2014 y la recomendación de fasciotomía «en la hora siguiente a la decisión»; no he comprobado si hay una revisión posterior.
+- DRAFFT2 (BMJ 2022): cito sin volumen/número de artículo. FORCE (Lancet 2022;400:39-47): paginación de memoria.
+- NICE NG38 (2016) y NG89 (2018, actualizada 2019): no comprobé si hay actualizaciones posteriores.
+- Ninguna cifra española de consultas por yesos (no encontré datos fiables).
+- Retirada habitual del yeso «3-8 semanas»: rango orientativo general.

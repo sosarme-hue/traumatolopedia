@@ -1,0 +1,38 @@
+Lote M02 - datos no verificados del todo (comprobar antes de publicar)
+
+05 Opioides en el dolor musculoesquelético
+- CDC: "más de 80.000 muertes por sobredosis relacionadas con opioides en 2022" (cifra de memoria, aprox. 81.800).
+- España: "consumo de opioides creció de forma sostenida durante más de una década" - formulado sin cifras; no se comprobó el informe de utilización de la AEMPS.
+- Plan de optimización de opioides en DCNO: fechas (aprobación CISNS 22-9-2021; documentos de apoyo 8-7-2025) verificadas por búsqueda; no se pone URL por no estar segura la ruta estable.
+- Alerta de la AEMPS sobre fentanilo de liberación rápida fuera de dolor irruptivo oncológico: no se comprobó la fecha exacta (se cita sin año).
+- OMS 2023 (lumbalgia crónica primaria): que desaconseje los opioides de rutina - de memoria; URL de la OMS (9789240081789) no comprobada.
+- OARSI 2019 "en contra de opioides orales y transdérmicos"; ACR 2019 tramadol condicional: de memoria.
+- OPAL: 347 participantes; SPACE: 240 participantes - de memoria.
+- EN: frase sobre MHRA/NICE y riesgos del uso prolongado de opioides en el Reino Unido: genérica, sin fecha.
+
+06 Relajantes musculares
+- Cashin 2021 BMJ: cifras (31 ensayos, >6.500 participantes, -7,7/100, RR efectos adversos ~1,5) de memoria.
+- Friedman 2015 JAMA (323 participantes) y Friedman 2017 Ann Emerg Med (diazepam): de memoria.
+- Que las guías europeas recientes (NICE NG59) no incluyan los relajantes entre las opciones preferentes: formulado en general; no se comprobó texto literal.
+- Restricción EMA del tiocolchicósido (2013-2014) y retirada de carisoprodol (2008) y tetrazepam (2013): de memoria; referencia EMA citada sin URL.
+- Que ciclobenzaprina y tiocolchicósido no estén comercializados en el Reino Unido (versión EN): de memoria.
+- Guía RCP 2018 de espasticidad con toxina botulínica: título aproximado.
+
+07 Fármacos para el dolor neuropático
+- Soliman 2025 Lancet Neurol: referencia y líneas de tratamiento verificadas por búsqueda; NNT no se citan de esta revisión.
+- NNT de Finnerup 2015 (TCA 3,6; IRSN 6,4; pregabalina 7,7; gabapentina 7,2) expresados de forma redondeada; de memoria.
+- NICE CG173 "con revisiones posteriores": fecha de la última actualización no comprobada.
+- Que la ficha técnica española (y del Reino Unido) de amitriptilina incluya dolor neuropático: de memoria, comprobar en CIMA.
+- Ferreira 2021 BMJ: magnitudes (~5/100 lumbalgia, ~10/100 artrosis) de memoria.
+- Gomes 2017 PLoS Med: aumento ~50 % del riesgo (OR 1,49) de memoria.
+- MHRA/EMA 2022 sobre pregabalina en el embarazo: de memoria.
+- Rechazo de la EMA a pregabalina en fibromialgia en 2009: de memoria.
+
+08 Corticoides sistémicos e infiltrados
+- Richardson 2019 JBJS (infiltración previa a prótesis de rodilla e infección): autores y páginas de memoria; recomendación de evitar infiltrar 3 meses antes formulada como práctica habitual.
+- Humphrey 2022 ACR GIOP: publicada en Arthritis Rheumatol 2023, volumen y páginas no comprobados (citada sin ellos).
+- Umbral de 2,5 mg/día de prednisona durante ≥3 meses para riesgo de osteoporosis: de memoria.
+- Challoumas 2020 JAMA Netw Open: conclusiones resumidas de memoria.
+- URL de la comunicación de la FDA de 2014 sobre infiltraciones epidurales: se enlaza a la página general de seguridad de medicamentos de la FDA, no a la comunicación concreta.
+- Tarjeta de emergencia de corticoides (NHS England, alerta de 2020): de memoria.
+- Rango de alivio "2 a 10 semanas" en artrosis de rodilla atribuido a la información de NICE NG226: de memoria.

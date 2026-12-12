@@ -1,0 +1,46 @@
+Lote T07 - datos no verificados del todo (12/12/2026). Búsquedas web: 4 (robot TKA 2024-25, MIS hallux valgus, ensayo ACTIVE, estado de InductOs).
+
+25 Cirugía del pie: hallux valgus y deformidades (ES/EN)
+- "8 o 9 de cada 10 satisfechos" tras cirugía del hallux valgus: cifra de series amplias, de memoria, sin fuente concreta citada.
+- Kaufmann G et al., JBJS Am 2020 (seguimiento a 5 años del ensayo chevron MIS vs abierto): confirmada su existencia en búsqueda; autores secundarios, volumen y páginas no verificados.
+- Metaanálisis Front Surg 2022 (PubMed 35388365): autores no comprobados (se cita sin ellos).
+- Lewis TL et al., Foot Ankle Int 2023 (PECA a 5 años): año y revista de memoria.
+- NICE IPG332 (2010): número y año de memoria.
+- Ensayo MOTION (Baumhauer 2016) y "tasas de revisión más altas de lo esperado" en estudios independientes posteriores: formulado de forma general, sin cita concreta.
+- Tabla de ángulos (Coughlin y Jones 2007): umbrales orientativos de memoria.
+- Conducción a las 6-8 semanas tras cirugía del pie derecho, vuelta al trabajo 2-4 / 6-12 semanas: rangos habituales, no de una fuente única.
+- Mann's Surgery of the Foot and Ankle 9.ª ed. (2014): no comprobado si hay edición posterior.
+- Situación en Reino Unido (NHS solo financia por dolor/limitación; BOFAS): formulación general.
+
+26 Injertos óseos y sustitutos óseos (ES/EN)
+- Dimitriou 2011: "alrededor de una de cada cinco" complicaciones en cresta ilíaca (recuerdo ~19 %) frente a ~6 % RIA (esta última cifra se dejó sin número).
+- Baldwin et al., J Orthop Trauma 2019;33:203-13 y Schmidt, Injury 2021;52 Suppl 2:S18-22: paginación de memoria.
+- InductOs: búsqueda confirma autorización UE 2002 y suspensión de noviembre de 2015 por problema de fabricación; NO se pudo confirmar si la suspensión se levantó ni su estado en 2026 (por eso el texto remite a CIMA/EMA).
+- Reglamento (UE) 2024/1938 (SoHO), aplicable "a partir de 2027": fecha de aplicación de memoria.
+- Russell y Leighton 2008, Govender (BESTT) 2002, Fu y Simmonds 2013, Carragee 2011, Gie 1993: paginación de memoria.
+- FDA 2008, notificación sobre BMP en columna cervical: de memoria, sin URL.
+- Rockwood and Green 10.ª ed. (editores y año 2024): no comprobados.
+- Reino Unido: Human Tissue Authority y NHS Blood and Transplant (servicios de tejidos): formulación general.
+
+27 Reparación del cartílago articular (ES/EN)
+- Altschuler N et al., Am J Sports Med 2023 (andamio de aragonito, ECA): autores, año y resultado de memoria; verificar.
+- Knutsen 2016 (14-15 años): se evitó dar cifras de fracasos por no recordarlas con seguridad.
+- SUMMIT (Saris 2014, n=144, defectos ≥3 cm2) y Brittberg 2018: datos de memoria.
+- Niemeyer 2019 (Orthop J Sports Med, esferoides fase III): referencia de memoria.
+- Gou GH et al., Arthroscopy 2020;36:289-303: de memoria.
+- Gudas 2005 y Hangody 2003: paginación de memoria.
+- NICE TA477 (2017) y TA508 (2018): criterios resumidos de memoria.
+- Ensayo británico ACTIVE (ACI frente a alternativas, 390 pacientes): no se encontraron los resultados en la búsqueda; NO se cita.
+- Real Decreto 477/2014 (exención hospitalaria de terapias avanzadas): de memoria.
+- Biopsia de 200-300 mg de cartílago: valor orientativo.
+- Widuchowski 2007 (Knee 2007;14:177-82): paginación de memoria.
+
+28 Cirugía mínimamente invasiva y robótica (ES/EN)
+- Metaanálisis J Clin Med 2025 (25 ECA, 5.614 pacientes): confirmado en búsqueda; autores no comprobados (se cita sin ellos, con PMC12072899).
+- Kort 2022 (KSSTA 30:2639-53): paginación de memoria.
+- Kayani 2018 (curva de aprendizaje de 7 casos), Blyth 2017, de Steiger 2015, Goldstein 2016: de memoria.
+- Gadjradj 2022 BMJ: resultado (no inferioridad en dolor de pierna al año) de memoria; no se dieron cifras.
+- Primer robot ortopédico en personas en 1992 (prótesis de cadera): de memoria.
+- Abordaje anterior directo frente a posterior (metaanálisis): formulado sin cita concreta.
+- No hay resultados publicados del ensayo británico RACER según la búsqueda; no se cita.
+- Campbell's 14.ª ed. (2021): editores de memoria.

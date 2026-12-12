@@ -1,0 +1,32 @@
+P03 - Datos no verificados del todo (pruebas 09-12). Redactado el 12-12-2026.
+
+09 Radiografía simple / Plain X-rays
+- Dosis efectivas tomadas de Mettler 2008 (valores medios); la equivalencia en días/meses de radiación natural es aproximada (fondo 2-3 mSv/año; UK 2,7 mSv según UKHSA, no comprobado en la fuente).
+- Reducción de "en torno a un tercio" de radiografías con las reglas de Ottawa: cifra orientativa recordada de los estudios de implantación, no comprobada.
+- NICE NG38: recomendación de considerar la RM como primera prueba en la sospecha de fractura de escafoides, verificada solo con fuentes secundarias (no se abrió la página de NICE).
+- NICE y herramientas de IA para fracturas: existe una evaluación de tecnologías en fase temprana (aprox. 2024-2025); no se comprobó código ni fecha, por eso no se cita en Fuentes.
+- IR(ME)R 2017 = SI 2017 No. 1322 (número recordado, no comprobado).
+- Grados de Kellgren-Lawrence: descripción resumida y simplificada.
+
+10 Ecografía musculoesquelética / Musculoskeletal ultrasound
+- Consenso ESSR de procedimientos guiados (2021-2022): citado como serie sin autores ni páginas; los ejemplos (fascitis plantar, Morton, Aquiles) proceden de resúmenes.
+- Frecuencias de sonda (10-18 MHz) y tamaño de 5 cm como umbral de masa sospechosa: valores orientativos de uso habitual.
+- Cribado ecográfico selectivo de displasia de cadera "en la mayoría de los servicios españoles" y edad de 4-6 semanas: práctica variable entre comunidades; no se citó protocolo concreto.
+- Guía AAOS de túnel carpiano 2024 y su postura sobre la ecografía: no comprobado el contenido exacto; se formuló de forma genérica.
+- Cifras de la revisión Cochrane (Lenza 2013): se dio solo "similar a la RM", sin sensibilidad exacta.
+- En el Reino Unido, papel de ecografistas y fisioterapeutas de práctica avanzada: descrito de forma general.
+
+11 Resonancia magnética / MRI
+- Cifras de Brinjikji 2015 (degeneración 37-96 %, abombamiento 30-84 %, protrusión 29-43 %) y de Englund 2008 (aprox. un tercio, mayoría sin dolor): recordadas, no comprobadas con el artículo.
+- Exactitud "en torno al 90 %" de la RM para menisco y LCA (Crawford 2007): redondeada.
+- NICE NG234 (2023) y RM urgente en compresión medular metastásica: plazo no detallado en el texto por no estar comprobado.
+- Recomendaciones "No hacer" españolas sobre RM lumbar: citadas de forma genérica, sin documento concreto.
+- Restricción EMA de gadolinios lineales 2017: URL genérica a ema.europa.eu.
+
+12 Tomografía computarizada / CT
+- Dosis de TC de extremidades ("décimas de mSv o menos") y de TC de cuerpo entero (10-20 mSv): orientativas.
+- REACT-2: "algo más de 1.000 pacientes" y acortamiento del tiempo hasta el diagnóstico, recordados.
+- EPI-CT: Bosch de Basea, Nat Med 2023;29:3111-9 y Hauptmann, Lancet Oncol 2023;24:45-53; páginas recordadas, no comprobadas.
+- Smith-Bindman, JAMA Intern Med 2025: citado sin volumen ni páginas; la estimación se formuló sin cifras.
+- Rockwood and Green 10.ª ed.: sin año ni editores por duda.
+- Recomendaciones NICE NG41/NG232 sobre imagen cervical en niños: formuladas de forma vaga a propósito.

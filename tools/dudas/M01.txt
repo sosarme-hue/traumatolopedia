@@ -1,0 +1,36 @@
+Lote M01 - datos no verificados del todo (12/12/2026)
+
+01 Paracetamol
+- da Costa BR et al. BMJ 2021;375:n2321: no confirmado que incluya el paracetamol en el metaanálisis en red (sí lo incluía el de Lancet 2017). Si no lo incluye, citar Lancet 2017 para esa frase.
+- Comunicado de la EMA y la OMS de septiembre de 2025 sobre paracetamol en el embarazo y autismo: cito de memoria la fecha y el contenido, sin URL.
+- PACE: cito de memoria la cifra de unos 17 días hasta la recuperación.
+- Machado 2015: efecto de unos 3-4 puntos sobre 100 en artrosis (de memoria).
+- PATH-BP (MacIntyre, Circulation 2022): subida sistólica de unos 5 mmHg (de memoria).
+- Acidosis con flucloxacilina y paracetamol: dato de alertas de farmacovigilancia (MHRA/EMA), sin cita concreta.
+- España: qué presentaciones necesitan receta (no lo detallo a propósito).
+
+02 AINE
+- EMA/AEMPS: restricciones cardiovasculares del diclofenaco (2013) y del ibuprofeno a dosis altas (2015): años de memoria; las notas de la AEMPS se citan sin número.
+- Reino Unido: diclofenaco oral pasa a solo con receta en 2015 (MHRA), de memoria.
+- Embarazo desde la semana 20: FDA octubre de 2020; para EMA/AEMPS pongo 2022 sin verificar el documento exacto.
+- Proyecto SOS (Castellsague, Drug Saf 2012): orden de riesgo de los AINE de memoria.
+- Números de las Cochrane (van der Gaag 2020 CD013581; Enthoven 2016 CD012087; Jones 2020 CD007789): de memoria.
+- AINE y consolidación de fracturas: formulado de forma prudente a propósito, sin cifras.
+
+03 AINE tópicos
+- NICE NG226: «ofrecer» un AINE tópico en la artrosis de rodilla (confirmado de memoria). No pongo qué dice para otras articulaciones.
+- Cochrane Derry 2016 (crónico): que la comparación directa con los AINE orales diera un alivio parecido en la rodilla está tomado de memoria.
+- Concentraciones en sangre por debajo de una décima parte de las orales: lo formulo de forma aproximada.
+- Revisión de la EMA (CHMP) de 2010 sobre la fotosensibilidad del ketoprofeno: el año es de memoria.
+- Detalles de la cita ESCEO 2019 (Semin Arthritis Rheum 49:337-50): de memoria.
+- Diclofenaco en la lista de vigilancia de la UE (Watch List): lo formulo de forma genérica.
+
+04 Metamizol
+- Revisión PRAC/EMA de 2024: confirmada con una búsqueda web (los beneficios superan a los riesgos; contraindicado si hubo agranulocitosis previa o hay problemas de médula ósea; ante síntomas, suspender y hacer hemograma). Que la pidiera Finlandia lo pongo de memoria.
+- Hoffmann et al. 2020 (EudraVigilance): confirmado con una búsqueda (1.448 casos, 31 países, mediana de 13 días, alrededor del 16 % mortales según el resumen y la EMA).
+- Nota de la AEMPS MUH (FV) 15/2018: número y recomendaciones de memoria (tratamientos cortos de hasta unos 7 días, hemogramas si se prolonga, población flotante).
+- Fechas de retirada (EE. UU. 1977; Suecia 1974, reintroducción en 1995 y nueva retirada en 1999): de memoria.
+- Aumento del consumo en España en la década de 2010: sin cifra a propósito.
+- Lesión hepática en la información de seguridad europea (¿PRAC 2020?): no lo fecho.
+- Citas de Andrade 2016 (J Clin Pharm Ther) y Lutz 2019 (J Clin Pharmacol): volumen y páginas de memoria.
+- Interacciones (inducción de CYP2B6/3A4: bupropión, efavirenz, metadona, ciclosporina, tacrolimus; clorpromazina): según fichas técnicas recientes, de memoria.
