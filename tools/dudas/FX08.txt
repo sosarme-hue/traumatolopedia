@@ -1,0 +1,35 @@
+F08 - Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+29 Fracturas de tobillo y de tibia en el niño
+- "Tibia distal, segunda localización de lesión fisaria tras el radio distal" y "lesiones de tobillo ~5 % de las fracturas pediátricas": cifras de manual (Rockwood y Wilkins), citadas de memoria; no comprobado el capítulo exacto.
+- Rockwood and Wilkins' Fractures in Children 9.ª ed. 2019: comprobar si ya hay una edición posterior vigente.
+- Criterios orientativos de alineación aceptable en diáfisis tibial (≈10° y ≈1 cm en menores de 8 años): formulados de forma aproximada.
+- Estudio J Pediatr Orthop 2022 "Observation versus cast treatment of toddler's fractures" (PubMed 35180728): no conozco los autores ni los resultados exactos; se cita sin autores y de forma prudente.
+- Boutis 2016: citado como JAMA Pediatr 2016;170(1):e154114 (título "Radiograph-negative lateral ankle injuries in children: occult growth plate fracture or sprain?"); verificar volumen/páginas.
+- Barmada 2003 (separación fisaria > 3 mm y cierre prematuro): no doy porcentajes por no poder verificarlos.
+- Sensibilidad de Ottawa en niños (≈98-99 %, Dowling 2009): de memoria.
+
+30 Qué es un esguince
+- van Dijk 1996: sensibilidad 96 % y especificidad 84 % de la exploración diferida: de memoria.
+- Waterman 2010: 2,15/1.000 personas-año y pico 15-19 años: de memoria.
+- Doherty 2014: "tobillo, localización más lesionada en 24 de 70 deportes": de memoria.
+- Jones 2020 Cochrane (AINE orales vs otros analgésicos): conclusión resumida de memoria (eficacia similar, algo más de efectos digestivos con AINE).
+- Frank 2004 (cicatriz ligamentosa inferior al año en modelos animales): formulado de forma general.
+- No hay cifras españolas de incidencia de esguinces: no se dan.
+
+31 Inestabilidad crónica de tobillo tras esguinces repetidos
+- Hupperets 2009 BMJ: reducción de recaídas "en alrededor de un tercio": de memoria (creo que RRR ≈35 %).
+- Herzog 2019: prevalencia de inestabilidad crónica ≈20-25 % en deportistas: aproximado.
+- Vega 2020 KSSTA (complejo ligamentoso peroneoastragalocalcáneo): datos bibliográficos de memoria.
+- Gribble 2014 BJSM 48(13):1014-8 (posicionamiento IAC; publicado también en JOSPT 2013 y J Athl Train 2014): volumen/páginas de memoria.
+- Metanálisis J Orthop Surg Res 2023 (artroscópica vs abierta, PMC10644443): no conozco autores; resultados según el resumen (sin diferencias en inclinación astragalina, complicaciones ni retorno).
+- Attia 2021 OJSM: verificado que existe (PMC8299886); resultados detallados no comprobados, por eso se resumen de forma prudente.
+- Valderrabano 2006: latencia media >3 décadas (≈34 años) de memoria.
+
+32 Esguince alto de tobillo
+- Frecuencia en la población general (se evitó dar porcentaje concreto por la gran variabilidad entre series).
+- RODEO: verificado el seguimiento a 4 años (Bone Joint Open 2023, sin diferencias funcionales; recomiendan retirada a demanda). No he comprobado los resultados del artículo principal a 12 meses ni los autores.
+- D'Hooghe 2020 BJSM: existencia y datos bibliográficos de memoria; no doy días exactos de retorno.
+- Calder 2016 Arthroscopy (IIa/IIb): datos bibliográficos de memoria; no doy tiempos exactos de retorno.
+- Andersen 2018 JBJS (sutura con botones mejor que tornillo a 2 años): de memoria.
+- Sman 2015 BJSM: se describen los resultados de forma cualitativa, sin cifras de sensibilidad/especificidad.

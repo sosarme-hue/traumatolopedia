@@ -1,0 +1,28 @@
+F10 - Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+37 Esguince de codo e inestabilidad del codo
+- Fuente 9 (PubMed 39891035): revisión sistemática de técnicas de estabilización del LCU localizada por búsqueda web; no se han comprobado autores, revista ni año exacto (se cita como 2025 sin autores). Cifras de esa revisión (93,2 % vuelta con refuerzo frente a 80-82 % reconstrucción) no se han incluido en el texto.
+- Dugas 2019 AJSM: 92 % de vuelta y tiempo medio de unos 6-7 meses; tiempo medio citado de memoria.
+- Rettig 2001: "alrededor del 40 %" de vuelta con tratamiento conservador (recuerdo 42 %).
+- Cain 2010: 83 % de vuelta al mismo nivel o superior; "recuperación media cercana al año" aproximada.
+- Sensibilidad 100 % / especificidad 75 % de la prueba de valgo en movimiento (O'Driscoll 2005), de memoria.
+- Tiempos de rehabilitación por fases y retorno al trabajo: orientativos, de manuales, no de un estudio concreto.
+- URL de Pitch Smart (https://www.mlb.com/pitch-smart) y la página de OrthoInfo (enlace a la portada) no comprobadas.
+- "Prueba de extensión del codo" como regla para descartar fractura: dato clásico (Appelboam, BMJ 2008), no citado en Fuentes.
+
+38 Distensión lumbar y contractura muscular de la espalda
+- Prevalencia de lumbalgia en España (EESE 2020): se ha evitado dar una cifra porque no se pudo comprobar; solo se dice que figura entre los problemas crónicos más declarados.
+- Recaída de "alrededor de un tercio" en el año siguiente (da Silva y colaboradores, 2019): referencia citada en el texto pero no incluida en Fuentes por no recordar con seguridad revista y páginas.
+- Steffens 2016: reducción del riesgo "en torno a un tercio o más" (el estudio da RR ~0,55-0,65 a corto plazo para ejercicio + educación); formulado de forma prudente.
+- Cochrane de Verbeek (formación en manipulación de cargas): citada sin año ni en Fuentes.
+- No se ha comprobado si NICE NG59 se pronuncia sobre relajantes musculares; el texto solo atribuye su admisión al ACP 2017.
+- Número de la Cochrane de AINE 2020 (CD013581) y volumen citado de memoria.
+
+39 Prevenir esguinces
+- Arundale 2023 (actualización de la guía JOSPT de prevención de lesiones de rodilla y LCA): existencia y referencia (53(1):CPG1-CPG34) de memoria, no comprobadas.
+- McGuine 2012 (tobilleras en fútbol americano escolar): citado en tabla pero no en Fuentes.
+- "Entre 2 y 8 veces más riesgo" de rotura de LCA en mujeres: rango habitual en la literatura, sin fuente concreta.
+- Thorborg 2017: reducción "en torno a un tercio"; Lauersen 2014: RR fuerza ~0,32, propiocepción ~0,55, estiramientos sin efecto (de memoria).
+- Muñequeras en snowboard: efecto descrito sin cifra; no se cita revisión concreta.
+- Sherrington 2019: reducción de la tasa de caídas del 23 % (de memoria).
+- Enlace de FIFA 11+ apunta a la portada de fifa.com.

@@ -1,0 +1,30 @@
+Lote F03 — datos no verificados del todo (12-12-2026)
+
+09 Fracturas patológicas
+- Proporción de personas con metástasis en huesos largos que acaban con fractura («una de cada diez a una de cada cuatro»): formulado en rango amplio, sin fuente única comprobada.
+- Cifras de consolidación de Gainor y Buchert 1983 (≈2/3 mieloma, <1/2 riñón y mama, casi ninguna pulmón): de memoria, expresadas de forma aproximada.
+- «≈280.000 cánceres/año en España (SEOM 2024-2025)» y «≈385.000/año en el Reino Unido (Cancer Research UK)»: cifras orientativas, no comprobadas en la edición vigente.
+- Referencia Willeumier et al. EFORT Open Rev 2016;1:136-45: páginas no verificadas.
+- Rougraff 1993: no se da porcentaje; volumen/páginas de memoria.
+
+10 Fracturas atípicas de fémur
+- Black et al. NEJM 2020: confirmadas por búsqueda las cifras 149/2 (mujeres blancas) y 91/8 (asiáticas) en 3 años y 277 FAF en 196.129 mujeres. «Unas cinco veces mayor en asiáticas» (HR ≈4,8) de memoria.
+- Schilcher 2011: RR ≈47, 5/10.000 personas-año y descenso ≈70 %/año tras suspender, de memoria.
+- Bilateralidad («una cuarta parte o más») y pródromos («la mitad o más») formulados de forma aproximada.
+- Referencia SEIOMM 2022 citada sin volumen ni páginas. Fecha exacta de inclusión del riesgo en fichas técnicas (≈2011) no comprobada.
+- AACE 2020 Endocr Pract 26(Suppl 1):1-46 y Gregson 2022 Arch Osteoporos 17:58: datos bibliográficos de memoria.
+
+11 Vivir con una fractura
+- GBD 2019 (178 millones de fracturas nuevas; 455 millones con síntomas): de memoria; referencia Lancet Healthy Longev 2021;2:e580-92.
+- Incidencia «≈1 fractura por 100 adultos/año» (Court-Brown y Caesar 2006): aproximada.
+- Tabla de tiempos de vuelta al trabajo y al deporte: orientativa, elaborada a partir de práctica clínica y textos generales; no procede de una única fuente.
+- RD 1060/2022 (fin de la entrega de copia del parte a la empresa desde abril de 2023) y fit note firmado por otros profesionales desde julio de 2022: de memoria.
+- Wheatley 2019 JAAOS 27:e330-6 y Scolaro 2014 JBJS 96:674-81: páginas de memoria.
+
+12 Fracturas de escápula
+- Bi et al., Injury 2020 (revisión de fracturas extraarticulares): encontrada por búsqueda; autores completos y páginas no verificados (citada como «Bi et al.»). Cifras de consolidación 95-100 % y complicaciones ≈14 % frente a ≈3 % tomadas del resumen.
+- Zlowodzki 2006: «≈86 % de resultados buenos/excelentes en fracturas del cuerpo» de memoria.
+- Prevalencia del os acromiale (≈8 %) y ángulo glenopolar normal (30-45°): valores habituales en la literatura, no recomprobados.
+- Criterios quirúrgicos (medialización ≥20 mm, angulación ≥45°, AGP ≤22°, escalón 4-5 mm): según Cole 2012 y consensos; umbrales varían entre autores.
+- Tatro 2019 Injury 50:376-81 e Ideberg 1995 Acta Orthop Scand 66:395-7: páginas de memoria.
+- No se encontró un ensayo aleatorizado ni guía específica 2020-2026; fuentes recientes: Bi 2020 y Rockwood and Green 10.ª ed. (2024).

@@ -1,0 +1,33 @@
+F09 - Datos no verificados del todo (12-12-2026)
+
+33 Esguinces del pie (mediopié y turf toe)
+- Cifra «hasta 20 % de Lisfranc no diagnosticados en la primera visita» (series clásicas): no comprobada la fuente exacta.
+- Rodeo 1990: «cerca de la mitad» de jugadores profesionales con turf toe previo (recuerdo del 45 %); formulado de forma aproximada.
+- Autores de Ross 1996 (signo de la equimosis plantar, J Orthop Trauma 1996;10:119-22): no verificados en PubMed.
+- Revisión de turf toe 2023 (Curr Rev Musculoskelet Med, doi 10.1007/s12178-023-09870-y) y revisión Foot Ankle Clin 2021 (PMID 33487233): citadas sin autores porque no los confirmé; cifras «<2 % cirugía» y «~70 % mantienen rendimiento» tomadas del resumen.
+- Graduación del turf toe atribuida a Anderson y colaboradores; tiempos orientativos por grado aproximados.
+- Plazos de bota (4-6 semanas) y vuelta al deporte en Lisfranc estable (2-4 meses): orientativos, varían entre autores.
+
+34 Esguince de rodilla
+- Sanders 2016: incidencia de rotura del LCA ~68,6/100.000 personas-año (redondeado a 69); pico de edad 14-25 años aproximado.
+- Proporción de LCA en hemartros agudo («dos tercios a tres cuartas partes», Noyes 1980 y Maffulli 1993): cifras exactas no comprobadas.
+- Benjaminse 2006: sensibilidad/especificidad del Lachman (~85 %/~94 %) y del pivot shift (especificidad >95 %) de memoria.
+- Bachmann 2004: sensibilidad de la regla de Ottawa de rodilla ~98,5 %.
+- KANON: «alrededor de la mitad del grupo de rehabilitación nunca necesitó reconstrucción» a 5 años (recuerdo 51 % reconstruidos a 5 años).
+- Filbay 2023 (BJSM 57:91-8): referencia bibliográfica exacta no verificada; Cross Bracing Protocol citado sin referencia propia.
+- Webster y Hewett 2018: reducción de ~50 % de roturas del LCA con programas neuromusculares.
+- Ficha inglesa: existencia y alcance del UK National Ligament Registry mencionados de memoria.
+
+35 Esguince de muñeca
+- «El escafoides supone en torno a dos tercios de las fracturas del carpo» y «menos de una de cada cinco sospechas con radiografía normal son fracturas»: cifras habituales en la literatura, sin fuente única comprobada.
+- NICE NG38: recomendación de considerar RM (o TC) tras radiografía normal en sospecha de escafoides; redacción exacta no comprobada (búsqueda sin resultado concluyente; no se encontró documento BOAST sobre escafoides).
+- Clementson 2020 (EFORT Open Rev 5:96-103): autores y paginación de memoria.
+- Russell 2007 (Clin J Sport Med 17:145-50): título y autores de memoria.
+- Separación escafosemilunar «mayor de unos 3 mm»: umbral orientativo.
+
+36 Esguinces y luxaciones de los dedos
+- Revisión Cochrane CD009030 (lesiones en hiperextensión de la IFP): citada sin autores ni año (posiblemente Chalmer et al., 2013).
+- Protocolo de ensayo de 2023 (BMC Musculoskelet Disord, doi 10.1186/s12891-023-06192-5): no confirmé que ese DOI corresponda exactamente al protocolo australiano de ortesis de bloqueo dorsal frente a sindactilia; revisar.
+- Umbrales de Kiefhaber-Stern (<30 %, 30-50 %, >50 %) simplificados como «más del 40-50 %» para inestable.
+- Elson 1986 y Kaplan 1957: referencias de memoria.
+- Plazos de sindactilia/férula y «hinchazón 6-12 meses»: orientativos.

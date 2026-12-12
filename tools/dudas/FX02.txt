@@ -1,0 +1,39 @@
+Lote F02 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web (PREP-IT/PREPARE y BOAST de infección relacionada con fractura).
+
+05 Tratamiento conservador u operación (ES/EN)
+- "En torno a dos tercios de las fracturas del adulto se tratan sin cirugía" (series de Court-Brown, Edimburgo): proporción de memoria, formulada de forma aproximada.
+- DRAFFT2: revista (Lancet) y año (2022) de memoria; sin volumen ni páginas. Resultado descrito de forma cualitativa.
+- WRIST (Chung, JAMA Netw Open 2021): sin volumen/páginas; resultado resumido de forma general.
+- FISH (Rämö, JBJS Am 2020): "alrededor de 1 de cada 3 tratados con órtesis acabó operándose" de memoria.
+- Woltz 2017 JBJS Am (metaanálisis de clavícula): citado solo en el texto, sin referencia completa.
+- NICE CG124: "operar el día del ingreso o el siguiente"; objetivo de 36 h del NHFD británico. Fecha de actualización 2023 de memoria.
+- Rockwood and Green's 10.ª ed.: año de edición no comprobado (se cita sin año).
+- Herramientas de ayuda a la decisión probadas en fracturas de muñeca y tobillo en mayores: afirmación general, sin estudio concreto citado.
+
+06 Complicaciones de las fracturas (ES/EN)
+- Zura 2016: tasa global 4,9 % y "más de 300.000 fracturas": de memoria.
+- McQueen 2000: incidencia ~3/100.000/año y "un tercio asociado a fracturas de diáfisis tibial": de memoria (en el original, 3,1/100.000 y 36 %).
+- SDRC tras fractura de muñeca: rango "<1 % a >20 %" formulado de forma deliberadamente amplia.
+- PREVENT CLOT (NEJM 2023;388:203-213): "más de 12.000 pacientes" y "frecuencia algo mayor de TVP con aspirina": de memoria; no se dieron cifras.
+- POT-CAST (NEJM 2017): volumen y páginas de memoria.
+- Guía británica de SDRC (Goebel, RCP 2.ª ed. 2018): año de memoria.
+- BOAST de síndrome compartimental (2016): año de memoria.
+
+07 Infección relacionada con fractura (ES/EN)
+- Incidencia 1-2 % en cerradas y hasta 30 % en abiertas: confirmada en la búsqueda (revisión BJHM 2023 que resume la BOAST de 2019).
+- BOAST "Fracture related infections" (septiembre de 2019): confirmada en la búsqueda; no se comprobó si ha sido sustituida.
+- PREPARE (PREP-IT, NEJM 2024): la búsqueda confirmó el diseño (yodo povacrilex en alcohol frente a clorhexidina alcohólica, 25 hospitales) y la publicación en NEJM en febrero de 2024, pero NO los resultados. La conclusión (menos infecciones en fracturas cerradas, sin diferencias claras en abiertas) es de memoria; se formuló sin cifras.
+- VANCO (O'Toole, JAMA Surg 2021): resultado (menos infecciones profundas por grampositivos sin reducción clara del total) de memoria; volumen/e-página no verificados.
+- Govaert 2020 (J Orthop Trauma 34(1):8-17), Depypere 2020 (J Orthop Trauma 34(1):30-41; Clin Microbiol Infect 26:572-578), Metsemakers 2020 (Arch Orthop Trauma Surg 140:1013-1027): paginación de memoria.
+- Duraciones orientativas de antibiótico (12 semanas con implante retenido, ~6 semanas tras retirada): según recomendaciones de consenso, de memoria.
+- Umbral histológico ">5 neutrófilos por campo de gran aumento" como criterio confirmatorio: de memoria (en el consenso actualizado figura como confirmatorio en infecciones tardías/crónicas).
+- BOAST de fracturas abiertas 2017 (antibiótico en la primera hora, cobertura en 72 h): año de la edición vigente no verificado.
+
+08 Consolidación viciosa y artrosis postraumática (ES/EN)
+- Brown 2006: 12 % de la artrosis sintomática y coste ~3.000 millones de dólares/año: de memoria.
+- Artrosis de tobillo postraumática "70-80 %" (Saltzman 2005, Iowa Orthop J 25:44-46): cifra aproximada de memoria.
+- Wasserstein 2014 (JBJS Am 96:144-150): "riesgo varias veces mayor" de prótesis tras fractura de meseta; formulado sin cifra exacta.
+- Tabla de tolerancias de deformidad (húmero 20°/30°/3 cm de Klenerman; fémur 10-15° de rotación; tibia 5-10°; escalón >2 mm): valores de manual, orientativos.
+- Clavícula: acortamiento >1,5-2 cm con alteración escapular "en algunos estudios": formulación prudente.
+- Schenker 2014 (JAAOS 22:20-28) y Skou y Roos 2017 (BMC Musculoskelet Disord 18:72): paginación de memoria.
+- Apley and Solomon's 10.ª ed. (2017): editores y año de memoria.

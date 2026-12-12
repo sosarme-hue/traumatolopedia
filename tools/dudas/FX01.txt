@@ -1,0 +1,31 @@
+F01 — Datos no verificados del todo (12-12-2026)
+
+01 Guía de fracturas, luxaciones y esguinces por regiones
+- SCOPE 2021 (Kanis, Arch Osteoporos 2021): cifra de fracturas por fragilidad en España en 2019 dada como «en torno a 300.000» (de memoria; no comprobada la cifra exacta).
+- NHFD: «around 70,000 hip fractures a year» en Inglaterra, Gales e Irlanda del Norte (orden de magnitud, sin comprobar en el último informe).
+- Zacchilli y Owens 2010 (unos 24/100.000 personas-año, luxación de hombro) y Waterman 2010 (unos 2/1.000 personas-año, esguince de tobillo): cifras de memoria, redondeadas.
+- «Hasta un tercio de los esguinces dejan secuelas» (inestabilidad crónica): formulado de forma prudente; las cifras publicadas varían mucho.
+- Rockwood and Green's 10.ª ed.: citada sin editores ni año.
+
+02 Cómo se rompe un hueso
+- Warden SJ, Edwards WB, Willy RW. Curr Osteoporos Rep 2021;19:298-307: referencia de memoria (volumen y páginas sin comprobar).
+- Nordin y Frankel, Basic Biomechanics, 5.ª ed. 2021: año de la edición sin comprobar.
+- Frost 2003 (Anat Rec A 275:1081-101) y Noyes 1974 (JBJS Am 56:236-53): datos bibliográficos de memoria.
+- Santesso 2014 Cochrane, protectores de cadera: conclusión resumida de forma general (reducción pequeña en residencias, mala adherencia).
+
+03 Clasificación AO/OTA y otras
+- Códigos de ejemplo de la AO/OTA 2018 (2R3A2.2, 31B2, 41B2 = Schatzker III, 44B, 42A1, 31A1, 2R3C1): comprobados de memoria contra el compendio 2018; conviene revisarlos en la AO Surgery Reference.
+- Lista de números de huesos (14 escápula, 15 clavícula, 34 rótula, 81 astrágalo, 82 calcáneo, 87 metatarsianos): de memoria.
+- Fechas de clasificaciones clásicas (Allman 1967, Robinson 1998, Bado 1967, Herbert 1984, Anderson-D'Alonzo 1974, Tile 1988, Young-Burgess 1990, Judet-Letournel 1964, Evans 1949, Winquist-Hansen 1984, Vancouver 1995, Rüedi-Allgöwer 1969, Hawkins 1970, Lawrence-Botte 1993, Mayfield 1980, Quebec 1995): de memoria.
+- Brumback y Jones 1994: concordancia de «aproximadamente el 60 %».
+- Slongo y Audigé, J Orthop Trauma 2007;21 Suppl 10:S135-60 (PCCF): datos bibliográficos de memoria.
+- Faltan fuentes 2020-2026 específicas de clasificación; se citan FORCE 2022 y la versión en línea vigente de la AO. No se citó la clasificación AO Spine de columna cervical alta (2021?) por no poder verificarla.
+
+04 Diagnóstico de una fractura
+- NICE NG38 (rec. 1.2.x): «considerar la RM como primera prueba de imagen» en sospecha de escafoides; confirmado solo con fuentes secundarias, no con el texto original.
+- NICE HTE20: publicada en enero de 2025 (según la web de NICE); cuatro tecnologías de IA como apoyo mientras se genera evidencia. No se nombran marcas.
+- Kuo RYL et al. Radiology 2022;304:50-62: conclusión resumida sin cifras.
+- Mallee 2015 Cochrane (CD010023): datos bibliográficos de memoria.
+- Ottawa: «evitaron en torno a un tercio de las radiografías» en estudios de implantación (formulado de forma aproximada).
+- Ecografía en fracturas distales de antebrazo infantil: «buena precisión en los estudios», sin cifras ni cita concreta.
+- Apley and Solomon 10.ª ed. (Blom, Warwick, Whitehouse; 2017): editores de memoria.

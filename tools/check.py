@@ -15,7 +15,7 @@ for line in open(os.path.join(ROOT, "CATALOGO.txt"), encoding="utf-8"):
 VALID = {f"{c['ses']}/{c['sles']}" for c in CAT.values()}
 SECS = {c["ses"] for c in CAT.values()}
 EXTRA = {"glosario", "quiz", "fuentes", "blog", "temas"}
-NEEDS_RES = {"anatomia", "sintomas", "lesiones", "enfermedades", "columna", "infantil", "deporte", "urgencias", "novedades"}
+NEEDS_RES = {"anatomia", "sintomas", "lesiones", "fracturas-y-esguinces", "enfermedades", "columna", "infantil", "deporte", "urgencias", "novedades"}
 
 
 def check(fp):

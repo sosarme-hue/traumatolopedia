@@ -1,0 +1,42 @@
+F07 - Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+25 Fracturas del astrágalo / Talus fractures
+- Porcentajes epidemiológicos (menos del 1 % de todas las fracturas; 3-6 % de las del pie; cuello ~50 % de las fracturas mayores): de memoria, atribuidos de forma genérica a Rockwood and Green 10.ª ed. (2024); no comprobado el capítulo concreto.
+- Riesgos de necrosis por tipo de Hawkins: redondeados a partir de lo que la búsqueda mostró de Dodd y Lefaivre (J Orthop Trauma 2015: ~10 %, 27 %, 53 %, 48 %) y Halvorson 2013 (necrosis global 33 %, artrosis 68 %). Fijaos en que la tabla dice «tipo III alrededor de la mitad o más» y «tipo IV alto».
+- Vallier 2014 (Hawkins IIA/IIB, JBJS Am 96:192-7): referencia de memoria; no comprobados volumen ni páginas.
+- Tezval 2007 (signo de Hawkins): datos bibliográficos de memoria.
+- Coltart 1952 «Aviator's astragalus» (JBJS Br 34-B:545-66): páginas no comprobadas.
+- Proporción de la fractura de la apófisis lateral entre las lesiones de tobillo en snowboard: se dejó sin cifra a propósito.
+- Prevalencia del os trigonum (~10 %): orientativa.
+- No encontré fuentes específicas sobre el astrágalo de 2020-2026 más allá de los tratados (Rockwood 2024, Campbell 2021). La búsqueda solo dio revisiones de 2013-2015.
+- BOAST Open fractures (2017): enlace a la página general de BOAST; no comprobado si hay una edición más reciente.
+
+26 Base del quinto metatarsiano / Fifth metatarsal base
+- «Más de la mitad de las fracturas metatarsianas son del quinto» y «la avulsión es la más frecuente de la base»: no tienen cifra precisa ni fuente concreta verificada.
+- Wiener 1997 (Foot Ankle Int 18:267-9) y Akimau 2016 (Bone Joint J 98-B:806-11): datos bibliográficos de memoria; no verificados volumen ni páginas.
+- Vardy 2014 (clínica de fracturas virtual de Glasgow, BMJ Open 4:e005282): revista y número de artículo de memoria; verificar.
+- Yates 2015 (Foot 25:251-7): la búsqueda confirmó la revista, el año y la OR de pseudoartrosis de 5,74; no comprobados todos los autores (pongo Hoban K como último autor, sin verificar).
+- Metaanálisis de 2020 (PMC7425975): citado por su título y su enlace de PMC; no pude comprobar autores, revista ni año exacto (supuse 2020 por el número de PMC).
+- Mologne 2005: «casi la mitad de los tratados con yeso fracasaron» es de memoria (creo que fueron 44 %).
+- Edad de aparición de la apófisis (9-14 años): orientativa.
+
+27 Dedos del pie y sesamoideos / Toe and sesamoid fractures
+- No hay cifras epidemiológicas precisas a propósito (quinto dedo el más frecuente, según Hatch y Hacking 2003).
+- Shimozono 2018 (sesamoidectomía): la búsqueda confirmó 196 pies, 94,4 % de vuelta al deporte, 11,8 semanas y 22,5 % de complicaciones; no comprobados autores ni páginas (J Foot Ankle Surg 57:1186-90, de memoria).
+- Revisión sobre pseudoartrosis de sesamoideos (PMC12387510): citada por su título y su enlace; año supuesto 2025; sin autores.
+- McCormick y Anderson 2009 (Foot Ankle Clin 14:135-50) y Court-Brown y Caesar 2006 (Injury 37:691-7): datos de memoria.
+- Prevalencia del sesamoideo bipartito: no se dio cifra porque las series varían mucho.
+- Faltan fuentes clínicas de 2020-2026, salvo la revisión de 2025 y Rockwood 2024.
+- Umbrales quirúrgicos del dedo gordo (escalón de ~2 mm, «parte importante» de la superficie articular): orientativos.
+
+28 Antebrazo y muñeca en el niño / Forearm and wrist fractures in children
+- CRAFFT (Lancet 2026): la búsqueda confirmó 750 niños de 4 a 10 años en 49 hospitales, que no se confirmó la no inferioridad a los 3 meses y que no hubo diferencias a los 6 y 12 meses. No pude leer el artículo: el título exacto que cito es aproximado y no sé el volumen ni las páginas. El DOI que mostró la búsqueda (10.1016/S0140-6736(26)00409-5) no se incluye por no haberlo comprobado.
+- FORCE (Lancet 2022;400:39-47): datos de memoria (965 niños de 4 a 15 años, 23 hospitales).
+- «Casi una cuarta parte de todas las fracturas infantiles» (Rennie 2007): de memoria (creo que ~23 %).
+- Khosla 2003: el aumento de la incidencia se cita sin porcentajes.
+- Tabla de angulaciones aceptables: orientativa, de textos de referencia; no hay consenso.
+- Rockwood and Wilkins' Fractures in Children, 9.ª ed.: año no indicado (2019/2020).
+- McLauchlan 2002, Crawford 2012, Webb 2006 y Russell 2007: datos bibliográficos de memoria.
+
+Incidencia ajena (para el coordinador)
+- Por un fallo de mi script para recortar enlaces (filtraba por «fractur» en la ruta), se modificaron por error, solo en el formato de los enlaces, los archivos src/{es,en}/lesiones|injuries/25, 27 y 28 (fracturas vertebrales, pelvis y acetábulo, cadera en la persona mayor). Restauré los enlaces comparándolos con el HTML ya generado en dist/, y ahora los recuentos de enlaces coinciden con dist para los 6 archivos. El texto no se tocó. Si alguien añadió enlaces a esos archivos después del último build (21:44), conviene revisarlos.

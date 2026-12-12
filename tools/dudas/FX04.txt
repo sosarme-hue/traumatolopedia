@@ -1,0 +1,30 @@
+F04 — Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+13 Fracturas de costillas y esternón
+- Cifras de Ziegler y Agarwal 1994 (10 % de ingresos por trauma; mortalidad ~12 %) y de Bulger 2000 (+19 % mortalidad y +27 % neumonía por costilla adicional): de memoria, no comprobadas en el original.
+- Paginación de Marasco 2022 (J Trauma Acute Care Surg 92:1047-53), Edwards 2020 (88:e40-5) y Tanaka 2002 (52:727-32): de memoria. Pieracci 2020 sí verificado (PubMed 31804414).
+- Resultado del ensayo de Marasco 2022 («sin reducción clara de la estancia»): formulado de forma prudente, no verificado en el texto completo.
+- Granetzny 2005: citado en el texto sin referencia completa en Fuentes.
+- EN: mención a TARN como registro de trauma de Inglaterra y Gales (puede haber cambiado de nombre o de organización).
+
+14 Fractura de olécranon
+- «En torno al 1 % de las fracturas del adulto» (series de Edimburgo): cifra aproximada, no comprobada.
+- Revisión sistemática de Hand (N Y) 2022 (4 estudios, 70 fracturas; ~25 % consolidación, ~92 % resultados excelentes/buenos): solo leído el resumen en un buscador; autores no confirmados, por eso se cita sin autores.
+- Protocolo SOFIE (PMC4624605): autores, revista y país no confirmados; citado sin autores.
+- Referencias Duckworth 2012 (Injury 43:343-6) y Matar 2014 (Cochrane CD010144): de memoria.
+
+15 Monteggia y Galeazzi
+- Porcentajes «1-2 % de las fracturas del antebrazo» (Monteggia) y «3-7 %» (Galeazzi): cifras clásicas de libros de texto, no comprobadas en una fuente concreta.
+- Rettig y Raskin 2001: se ha formulado «alrededor de la mitad» de ARCD inestables en el tipo I frente a «pocos casos» en el tipo II (de memoria: 55 % frente a 6 %); no comprobado en el original.
+- Subtipos de Jupiter (IIA-IID) y referencias Jupiter 1991, Ring 1996, Ring 1998, Lincoln y Mubarak 1994: de memoria.
+- Fecha de la publicación de Bado (1958, monografía en castellano) y año de la serie de Galeazzi (1934): de memoria.
+- Revisiones de 2020 (Hand Clin; Cureus): solo vistas en un buscador; citadas sin autores.
+
+16 Luxación perilunar y fracturas del carpo distintas del escafoides
+- Herzberg 1993: «~6 de cada 10 fracturas-luxaciones» y «~1/4 diagnosticadas tarde»: de memoria.
+- Distribución de fracturas del carpo (escafoides ~2/3, piramidal segundo, el resto pocos %): aproximada; no atribuida a una serie concreta.
+- Compresión aguda del mediano «hasta una cuarta parte»: aproximada.
+- Revisión de Hand 2024 (29 estudios, 604 lesiones, complicaciones 0-22,5 %): solo resumen; autores no confirmados.
+- Liechti et al. 2023 (Eur J Trauma Emerg Surg): iniciales y paginación no confirmadas.
+- Capítulo de Garcia-Elias y Lluch en Green's 8.ª ed. (título exacto) y Stark 1989 (JBJS Am 71:1202-7): de memoria.
+- Resultados funcionales («dos tercios de la movilidad») formulados de forma aproximada.

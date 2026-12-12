@@ -1100,6 +1100,21 @@ header.top .srch-btn svg{flex:0 0 16px}
 html.a-hc .och .oregion,html.a-hc .och .oplates4 .oplate{border-width:2px}
 html.a-hc .och .ofis{background:#fff}
 /* cabecera: siete accesos y «Explorar» sin desbordar entre 1181 y 1400 px */
-@media(min-width:1181px) and (max-width:1400px){.menu a.mtop,.mbtn{font-size:14px;padding:8px 8px}header.top .wrap{gap:10px}}
+@media(min-width:1181px) and (max-width:1760px){.menu a.mtop,.mbtn{font-size:14px;padding:8px 8px}header.top .wrap{gap:10px}}
 .menu a.mtop{white-space:nowrap}
 h2.gh{margin:44px 0 16px;scroll-margin-top:90px}
+/* Portada: ilustración de la rodilla (Alex, 12-12-2026); la tarjeta ocupa la altura de la columna de texto */
+.och .ohero-grid{align-items:stretch}
+.och .ofig-img{display:flex;flex-direction:column;background:#0d2a40;border-color:#0d2a40;padding:20px 20px 16px}
+.och .ofig-img .eyebrow{color:#9fd3d6}
+.och .ofig-pic{flex:1 1 auto;min-height:380px;border-radius:14px;overflow:hidden;background:#0d2a40}
+.och .ofig-pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.och .ofig-img figcaption{color:#c9dbe3}
+@media(max-width:760px){.och .ofig-pic{min-height:0;aspect-ratio:16/10}.och .ofig-pic img{object-position:70% 50%}}
+.och .ohero-side{display:flex;flex-direction:column;gap:22px;min-width:0}
+.och .ohero-side .ofig-img{flex:1 1 auto}
+.och .ostats-side{grid-template-columns:repeat(2,1fr);margin-top:0;padding-top:18px;row-gap:18px}
+.och .ostats-side>div:nth-child(3){border:0;padding-left:0}
+.och .ostats-side b{font-size:30px}
+@media(min-width:1181px) and (max-width:1500px){.menu a.mtop,.mbtn{font-size:13.5px;padding:8px 6px}header.top .wrap{gap:8px}}
+@media(min-width:1181px){header.top .a11yb .a11yt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}

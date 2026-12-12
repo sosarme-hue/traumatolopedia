@@ -1,0 +1,41 @@
+Lote F05 — datos no verificados o verificados solo parcialmente (12-12-2026)
+
+17 Fracturas del pulgar (Bennett, Rolando y otras)
+- Proporción de fracturas del primer metacarpiano sobre el total de metacarpianos y «alrededor de cuatro de cada cinco en la base»: cifras de series clásicas citadas de memoria; no comprobadas en la 10.ª ed. de Rockwood and Green.
+- Datos bibliográficos (volumen y páginas) de Kjaer-Petersen 1990, Livesley 1990, Timmenga 1994, Lutz 2003, Carlsen y Moran 2009 y Bennett 1882: citados de memoria, sin comprobar; no se incluyeron DOI.
+- Lutz 2003: se describe como estudio comparativo pequeño no aleatorizado; no se ha comprobado su diseño exacto.
+- Clasificación de Gedda (1954), tipos 1-3: descripción de memoria.
+- Umbrales de angulación aceptable (20-30°) y de escalón articular (1-2 mm): orientativos, varían según los autores.
+- Año de la 10.ª ed. de Rockwood and Green (2024) y de la 8.ª ed. de Green's Operative Hand Surgery (2022): no comprobados.
+
+18 Fractura del boxeador
+- «Alrededor de una de cada diez fracturas de la mano»: cifra orientativa de series clásicas, sin comprobar.
+- Movilidad de la carpometacarpiana del quinto dedo (20-30°) y angulación natural del cuello (~15°): valores de manual, de memoria.
+- Volumen y páginas de Sletten 2015, van Aaken 2016, Pellatt 2019 (Ann Emerg Med 74:88-97), Dunn 2016 y Foucher 1995: de memoria. La búsqueda web confirmó la existencia de Pellatt 2019 (Ann Emerg Med), de la revisión Cochrane CD003210 (5 estudios, 252 pacientes) y de Dunn y colaboradores, pero no las páginas.
+- Sletten 2015: «la cirugía corrigió mejor la angulación radiológica» es un recuerdo del resultado, no comprobado.
+- Hay un ensayo multicéntrico (PMC8793753) de movilidad precoz frente a férula cuyo año y resultados no se pudieron verificar; no se cita.
+- Umbral de acortamiento (~5 mm) orientativo.
+
+19 Fracturas de la columna cervical
+- NEXUS: 2,4 % de lesiones y sensibilidad del 99 %; regla canadiense: ~1,7 % de lesiones importantes; comparación de 2003 favorable a la regla canadiense: de memoria, coherentes con lo publicado, sin verificación en esta sesión.
+- Menor sensibilidad de NEXUS en mayores «en algunos análisis»: basada en estudios posteriores de memoria (el análisis original de Touger 2002 fue favorable); formulado de forma prudente.
+- Mortalidad al año de la fractura de odontoides en personas muy mayores «comparable a la de la fractura de cadera»: formulación cualitativa sin cifra.
+- Regla de Spence (6,9 mm / 8,1 mm con magnificación): se dejó como «unos 7-8 mm».
+- Factores de riesgo de pseudoartrosis del tipo II (desplazamiento ≥5 mm, etc.): valores orientativos.
+- INNOVATE: la búsqueda confirmó que es un estudio de cohortes observacional (protocolo BMC Musculoskelet Disord 2014;15:7); autores citados de memoria (Huybregts y colaboradores). No se encontraron resultados publicados.
+- Ensayo SCORE (NCT06961578, mayores de 70 años, artrodesis C1-C2 frente a collarín, objetivo Barthel a 12 semanas): resultados no conocidos; se cita como en marcha o recién terminado.
+- Hay un metaanálisis de 2023 (J Neurosurg Spine, PMID 37877937) y un ensayo sueco reciente en mayores de 75 años cuyos resultados no se pudieron leer; no se citan.
+- Clasificación de Gehweiler y clasificación AO Spine de columna cervical alta: mencionadas sin detalle (el párrafo de AO Spine se eliminó por no poder verificarlo).
+- Pérdida de «alrededor de la mitad» de la rotación tras artrodesis C1-C2: valor clásico, aproximado.
+
+20 Fracturas de sacro e insuficiencia pélvica
+- Porcentajes de lesión neurológica por zonas de Denis (~6 %, 28 %, 57 %): de memoria de la serie original de 1988.
+- «La mayoría de las fracturas pélvicas por fragilidad tienen lesión posterior en la TC» (Rommens y Hofmann 2013): recuerdo del estudio, sin comprobar la cifra exacta.
+- Aumento sostenido de las fracturas pélvicas por fragilidad desde los años setenta (estudios nórdicos, Kannus y colaboradores): no se cita la referencia concreta por no poder verificarla.
+- Mortalidad al año tras fractura pélvica por fragilidad: solo formulación cualitativa.
+- Revisión sistemática de 2021 (BMC Musculoskelet Disord, doi 10.1186/s12891-021-04579-w): la búsqueda dio la referencia y su conclusión general (sin ensayos de calidad; la cirugía se asocia a menos dolor en estudios observacionales); autores no comprobados, por eso se cita sin ellos.
+- ASSERT: ensayo de viabilidad británico publicado en BMJ Open 2022 (PMC9066477), confirmado por la búsqueda; autores no citados.
+- Peichl 2011: se cita como PTH 1-84 (no teriparatida); volumen y páginas de memoria.
+- Clasificación AO Spine del sacro (tipos A, B, C): descripción general de memoria; se retiró la referencia bibliográfica por no poder verificarla.
+- Guía SEIOMM, actualización de 2022: citada sin revista ni páginas por no poder confirmarlas.
+- Signo de Honda en la gammagrafía, Lourie 1982 (JAMA 248:715-717): de memoria.

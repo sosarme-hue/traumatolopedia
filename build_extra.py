@@ -221,9 +221,10 @@ def home(lang, g, allsec):
              ("Prótesis de rodilla", "Knee replacement", "tratamientos/protesis-de-rodilla")]
     chips_h = "".join(alink(ref, L(a, b)) for a, b, ref in chips)
     svg = HERO_SVG.replace("@@T@@", L("Ilustración conceptual del movimiento humano: una figura en marcha con sus articulaciones señaladas", "Conceptual illustration of human movement: a walking figure with its joints marked")).replace("@@L@@", L("MOVIMIENTO · EQUILIBRIO · RECUPERACIÓN", "MOVEMENT · BALANCE · RECOVERY"))
-    fig = (f'<figure class="ofig"><p class="eyebrow">{L("Del hueso al movimiento", "From bone to movement")}</p>{svg}'
-           f'<div class="olegend"><span>{L("Anatomía", "Anatomy")}</span><span>{L("Lesión", "Injury")}</span><span>{L("Recuperación", "Recovery")}</span></div>'
-           f'<figcaption>{L("Ilustración conceptual original: no representa una lámina anatómica diagnóstica. Las láminas anatómicas, más abajo.", "Original conceptual illustration, not a diagnostic anatomical plate. The anatomical plates are further down.")}</figcaption></figure>')
+    knee_alt = L("Ilustración anatómica de la rodilla vista de frente, con una vista lateral en el recuadro: fémur, tibia, peroné y rótula, cartílago articular, meniscos, ligamentos cruzados anterior y posterior y ligamentos colaterales", "Anatomical illustration of the knee seen from the front, with a side view in the inset: femur, tibia, fibula and patella, articular cartilage, menisci, anterior and posterior cruciate ligaments and collateral ligaments")
+    fig = (f'<figure class="ofig ofig-img"><p class="eyebrow">{L("Del hueso al movimiento", "From bone to movement")}</p>'
+           f'<div class="ofig-pic"><img src="{r}assets/img/hero-rodilla.jpg" srcset="{r}assets/img/hero-rodilla-900.jpg 900w, {r}assets/img/hero-rodilla.jpg 1672w" sizes="(max-width:760px) 100vw, 560px" width="1672" height="941" alt="{E(knee_alt)}" fetchpriority="high"></div>'
+           f'<figcaption>{L("La rodilla: fémur, tibia, rótula, meniscos y ligamentos cruzados y colaterales. Las láminas anatómicas de cada región, más abajo.", "The knee: femur, tibia, patella, menisci and the cruciate and collateral ligaments. The anatomical plates for each region are further down.")}</figcaption></figure>')
     stats = [(str(n_reg), L("regiones anatómicas: hombro y brazo; codo, muñeca y mano; columna; cadera y pelvis; rodilla; tobillo y pie", "anatomical regions: shoulder and arm; elbow, wrist and hand; spine; hip and pelvis; knee; ankle and foot")),
              (str(n_all), L(f"fichas en {n_secs} secciones, cada una en español y en inglés", f"articles in {n_secs} sections, each in Spanish and English")),
              (str(n["fisioterapia-y-ortopedia"]), L("fichas de fisioterapia, rehabilitación y ortopedia técnica", "articles on physiotherapy, rehabilitation and orthotics")),
@@ -242,7 +243,7 @@ def home(lang, g, allsec):
             f'<button type="button" data-a11y="fs-" aria-label="{L("Reducir el texto", "Smaller text")}">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+" aria-label="{L("Aumentar el texto", "Larger text")}">A+</button>'
             f'<button type="button" data-a11y="hc" aria-pressed="false">{L("Alto contraste", "High contrast")}</button><button type="button" data-a11y="rm" aria-pressed="false">{L("Detener animaciones", "Stop animations")}</button></div>'
             f'<p class="onote">{L("Información para comprender y decidir con tu profesional. No diagnostica ni sustituye una exploración, y no da pautas ni programas de ejercicio individuales.", "Information to support understanding and shared decisions. It does not diagnose or replace an examination, and gives no individual regimens or exercise programmes.")}</p></div>'
-            f'{fig}</div><div class="ostats">{stats_h}</div></div></section>')
+            f'<div class="ohero-side">{fig}<div class="ostats ostats-side">{stats_h}</div></div></div></div></section>')
 
     # ----- regiones: cada región, todo el recorrido -----
     reg_h = ""

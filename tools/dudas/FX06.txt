@@ -1,0 +1,39 @@
+Lote F06 - datos no verificados del todo (12/12/2026). Búsquedas web: 4 (cuello femoral en jóvenes/FNS; TrAFFix; pilón 2021; mala reducción subtrocantérea).
+
+21 Fractura del cuello femoral en el adulto joven (ES/EN)
+- "En torno al 2-3 % de las fracturas del cuello femoral en menores de 50 años": cifra orientativa de series clásicas, no verificada; formulada de forma aproximada.
+- Slobogean 2015 (Injury 46:484-91): necrosis 14,3 %, pseudoartrosis 9,3 %, reintervención 18 %: de memoria (paginación incluida).
+- Haidukewych 2004 (JBJS Am 86:1711-6): necrosis 23 % y pseudoartrosis 8 % verificados en búsqueda; paginación y lista completa de autores de memoria.
+- FAITH (Lancet 2017;389:1519-27): reintervención ~20 % en ambos grupos y subgrupos (fumadores, desplazadas, basicervicales): de memoria.
+- Wu et al. 2022 (World J Clin Cases 10(31):11454): autores y título exacto no comprobados; se cita con DOI de la búsqueda.
+- Swiontkowski 1984 (JBJS Am 66:837-46): paginación de memoria.
+- Proporción de fracturas de diáfisis femoral con fractura ipsilateral del cuello: formulada sin cifra.
+- Rockwood and Green 10.ª ed.: editores y año no comprobados (se cita sin ellos).
+
+22 Fracturas subtrocantéreas (ES/EN)
+- "Menos de una de cada diez fracturas del extremo proximal del fémur": orientativo, no verificado.
+- Black DM et al. NEJM 2020;383:743-53: autores tras los tres primeros y paginación de memoria.
+- Shukla S et al. Injury 2007;38(11):1286-93: estudio y umbral de varo >10° confirmados en búsqueda; lista de autores y paginación de memoria.
+- Riehl JT et al. J Orthop Trauma 2014: existencia sugerida por la búsqueda (PMID 25150344); volumen y páginas no comprobados (citado sin ellos).
+- Shane E et al. ASBMR 2014 (JBMR 29:1-23): de memoria.
+- Recomendación de pausa de bisfosfonatos tras 3-5 años: formulada de forma general.
+
+23 Fracturas del fémur distal (ES/EN)
+- Court-Brown y Caesar 2006 (Injury 37:691-7): 0,4 % de las fracturas del adulto, de memoria.
+- Mortalidad al año en mayores "comparable a la fractura de cadera": formulada sin cifra (varias cohortes, no reconsultadas).
+- TrAFFix (BMJ Open 2019;9:e026810): verificado en búsqueda como estudio de viabilidad; resultados no consultados (no se dan cifras).
+- Ricci WM et al. J Orthop Trauma 2014;28(2):83-9 (335 casos y factores de riesgo: obesidad, abierta, infección, placa corta, acero): de memoria.
+- WHIST (Costa, JAMA 2020;323:519-26): resultado principal (sin diferencia en infección profunda a 30 días) de memoria.
+- Umbral del índice tobillo-brazo 0,9: valor clásico, formulado como aproximado.
+
+24 Fractura del pilón tibial (ES/EN)
+- "1 % de las fracturas del miembro inferior; 3-10 % de las de la tibia": cifras clásicas de manual, no verificadas.
+- "Entre un cuarto y la mitad abiertas o con lesión cutánea grave": aproximado, no verificado.
+- Sirkin 1999 y Patterson y Cole 1999 (J Orthop Trauma 13(2):78-84 y 85-91): paginación de memoria.
+- Marsh JL et al. JBJS Am 2003;85:287-95: conclusiones resumidas de memoria.
+- UK FixDT (Costa, JAMA 2017;318:1767-76): título, momento del resultado principal (6 meses) y ventaja temprana del clavo de memoria.
+- Revisión Front Surg 2021;8:764232 ("Management of pilon fractures—current concepts"): autores no comprobados (se cita sin autores); describe el protocolo en dos tiempos como estándar e infecciones históricas de hasta el 40 %.
+- Comparación fijación interna en dos tiempos frente a fijación externa definitiva: formulada de forma cualitativa.
+- Atribución del término "pilon" a Étienne Destot (principios del siglo XX, 1911): de memoria.
+
+Común: PREVENT CLOT (METRC, NEJM 2023;388:203-13): resultados resumidos de memoria (aspirina no inferior en mortalidad; algo más de TVP distal).
