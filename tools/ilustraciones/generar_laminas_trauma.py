@@ -2,9 +2,9 @@
 """Genera las láminas anatómicas bilingües de Traumatolopedia en assets/img/lamina-<region>[2]-{es,en}.{jpg,svg}.
 
 Fuentes (Wikimedia Commons; descargar en FUENTES antes de ejecutar; ver LEEME.md):
-  OpenStax 914/915/916/917/919 y 806 (miniaturas de Commons de 1280-1920 px u original), y los SVG
-  «ACDF oblique annotated spanish.svg», «716 Intervertebral Disk.svg», «Carpal-Tunnel.svg»,
-  «Shoulder joint.svg» y «Knee diagram.svg».
+  OpenStax 914/915/917/919 y 806 (miniaturas de Commons de 1280-1920 px u original); para la cadera, las tres vistas
+  de DBCLS que lista cfg_cadera.FUENTES_CADERA (se montan antes de rotular); y los SVG
+  «ACDF oblique annotated spanish.svg», «716 Intervertebral Disk.svg», «Carpal-Tunnel.svg», «Shoulder joint.svg» y «Knee diagram.svg».
 Uso: python3 tools/ilustraciones/generar_laminas_trauma.py [carpeta_fuentes]
 """
 import os, sys
@@ -19,7 +19,7 @@ RASTER = [  # (región, módulo de configuración, archivo fuente, lado mayor de
     ("rodilla", "cfg_rodilla", "1920_917_Knee_Joint.jpg", 2000),
     ("hombro", "cfg_hombro", "1280_914_Shoulder_Joint.jpg", 1900),
     ("codo", "cfg_codo", "1920_915_Elbow_Joint.jpg", 2000),
-    ("cadera", "cfg_cadera", "960_916_Hip_Joint.jpg", 2000),
+    ("cadera", "cfg_cadera", "cadera_dbcls_montaje.png", 2000),   # montaje de cfg_cadera.componer()
     ("tobillo", "cfg_tobillo", "1280_919_Ankle_Feet_Joints.jpg", 2000),
     ("carpo", "cfg_carpo", "806_Hand_and_Wrist.jpg", 2000),
 ]
@@ -29,7 +29,10 @@ VECTOR = [("cervical", "cfg_cervical"), ("lumbar", "cfg_lumbar"), ("carpo2", "cf
 if __name__ == "__main__":
     import importlib
     for reg, mod, src, side in RASTER:
-        cfg = importlib.import_module(mod).CFG
+        m = importlib.import_module(mod)
+        cfg = m.CFG
+        if hasattr(m, "componer"):
+            m.componer(FUENTES)
         for lang in ("es", "en"):
             out = os.path.join(OUT, f"lamina-{reg}-{lang}.jpg")
             print(out, rotular.render(cfg, lang, os.path.join(FUENTES, src), out, out_long=side, quality=84))

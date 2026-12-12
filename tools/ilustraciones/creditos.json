@@ -96,13 +96,17 @@
    "lamina-cadera-en.jpg"
   ],
   "region": "cadera",
-  "credito_es": "OpenStax College, «Anatomy & Physiology» (Rice University, 2013), fig. 9.16; rótulos rehechos en castellano por Traumatolopedia. Licencia CC BY 3.0.",
-  "credito_en": "OpenStax College, «Anatomy & Physiology» (Rice University, 2013), fig. 9.16; labels re-set by Traumatolopedia. Licence CC BY 3.0.",
-  "licencia": "CC BY 3.0",
-  "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
-  "url": "https://commons.wikimedia.org/wiki/File:916_Hip_Joint.jpg",
-  "duda": "La ficha de Commons de este archivo lleva por error la plantilla «CC-BY-NC-SA.» (la API no devuelve licencia); el resto de figuras de la misma serie y el libro de OpenStax son CC BY. Conviene confirmarlo o sustituirla.",
-  "licencia_verificada": false
+  "credito_es": "DataBase Center for Life Science (DBCLS), TogoTV / Togo Picture Gallery (2021): «202109 frontal section through hip joint», «202109 anterior view of hip joint ligament» y «202109 posterior view of hip joint ligament» (Wikimedia Commons); montaje y rótulos en castellano de Traumatolopedia. Licencia CC BY 4.0.",
+  "credito_en": "DataBase Center for Life Science (DBCLS), TogoTV / Togo Picture Gallery (2021): «202109 frontal section through hip joint», «202109 anterior view of hip joint ligament» and «202109 posterior view of hip joint ligament» (Wikimedia Commons); montage and labels by Traumatolopedia. Licence CC BY 4.0.",
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:202109_frontal_section_through_hip_joint.svg",
+  "licencia_verificada": true,
+  "urls_origen": [
+   "https://commons.wikimedia.org/wiki/File:202109_frontal_section_through_hip_joint.svg",
+   "https://commons.wikimedia.org/wiki/File:202109_anterior_view_of_hip_joint_ligament.svg",
+   "https://commons.wikimedia.org/wiki/File:202109_posterior_view_of_hip_joint_ligament.svg"
+  ]
  },
  {
   "archivos": [

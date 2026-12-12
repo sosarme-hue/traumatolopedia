@@ -158,23 +158,22 @@
   "ficha": "anatomia/anatomia-de-la-pelvis-y-la-cadera",
   "es": "lamina-cadera-es.jpg",
   "en": "lamina-cadera-en.jpg",
-  "alt_es": "Tres dibujos de la cadera derecha. (a) Corte frontal con hueso coxal, acetábulo con cartílago articular y labrum acetabular, cabeza del fémur, ligamento de la cabeza del fémur, trocánter mayor, cavidad sinovial y cápsula articular. (b) Vista anterior con la cápsula y los ligamentos iliofemoral y pubofemoral, espina ilíaca anteroinferior y trocánter mayor. (c) Vista posterior con los ligamentos iliofemoral e isquiofemoral, isquion y trocánter mayor.",
-  "alt_en": "Three drawings of the right hip. (a) Frontal section with hip bone, acetabulum with articular cartilage and acetabular labrum, femoral head, ligament of the head of the femur, greater trochanter, synovial cavity and joint capsule. (b) Anterior view with the capsule and the iliofemoral and pubofemoral ligaments, anterior inferior iliac spine and greater trochanter. (c) Posterior view with the iliofemoral and ischiofemoral ligaments, ischium and greater trochanter.",
-  "titulo_es": "Cadera derecha: corte frontal y vistas anterior y posterior con la cápsula",
-  "titulo_en": "Right hip: frontal section and anterior and posterior views with the capsule",
-  "credito_es": "OpenStax College, «Anatomy & Physiology» (Rice University, 2013), fig. 9.16; rótulos rehechos en castellano por Traumatolopedia. Licencia CC BY 3.0.",
-  "credito_en": "OpenStax College, «Anatomy & Physiology» (Rice University, 2013), fig. 9.16; labels re-set by Traumatolopedia. Licence CC BY 3.0.",
-  "licencia": "CC BY 3.0",
-  "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
-  "url": "https://commons.wikimedia.org/wiki/File:916_Hip_Joint.jpg",
-  "w": 1202,
-  "h": 2000,
+  "alt_es": "Tres dibujos de la cadera derecha. (a) Corte frontal con hueso coxal (ilion), acetábulo, cartílago articular, labrum acetabular, cavidad sinovial, cápsula articular con la zona orbicular, ligamento de la cabeza del fémur, grasa de la fosa acetabular, cabeza y cuello del fémur, trocánteres mayor y menor y diáfisis del fémur. (b) Vista anterior con los ligamentos iliofemoral y pubofemoral, espina ilíaca anteroinferior, ilion, pubis, isquion, agujero obturador y trocánteres mayor y menor. (c) Vista posterior con los ligamentos iliofemoral e isquiofemoral, ilion, tuberosidad isquiática, cuello del fémur y trocánteres mayor y menor.",
+  "alt_en": "Three drawings of the right hip. (a) Frontal section with hip bone (ilium), acetabulum, articular cartilage, acetabular labrum, synovial cavity, joint capsule with the zona orbicularis, ligament of the head of the femur, fat pad of the acetabular fossa, femoral head and neck, greater and lesser trochanters and femoral shaft. (b) Anterior view with the iliofemoral and pubofemoral ligaments, anterior inferior iliac spine, ilium, pubis, ischium, obturator foramen and greater and lesser trochanters. (c) Posterior view with the iliofemoral and ischiofemoral ligaments, ilium, ischial tuberosity, femoral neck and greater and lesser trochanters.",
+  "titulo_es": "Cadera derecha: corte frontal y vistas anterior y posterior con los ligamentos",
+  "titulo_en": "Right hip: frontal section and anterior and posterior views with the ligaments",
+  "credito_es": "DataBase Center for Life Science (DBCLS), TogoTV / Togo Picture Gallery (2021): «202109 frontal section through hip joint», «202109 anterior view of hip joint ligament» y «202109 posterior view of hip joint ligament» (Wikimedia Commons); montaje y rótulos en castellano de Traumatolopedia. Licencia CC BY 4.0.",
+  "credito_en": "DataBase Center for Life Science (DBCLS), TogoTV / Togo Picture Gallery (2021): «202109 frontal section through hip joint», «202109 anterior view of hip joint ligament» and «202109 posterior view of hip joint ligament» (Wikimedia Commons); montage and labels by Traumatolopedia. Licence CC BY 4.0.",
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://commons.wikimedia.org/wiki/File:202109_frontal_section_through_hip_joint.svg",
+  "w": 2000,
+  "h": 1950,
   "peso_kb": {
-   "es": 180,
-   "en": 177
+   "es": 224,
+   "en": 222
   },
-  "duda": "La ficha de Commons de este archivo lleva por error la plantilla «CC-BY-NC-SA.» (la API no devuelve licencia); el resto de figuras de la misma serie y el libro de OpenStax son CC BY. Conviene confirmarlo o sustituirla.",
-  "licencia_verificada": false
+  "licencia_verificada": true
  },
  {
   "region": "tobillo",

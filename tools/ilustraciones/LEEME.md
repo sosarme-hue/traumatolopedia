@@ -13,7 +13,7 @@ Láminas de anatomía regional para las fichas `anatomia/*`, en versión ES y EN
 | columna lumbar | lamina-lumbar-es/en.svg | 2000×696 | 227 KB | 716 Intervertebral Disk.svg (Jmarchn, según OpenStax) + añadidos propios | CC BY-SA 3.0 |
 | columna cervical | lamina-cervical-es/en.svg | 1700×1429 | 26 KB | ACDF oblique annotated spanish.svg (debivort, Anuskafm) | CC BY-SA 3.0 |
 | codo | lamina-codo-es/en.jpg | 2000×1496 | 205/203 KB | OpenStax fig. 9.15 | CC BY 3.0 |
-| pelvis y cadera | lamina-cadera-es/en.jpg | 1202×2000 | 180/177 KB | OpenStax fig. 9.16 | CC BY 3.0 (**ver dudas**) |
+| pelvis y cadera | lamina-cadera-es/en.jpg | 2000×1950 | 224/222 KB | Montaje de tres vistas de DBCLS (TogoTV, 2021): 202109 frontal section through hip joint.svg, 202109 anterior/posterior view of hip joint ligament.svg | CC BY 4.0 |
 | tobillo y pie | lamina-tobillo-es/en.jpg | 1960×2000 | 238/227 KB | OpenStax fig. 9.19 | CC BY 3.0 |
 | muñeca y carpo | lamina-carpo-es/en.jpg | 2000×1532 | 277/279 KB | OpenStax fig. 8.6 | CC BY 3.0 |
 | muñeca (2.ª vista) | lamina-carpo2-es/en.svg | 2000×1222 | 584 KB | Carpal-Tunnel.svg (DoPhotoShop, según Gray fig. 422) | CC BY-SA 3.0 |
@@ -31,17 +31,18 @@ Notas:
   - Se rotula de nuevo en Inter, en castellano (Terminologia Anatomica en su forma española habitual) o en inglés británico.
   - Se salva en JPEG progresivo con calidad 84 y lado mayor de unos 2000 px.
   - De paso se corrigen erratas del original ("branchialis", "long heed", "tronchanter", "Trapeziod").
+- **Cadera (DBCLS), también con `rotular.py`:** las tres vistas de DBCLS no llevan rótulos. `cfg_cadera.componer()` monta en un lienzo de 2000×1950 px el corte frontal (SVG original de Commons; antes de pasarlo a PNG quita las entidades y los datos privados de Illustrator) y las miniaturas de 1920 px de las vistas anterior y posterior con ligamentos. Después `rotular.py` escribe los rótulos y las guías sin borrar nada, con el mismo estilo que las láminas de OpenStax.
 - **Láminas SVG, con `svg_rotular.py`:**
   - Se eliminan todo el `<text>` original (y el texto convertido a trazados), los metadatos y los atributos de Inkscape y sodipodi.
   - Se añaden rótulos y guías propios.
   - Se redondean los decimales y se pone un comentario de crédito y licencia al principio.
   - No llevan scripts.
 - **Configuración:** cada lámina tiene su archivo `cfg_<region>.py` con las cajas que se borran y la posición de cada rótulo.
-- **Regenerar:** `python3 generar_laminas_trauma.py <carpeta_fuentes>`. La carpeta debe contener las fuentes de Commons con su nombre original (miniaturas: 1920px-917_Knee_Joint.jpg, 1280px-914_Shoulder_Joint.jpg, 1920px-915_Elbow_Joint.jpg, 960px-916_Hip_Joint.jpg, 1280px-919_Ankle_Feet_Joints.jpg, 806_Hand_and_Wrist.jpg, y los SVG: ACDF oblique annotated spanish.svg, 716 Intervertebral Disk.svg, Carpal-Tunnel.svg, Shoulder joint.svg, Knee diagram.svg). Los nombres exactos que se esperan están en cada cfg.
+- **Regenerar:** `python3 generar_laminas_trauma.py <carpeta_fuentes>`. La carpeta debe contener las fuentes de Commons con su nombre original (miniaturas: 1920px-917_Knee_Joint.jpg, 1280px-914_Shoulder_Joint.jpg, 1920px-915_Elbow_Joint.jpg, 1280px-919_Ankle_Feet_Joints.jpg, 806_Hand_and_Wrist.jpg, para la cadera, 202109_frontal_section_through_hip_joint.svg, 1920px-202109_anterior_view_of_hip_joint_ligament.svg.png y 1920px-202109_posterior_view_of_hip_joint_ligament.svg.png; y los SVG: ACDF oblique annotated spanish.svg, 716 Intervertebral Disk.svg, Carpal-Tunnel.svg, Shoulder joint.svg, Knee diagram.svg). Los nombres exactos que se esperan están en cada cfg.
 
 ## Dudas y limitaciones
 
-1. **Licencia de la cadera (916 Hip Joint.jpg):** en Commons la ficha lleva la plantilla «CC-BY-NC-SA.» y la API no devuelve licencia. Seguramente es un error de quien la subió, porque el libro de OpenStax y el resto de figuras de la serie son CC BY 3.0. No se pudo confirmar en openstax.org porque el proxy lo bloquea. En el JSON va marcada con `licencia_verificada: false`. Antes de publicar hay que confirmarla o sustituirla; la alternativa libre más clara es «Hip anatomy.svg» de InjuryMap (CC BY-SA 4.0), que es más esquemática.
+1. **Cadera:** hasta diciembre de 2026 se usaba «916 Hip Joint.jpg» (OpenStax), pero su ficha de Commons lleva la plantilla {{CC-BY-NC-SA}}, que es no comercial, así que se retiró. La sustituye el montaje de tres ilustraciones de DBCLS, que tienen CC BY 4.0 según la API de Commons (LicenseShortName y la plantilla {{cc-by-4.0}} con LicenseReview en el wikitexto). En el corte frontal, los óvalos de la cápsula alrededor del cuello se rotulan como zona orbicular, y la estructura amarilla de la fosa acetabular como grasa (pulvinar), que es el color que usa DBCLS para el tejido adiposo. El labrum se señala en el reborde superolateral. La vista posterior no muestra la cápsula entera ni la zona orbicular rotulada.
 2. **Codo:** no aparecen el nervio cubital ni la cabeza del radio rotulada. Tampoco está rotulado el epicóndilo medial, porque la vista medial del original no lo muestra con claridad.
 3. **Tobillo:** no aparecen el tendón de Aquiles ni la fascia plantar, y el astrágalo no lleva rótulo propio. Sí están rotulados el ligamento peroneoastragalino anterior, el peroneocalcáneo, el deltoideo y la sindesmosis.
 4. **Rodilla:** en la lámina principal los cruzados aparecen en el corte sagital y como inserciones en la meseta. La vista 2 los muestra in situ junto con los colaterales.
