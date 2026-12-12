@@ -1118,3 +1118,7 @@ h2.gh{margin:44px 0 16px;scroll-margin-top:90px}
 .och .ostats-side b{font-size:30px}
 @media(min-width:1181px) and (max-width:1500px){.menu a.mtop,.mbtn{font-size:13.5px;padding:8px 6px}header.top .wrap{gap:8px}}
 @media(min-width:1181px){header.top .a11yb .a11yt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+/* Menú: Fracturas y esguinces como subapartado de Lesiones; en móvil solo la lista completa (sin duplicados) */
+.mega li.msub{padding-left:18px;position:relative}
+.mega li.msub::before{content:"↳";position:absolute;left:2px;top:.25em;opacity:.55}
+@media (max-width:1180px){.menu a.mtop{display:none}.mega{border-top:0;margin-top:0;padding-top:4px}}
