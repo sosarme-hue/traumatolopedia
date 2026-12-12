@@ -1,0 +1,38 @@
+Lote G03 - datos no verificados del todo (12/12/2026). No se pudo hacer ninguna búsqueda web (cupo agotado); todo procede de conocimiento previo.
+
+09 Guías de la infección de prótesis articular (ES/EN)
+- No se comprobó si la IDSA ha publicado una actualización de su guía de 2013 (se sabía que estaba en revisión) ni si hay un documento ICM posterior a 2018 (posible reunión ICM 2025); se citó ICM 2018 como vigente.
+- Umbrales de la definición EBJIS 2021 (tabla «probable/confirmada»), sobre todo dónde va el pus (puesto en «probable»): de memoria.
+- Puntuación ICM 2018 (umbrales y puntos): de memoria; paginación J Arthroplasty 2018;33:1309-14.
+- Incidencia 1-2 % de infección tras artroplastia primaria: cifra general, sin fuente concreta.
+- DATIPO: cifras de fracaso aproximadas (18,1 % frente a 9,4 %); OVIVA n=1.054; INFORM n=140, BMJ 2022;379:e071281: de memoria.
+- Título y año exactos de la CPG de la AAOS sobre PJI (2019) y criterios AAOS/ADA de 2016 sobre profilaxis dental: no reconsultados.
+- NICE NG125 «actualizada en 2020»: no comprobado.
+- Paginación de Ariza 2017 (Enferm Infecc Microbiol Clin 2017;35:189-95) y de Zimmerli 1998: de memoria.
+
+10 Guías de la displasia de cadera y ortopedia infantil (ES/EN)
+- Actualización de la guía AAOS sobre displasia de cadera en 2022 (título exacto): no verificada.
+- Plazos concretos del programa NIPE para la ecografía (no se dieron semanas exactas a propósito) y URL de las guías NIPE.
+- Recomendación vigente de PrevInfad (año y redacción): citada sin año.
+- BOAST de fractura supracondílea «revisada en 2020»: no comprobado.
+- Umbrales de Graf y probabilidades de Kocher: valores clásicos, de memoria.
+- USPSTF 2018 (JAMA 2018;319:165-72) y SOSORT (Scoliosis Spinal Disord 2018;13:3): paginación de memoria.
+- Porcentaje de corrección con Ponseti (>90 %) y pauta de la ortesis: valores de revisión, formulados de forma aproximada.
+
+11 Intervenciones de poco valor (ES/EN)
+- No se atribuyeron a la SECOT recomendaciones «No hacer» concretas porque no se pudieron comprobar.
+- Seguimiento a 5 años de FIDELITY (Br J Sports Med 2020): citado solo por año.
+- BMJ Rapid Recommendations 2019 sobre descompresión subacromial (Vandvik et al.): citado por año, sin referencia completa.
+- Composición exacta de las listas del programa EBI del NHS (inyecciones lumbares, descompresión subacromial): de memoria.
+- Wartolowska 2014 (74 % y mitad de ensayos): de memoria.
+- Descenso de tasas de artroscopia/descompresión tras CSAW en Reino Unido y Finlandia: formulado de forma general.
+- Paginación de RESTORE (JAMA 2021;326:2021-30), Moseley 2002, Sihvonen 2013, Buchbinder 2009, Chou 2009, Brownlee 2017: de memoria.
+
+12 Registros de artroplastias (ES/EN)
+- Situación real del RNAE (Registro Español de Artroplastias): no verificada; se formuló como «impulsado por la SECOT y el Ministerio de Sanidad, con implantación desigual».
+- Año de inicio del RACat (2005) y su gestión por AQuAS: de memoria.
+- Años de inicio de registros: Finlandia 1980, Dinamarca 1995, EPRD 2012, LROI 2007, AJRR 2010, CJRR 2001: de memoria.
+- Retirada del cemento Boneloc tras datos del registro noruego y papel del fracaso de la 3M Capital en la creación del NJR: de memoria.
+- Evans 2019 (58 % cadera, 82 % rodilla total y 70 % unicompartimental a 25 años; «alrededor de 9 de cada 10» a 15 años): de memoria.
+- NICE TA304 (2014): umbral de revisión ≤5 % a 10 años, de memoria.
+- Real Decreto 192/2023 (fecha 21 de marzo) y su relación con la tarjeta de implante: no reconsultado.

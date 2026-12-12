@@ -1,0 +1,36 @@
+Q01 - Datos no verificados con búsqueda web (cupo agotado tras 1 búsqueda útil). Todo lo demás procede de conocimiento previo; revisar si se desea.
+
+01 Frío o calor
+- Kwiecien SY, McHugh MP. Eur J Appl Physiol 2021;121:2125-42: volumen/páginas citados de memoria.
+- JOSPT 2021 (Martin RL): la valoración exacta que hace la guía de la crioterapia (grado de recomendación) no comprobada; redactado de forma genérica.
+- Mirkin (RICE 1978) y su rectificación posterior: datos de memoria, formulados sin fecha de la rectificación.
+- URL de NICE CKS "sprains-strains" no comprobada.
+
+02 Reposo y espalda
+- Cifra española de prevalencia (Encuesta Europea de Salud 2020) NO incluida por no poder verificarla.
+- GBD 2021 LBP: 619 millones en 2020 (Lancet Rheumatol 2023;5:e316-29), de memoria.
+- Dahm 2010 Cochrane CD007612: número de issue (6) de memoria.
+- Afirmación de que el reposo en cama figura en las recomendaciones "No hacer" españolas: formulada en general, sin citar documento concreto.
+
+03 Resonancia
+- Cifras de Brinjikji 2015 (37/96 %, 30/84 %, 29/43 %) y Englund 2008 (19 % a 56 %) de memoria.
+- Culvenor 2019: "alrededor de una cuarta parte" de menores de 40 con lesiones de cartílago, formulado de forma aproximada.
+- Jarvik 2003: "tendió a aumentar las cirugías" (tendencia, no significativa según recuerdo).
+
+04 Nudillos
+- No se encontraron estudios específicos 2020-2026 (búsqueda realizada); las fuentes recientes son GBD 2021 OA (2023) y NICE NG226 (2022).
+- Boutin 2017: conclusiones resumidas de memoria (sin cifras).
+- GBD OA: 595 millones en 2020 (Lancet Rheumatol 2023;5:e508-22), de memoria.
+
+05 Correr
+- Hartwell MJ et al. Sports Health 2024: volumen/páginas no verificados (citado sin ellas); conclusiones resumidas de memoria.
+- Alentorn-Geli 2017: 3,5 % / 10,2 % / 13,3 %, de memoria.
+- Ponzio 2018: "algo más de 600 maratonianos" (recuerdo 675) y prevalencia 8,8 % frente a 17,9 % no incluida en cifras.
+- Videbæk 2015 Sports Med 45:1017-26: páginas de memoria; cifras por 1000 h no incluidas.
+
+06 Prótesis
+- Evans 2019 (rodilla 93/90/82 %; unicompartimental ~70 % a 25 años; cadera ~58 % registros y ~78 % series): de memoria.
+- Bayliss 2017: "uno de cada tres" en varones de 50-54 años (recuerdo ~35 % en rodilla) y ~5 % en >70.
+- Infección de prótesis 1-2 %: cifra orientativa general.
+- Ediciones vigentes de los informes NJR y AOANJRR citadas como "más reciente (2024-2025)" sin número de edición.
+- Registro Español de Artroplastias (RNAE): mencionado sin cifras.

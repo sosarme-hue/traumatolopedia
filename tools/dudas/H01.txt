@@ -1,0 +1,26 @@
+H01 - Datos no verificados (redactado de memoria; solo se buscó en la web la cita de DRAFFT2)
+
+01 Historia de la traumatología (ES/EN)
+- Mortalidad de fracturas abiertas de fémur en la Primera Guerra Mundial "de cerca del 80 % a menos del 20 %" con la férula de Thomas: cifra clásica muy citada, de fuente primaria discutida; se ha formulado como "según las cifras que se citan habitualmente".
+- Férulas de la V dinastía en Naga ed-Deir (Elliot Smith, BMJ 1908;1:732-734): fecha aproximada (hacia 2450 a. C.) y paginación sin comprobar.
+- Papiro Edwin Smith: "hacia 1600 a. C." y 48 casos (dato estándar, no comprobado de nuevo).
+- Albucasis: vendajes con harina y clara de huevo (dato de fuentes secundarias).
+- Etimología de "algebrista" (árabe al-jabr): habitual en historia de la medicina española.
+- Fechas: Lambotte y el término "osteosíntesis" (hacia 1907), Steinmann 1907, Kirschner 1909, Böhler (hospital 1925, libro 1929), Küntscher 1939, Danis 1949, fundación AO 6-11-1958 en Biel con 13 cirujanos, cursos de Davos desde 1960, primer curso ATLS 1978: de memoria.
+- GBD 2019: 178 millones de fracturas nuevas en 2019 (Lancet Healthy Longev 2021;2:e580-e592): cifra y paginación de memoria.
+- Referencias Brorson 2009 (CORR) y Robinson y O'Meara 2009 (JBJS Br): volumen y páginas sin comprobar.
+
+02 La palabra ortopedia (ES/EN)
+- Andry: estudios en Reims y París, decano "en la década de 1720" (años exactos no verificados); tratado sobre los gusanos de 1700.
+- Que el grabado del árbol aparezca en el contexto de las piernas torcidas, y su uso en emblemas: se evitó nombrar sociedades concretas porque no se pudo verificar cuáles lo usan.
+- Venel/Orbe 1780, Delpech 1816, Stromeyer 1831, Little 1836-1838 y 1861-1862: fechas de memoria.
+- Fundación de BOA (1918), SICOT (1929) y AAOS (1933): de memoria. No se incluyó el año de fundación de la SECOT por no poder verificarlo.
+- Referencia Kohler R, J Child Orthop 2010;4:349-355 y Cochrane Evans 2022 (CD006311) sobre plantillas en pie plano infantil: datos bibliográficos sin comprobar. Se retiraron los editores de las ediciones de 1741 y 1743.
+
+03 Historia del yeso (ES/EN)
+- Relato de viajeros europeos sobre el yeso vertido en Oriente Próximo (finales del siglo XVIII, atribuido a W. Eaton): se dejó sin nombre.
+- Composición de los vendajes de Larrey (clara de huevo y otras sustancias) y vendaje almidonado de Seutin en los años treinta del siglo XIX: de fuentes secundarias.
+- Pirogov y el escultor: anécdota según su propio relato, sin comprobar.
+- Fibra de vidrio "desde los años setenta y ochenta" y sierra oscilante "a mediados del siglo XX": fechas aproximadas.
+- Título del trabajo de Mathijsen (1852, Haarlem) y Monro JK, Br J Surg 1935;23:257-266: sin comprobar.
+- Resultados de AIM (menos problemas de herida con el yeso, más mala consolidación radiológica), CAST, UKSTAR, SWIFFT, FORCE, Kortekangas y POT-KAST/POT-CAST: de memoria; volúmenes y páginas sin comprobar salvo DRAFFT2 (BMJ 2022;376:e068041, ~13 % de cirugía en el grupo del yeso), verificado.

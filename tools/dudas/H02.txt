@@ -1,0 +1,32 @@
+Lote H02 — datos no verificados (sin búsqueda web: el cupo compartido estaba agotado)
+
+04 Los rayos X y la traumatología / X-rays and orthopaedics
+- Primeras radiografías en España (Barcelona y Madrid, primeros meses de 1896) y papel de César Comas Llabería: redactado de forma genérica, sin fecha exacta.
+- Fractura de Colles radiografiada en Dartmouth a primeros de febrero de 1896 (hermanos Frost): fecha aproximada.
+- Hall-Edwards: primeras radiografías para guiar una intervención; pérdida de un brazo y varios dedos de la otra mano.
+- Marie Curie: «unos veinte vehículos», «unas doscientas salas» y «más de un millón de exploraciones» son estimaciones habituales en la literatura, no comprobadas en fuente primaria.
+- Monumento a los mártires de la radiación de Hamburgo (1936), «cientos de nombres».
+- Usos militares 1896-1898 (Abisinia, frontera noroeste de la India, Sudán).
+- Reglas de Ottawa: reducción del 30-40 % de radiografías (formulado como orientativo).
+- Dosis: radiografía de extremidad ~0,001 mSv; fondo natural ~2,4 mSv/año (UNSCEAR).
+- IA y fracturas: se menciona que NICE las evaluó «de forma provisional» (early value assessment, 2024?) sin citar el código; verificar antes de concretar.
+- Fecha/página de la comunicación de Röntgen (1895:132-141) y paginación de Mettler 2008 y Directiva 2013/59 (DOUE L13).
+
+05 La traumatología de guerra / Military orthopaedics
+- Mortalidad de las fracturas abiertas de fémur en la Primera Guerra Mundial: «cerca del 80 % a alrededor del 20 %» (cifra clásica de fuentes británicas; varía según la serie).
+- Serie de Trueta: «más de un millar de heridos» con mortalidad muy baja (no se dan cifras exactas).
+- Hospital de Trueta durante la guerra (Santa Creu i Sant Pau): comprobar.
+- Osificación heterotópica en «más de la mitad» de los amputados por explosión (Potter 2007 daba ~63 %).
+- Uso prolongado de torniquetes en Ucrania y amputaciones asociadas: descrito en informes y prensa médica, formulado de forma genérica.
+- Referencia Coni N, Medicine and Warfare: Spain 1936-1939 (Routledge 2008): comprobar editorial/año.
+- Experimentos de Ravensbrück (regeneración/trasplante de hueso, músculo y nervio): hechos documentados en el juicio de Núremberg; sin cifras.
+
+06 Historia de la prótesis de cadera / History of hip replacement
+- Infección profunda en las primeras series de Charnley «7-9 %» bajando a «<1-2 %»: cifras aproximadas.
+- Lidwell 1982: no se dan cifras concretas, solo el efecto.
+- «Primer sistema robótico en prótesis de cadera, 1992» (ROBODOC): comprobar año.
+- Doble movilidad (Bousquet) y alúmina (Boutin, 1970): fechas aproximadas.
+- Volumen: «más de un millón al año en el mundo», «más de 100.000 primarias de cadera al año en el NJR» (solo en la versión inglesa) y «decenas de miles en España».
+- Registro catalán (RACat) mencionado sin fecha; RNAE sin año de creación.
+- Retirada en 2010 de un modelo metal-metal muy implantado y alertas de MHRA y AEMPS: sin fechas exactas de cada alerta.
+- Waugh W, John Charnley: The Man and the Hip (Springer 1990): comprobar año.

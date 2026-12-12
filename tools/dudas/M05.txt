@@ -1,0 +1,40 @@
+Lote M05 - datos no verificados del todo (12/12/2026)
+Nota: el cupo compartido de búsquedas web se agotó tras 2 búsquedas (DISC y BOAST 4); el resto se cita de memoria.
+
+17 Ácido tranexámico
+- NICE NG157 (2020): cito de memoria que recomienda TXA en prótesis de cadera, rodilla y hombro y la combinación IV + intraarticular en la rodilla. No verificado (búsqueda bloqueada).
+- NICE NG24 (2015): "ofrecer TXA a adultos con pérdida de sangre prevista al menos moderada" (de memoria).
+- Poeran BMJ 2014: transfusión ~20 % frente a ~8 % (de memoria; el artículo da cifras algo distintas para cadera y rodilla).
+- POISE-3: 9,1 % vs 11,7 % hemorragia; 14,2 % vs 13,9 % episodios CV; >9.500 pacientes (de memoria).
+- CRASH-2: mortalidad 14,5 % vs 16,0 % (de memoria).
+- Alerta FDA 2020 sobre errores de vía intratecal: año y URL genérica, sin enlace exacto.
+- "Documento Sevilla" de consenso sobre alternativas a la transfusión: citado sin referencia concreta (Leal-Noval et al., 2006, actualizado 2013, de memoria).
+- Rossaint 2023 Crit Care 27:80 (sexta edición guía europea): volumen/página de memoria.
+
+18 Antibióticos en infecciones osteoarticulares
+- OVIVA: fracaso 14,6 % IV vs 13,2 % oral (redondeado a 15 % y 13 %), de memoria.
+- DATIPO: 18,1 % vs 9,4 % persistencia (de memoria).
+- Gjika 2019 Ann Rheum Dis 78:1114-21 (páginas de memoria).
+- Guía ESPID 2017 (Saavedra-Lozano, PIDJ 36:788-99) y consenso SEIP-SERPE-SEOP An Pediatr 2015;82:273.e1-10: autores y páginas de memoria.
+- IWGDF/IDSA 2023 (Senneville, Clin Infect Dis 2023): sin volumen/páginas; duraciones (3 semanas tras resección, ~6 sin ella) de memoria.
+- "Cinco o más muestras intraoperatorias" y "dos semanas sin antibiótico antes de la punción": formulado como recomendación de consensos sin cita específica.
+- Duración de la artritis séptica infantil (2-3 semanas) según Peltola 2009 (CID) - cito solo el de 2010 (PIDJ).
+
+19 Profilaxis antibiótica
+- BOAST 4 (2017): verificado que pide antibiótico idealmente en la 1.ª hora y remite a protocolos locales para el fármaco. Los plazos de desbridamiento (inmediato / 12 h / 24 h) y cobertura en 72 h se citan de memoria.
+- Duraciones (24 h tras cierre en I-II; 72 h o 24 h tras cobertura en III): EAST 2011 y Metsemakers/Depypere; verificado indirectamente en revisión secundaria.
+- Lack 2015 J Orthop Trauma: umbral de 66 minutos de memoria.
+- VANCO (O'Toole, JAMA Surg 2021): resultado formulado de forma cualitativa; volumen/páginas omitidos.
+- Infección de prótesis primaria ~1 %; tasas en tipo III 10->25 %: cifras orientativas, sin fuente única.
+- Proyecto Infección Quirúrgica Zero: citado sin año ni URL.
+- Cochrane Gillespie y Walenkamp 2010 CD000244: año de la última actualización de memoria.
+
+20 Colagenasa y otros fármacos locales
+- DISC: verificado (búsqueda) 672 pacientes, no inferioridad no alcanzada, complicaciones 2 % vs 5 %, reintervención 8 % vs 1,7 %. Año de publicación en NEJM no confirmado (cito NEJM sin año; HTA dic. 2024).
+- Retirada de Xiapex de la UE "a comienzos de la década de 2020 por motivos comerciales" y no disponibilidad en España/Reino Unido: no verificado (búsqueda bloqueada). Revisar en EMA/CIMA.
+- CORDLESS: recurrencia ~47 % a 5 años (de memoria).
+- Strömberg 2018 JBJS: referencia de memoria.
+- Condoliasa aprobada en Japón en 2018; cita Chiba Spine 2018 de memoria.
+- BESTT (Govender 2002) y Carragee 2011: datos de memoria.
+- Guía EANM de radiosinoviortesis: citada sin año ni volumen.
+- NICE CG145 (2012): vigente según mi conocimiento; no comprobado si ha sido actualizada.

@@ -1,0 +1,346 @@
+# Tanda 3: nombres de archivo probables
+T|lesion-dedo-en-martillo|Mallet finger.jpg|Mallet finger.JPG|Malletfinger.jpg|Mallet finger x-ray.jpg|Mallet finger splint.jpg|Mallet Finger.jpg
+T|lesion-esguince-de-tobillo|Ankle sprain.jpg|Sprained ankle.jpg|Ankle Sprain.jpg|Swollen ankle.jpg|Ankle sprain 2.jpg
+T|lesion-esguince-del-pulgar|Skier's thumb.jpg|Gamekeeper's thumb.jpg|Gamekeepers thumb.jpg
+T|lesion-fractura-de-cadera-en-la-pe|Hip fracture.jpg|Hip fracture.png|Hipfracture.png|Femoral neck fracture.jpg|Femoral neck fracture.png|Intertrochanteric fracture.jpg|Hip fracture classification.png|Dynamic hip screw.jpg|Hip fracture X-ray.jpg
+T|lesion-fractura-de-calcaneo|Calcaneal fracture.jpg|Calcaneus fracture.jpg|Calcaneal fracture.png|Fracture calcaneus.jpg|Calcaneusfraktur.jpg
+T|lesion-fractura-de-clavicula|Clavicle fracture.jpg|Clavicle fracture.png|Fractured clavicle.jpg|Claviclefracture.png|Clavicle fracture x-ray.jpg|Broken clavicle.jpg|Klavikulafraktur.jpg
+T|lesion-fractura-de-escafoides|Scaphoid fracture.jpg|Scaphoid fracture.png|Scaphoidfracture.png|Scaphoid fracture x-ray.jpg|Kahnbeinfraktur.jpg
+T|lesion-fractura-de-la-cabeza-del-r|Radial head fracture.jpg|Radial head fracture.png|Radialheadfracture.png|Radiuskopffraktur.jpg
+T|lesion-fractura-de-la-extremidad-d|Colles fracture.jpg|Colles fracture.JPG|Colles fracture.png|Collesfracture.png|Distal radius fracture.jpg|Distal radius fracture.png|Displaced distal radius fracture.jpg|Distale Radiusfraktur.jpg
+T|lesion-fractura-de-rotula-y-rotura|Patella fracture.jpg|Patellar fracture.jpg|Patella fracture.png|Patellafraktur.jpg|Fractured patella.jpg
+T|lesion-fractura-del-humero-proxima|Proximal humerus fracture.jpg|Proximal humerus fracture.png|Humeral neck fracture.jpg|Humerus fracture.jpg|Proximale Humerusfraktur.jpg
+T|lesion-fracturas-abiertas|External fixator.jpg|External fixation.jpg|Externalfixator.jpg|External fixator tibia.jpg|Fixateur externe.jpg
+T|lesion-fracturas-de-la-meseta-tibi|Tibial plateau fracture.jpg|Tibial plateau fracture.png|Tibiakopffraktur.jpg|Schatzker classification.png
+T|lesion-fracturas-de-los-metatarsia|Jones fracture.jpg|Jones fracture.png|Metatarsal fracture.jpg|Fifth metatarsal fracture.jpg|Lisfranc injury.jpg|Lisfranc injury.png
+T|lesion-fracturas-de-metacarpianos-|Boxer's fracture.jpg|Boxer's fracture.png|Boxers fracture.jpg|Boxer fracture.jpg|Metacarpal fracture.jpg|Boxersfracture.png
+T|lesion-fracturas-de-tibia-y-perone|Tibia fracture.jpg|Tibial fracture.jpg|Tibia and fibula fracture.jpg|Tibial shaft fracture.jpg|Tibiafraktur.jpg|Spiral fracture tibia.jpg
+T|lesion-fracturas-de-tobillo|Ankle fracture.jpg|Ankle fracture.png|Bimalleolar fracture.jpg|Trimalleolar fracture.jpg|Weber B fracture.jpg|Weber fracture.jpg|Ankle fracture xray.jpg
+T|lesion-fracturas-del-antebrazo|Forearm fracture.jpg|Forearm fracture.png|Radius and ulna fracture.jpg|Greenstick fracture.jpg|Greenstick fracture.png|Monteggia fracture.jpg|Galeazzi fracture.jpg
+T|lesion-fracturas-del-codo-en-el-ad|Olecranon fracture.jpg|Olecranon fracture.png|Olecranonfraktur.jpg|Distal humerus fracture.jpg
+T|lesion-fracturas-periprotesicas|Periprosthetic fracture.jpg|Periprosthetic fracture.png
+T|lesion-fracturas-por-estres|Stress fracture.jpg|Stress fracture.png|Metatarsal stress fracture.jpg|March fracture.jpg|Stressfracture.png
+T|lesion-fracturas-por-fragilidad|Osteoporotic fracture.jpg|Osteoporosis fracture.jpg|Fragility fracture.jpg
+T|lesion-fracturas-tipos-clasificaci|Bone fracture types.svg|Fracture types.svg|Types of fractures.svg|Blausen 0405 Fractures.png|Types of bone fracture.svg|Bone fracture types-en.svg
+T|lesion-fracturas-vertebrales|Burst fracture.jpg|Burst fracture.png|Vertebral fracture.jpg|Compression fracture.jpg|Chance fracture.jpg|L1 burst fracture.jpg
+T|lesion-lesion-medular-traumatica|Wheelchair.jpg|Manual wheelchair.jpg|Spinal cord injury.jpg|Spinal cord injury MRI.jpg|Wheelchair user.jpg
+T|lesion-lesiones-de-los-ligamentos-|Knee diagram.svg|Knee ligaments.svg|Blausen 0597 KneeAnatomy Side.png|Knee anatomy.jpg|Medial collateral ligament.jpg
+T|lesion-lesiones-de-los-tendones-de|Flexor tendons.jpg|Gray432.png|Gray433.png|Gray434.png|Extensor tendons.jpg
+T|lesion-lesiones-del-ligamento-cruz|Posterior cruciate ligament.jpg|PCL tear.jpg|Knee PCL.jpg|Gray349.png
+T|lesion-luxacion-acromioclavicular|Acromioclavicular dislocation.jpg|AC joint separation.jpg|Acromioclavicular separation.jpg|AC separation.jpg|ACjointdislocation.jpg|Shoulder separation.jpg
+T|lesion-luxacion-de-cadera|Hip dislocation.jpg|Hip dislocation.png|Posterior hip dislocation.jpg|Hipdislocation.png
+T|lesion-luxacion-de-codo|Elbow dislocation.jpg|Elbow dislocation.png|Dislocated elbow.jpg|Elbowdislocation.jpg
+T|lesion-luxacion-de-rotula|Patellar dislocation.jpg|Patella dislocation.jpg|Dislocated patella.jpg|Patellar dislocation.png
+T|lesion-retraso-de-consolidacion-y-|Nonunion.jpg|Non-union.jpg|Pseudarthrosis.jpg|Pseudarthrose.jpg|Nonunion tibia.jpg
+T|lesion-rotura-de-menisco|Meniscus tear.jpg|Meniscal tear.jpg|Torn meniscus.jpg|Meniscus tear MRI.jpg|Knee meniscus.png|Meniskusriss.jpg
+T|lesion-rotura-del-ligamento-cruzad|ACL tear.jpg|Anterior cruciate ligament tear.jpg|ACL rupture.jpg|Knee ACL.jpg|Torn ACL.jpg|Kreuzbandriss.jpg
+T|lesion-rotura-del-manguito-rotador|Rotator cuff tear.jpg|Rotator cuff tear.png|Supraspinatus tear.jpg|Rotator cuff tear MRI.jpg
+T|lesion-rotura-del-tendon-de-aquile|Achilles tendon rupture.jpg|Achilles rupture.jpg|Ruptured Achilles tendon.jpg|Achillessehnenruptur.jpg|Thompson test.jpg
+T|lesion-rotura-del-tendon-del-bicep|Biceps tendon rupture.jpg|Biceps rupture.jpg|Popeye sign.jpg|Ruptured biceps.jpg|Bizepssehnenriss.jpg
+T|lesion-esguince-cervical-y-latigaz|Whiplash.svg|Whiplash.jpg|Whiplash injury.jpg|Normal cervical spine x-ray.jpg|Cervical spine x-ray.jpg
+T|infant-displasia-del-desarrollo-de|Pavlik harness.jpg|Pavlik Harness.jpg|Hip dysplasia.jpg|Hip dysplasia x-ray.jpg|DDH.jpg|Hueftdysplasie.jpg
+T|infant-enfermedad-de-osgood-schlat|Osgood-Schlatter disease.jpg|Osgood Schlatter.jpg|Osgood-Schlatter.jpg|Osgood schlatter disease.jpg|Morbus Osgood-Schlatter.jpg
+T|infant-enfermedad-de-perthes|Perthes disease.jpg|Legg-Calve-Perthes disease.jpg|Perthes.jpg|Morbus Perthes.jpg|Perthes disease.png
+T|infant-epifisiolisis-femoral-proxi|SCFE.jpg|Slipped capital femoral epiphysis.jpg|Slipped capital femoral epiphysis.png|Epiphyseolysis capitis femoris.jpg
+T|infant-osteogenesis-imperfecta-y-d|Osteogenesis imperfecta.jpg|Osteogenesis imperfecta x-ray.jpg|Osteogenesis imperfecta.png
+T|infant-pie-zambo|Clubfoot.jpg|Club foot.jpg|Talipes equinovarus.jpg|Clubfoot01.jpg|Ponseti cast.jpg|Clubfoot boot.jpg
+T|infant-piernas-arqueadas-y-rodilla|Genu varum.jpg|Genu valgum.jpg|Bow legs.jpg|Knock knees.jpg|Bowlegs.jpg
+T|infant-pronacion-dolorosa|Nursemaid's elbow.jpg|Nursemaids elbow.jpg|Pulled elbow.jpg
+T|infant-torticolis-muscular-congeni|Torticollis.jpg|Congenital torticollis.jpg|Sternocleidomastoid.png|Gray385.png|Sternocleidomastoid muscle.png
+T|infant-pie-plano-infantil|Flat feet.jpg|Flat foot.jpg|Flatfoot.jpg|Pes planus.jpg|Flat feet child.jpg
+T|infant-paralisis-cerebral-vision-o|Ankle foot orthosis.jpg|AFO.jpg|Ankle-foot orthosis.jpg
+T|infant-maltrato-infantil-fracturas|Metaphyseal corner fracture.jpg|Bucket handle fracture.jpg
+T|enferm-artrosis-de-cadera|Hip osteoarthritis.jpg|Coxarthrosis.jpg|Osteoarthritis hip.jpg|Coxarthrose.jpg|Hip arthritis.jpg
+T|enferm-rizartrosis|Rhizarthrosis.jpg|Rhizarthrose.jpg|Thumb arthritis.jpg|Basal thumb arthritis.jpg
+T|enferm-osteoporosis|Osteoporosis.jpg|Osteoporosis Locations.png|Normal versus osteoporotic bone.jpg|Normal vs osteoporotic bone.jpg|Bone normal and degraded micro structure.jpg
+T|enferm-necrosis-avascular-de-la-ca|Avascular necrosis.jpg|Osteonecrosis.jpg|Femoral head necrosis.jpg|Hueftkopfnekrose.jpg|AVN hip.jpg
+T|enferm-metatarsalgia-y-neuroma-de-|Morton's neuroma.jpg|Morton neuroma.jpg|Mortons neuroma.jpg|Morton's neuroma.png
+T|enferm-tumores-oseos-benignos|Osteochondroma.jpg|Osteochondroma.png|Enchondroma.jpg|Osteoid osteoma.jpg|Osteochondroma x-ray.jpg
+T|enferm-metastasis-oseas-vision-ort|Bone metastasis.jpg|Bone metastases.jpg|Lytic bone lesion.jpg
+T|enferm-artritis-septica|Septic arthritis.jpg|Septic arthritis.png|Septic arthritis knee.jpg
+T|enferm-infeccion-de-protesis-artic|Prosthetic joint infection.jpg|Infected knee replacement.jpg|Cement spacer.jpg
+T|enferm-pie-plano-del-adulto-y-disf|Flat foot x-ray.jpg|Pes planus x-ray.jpg|Flatfoot.png|Plattfuss.jpg
+T|enferm-sindrome-doloroso-del-troca|Greater trochanter.png|Gray245.png|Gray246.png|Trochanteric bursitis.jpg
+T|enferm-tendinopatia-aquilea|Achilles tendon.jpg|Achilles tendinitis.jpg|Achilles tendinopathy.jpg|Achilles tendon.png|Gray439.png
+T|enferm-fibromialgia-y-dolor-muscul|Fibromyalgia.jpg|Fibromyalgia tender points.png|Fibromyalgia.png
+T|column-escoliosis-del-adolescente|Scoliosis.jpg|Scoliosis x-ray.jpg|Scoliosis.png|Idiopathic scoliosis.jpg|Skoliose.jpg|Scoliosis patient in cheneau brace correcting from 56 to 27 deg.png
+T|column-escoliosis-degenerativa-del|Degenerative scoliosis.jpg|Adult scoliosis.jpg|Lumbar scoliosis.jpg
+T|column-fracturas-vertebrales-osteo|Vertebral compression fracture.jpg|Osteoporotic vertebral fracture.jpg|Compression fracture.png|Wedge fracture.jpg
+T|column-sindrome-de-cola-de-caballo|Cauda equina.jpg|Cauda equina.png|Gray675.png|Gray666.png|Cauda equina syndrome.jpg
+T|column-dolor-lumbar-persistente-tr|Spinal fusion.jpg|Lumbar fusion.jpg|Spinal fusion x-ray.jpg|Spondylodese.jpg
+T|deport-contusiones-musculares-y-mi|Myositis ossificans.jpg|Myositis ossificans.png|Bruise.jpg|Thigh bruise.jpg
+T|deport-roturas-musculares|Muscle tear.jpg|Gastrocnemius tear.jpg|Torn muscle.jpg
+T|tratam-fijacion-externa|Ilizarov apparatus.jpg|Ilizarov.jpg|Ilizarov frame.jpg|Taylor spatial frame.jpg|External fixator leg.jpg
+T|tratam-protesis-de-cadera|Hip replacement.jpg|Total hip replacement.jpg|Hip prosthesis.jpg|Hip replacement x-ray.jpg|Hüftprothese.jpg|Total hip arthroplasty.jpg|Hip implant.jpg
+T|tratam-protesis-de-rodilla|Knee replacement.jpg|Total knee replacement.jpg|Knee prosthesis.jpg|Knee replacement x-ray.jpg|Knieprothese.jpg|Total knee arthroplasty.jpg|Knee implant.jpg
+T|tratam-protesis-de-hombro|Shoulder replacement.jpg|Reverse shoulder replacement.jpg|Shoulder prosthesis.jpg|Reverse shoulder arthroplasty.jpg
+T|tratam-protesis-de-tobillo-codo-y-|Ankle replacement.jpg|Total ankle replacement.jpg|Elbow replacement.jpg
+T|tratam-osteosintesis-placas-clavos|Osteosynthesis.jpg|Locking plate.jpg|Bone plate.jpg|Intramedullary nail.jpg|Bone screws.jpg|Dynamic compression plate.jpg
+T|tratam-artroscopia|Arthroscopy.jpg|Knee arthroscopy.jpg|Arthroscope.jpg|Arthroskopie.jpg|Arthroscopic surgery.jpg
+T|tratam-vertebroplastia-y-cifoplast|Vertebroplasty.jpg|Kyphoplasty.jpg|Vertebroplastie.jpg
+T|tratam-plasma-rico-en-plaquetas|Platelet-rich plasma.jpg|PRP.jpg|Platelet rich plasma.jpg
+T|tratam-injertos-oseos-y-sustitutos|Bone graft.jpg|Bone graft substitute.jpg|Bone chips.jpg
+T|tratam-inmovilizacion-yesos-ferula|Fiberglass cast.jpg|Wrist splint.jpg|Plaster cast.jpg|Splint.jpg|Leg cast.jpg
+T|tratam-reposo-relativo-frio-calor-|Ice pack.jpg|Cold pack.jpg|Ice bag.jpg
+T|tratam-celulas-madre-y-terapias-bi|Mesenchymal stem cells.jpg|Mesenchymal stem cell.jpg|Stem cells.jpg
+T|tratam-cirugia-de-la-columna-desco|Laminectomy.jpg|Laminectomy.png|Pedicle screws.jpg
+T|tratam-reconstruccion-del-ligament|ACL reconstruction.jpg|ACL reconstruction x-ray.jpg|Kreuzbandplastik.jpg
+T|tratam-osteotomias|High tibial osteotomy.jpg|Osteotomy.jpg|HTO.jpg
+T|tratam-anestesia-en-cirugia-ortope|Spinal anaesthesia.jpg|Spinal needle.jpg|Nerve block.jpg|Anesthesia machine.jpg
+T|tratam-infiltraciones-con-corticoi|Joint injection.jpg|Knee injection.jpg|Steroid injection.jpg
+T|tratam-cirugia-de-la-mano-tunel-ca|Carpal tunnel release.jpg|Carpal tunnel surgery.jpg
+T|tratam-recambio-de-protesis|Revision hip replacement.jpg|Loosened hip prosthesis.jpg
+T|tratam-complicaciones-de-la-cirugi|Heterotopic ossification.jpg|Heterotopic ossification.png
+T|tratam-prevencion-de-la-trombosis-|Deep vein thrombosis.jpg|Intermittent pneumatic compression.jpg|DVT.jpg
+T|tratam-reparacion-del-manguito-rot|Suture anchor.jpg|Suture anchors.jpg
+T|urgenc-sospecha-de-lesion-de-la-co|Spinal board.jpg|Backboard.jpg|Spine board.jpg|Long spine board.jpg
+T|urgenc-politraumatizado-la-primera|Ambulance stretcher.jpg|Stretcher.jpg|Trauma room.jpg
+T|urgenc-trombosis-venosa-y-embolia-|Pulmonary embolism.jpg|Deep vein thrombosis.png|Pulmonary embolism CT.jpg
+T|urgenc-articulacion-roja-caliente-|Gout.jpg|Podagra.jpg|Gout x-ray.jpg|Gouty arthritis.jpg
+T|urgenc-fractura-abierta-que-hacer|First aid kit.jpg|First aid kit.JPG|Sterile dressing.jpg
+T|urgenc-embolia-grasa|Fat embolism.jpg|Fat embolism.png
+T|urgenc-lesion-vascular-o-nerviosa-|Popliteal artery.jpg|Angiogram leg.jpg
+T|urgenc-mordeduras-y-heridas-de-la-|Bandaged hand.jpg|Hand bandage.jpg
+T|urgenc-amputacion-traumatica-de-un|Replantation.jpg|Microsurgery.jpg
+T|urgenc-cuando-un-yeso-aprieta-dema|Short arm cast.jpg|Arm cast.jpg
+T|urgenc-sindrome-compartimental-agu|Compartment syndrome.jpg|Leg compartments.png
+T|urgenc-dolor-de-espalda-con-senale|Lumbar MRI.jpg|Lumbar spine MRI.jpg|MRI lumbar spine.jpg
+T|prueba-densitometria-osea-y-frax|DEXA scan.jpg|DXA scanner.jpg|Bone densitometry.jpg|Dual-energy X-ray absorptiometry.jpg|Osteodensitometrie.jpg
+T|prueba-ecografia-musculoesqueletic|Ultrasound shoulder.jpg|Musculoskeletal ultrasound.jpg|Ultrasound machine.jpg|Ultrasound probe.jpg
+T|prueba-electromiograma-y-estudios-|Electromyography.jpg|EMG.jpg|Nerve conduction study.jpg|Electromyograph.jpg
+T|prueba-gammagrafia-osea-y-pet|Bone scan.jpg|Bone scintigraphy.jpg|Skelettszintigraphie.jpg|Normal bone scan.jpg
+T|prueba-radiografia-simple-en-traum|X-ray machine.jpg|Radiography room.jpg|X-ray room.jpg|Röntgengerät.jpg
+T|prueba-resonancia-magnetica-del-ap|Knee MRI.jpg|MRI knee.jpg|Knee MRI sagittal.jpg|Normal knee MRI.jpg
+T|prueba-analisis-de-sangre-en-patol|Blood test.jpg|Blood tubes.jpg|Vacutainer.jpg|Blood sample.jpg
+T|prueba-artrocentesis-y-analisis-de|Synovial fluid.jpg|Arthrocentesis.jpg|Knee aspiration.jpg
+T|prueba-biopsia-osea-y-de-partes-bl|Bone biopsy needle.jpg|Jamshidi needle.jpg|Bone marrow biopsy needle.jpg
+T|prueba-analisis-de-la-marcha-y-est|Gait analysis.jpg|Motion capture.jpg|Gait laboratory.jpg
+T|prueba-exploracion-de-la-mano-y-la|Phalen test.jpg|Phalen's test.jpg|Phalen maneuver.jpg|Tinel sign.jpg
+T|prueba-exploracion-de-la-rodilla-m|Lachman test.jpg|Lachman test.png|Anterior drawer test.jpg
+T|prueba-exploracion-del-hombro-mani|Empty can test.jpg|Shoulder examination.jpg
+T|prueba-reglas-de-ottawa-y-decision|Ankle x-ray.jpg|Normal ankle x-ray.jpg|Ankle mortise view.jpg
+T|prueba-hallazgos-de-imagen-que-no-|Disc bulge.jpg|Lumbar disc bulge.jpg
+T|sintom-dolor-de-rodilla|Knee x-ray.jpg|Normal knee x-ray.jpg|X-ray of normal knee.jpg|Knee joint.jpg
+T|sintom-dolor-de-hombro|Shoulder joint.svg|Shoulder joint.png|Gray326.png|Shoulder joint back-en.svg
+T|sintom-dolor-de-codo|Elbow joint.png|Gray329.png|Gray330.png|Elbow coloured.png|Elbow x-ray.jpg
+T|sintom-dolor-de-cadera-e-ingle|Hip joint.png|Gray339.png|Gray340.png|Hip x-ray.jpg|Normal hip x-ray.jpg
+T|sintom-dolor-de-cuello|Gray111.png|Cervical vertebrae.png|Cervical spine.jpg|Cervical vertebrae lateral.png
+T|sintom-dolor-de-tobillo|Ankle joint.png|Gray356.png|Ankle x-ray normal.jpg
+T|sintom-dolor-de-muneca-y-mano|Wrist x-ray.jpg|Normal wrist x-ray.jpg|Gray334.png|Gray336.png
+T|sintom-dolor-en-el-talon|Heel spur.jpg|Calcaneal spur.jpg|Fersensporn.jpg|Heel spur x-ray.jpg
+T|sintom-dolor-en-la-planta-y-los-de|Foot x-ray.jpg|Normal foot x-ray.jpg|Gray290.png|Foot bones.jpg
+T|sintom-dolor-que-baja-por-la-piern|Dermatomes.png|Dermatome.png|Grant 1962 663.png|Dermatoms.svg
+T|sintom-hormigueo-y-adormecimiento-|Median nerve.png|Gray812and814.svg|Gray815.png|Median nerve.jpg
+T|sintom-perdida-de-fuerza-en-un-bra|Hand dynamometer.jpg|Dynamometer.jpg|Grip strength.jpg|Jamar dynamometer.jpg
+T|sintom-rigidez-articular|Rheumatoid arthritis hands.jpg|Arthritic hands.jpg|Old hands.jpg
+T|sintom-articulacion-hinchada|Knee effusion.jpg|Swollen knee.jpg|Kniegelenkserguss.jpg
+T|sintom-chasquidos-y-crujidos-artic|Knee joint anatomy.png|Knee diagram.png|Gray347.png|Gray348.png
+T|sintom-deformidades-de-la-columna-|Adams forward bend test.jpg|Scoliosis back.jpg|Kyphosis.jpg
+T|sintom-dolor-de-huesos|Human skeleton front.svg|Skeleton x-ray.jpg|Human skeleton.jpg
+T|sintom-rodilla-que-falla-o-se-bloq|Bucket handle tear.jpg|Bucket handle meniscus tear.jpg
+T|pregun-cuanto-dura-una-protesis-de|Knee replacement x-ray.jpg|Total knee replacement x-ray.jpg|TKA x-ray.jpg
+T|pregun-las-infiltraciones-danan-la|Syringe.jpg|Injection syringe.jpg|Syringe and needle.jpg
+T|pregun-pasar-los-arcos-del-aeropue|Airport security.jpg|Metal detector.jpg|Airport security checkpoint.jpg|Walk-through metal detector.jpg
+T|guias-guias-de-la-osteoporosis-y-l|Bone density scan.jpg
+T|guias-guias-de-la-fractura-de-cade|Hip fracture surgery.jpg
+T|guias-registros-de-artroplastias|Hip prosthesis components.jpg|Hip replacement components.jpg|Hip implant components.jpg
+T|guias-intervenciones-de-poco-valor|MRI scanner.jpg|MRI machine.jpg
+T|guias-guias-de-las-fracturas-abier|Emergency department.jpg|Trauma bay.jpg
+T|guias-sociedades-cientificas-de-tr|Medical conference.jpg|Lecture hall.jpg|Conference room.jpg
+T|guias-guias-de-la-artrosis-de-rodi|Knee osteoarthritis x-ray.jpg|Varus knee.jpg
+T|guias-guias-de-la-infeccion-de-pro|Loose hip prosthesis.jpg
+T|guias-guias-de-la-displasia-de-cad|Hip ultrasound.jpg
+T|noveda-cirugia-robotica-en-protesi|Mako robot.jpg|Robotic surgery.jpg|Surgical robot.jpg|Da Vinci robot.jpg
+T|noveda-impresion-3d-e-implantes-a-|3D printed implant.jpg|3D printed titanium.jpg|3D printing.jpg|3D printed bone.jpg
+T|noveda-inteligencia-artificial-en-|Radiology workstation.jpg|Radiologist.jpg|PACS workstation.jpg|Radiology reading room.jpg
+T|noveda-nuevos-tratamientos-de-la-r|Walking boot.jpg|Walker boot.jpg|Aircast.jpg|Orthopedic boot.jpg
+T|noveda-osteointegracion-en-amputad|Osseointegration.jpg|Osseointegrated prosthesis.jpg
+T|noveda-implantes-biodegradables-y-|Bioresorbable screw.jpg|Magnesium screw.jpg|Interference screw.jpg
+T|noveda-ingenieria-tisular-de-carti|Tissue engineering.jpg|Scaffold.jpg|Chondrocytes.jpg
+T|noveda-farmacos-para-la-artrosis-e|Chondrocyte.jpg|Hyaline cartilage.jpg
+T|noveda-cirugia-simulada-los-ensayo|Placebo.jpg|Placebo pills.jpg|Sugar pills.jpg
+T|fisiot-electroterapia-ultrasonidos|TENS.jpg|TENS unit.jpg|TENS machine.jpg|Therapeutic ultrasound.jpg|Electrotherapy.jpg
+T|fisiot-ondas-de-choque|Shockwave therapy.jpg|Extracorporeal shockwave therapy.jpg|ESWT.jpg
+T|fisiot-plantillas-y-calzado-terape|Insoles.jpg|Orthotic insoles.jpg|Insole.jpg|Orthotics.jpg|Einlagen.jpg
+T|fisiot-puncion-seca-y-tecnicas-inv|Dry needling.jpg|Acupuncture needles.jpg|Acupuncture.jpg
+T|fisiot-ortesis-ferulas-collarines-|Knee brace.jpg|Knee brace.JPG|Wrist brace.jpg|Back brace.jpg|Orthosis.jpg
+T|fisiot-medicina-fisica-y-rehabilit|Rehabilitation center.jpg|Physical therapy gym.jpg|Rehabilitation gym.jpg
+T|person-abraham-colles|Abraham Colles.jpg|Abraham Colles 2.jpg|Abraham Colles (1773-1843).jpg
+T|person-antonius-mathijsen|Antonius Mathijsen.jpg|Anthonius Mathijsen.jpg|Antonius Mathysen.jpg
+T|person-elizabeth-kenny|Elizabeth Kenny.jpg|Sister Elizabeth Kenny.jpg|Elizabeth Kenny 1950.jpg
+T|person-frank-netter|Frank Netter.jpg|Frank H. Netter.jpg
+T|person-gavriil-ilizarov|Gavriil Ilizarov.jpg|Ilizarov.jpg|Gavriil Abramovich Ilizarov.jpg
+T|person-gerhard-kuntscher|Gerhard Küntscher.jpg|Kuentscher.jpg|Küntscher-Nagel.jpg
+T|person-ignacio-ponseti|Ignacio Ponseti.jpg|Ignacio V. Ponseti.jpg
+T|person-john-charnley|John Charnley.jpg|Sir John Charnley.jpg
+T|person-josep-trueta|Josep Trueta.jpg|Josep Trueta i Raspall.jpg|Trueta.jpg
+T|person-lluis-cervera|Lluís Cervera.jpg|Lluís Cervera i Lloret.jpg
+T|person-mary-mcmillan|Mary McMillan.jpg|Reconstruction aides.jpg
+T|person-masaki-watanabe|Masaki Watanabe.jpg
+T|person-maurice-muller-y-el-grupo-a|Maurice Edmond Müller.jpg|Maurice E. Müller.jpg|Maurice Müller.jpg
+T|person-nicolas-andry|Nicolas Andry.jpg|Nicolas Andry de Boisregard.jpg|Nicolas Andry de Bois-Regard.jpg
+T|person-percivall-pott|Percivall Pott by George Romney.jpg|Percival Pott.jpg|Percivall Pott, by Nathaniel Dance.jpg
+T|person-robert-salter|Robert Salter.jpg|Robert B. Salter.jpg|Robert Bruce Salter.jpg
+T|histor-historia-de-la-protesis-de-|Charnley hip.jpg|Charnley hip prosthesis.jpg|Early hip prosthesis.jpg|Austin Moore prosthesis.jpg
+T|histor-la-traumatologia-de-guerra|Thomas splint.jpg|Field hospital WWI.jpg|Thomas Splint.jpg
+T|histor-historia-de-la-artroscopia|Arthroscope.jpg|Arthroscope history.jpg
+T|farmac-colagenasa-y-otros-farmacos|Collagenase.jpg
+T|farmac-paracetamol|Paracetamol-from-xtal-3D-balls.png|Paracetamol-3D-balls.png|Paracetamol-3D-vdW.png
+T|farmac-antiinflamatorios-no-estero|Ibuprofen-3D-balls.png|Ibuprofen 3D ball.png|Ibuprofen-from-xtal-3D-balls.png
+T|farmac-aine-topicos|Diclofenac-3D-balls.png|Diclofenac 3D ball.png
+T|farmac-metamizol|Metamizole-3D-balls.png|Metamizole sodium 3D ball.png|Metamizole ball-and-stick.png
+T|farmac-relajantes-musculares|Cyclobenzaprine-3D-balls.png|Methocarbamol-3D-balls.png|Cyclobenzaprine 3D.png
+T|farmac-corticoides-sistemicos-e-in|Methylprednisolone-3D-balls.png|Prednisone-3D-balls.png|Dexamethasone-3D-balls.png|Prednisolone-3D-balls.png
+T|farmac-anestesicos-locales|Lidocaine-3D-balls.png|Lidocaine-from-xtal-3D-balls.png|Bupivacaine-3D-balls.png
+T|farmac-condroprotectores|Glucosamine-3D-balls.png|Beta-D-Glucosamine-3D-balls.png|Glucosamine 3D ball.png
+T|farmac-calcio-y-vitamina-d|Cholecalciferol-3D-balls.png|Vitamin D3 3D.png|Cholecalciferol-3d.png
+T|farmac-bisfosfonatos|Alendronic acid-3D-balls.png|Alendronic-acid-3D-balls.png|Zoledronic acid-3D-balls.png|Zoledronic-acid-3D-balls.png|Risedronic acid-3D-balls.png
+T|farmac-heparinas-de-bajo-peso-mole|Heparin-3D-balls.png|Heparin 3D structure.png|Heparin-3D-vdW.png|Fondaparinux-3D-balls.png
+T|farmac-anticoagulantes-orales-dire|Rivaroxaban-3D-balls.png|Apixaban-3D-balls.png|Apixaban ball-and-stick.png|Dabigatran-3D-balls.png
+T|farmac-acido-tranexamico-en-cirugi|Tranexamic acid-3D-balls.png|Tranexamic-acid-3D-balls.png|Tranexamic acid 3D ball.png
+T|farmac-antibioticos-en-las-infecci|Cefazolin-3D-balls.png|Cefazolin ball-and-stick.png|Cloxacillin-3D-balls.png
+T|farmac-profilaxis-antibiotica-en-c|Vancomycin-3D-balls.png|Cefuroxime-3D-balls.png|Cefazolin-3D-vdW.png
+T|farmac-farmacos-osteoformadores-te|Teriparatide.png|PTH 1-34 structure.png|Romosozumab.png
+T|farmac-colagenasa-y-otros-farmacos|Collagenase.png|Clostridium histolyticum.jpg
+S|enferm-metastasis-oseas-vision-ort,enferm-tumores-oseos-benignos|bone metastasis OR osteochondroma OR enchondroma
+S|enferm-metatarsalgia-y-neuroma-de-,enferm-necrosis-avascular-de-la-ca|Morton neuroma OR osteonecrosis femoral head OR avascular necrosis hip
+S|enferm-artrosis-de-cadera,enferm-rizartrosis,enferm-osteoporosis|coxarthrosis OR rhizarthrosis OR osteoporotic bone
+S|enferm-artritis-septica,enferm-infeccion-de-protesis-artic,enferm-pie-plano-del-adulto-y-disf|septic arthritis OR infected prosthesis OR pes planus
+S|column-escoliosis-del-adolescente,column-escoliosis-degenerativa-del,column-sindrome-de-cola-de-caballo|scoliosis radiograph OR degenerative scoliosis OR cauda equina
+# T|clave|archivos exactos de Commons que se comprueban   S|claves|búsqueda combinada
+T|person-hipocrates-y-la-reduccion-d|Hippocrates rubens.jpg|Hippocrates.jpg|Hippocrates bench.jpg
+T|person-ambroise-pare|Ambroise Paré.jpg|Ambroise Pare.jpg|Ambroise Paré 1.jpg|Ambroise Paré by William Holl.jpg
+T|person-nicolas-andry|Nicolas Andry.jpg|Nicolas Andry de Bois-Regard.jpg
+T|histor-la-palabra-ortopedia-nicola|Andry tree.jpg|Orthopaedia tree.jpg|Andry Orthopaedia Baum.jpg|Arbre d'Andry.jpg
+T|person-percivall-pott|Percivall Pott.jpg|Percival Pott.jpg|Percivall Pott by George Romney.jpg
+T|person-antonius-mathijsen|Antonius Mathijsen.jpg|Antonius Mathijsen (1805-1878).jpg
+T|person-hugh-owen-thomas|Hugh Owen Thomas.jpg|Hugh Owen Thomas (1834-1891).jpg
+T|person-robert-jones|Robert Jones (surgeon).jpg|Sir Robert Jones.jpg|Robert Jones surgeon.jpg
+T|person-wilhelm-conrad-rontgen|Wilhelm Conrad Röntgen (1845--1923).jpg|Roentgen2.jpg|Wilhelm Röntgen by Nicola Perscheid 1915.jpg
+T|histor-los-rayos-x-y-la-traumatolo|First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.gif|X-ray by Wilhelm Röntgen of Albert von Kölliker's hand - 18960123-02.jpg|Anna Bertha Ludwig's hand.jpg
+T|person-abraham-colles|Abraham Colles.jpg|Abraham Colles (1773-1843).jpg
+T|person-gerhard-kuntscher|Gerhard Küntscher.jpg
+T|person-josep-trueta|Josep Trueta.jpg|Josep Trueta i Raspall.jpg
+T|person-elizabeth-kenny|Elizabeth Kenny.jpg|Sister Elizabeth Kenny.jpg|Sister Kenny.jpg|Elizabeth Kenny 1950.jpg
+T|person-per-henrik-ling|Per Henrik Ling.jpg|Pehr Henrik Ling.jpg|P H Ling.jpg
+T|person-andreas-vesalio|Vesalius Fabrica portrait.jpg|Andreas Vesalius.jpg|Vesalius portrait.jpg
+T|histor-la-poliomielitis-y-la-ortop|Iron lung ward-Rancho Los Amigos Hospital.gif|Iron lung.jpg|Polio iron lung.jpg
+T|histor-historia-de-la-traumatologi|Edwin Smith Papyrus v2.jpg|Edwin Smith Papyrus.jpg
+T|person-gavriil-ilizarov|Ilizarov apparatus.jpg|Gavriil Ilizarov.jpg|Ilizarov.jpg
+T|person-ignacio-ponseti|Ignacio Ponseti.jpg
+T|person-john-charnley|John Charnley.jpg
+T|person-frank-netter|Frank Netter.jpg|Frank H. Netter.jpg
+T|person-mary-mcmillan|Mary McMillan.jpg
+T|person-masaki-watanabe|Masaki Watanabe.jpg
+T|person-robert-salter|Robert Salter.jpg|Robert B. Salter.jpg
+T|person-lluis-cervera|Lluís Cervera.jpg|Lluis Cervera.jpg
+T|person-maurice-muller-y-el-grupo-a|Maurice Edmond Müller.jpg|Maurice E. Müller.jpg
+T|fisiot-bastones-muletas-andadores-|Crutches.jpg|Walking frame.jpg|Zimmer frame.jpg|Rollator.jpg
+T|pregun-frio-o-calor-para-una-lesio|Ice pack.jpg|Cold pack.jpg|Hot water bottle.jpg
+T|prueba-exploracion-de-la-columna-y|Reflex hammer.jpg|Taylor reflex hammer.jpg|Patellar reflex.jpg
+T|prueba-la-exploracion-del-aparato-|Goniometer.jpg|Goniometro.jpg
+T|pregun-necesito-una-resonancia-par|MRI-Philips.JPG|Modern 3T MRI.JPG|MRI scanner.jpg
+T|prueba-tomografia-computarizada-en|CT scanner.jpg|UPMCEast CTscan.jpg|Siemens Somatom.jpg
+T|infant-pie-zambo|Clubfoot.jpg|Club foot.jpg|Pied bot.jpg
+T|fisiot-vendaje-funcional-y-kinesio|Kinesio tape.jpg|Kinesiotape.jpg|Kinesio taping.jpg
+T|fisiot-ortesis-ferulas-collarines-|Knee brace.jpg|Cervical collar.jpg|Philadelphia collar.jpg
+T|urgenc-primeros-auxilios-ante-una-|Arm sling.jpg|Triangular bandage.jpg|Sling (medicine).jpg
+T|fisiot-yesos-y-ferulas-cuidados-en|Arm cast.jpg|Plaster cast.jpg|Broken arm cast.jpg
+T|tratam-fijacion-externa|External fixator.jpg|External fixation.jpg|Fixateur externe.jpg
+T|fisiot-protesis-de-miembro-tras-un|Prosthetic leg.jpg|Leg prosthesis.jpg|Below knee prosthesis.jpg
+T|prueba-analisis-de-sangre-en-patol|Blood test tubes.jpg|Vacutainer.jpg|BD Vacutainer.jpg
+S|column-hernia-discal-lumbar,column-hipercifosis-y-enfermedad-d,column-infecciones-de-la-columna|(lumbar disc herniation MRI) OR (Scheuermann disease x-ray) OR (spondylodiscitis MRI)
+S|column-mielopatia-cervical-degener,column-sindrome-de-cola-de-caballo,deport-contusiones-musculares-y-mi|(cervical myelopathy MRI) OR (cauda equina anatomy) OR (myositis ossificans x-ray)
+S|deport-lesiones-de-isquiotibiales,deport-pubalgia-y-dolor-inguinal-d,deport-roturas-musculares|(hamstring muscles anatomy) OR (pubic symphysis x-ray) OR (muscle tear ultrasound)
+S|deport-sindrome-compartimental-cro,deport-sindrome-de-estres-tibial-m,enferm-artritis-septica|(leg compartments cross section) OR (medial tibial stress syndrome) OR (septic arthritis x-ray)
+S|enferm-artrosis-de-cadera,enferm-artrosis-de-hombro,enferm-artrosis-de-rodilla|(hip osteoarthritis x-ray) OR (shoulder osteoarthritis x-ray) OR (knee osteoarthritis x-ray)
+S|enferm-artrosis-vision-general,enferm-atrapamiento-del-nervio-cub,enferm-bursitis-de-la-rodilla-y-pa|(osteoarthritis femoral head specimen) OR (ulnar nerve elbow anatomy) OR (prepatellar bursitis)
+S|enferm-bursitis-de-olecranon,enferm-choque-femoroacetabular-y-l,enferm-dedo-en-resorte|(olecranon bursitis) OR (femoroacetabular impingement cam x-ray) OR (trigger finger)
+S|enferm-dedos-en-garra-y-en-martill,enferm-displasia-de-cadera-en-el-a,enferm-dolor-femororrotuliano|(hammer toe) OR (hip dysplasia adult x-ray) OR (patellofemoral joint x-ray skyline)
+S|enferm-enfermedad-de-dupuytren,enferm-enfermedad-de-kienbock,enferm-enfermedad-osea-de-paget|(Dupuytren contracture) OR (Kienbock disease x-ray) OR (Paget disease bone x-ray)
+S|enferm-epicondilitis,enferm-epitrocleitis,enferm-fascitis-plantar|(lateral epicondylitis) OR (medial epicondylitis) OR (plantar fascia anatomy)
+S|enferm-fibromialgia-y-dolor-muscul,enferm-ganglion,enferm-hallux-rigidus|(fibromyalgia tender points) OR (ganglion cyst wrist) OR (hallux rigidus x-ray)
+S|enferm-hallux-valgus,enferm-hipermovilidad-articular,enferm-hombro-congelado|(hallux valgus x-ray) OR (joint hypermobility) OR (adhesive capsulitis shoulder)
+S|enferm-inestabilidad-cronica-de-to,enferm-inestabilidad-del-hombro,enferm-infeccion-de-protesis-artic|(ankle lateral ligaments anatomy) OR (Hill-Sachs lesion) OR (infected knee prosthesis x-ray)
+S|enferm-metastasis-oseas-vision-ort,enferm-metatarsalgia-y-neuroma-de-,enferm-necrosis-avascular-de-la-ca|(bone metastasis x-ray) OR (Morton neuroma) OR (avascular necrosis femoral head x-ray)
+S|enferm-osteocondritis-disecante,enferm-osteomielitis,enferm-osteoporosis|(osteochondritis dissecans knee x-ray) OR (osteomyelitis x-ray) OR (osteoporosis bone electron micrograph)
+S|enferm-pie-cavo,enferm-pie-diabetico-vision-ortope,enferm-pie-plano-del-adulto-y-disf|(pes cavus) OR (Charcot foot x-ray) OR (flat foot adult)
+S|enferm-quiste-de-baker,enferm-rizartrosis,enferm-sarcomas-oseos-y-de-partes-|(Baker cyst MRI) OR (thumb basal joint arthritis x-ray) OR (osteosarcoma x-ray)
+S|enferm-sindrome-de-dolor-regional-,enferm-sindrome-de-la-cintilla-ili,enferm-sindrome-del-tunel-carpiano|(complex regional pain syndrome) OR (iliotibial band anatomy) OR (carpal tunnel anatomy)
+S|enferm-sindrome-doloroso-del-troca,enferm-tendinitis-calcificante-del,enferm-tendinopatia-aquilea|(greater trochanter anatomy) OR (calcific tendinitis shoulder x-ray) OR (Achilles tendinopathy ultrasound)
+S|enferm-tendinopatia-del-manguito-r,enferm-tendinopatia-rotuliana,enferm-tenosinovitis-de-de-quervai|(rotator cuff anatomy) OR (patellar tendinopathy) OR (De Quervain tenosynovitis)
+S|enferm-tumores-oseos-benignos,farmac-acido-tranexamico-en-cirugi,farmac-aine-topicos|(osteochondroma x-ray) OR (tranexamic acid ampoule) OR (diclofenac gel)
+S|farmac-anestesicos-locales,farmac-antibioticos-en-las-infecci,farmac-anticoagulantes-orales-dire|(lidocaine ampoule) OR (cefazolin vial) OR (rivaroxaban tablets)
+S|farmac-antiinflamatorios-no-estero,farmac-bisfosfonatos,farmac-calcio-y-vitamina-d|(ibuprofen tablets) OR (alendronate tablets) OR (calcium carbonate tablets)
+S|farmac-colagenasa-y-otros-farmacos,farmac-condroprotectores,farmac-corticoides-sistemicos-e-in|(Clostridium histolyticum collagenase) OR (glucosamine capsules) OR (methylprednisolone vial)
+S|farmac-denosumab,farmac-farmacos-osteoformadores-te,farmac-farmacos-para-el-dolor-neur|(denosumab) OR (teriparatide pen) OR (gabapentin capsules)
+S|farmac-heparinas-de-bajo-peso-mole,farmac-metamizol,farmac-opioides-en-el-dolor-muscul|(enoxaparin syringe) OR (metamizole tablets) OR (tramadol capsules)
+S|farmac-paracetamol,farmac-profilaxis-antibiotica-en-c,farmac-relajantes-musculares|(paracetamol tablets) OR (operating room surgical instruments sterile) OR (cyclobenzaprine tablets)
+S|fisiot-adaptaciones-del-hogar-y-pr,fisiot-electroterapia-ultrasonidos,fisiot-medicina-fisica-y-rehabilit|(grab bar bathroom) OR (TENS unit electrodes) OR (rehabilitation gym hospital)
+S|fisiot-ondas-de-choque,fisiot-plantillas-y-calzado-terape,fisiot-protesis-de-miembro-tras-un|(extracorporeal shock wave therapy) OR (orthotic insoles) OR (prosthetic leg)
+S|fisiot-puncion-seca-y-tecnicas-inv,fisiot-rehabilitacion-tras-una-amp,fisiot-terapia-ocupacional|(dry needling) OR (amputee rehabilitation) OR (occupational therapy)
+S|fisiot-yesos-y-ferulas-cuidados-en,guias-guias-de-la-artrosis-de-rodi,guias-guias-de-la-displasia-de-cad|(arm cast) OR (knee osteoarthritis bilateral x-ray standing) OR (Pavlik harness)
+S|guias-guias-de-la-fractura-de-cade,guias-guias-de-la-infeccion-de-pro,guias-guias-de-la-lumbalgia-y-la-c|(femoral neck fracture x-ray) OR (hip prosthesis loosening x-ray) OR (lumbar spine x-ray lateral)
+S|guias-guias-de-la-osteoporosis-y-l,guias-guias-de-la-tromboprofilaxis,guias-guias-de-las-fracturas-abier|(DXA scanner) OR (compression stockings) OR (trauma bay emergency department)
+S|guias-guias-del-hombro-doloroso,guias-intervenciones-de-poco-valor,guias-registros-de-artroplastias|(shoulder x-ray normal) OR (knee arthroscopy) OR (hip prosthesis components)
+S|guias-sociedades-cientificas-de-tr,histor-historia-de-la-artroscopia,histor-historia-de-la-fisioterapia|(medical congress audience) OR (arthroscope) OR (Swedish gymnastics Ling)
+S|histor-historia-de-la-protesis-de-,histor-historia-del-yeso-y-la-inmo,histor-la-palabra-ortopedia-nicola|(Charnley hip prosthesis) OR (plaster of Paris bandage) OR (Andry crooked tree)
+S|histor-la-poliomielitis-y-la-ortop,histor-la-traumatologia-de-guerra,histor-los-rayos-x-y-la-traumatolo|(iron lung) OR (Thomas splint World War) OR (early x-ray machine)
+S|infant-displasia-del-desarrollo-de,infant-enfermedad-de-osgood-schlat,infant-enfermedad-de-perthes|(developmental dysplasia hip x-ray) OR (Osgood-Schlatter x-ray) OR (Perthes disease x-ray)
+S|infant-epifisiolisis-femoral-proxi,infant-fractura-supracondilea-de-h,infant-fracturas-en-los-ninos-y-le|(slipped capital femoral epiphysis x-ray) OR (supracondylar humerus fracture x-ray) OR (Salter-Harris fracture)
+S|infant-maltrato-infantil-fracturas,infant-marcha-de-puntillas-y-march,infant-osteogenesis-imperfecta-y-d|(metaphyseal corner fracture) OR (toe walking child) OR (osteogenesis imperfecta x-ray)
+S|infant-osteomielitis-y-artritis-se,infant-paralisis-cerebral-vision-o,infant-pie-plano-infantil|(osteomyelitis child x-ray) OR (cerebral palsy child walker) OR (flat feet child)
+S|infant-pie-zambo,infant-piernas-arqueadas-y-rodilla,infant-pronacion-dolorosa|(clubfoot) OR (genu varum child) OR (radial head subluxation)
+S|infant-sinovitis-transitoria-de-ca,infant-torticolis-muscular-congeni,lesion-dedo-en-martillo|(hip effusion ultrasound child) OR (congenital muscular torticollis) OR (mallet finger)
+S|lesion-esguince-cervical-y-latigaz,lesion-esguince-de-tobillo,lesion-esguince-del-pulgar|(whiplash injury) OR (ankle sprain) OR (skier's thumb)
+S|lesion-fractura-de-cadera-en-la-pe,lesion-fractura-de-calcaneo,lesion-fractura-de-clavicula|(hip fracture x-ray elderly) OR (calcaneus fracture x-ray) OR (clavicle fracture x-ray)
+S|lesion-fractura-de-escafoides,lesion-fractura-de-la-cabeza-del-r,lesion-fractura-de-la-diafisis-del|(scaphoid fracture x-ray) OR (radial head fracture x-ray) OR (intramedullary nail x-ray)
+S|lesion-fractura-de-la-extremidad-d,lesion-fractura-de-rotula-y-rotura,lesion-fractura-del-humero-proxima|(distal radius fracture x-ray) OR (patella fracture x-ray) OR (proximal humerus fracture x-ray)
+S|lesion-fracturas-abiertas,lesion-fracturas-de-la-meseta-tibi,lesion-fracturas-de-los-metatarsia|(external fixator tibia x-ray) OR (tibial plateau fracture x-ray) OR (metatarsal fracture x-ray)
+S|lesion-fracturas-de-metacarpianos-,lesion-fracturas-de-pelvis-y-aceta,lesion-fracturas-de-tibia-y-perone|(boxer's fracture x-ray) OR (pelvic fracture x-ray) OR (tibia fibula fracture x-ray)
+S|lesion-fracturas-de-tobillo,lesion-fracturas-del-antebrazo,lesion-fracturas-del-codo-en-el-ad|(ankle fracture x-ray) OR (forearm fracture x-ray) OR (olecranon fracture x-ray)
+S|lesion-fracturas-periprotesicas,lesion-fracturas-por-estres,lesion-fracturas-por-fragilidad|(periprosthetic fracture x-ray) OR (stress fracture metatarsal x-ray) OR (osteoporotic hip fracture)
+S|lesion-fracturas-tipos-clasificaci,lesion-fracturas-vertebrales,lesion-lesion-medular-traumatica|(fracture types illustration) OR (burst fracture vertebra CT) OR (spinal cord injury MRI)
+S|lesion-lesiones-de-los-ligamentos-,lesion-lesiones-de-los-tendones-de,lesion-lesiones-del-ligamento-cruz|(ligament sprain illustration) OR (flexor tendons hand anatomy) OR (posterior cruciate ligament)
+S|lesion-luxacion-acromioclavicular,lesion-luxacion-de-cadera,lesion-luxacion-de-codo|(acromioclavicular dislocation x-ray) OR (hip dislocation x-ray) OR (elbow dislocation x-ray)
+S|lesion-luxacion-de-hombro,lesion-luxacion-de-rotula,lesion-retraso-de-consolidacion-y-|(shoulder dislocation x-ray) OR (patellar dislocation) OR (nonunion x-ray)
+S|lesion-rotura-de-menisco,lesion-rotura-del-ligamento-cruzad,lesion-rotura-del-manguito-rotador|(meniscus tear MRI) OR (anterior cruciate ligament tear MRI) OR (rotator cuff tear MRI)
+S|lesion-rotura-del-tendon-de-aquile,lesion-rotura-del-tendon-del-bicep,noveda-cirugia-robotica-en-protesi|(Achilles tendon rupture) OR (biceps tendon rupture Popeye) OR (Mako robotic arm)
+S|noveda-cirugia-simulada-los-ensayo,noveda-farmacos-para-la-artrosis-e,noveda-implantes-biodegradables-y-|(placebo pills) OR (chondrocytes histology) OR (bioresorbable screw)
+S|noveda-impresion-3d-e-implantes-a-,noveda-ingenieria-tisular-de-carti,noveda-inteligencia-artificial-en-|(3D printed titanium implant) OR (tissue engineering scaffold) OR (radiology workstation)
+S|noveda-nuevos-tratamientos-de-la-r,noveda-osteointegracion-en-amputad,pregun-cuanto-dura-una-protesis-de|(walking boot) OR (osseointegrated prosthesis) OR (total knee replacement x-ray)
+S|pregun-cuanto-tarda-en-soldar-un-h,pregun-las-infiltraciones-danan-la,pregun-pasar-los-arcos-del-aeropue|(healed fracture callus tibia) OR (knee injection) OR (airport security checkpoint)
+S|prueba-analisis-de-la-marcha-y-est,prueba-analisis-de-sangre-en-patol,prueba-artrocentesis-y-analisis-de|(gait analysis) OR (blood test tubes) OR (synovial fluid)
+S|prueba-biopsia-osea-y-de-partes-bl,prueba-densitometria-osea-y-frax,prueba-ecografia-musculoesqueletic|(bone biopsy needle) OR (dual-energy X-ray absorptiometry) OR (musculoskeletal ultrasound)
+S|prueba-electromiograma-y-estudios-,prueba-exploracion-de-la-cadera-y-,prueba-exploracion-de-la-mano-y-la|(electromyography) OR (hip examination) OR (Phalen test)
+S|prueba-exploracion-de-la-rodilla-m,prueba-exploracion-del-hombro-mani,prueba-gammagrafia-osea-y-pet|(Lachman test) OR (shoulder examination) OR (bone scan)
+S|prueba-hallazgos-de-imagen-que-no-,prueba-radiografia-simple-en-traum,prueba-reglas-de-ottawa-y-decision|(lumbar MRI disc bulge) OR (x-ray machine hospital) OR (Ottawa ankle rules)
+S|prueba-resonancia-magnetica-del-ap,sintom-articulacion-hinchada,sintom-chasquidos-y-crujidos-artic|(knee MRI sagittal) OR (knee effusion) OR (knee joint anatomy)
+S|sintom-deformidades-de-la-columna-,sintom-dolor-de-cadera-e-ingle,sintom-dolor-de-codo|(Adams forward bend test) OR (hip joint anatomy) OR (elbow joint anatomy)
+S|sintom-dolor-de-cuello,sintom-dolor-de-hombro,sintom-dolor-de-huesos|(cervical vertebrae illustration) OR (shoulder joint anatomy) OR (bone pain)
+S|sintom-dolor-de-muneca-y-mano,sintom-dolor-de-rodilla,sintom-dolor-de-tobillo|(wrist x-ray normal) OR (knee x-ray normal) OR (ankle x-ray)
+S|sintom-dolor-en-el-talon,sintom-dolor-en-la-planta-y-los-de,sintom-dolor-que-baja-por-la-piern|(heel spur x-ray) OR (foot x-ray normal) OR (lumbar radiculopathy dermatomes)
+S|sintom-hormigueo-y-adormecimiento-,sintom-perdida-de-fuerza-en-un-bra,sintom-rigidez-articular|(median nerve hand) OR (grip strength dynamometer) OR (stiff hands rheumatoid)
+S|sintom-rodilla-que-falla-o-se-bloq,tratam-anestesia-en-cirugia-ortope,tratam-artroscopia|(bucket handle meniscus tear) OR (spinal anaesthesia) OR (knee arthroscopy)
+S|tratam-celulas-madre-y-terapias-bi,tratam-cirugia-de-la-columna-desco,tratam-cirugia-de-la-mano-tunel-ca|(mesenchymal stem cells) OR (laminectomy) OR (carpal tunnel release)
+S|tratam-cirugia-del-menisco-sutura-,tratam-cirugia-del-pie-hallux-valg,tratam-cirugia-minimamente-invasiv|(meniscus repair) OR (bunion surgery x-ray) OR (minimally invasive surgery)
+S|tratam-complicaciones-de-la-cirugi,tratam-fijacion-externa,tratam-infiltraciones-con-acido-hi|(heterotopic ossification hip x-ray) OR (external fixator) OR (hyaluronic acid injection knee)
+S|tratam-infiltraciones-con-corticoi,tratam-injertos-oseos-y-sustitutos,tratam-inmovilizacion-yesos-ferula|(corticosteroid injection) OR (bone graft) OR (fiberglass cast)
+S|tratam-ortogeriatria-el-anciano-co,tratam-osteosintesis-placas-clavos,tratam-osteotomias|(elderly patient hospital) OR (osteosynthesis plate screws) OR (high tibial osteotomy x-ray)
+S|tratam-plasma-rico-en-plaquetas,tratam-prevencion-de-la-trombosis-,tratam-protesis-de-cadera|(platelet-rich plasma) OR (deep vein thrombosis ultrasound) OR (hip replacement x-ray)
+S|tratam-protesis-de-hombro,tratam-protesis-de-rodilla,tratam-protesis-de-tobillo-codo-y-|(shoulder replacement x-ray) OR (knee replacement implant) OR (ankle replacement x-ray)
+S|tratam-radiofrecuencia-y-bloqueos-,tratam-recambio-de-protesis,tratam-reconstruccion-del-ligament|(radiofrequency ablation spine) OR (revision hip arthroplasty x-ray) OR (ACL reconstruction x-ray)
+S|tratam-recuperacion-intensificada-,tratam-reduccion-cerrada-de-fractu,tratam-reparacion-del-cartilago-ar|(early mobilization after surgery) OR (Kocher method shoulder reduction) OR (cartilage defect knee arthroscopy)
+S|tratam-reparacion-del-manguito-rot,tratam-reposo-relativo-frio-calor-,tratam-vertebroplastia-y-cifoplast|(rotator cuff repair) OR (cold pack injury) OR (vertebroplasty)
+S|urgenc-amputacion-traumatica-de-un,urgenc-articulacion-roja-caliente-,urgenc-cuando-un-yeso-aprieta-dema|(replantation finger) OR (gout x-ray) OR (arm cast fingers)
+S|urgenc-dolor-de-espalda-con-senale,urgenc-embolia-grasa,urgenc-fractura-abierta-que-hacer|(lumbar spine MRI) OR (fat embolism) OR (sterile dressing)
+S|urgenc-lesion-vascular-o-nerviosa-,urgenc-mordeduras-y-heridas-de-la-,urgenc-politraumatizado-la-primera|(arteriogram leg) OR (hand wound dressing) OR (ambulance paramedics)
+S|urgenc-sindrome-compartimental-agu,urgenc-sospecha-de-lesion-de-la-co,urgenc-trombosis-venosa-y-embolia-|(compartment syndrome) OR (spinal board immobilization) OR (deep vein thrombosis)
+S|person-percivall-pott,person-abraham-colles,person-antonius-mathijsen|(Percivall Pott portrait) OR (Abraham Colles) OR (Antonius Mathijsen)
+S|person-nicolas-andry,histor-la-palabra-ortopedia-nicola,histor-historia-del-yeso-y-la-inmo|(Nicolas Andry) OR (Andry Orthopédie arbre) OR (plaster of Paris bandage)
+S|person-gerhard-kuntscher,person-josep-trueta,person-elizabeth-kenny|(Küntscher) OR (Josep Trueta) OR (Elizabeth Kenny nurse)
+S|person-gavriil-ilizarov,person-ignacio-ponseti,person-john-charnley|(Ilizarov) OR (Ponseti) OR (Charnley arthroplasty)
+S|person-maurice-muller-y-el-grupo-a,person-masaki-watanabe,person-robert-salter|(Maurice Müller surgeon) OR (Watanabe arthroscope) OR (Robert Salter)
+S|person-mary-mcmillan,person-frank-netter,person-lluis-cervera|(reconstruction aides 1918) OR (Frank Netter) OR (Lluís Cervera)
+S|histor-la-poliomielitis-y-la-ortop,histor-los-rayos-x-y-la-traumatolo,histor-la-traumatologia-de-guerra|(iron lung) OR (Röntgen hand Bertha) OR (Thomas splint war)
+S|histor-historia-de-la-artroscopia,histor-historia-de-la-fisioterapia,histor-historia-de-la-protesis-de-|(arthroscope history) OR (medical gymnastics Ling) OR (Charnley hip prosthesis)

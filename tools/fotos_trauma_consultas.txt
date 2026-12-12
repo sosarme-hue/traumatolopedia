@@ -1,0 +1,371 @@
+# Consultas por clave de imagen de Traumatolopedia (CATALOGO.txt, última columna).
+# clave|consulta Commons|consulta Commons ...   (C: = Commons; U: = Unsplash)
+anatom-anatomia-de-la-mano|C:hand bones x-ray normal|C:human hand skeleton
+anatom-biomecanica-cargas-palancas|C:Borelli De motu animalium|C:lever biomechanics forearm
+anatom-como-se-cura-una-fractura-l|C:fracture callus x-ray healing|C:bone healing callus radiograph
+anatom-cuidar-los-huesos-calcio-vi|U:milk cheese dairy|U:woman walking outdoors
+anatom-el-aparato-locomotor-huesos|C:human skeleton front view|C:skeleton anatomical model
+anatom-el-cartilago-articular-y-la|C:hyaline cartilage histology|C:articular cartilage femoral head
+anatom-el-hueso-estructura-crecimi|C:trabecular bone structure|C:cancellous bone cross section femur
+anatom-ergonomia-en-el-trabajo-y-e|U:ergonomic desk setup|U:standing desk office
+anatom-la-marcha-humana-y-el-equil|C:Muybridge man walking|C:Muybridge Animal locomotion walking
+anatom-mochilas-pantallas-y-postur|U:children school backpacks|U:teenager smartphone sofa
+anatom-musculos-tendones-y-ligamen|C:Vesalius muscle man Fabrica|C:skeletal muscle tendon anatomy illustration
+anatom-prevenir-caidas-en-las-pers|U:elderly couple walking park|U:senior woman walking cane
+anatom-traumatologia-fisioterapia-|U:doctor patient consultation|U:medical team hospital
+column-cervicalgia|U:neck pain office|U:woman neck pain
+column-ciatica-y-radiculopatia-lum|C:sciatic nerve illustration|C:Gray sciatic nerve
+column-coxigodinia|C:coccyx x-ray|C:coccyx sacrum lateral radiograph
+column-degeneracion-discal-y-artro|C:degenerative disc disease MRI|C:lumbar spondylosis x-ray osteophytes
+column-dolor-de-la-articulacion-sa|C:sacroiliac joint x-ray|C:sacroiliac joint anatomy
+column-dolor-lumbar-persistente-tr|C:lumbar fusion x-ray pedicle screws|C:spinal fusion radiograph
+column-escoliosis-del-adolescente|C:scoliosis x-ray adolescent|C:idiopathic scoliosis radiograph
+column-escoliosis-degenerativa-del|C:degenerative scoliosis adult x-ray|C:lumbar scoliosis elderly radiograph
+column-espondilolisis-y-espondilol|C:spondylolisthesis x-ray|C:spondylolisthesis L5 S1
+column-estenosis-de-canal-lumbar|C:lumbar spinal stenosis MRI|C:spinal stenosis MRI axial
+column-fracturas-vertebrales-osteo|C:osteoporotic vertebral compression fracture|C:vertebral compression fracture x-ray
+column-hernia-discal-cervical-y-ra|C:cervical disc herniation MRI|C:cervical disc prolapse MRI
+column-hernia-discal-lumbar|C:lumbar disc herniation MRI|C:herniated disc L5 S1 MRI
+column-hipercifosis-y-enfermedad-d|C:Scheuermann disease x-ray|C:kyphosis radiograph thoracic
+column-infecciones-de-la-columna|C:spondylodiscitis MRI|C:discitis MRI
+column-lumbalgia-inespecifica|U:lower back pain|U:man back pain
+column-mielopatia-cervical-degener|C:cervical myelopathy MRI|C:cervical spinal cord compression MRI
+column-sindrome-de-cola-de-caballo|C:cauda equina anatomy|C:cauda equina MRI
+deport-conmocion-cerebral-en-el-de|U:american football helmets|U:rugby tackle
+deport-contusiones-musculares-y-mi|C:myositis ossificans x-ray|C:myositis ossificans
+deport-el-deportista-veterano-y-la|U:senior man cycling|U:older runner
+deport-la-deportista-lesiones-tria|U:female athlete track running|U:woman athlete training
+deport-lesiones-de-isquiotibiales|C:hamstring muscles anatomy|C:hamstring injury MRI
+deport-lesiones-del-corredor|U:runner road running|U:marathon runners
+deport-lesiones-del-esqui-y-los-de|U:skiing slope|U:mountain hiking trail
+deport-lesiones-del-futbol|U:football soccer match|U:soccer players tackle
+deport-lesiones-del-tenis-y-el-pad|U:padel court|U:tennis player serve
+deport-lesiones-deportivas-vision-|U:athletes warm up stretching|U:sports training team
+deport-pubalgia-y-dolor-inguinal-d|C:pubic symphysis x-ray|C:osteitis pubis
+deport-roturas-musculares|C:muscle tear ultrasound|C:gastrocnemius tear MRI
+deport-sindrome-compartimental-cro|C:leg compartments cross section|C:compartments of the leg anatomy
+deport-sindrome-de-estres-tibial-m|C:medial tibial stress syndrome|C:tibia stress reaction MRI
+deport-vuelta-al-deporte-tras-una-|U:athlete knee brace training|U:sports physiotherapy rehab gym
+enferm-artritis-septica|C:septic arthritis x-ray|C:septic arthritis knee aspiration pus
+enferm-artrosis-de-cadera|C:hip osteoarthritis x-ray|C:osteoarthritis hip radiograph
+enferm-artrosis-de-hombro|C:shoulder osteoarthritis x-ray|C:glenohumeral osteoarthritis
+enferm-artrosis-de-rodilla|C:knee osteoarthritis x-ray|C:gonarthrosis radiograph
+enferm-artrosis-vision-general|C:osteoarthritis femoral head specimen|C:osteoarthritis hands Heberden nodes
+enferm-atrapamiento-del-nervio-cub|C:ulnar nerve elbow anatomy|C:cubital tunnel ulnar nerve
+enferm-bursitis-de-la-rodilla-y-pa|C:prepatellar bursitis|C:pes anserinus anatomy
+enferm-bursitis-de-olecranon|C:olecranon bursitis|C:olecranon bursitis elbow
+enferm-choque-femoroacetabular-y-l|C:femoroacetabular impingement cam x-ray|C:cam lesion hip radiograph
+enferm-dedo-en-resorte|C:trigger finger|C:trigger finger flexor tendon sheath
+enferm-dedos-en-garra-y-en-martill|C:hammer toe|C:claw toes foot
+enferm-displasia-de-cadera-en-el-a|C:hip dysplasia adult x-ray|C:acetabular dysplasia radiograph
+enferm-dolor-femororrotuliano|C:patellofemoral joint x-ray skyline|C:patella sunrise view
+enferm-enfermedad-de-dupuytren|C:Dupuytren contracture|C:Dupuytren's disease hand
+enferm-enfermedad-de-kienbock|C:Kienbock disease x-ray|C:lunate avascular necrosis
+enferm-enfermedad-osea-de-paget|C:Paget disease bone x-ray|C:Paget's disease of bone radiograph
+enferm-epicondilitis|C:lateral epicondylitis|C:tennis elbow anatomy
+enferm-epitrocleitis|C:medial epicondylitis|C:golfer's elbow
+enferm-fascitis-plantar|C:plantar fascia anatomy|C:plantar fasciitis
+enferm-fibromialgia-y-dolor-muscul|C:fibromyalgia tender points|U:tired woman sofa pain
+enferm-ganglion|C:ganglion cyst wrist|C:ganglion cyst hand
+enferm-hallux-rigidus|C:hallux rigidus x-ray|C:hallux rigidus
+enferm-hallux-valgus|C:hallux valgus x-ray|C:hallux valgus bunion foot
+enferm-hipermovilidad-articular|C:joint hypermobility|C:hypermobility thumb
+enferm-hombro-congelado|C:adhesive capsulitis shoulder|C:frozen shoulder arthrogram
+enferm-inestabilidad-cronica-de-to|C:ankle lateral ligaments anatomy|C:anterior talofibular ligament
+enferm-inestabilidad-del-hombro|C:Hill-Sachs lesion|C:Bankart lesion
+enferm-infeccion-de-protesis-artic|C:infected knee prosthesis x-ray|C:prosthetic joint infection radiograph
+enferm-metastasis-oseas-vision-ort|C:bone metastasis x-ray|C:lytic bone metastasis femur
+enferm-metatarsalgia-y-neuroma-de-|C:Morton neuroma|C:Morton's neuroma MRI
+enferm-necrosis-avascular-de-la-ca|C:avascular necrosis femoral head x-ray|C:osteonecrosis femoral head MRI
+enferm-osteocondritis-disecante|C:osteochondritis dissecans knee x-ray|C:osteochondritis dissecans
+enferm-osteomielitis|C:osteomyelitis x-ray|C:chronic osteomyelitis radiograph
+enferm-osteoporosis|C:osteoporosis bone electron micrograph|C:osteoporotic bone normal bone comparison
+enferm-pie-cavo|C:pes cavus|C:pes cavus foot x-ray
+enferm-pie-diabetico-vision-ortope|C:Charcot foot x-ray|C:Charcot neuroarthropathy foot
+enferm-pie-plano-del-adulto-y-disf|C:flat foot adult|C:pes planus x-ray
+enferm-quiste-de-baker|C:Baker cyst MRI|C:Baker's cyst ultrasound
+enferm-rizartrosis|C:thumb basal joint arthritis x-ray|C:trapeziometacarpal osteoarthritis
+enferm-sarcomas-oseos-y-de-partes-|C:osteosarcoma x-ray|C:osteosarcoma radiograph femur
+enferm-sindrome-de-dolor-regional-|C:complex regional pain syndrome|C:Sudeck atrophy x-ray
+enferm-sindrome-de-la-cintilla-ili|C:iliotibial band anatomy|C:iliotibial tract
+enferm-sindrome-del-tunel-carpiano|C:carpal tunnel anatomy|C:carpal tunnel median nerve
+enferm-sindrome-doloroso-del-troca|C:greater trochanter anatomy|C:trochanteric bursitis
+enferm-tendinitis-calcificante-del|C:calcific tendinitis shoulder x-ray|C:calcific tendinitis supraspinatus
+enferm-tendinopatia-aquilea|C:Achilles tendinopathy ultrasound|C:Achilles tendon anatomy
+enferm-tendinopatia-del-manguito-r|C:rotator cuff anatomy|C:subacromial impingement
+enferm-tendinopatia-rotuliana|C:patellar tendinopathy|C:patellar tendon MRI
+enferm-tenosinovitis-de-de-quervai|C:De Quervain tenosynovitis|C:Finkelstein test
+enferm-tumores-oseos-benignos|C:osteochondroma x-ray|C:enchondroma x-ray
+farmac-acido-tranexamico-en-cirugi|C:tranexamic acid ampoule|C:tranexamic acid
+farmac-aine-topicos|C:diclofenac gel|C:topical gel tube
+farmac-anestesicos-locales|C:lidocaine ampoule|C:lidocaine vial
+farmac-antibioticos-en-las-infecci|C:cefazolin vial|C:antibiotic vials
+farmac-anticoagulantes-orales-dire|C:rivaroxaban tablets|C:apixaban tablets
+farmac-antiinflamatorios-no-estero|C:ibuprofen tablets|C:naproxen tablets
+farmac-bisfosfonatos|C:alendronate tablets|C:zoledronic acid
+farmac-calcio-y-vitamina-d|C:calcium carbonate tablets|C:vitamin D capsules
+farmac-colagenasa-y-otros-farmacos|C:Clostridium histolyticum collagenase|C:collagenase
+farmac-condroprotectores|C:glucosamine capsules|C:glucosamine chondroitin
+farmac-corticoides-sistemicos-e-in|C:methylprednisolone vial|C:prednisone tablets
+farmac-denosumab|C:denosumab|C:RANKL denosumab structure
+farmac-farmacos-osteoformadores-te|C:teriparatide pen|C:parathyroid hormone structure
+farmac-farmacos-para-el-dolor-neur|C:gabapentin capsules|C:pregabalin capsules
+farmac-heparinas-de-bajo-peso-mole|C:enoxaparin syringe|C:low molecular weight heparin prefilled syringe
+farmac-metamizol|C:metamizole tablets|C:metamizole
+farmac-opioides-en-el-dolor-muscul|C:tramadol capsules|C:opioid tablets
+farmac-paracetamol|C:paracetamol tablets|C:acetaminophen tablets
+farmac-profilaxis-antibiotica-en-c|C:operating room surgical instruments sterile|C:cefazolin
+farmac-relajantes-musculares|C:cyclobenzaprine tablets|C:methocarbamol tablets
+fisiot-adaptaciones-del-hogar-y-pr|C:grab bar bathroom|U:bathroom grab bar
+fisiot-bastones-muletas-andadores-|C:crutches|C:walking frame zimmer
+fisiot-educacion-en-dolor-y-movimi|U:physiotherapist talking patient|U:physical therapist consultation
+fisiot-ejercicio-para-el-dolor-de-|U:neck stretch exercise|U:woman neck stretching
+fisiot-ejercicio-para-la-artrosis-|U:seniors exercise class|U:older adults exercising
+fisiot-ejercicio-para-la-lumbalgia|U:back stretching exercise mat|U:pilates exercise
+fisiot-ejercicio-terapeutico|U:resistance band exercise|U:physical therapy exercise
+fisiot-electroterapia-ultrasonidos|C:TENS unit electrodes|C:therapeutic ultrasound physiotherapy
+fisiot-fortalecimiento-y-entrenami|U:dumbbell strength training|U:squat training gym
+fisiot-hidroterapia-y-ejercicio-en|U:aqua aerobics pool|U:swimming pool exercise
+fisiot-medicina-fisica-y-rehabilit|C:rehabilitation gym hospital|C:physical medicine rehabilitation department
+fisiot-ondas-de-choque|C:extracorporeal shock wave therapy|C:shockwave therapy device
+fisiot-ortesis-ferulas-collarines-|C:knee brace orthosis|C:cervical collar
+fisiot-plantillas-y-calzado-terape|C:orthotic insoles|C:shoe insoles orthopedic
+fisiot-protesis-de-miembro-tras-un|C:prosthetic leg|C:below knee prosthesis
+fisiot-puncion-seca-y-tecnicas-inv|C:dry needling|C:acupuncture needles
+fisiot-que-es-la-fisioterapia-y-cu|U:physiotherapy session|U:physiotherapist knee
+fisiot-rehabilitacion-de-las-tendi|U:calf raise exercise|U:eccentric exercise
+fisiot-rehabilitacion-del-esguince|U:balance board exercise|U:ankle balance training
+fisiot-rehabilitacion-del-hombro-t|U:shoulder physiotherapy|U:shoulder rehabilitation exercise
+fisiot-rehabilitacion-en-casa-y-te|U:home workout video call laptop|U:exercise at home laptop
+fisiot-rehabilitacion-tras-la-reco|U:knee rehabilitation exercise|U:knee physiotherapy
+fisiot-rehabilitacion-tras-una-amp|C:amputee rehabilitation|C:amputee physical therapy prosthesis
+fisiot-rehabilitacion-tras-una-fra|U:walker elderly rehabilitation|U:physiotherapy elderly walking
+fisiot-rehabilitacion-tras-una-pro|U:physiotherapy leg exercise|U:physical therapist leg
+fisiot-terapia-manual-movilizacion|U:manual therapy physiotherapist|U:massage therapist back
+fisiot-terapia-ocupacional|C:occupational therapy|C:occupational therapist hand therapy
+fisiot-vendaje-funcional-y-kinesio|C:kinesio tape|C:kinesiology tape knee
+fisiot-yesos-y-ferulas-cuidados-en|C:arm cast|C:plaster cast leg
+guias-guias-de-la-artrosis-de-rodi|C:knee osteoarthritis bilateral x-ray standing|C:arthritic knee x-ray varus
+guias-guias-de-la-displasia-de-cad|C:Pavlik harness|C:hip ultrasound infant Graf
+guias-guias-de-la-fractura-de-cade|C:femoral neck fracture x-ray|C:intertrochanteric fracture x-ray
+guias-guias-de-la-infeccion-de-pro|C:hip prosthesis loosening x-ray|C:revision hip arthroplasty cement spacer
+guias-guias-de-la-lumbalgia-y-la-c|C:lumbar spine x-ray lateral|C:lumbar spine MRI sagittal normal
+guias-guias-de-la-osteoporosis-y-l|C:DXA scanner|C:bone densitometry
+guias-guias-de-la-tromboprofilaxis|C:compression stockings|C:intermittent pneumatic compression
+guias-guias-de-las-fracturas-abier|C:trauma bay emergency department|C:trauma room hospital
+guias-guias-del-hombro-doloroso|C:shoulder x-ray normal|C:shoulder MRI coronal
+guias-intervenciones-de-poco-valor|C:knee arthroscopy|C:MRI scanner
+guias-registros-de-artroplastias|C:hip prosthesis components|C:hip replacement implant
+guias-sociedades-cientificas-de-tr|C:medical congress audience|C:conference lecture hall medical
+histor-historia-de-la-artroscopia|C:arthroscope|C:arthroscopy equipment
+histor-historia-de-la-fisioterapia|C:Swedish gymnastics Ling|C:medical gymnastics 19th century
+histor-historia-de-la-protesis-de-|C:Charnley hip prosthesis|C:historical hip prosthesis
+histor-historia-de-la-traumatologi|C:ancient Egyptian splint|C:Edwin Smith papyrus
+histor-historia-del-yeso-y-la-inmo|C:plaster of Paris bandage|C:plaster cast history
+histor-la-palabra-ortopedia-nicola|C:Andry crooked tree|C:Orthopaedia Andry tree
+histor-la-poliomielitis-y-la-ortop|C:iron lung|C:iron lung polio ward
+histor-la-traumatologia-de-guerra|C:Thomas splint World War|C:field hospital World War I
+histor-los-rayos-x-y-la-traumatolo|C:early x-ray machine|C:Crookes tube x-ray 1896
+infant-displasia-del-desarrollo-de|C:developmental dysplasia hip x-ray|C:Pavlik harness baby
+infant-dolores-de-crecimiento|U:child sleeping bed|U:children running playground
+infant-enfermedad-de-osgood-schlat|C:Osgood-Schlatter x-ray|C:Osgood Schlatter disease
+infant-enfermedad-de-perthes|C:Perthes disease x-ray|C:Legg-Calve-Perthes
+infant-epifisiolisis-femoral-proxi|C:slipped capital femoral epiphysis x-ray|C:SCFE radiograph
+infant-fractura-supracondilea-de-h|C:supracondylar humerus fracture x-ray|C:supracondylar fracture child
+infant-fracturas-en-los-ninos-y-le|C:Salter-Harris fracture|C:greenstick fracture x-ray
+infant-maltrato-infantil-fracturas|C:metaphyseal corner fracture|C:skeletal survey child
+infant-marcha-de-puntillas-y-march|C:toe walking child|C:in-toeing child feet
+infant-osteogenesis-imperfecta-y-d|C:osteogenesis imperfecta x-ray|C:blue sclera osteogenesis imperfecta
+infant-osteomielitis-y-artritis-se|C:osteomyelitis child x-ray|C:pediatric osteomyelitis
+infant-paralisis-cerebral-vision-o|C:cerebral palsy child walker|C:ankle foot orthosis child
+infant-pie-plano-infantil|C:flat feet child|C:flexible flatfoot child
+infant-pie-zambo|C:clubfoot|C:Ponseti cast clubfoot
+infant-piernas-arqueadas-y-rodilla|C:genu varum child|C:genu valgum
+infant-pronacion-dolorosa|C:radial head subluxation|C:nursemaid's elbow
+infant-sinovitis-transitoria-de-ca|C:hip effusion ultrasound child|C:transient synovitis hip
+infant-torticolis-muscular-congeni|C:congenital muscular torticollis|C:sternocleidomastoid muscle
+lesion-dedo-en-martillo|C:mallet finger|C:mallet finger splint
+lesion-esguince-cervical-y-latigaz|C:whiplash injury|C:cervical spine x-ray lateral
+lesion-esguince-de-tobillo|C:ankle sprain|C:sprained ankle swelling
+lesion-esguince-del-pulgar|C:skier's thumb|C:gamekeeper's thumb
+lesion-fractura-de-cadera-en-la-pe|C:hip fracture x-ray elderly|C:dynamic hip screw x-ray
+lesion-fractura-de-calcaneo|C:calcaneus fracture x-ray|C:calcaneal fracture CT
+lesion-fractura-de-clavicula|C:clavicle fracture x-ray|C:clavicle fracture
+lesion-fractura-de-escafoides|C:scaphoid fracture x-ray|C:scaphoid fracture
+lesion-fractura-de-la-cabeza-del-r|C:radial head fracture x-ray|C:radial head fracture
+lesion-fractura-de-la-diafisis-del|C:intramedullary nail x-ray|C:shaft fracture x-ray
+lesion-fractura-de-la-extremidad-d|C:distal radius fracture x-ray|C:Colles fracture x-ray
+lesion-fractura-de-rotula-y-rotura|C:patella fracture x-ray|C:patellar fracture tension band
+lesion-fractura-del-humero-proxima|C:proximal humerus fracture x-ray|C:humeral neck fracture
+lesion-fracturas-abiertas|C:external fixator tibia x-ray|C:open fracture classification Gustilo
+lesion-fracturas-de-la-meseta-tibi|C:tibial plateau fracture x-ray|C:tibial plateau fracture CT
+lesion-fracturas-de-los-metatarsia|C:metatarsal fracture x-ray|C:Lisfranc injury x-ray
+lesion-fracturas-de-metacarpianos-|C:boxer's fracture x-ray|C:metacarpal fracture
+lesion-fracturas-de-pelvis-y-aceta|C:pelvic fracture x-ray|C:acetabular fracture CT 3D
+lesion-fracturas-de-tibia-y-perone|C:tibia fibula fracture x-ray|C:tibial shaft fracture
+lesion-fracturas-de-tobillo|C:ankle fracture x-ray|C:bimalleolar fracture
+lesion-fracturas-del-antebrazo|C:forearm fracture x-ray|C:radius ulna fracture x-ray
+lesion-fracturas-del-codo-en-el-ad|C:olecranon fracture x-ray|C:distal humerus fracture
+lesion-fracturas-periprotesicas|C:periprosthetic fracture x-ray|C:periprosthetic femur fracture
+lesion-fracturas-por-estres|C:stress fracture metatarsal x-ray|C:stress fracture MRI
+lesion-fracturas-por-fragilidad|C:osteoporotic hip fracture|C:fragility fracture wrist
+lesion-fracturas-tipos-clasificaci|C:fracture types illustration|C:types of bone fractures
+lesion-fracturas-vertebrales|C:burst fracture vertebra CT|C:vertebral fracture CT
+lesion-lesion-medular-traumatica|C:spinal cord injury MRI|C:wheelchair user
+lesion-lesiones-de-los-ligamentos-|C:ligament sprain illustration|C:ligament anatomy illustration
+lesion-lesiones-de-los-tendones-de|C:flexor tendons hand anatomy|C:extensor tendons hand
+lesion-lesiones-del-ligamento-cruz|C:posterior cruciate ligament|C:PCL tear MRI
+lesion-luxacion-acromioclavicular|C:acromioclavicular dislocation x-ray|C:AC joint separation
+lesion-luxacion-de-cadera|C:hip dislocation x-ray|C:posterior hip dislocation
+lesion-luxacion-de-codo|C:elbow dislocation x-ray|C:elbow dislocation
+lesion-luxacion-de-hombro|C:shoulder dislocation x-ray|C:anterior shoulder dislocation
+lesion-luxacion-de-rotula|C:patellar dislocation|C:patella dislocation x-ray
+lesion-retraso-de-consolidacion-y-|C:nonunion x-ray|C:pseudarthrosis x-ray
+lesion-rotura-de-menisco|C:meniscus tear MRI|C:meniscus tear arthroscopy
+lesion-rotura-del-ligamento-cruzad|C:anterior cruciate ligament tear MRI|C:ACL anatomy knee
+lesion-rotura-del-manguito-rotador|C:rotator cuff tear MRI|C:supraspinatus tear
+lesion-rotura-del-tendon-de-aquile|C:Achilles tendon rupture|C:Achilles tendon rupture ultrasound
+lesion-rotura-del-tendon-del-bicep|C:biceps tendon rupture Popeye|C:biceps rupture
+noveda-cirugia-de-protesis-en-regi|U:hospital discharge patient walking|U:patient leaving hospital
+noveda-cirugia-robotica-en-protesi|C:Mako robotic arm|C:robotic surgery orthopedic
+noveda-cirugia-simulada-los-ensayo|C:placebo pills|C:sham surgery
+noveda-farmacos-para-la-artrosis-e|C:chondrocytes histology|C:knee joint injection
+noveda-implantes-biodegradables-y-|C:bioresorbable screw|C:magnesium implant
+noveda-impresion-3d-e-implantes-a-|C:3D printed titanium implant|C:3D printed bone model
+noveda-ingenieria-tisular-de-carti|C:tissue engineering scaffold|C:chondrocyte culture
+noveda-inteligencia-artificial-en-|C:radiology workstation|C:radiologist reading x-ray
+noveda-nuevos-tratamientos-de-la-r|C:walking boot|C:Achilles tendon boot
+noveda-osteointegracion-en-amputad|C:osseointegrated prosthesis|C:osseointegration amputee
+noveda-sensores-aplicaciones-y-reh|U:smartwatch fitness tracker|U:fitness app smartphone
+noveda-unidades-de-coordinacion-de|U:nurse elderly patient|U:elderly woman doctor
+person-abraham-colles|C:Abraham Colles|C:Abraham Colles portrait
+person-ambroise-pare|C:Ambroise Paré portrait|C:Ambroise Pare engraving
+person-andreas-vesalio|C:Vesalius portrait Fabrica|C:Andreas Vesalius
+person-antonius-mathijsen|C:Antonius Mathijsen|C:Mathijsen plaster
+person-elizabeth-kenny|C:Elizabeth Kenny nurse|C:Sister Kenny
+person-frank-netter|C:Frank Netter|C:Frank H. Netter
+person-gavriil-ilizarov|C:Ilizarov apparatus|C:Gavriil Ilizarov
+person-gerhard-kuntscher|C:Gerhard Küntscher|C:Küntscher nail
+person-hipocrates-y-la-reduccion-d|C:Hippocrates engraving Rubens|C:Hippocrates bench scamnum
+person-hugh-owen-thomas|C:Hugh Owen Thomas|C:Thomas splint
+person-ignacio-ponseti|C:Ignacio Ponseti|C:Ponseti method
+person-john-charnley|C:John Charnley|C:Charnley low friction arthroplasty
+person-josep-trueta|C:Josep Trueta|C:Trueta Raspall
+person-lluis-cervera|C:Lluís Cervera|C:Lluis Cervera Lloret
+person-mary-mcmillan|C:Mary McMillan physical therapist|C:reconstruction aides physical therapy 1918
+person-masaki-watanabe|C:Masaki Watanabe arthroscope|C:Watanabe arthroscope
+person-maurice-muller-y-el-grupo-a|C:Maurice Edmond Müller|C:Maurice E. Müller
+person-nicolas-andry|C:Nicolas Andry|C:Nicolas Andry de Boisregard
+person-per-henrik-ling|C:Per Henrik Ling|C:Pehr Henrik Ling
+person-percivall-pott|C:Percivall Pott|C:Percival Pott portrait
+person-robert-jones|C:Robert Jones orthopaedic surgeon|C:Sir Robert Jones surgeon
+person-robert-salter|C:Robert Salter surgeon|C:Robert Bruce Salter
+person-wilhelm-conrad-rontgen|C:Wilhelm Röntgen portrait|C:Bertha Röntgen hand x-ray
+pregun-correr-desgasta-las-rodilla|U:woman running park|U:jogging trail
+pregun-crujir-los-nudillos-produce|U:hands knuckles|U:hands clasped close up
+pregun-cuando-debo-ir-a-urgencias-|U:hospital emergency entrance|U:emergency room sign
+pregun-cuando-podre-conducir-despu|U:driving car steering wheel|U:hands steering wheel
+pregun-cuanto-dura-una-protesis-de|C:total knee replacement x-ray|C:knee prosthesis x-ray
+pregun-cuanto-tarda-en-soldar-un-h|C:healed fracture callus tibia|C:fracture healing radiographs
+pregun-el-tiempo-cambia-el-dolor-d|U:rain window|U:rainy day umbrella
+pregun-es-mejor-operarse-o-hacer-f|U:physiotherapy knee exercise|U:physio session
+pregun-frio-o-calor-para-una-lesio|C:ice pack|U:ice pack
+pregun-las-infiltraciones-danan-la|C:knee injection|C:joint injection syringe
+pregun-las-plantillas-corrigen-el-|U:children feet barefoot|U:kids shoes
+pregun-necesito-una-resonancia-par|C:MRI scanner|C:magnetic resonance imaging machine
+pregun-pasar-los-arcos-del-aeropue|C:airport security checkpoint|U:airport security
+pregun-puedo-hacer-deporte-con-art|U:older adults swimming|U:senior cycling
+pregun-que-colchon-y-que-almohada-|U:bed pillow mattress|U:bedroom bed
+pregun-que-diferencia-hay-entre-tr|U:doctor stethoscope|U:healthcare professionals team
+pregun-sirve-el-colageno-o-la-gluc|U:supplements capsules|U:vitamin pills
+pregun-tengo-que-hacer-reposo-abso|U:man walking city|U:person walking dog
+prueba-analisis-de-la-marcha-y-est|C:gait analysis|C:gait laboratory motion capture
+prueba-analisis-de-sangre-en-patol|C:blood test tubes|C:blood sample vacutainer
+prueba-artrocentesis-y-analisis-de|C:synovial fluid|C:arthrocentesis knee
+prueba-biopsia-osea-y-de-partes-bl|C:bone biopsy needle|C:bone marrow biopsy needle Jamshidi
+prueba-densitometria-osea-y-frax|C:dual-energy X-ray absorptiometry|C:DEXA scan
+prueba-ecografia-musculoesqueletic|C:musculoskeletal ultrasound|C:ultrasound shoulder examination
+prueba-electromiograma-y-estudios-|C:electromyography|C:nerve conduction study
+prueba-escalas-y-cuestionarios-fun|U:questionnaire clipboard|U:filling form clipboard
+prueba-exploracion-de-la-cadera-y-|C:hip examination|C:ankle examination
+prueba-exploracion-de-la-columna-y|C:reflex hammer|C:patellar reflex test
+prueba-exploracion-de-la-mano-y-la|C:Phalen test|C:Tinel sign
+prueba-exploracion-de-la-rodilla-m|C:Lachman test|C:knee examination
+prueba-exploracion-del-hombro-mani|C:shoulder examination|C:empty can test
+prueba-gammagrafia-osea-y-pet|C:bone scan|C:bone scintigraphy
+prueba-hallazgos-de-imagen-que-no-|C:lumbar MRI disc bulge|C:asymptomatic disc bulge
+prueba-la-exploracion-del-aparato-|C:goniometer|C:goniometer knee
+prueba-radiografia-simple-en-traum|C:x-ray machine hospital|C:radiography room
+prueba-reglas-de-ottawa-y-decision|C:Ottawa ankle rules|C:ankle x-ray normal
+prueba-resonancia-magnetica-del-ap|C:knee MRI sagittal|C:MRI knee
+prueba-tomografia-computarizada-en|C:CT scanner|C:3D CT reconstruction fracture
+sintom-articulacion-hinchada|C:knee effusion|C:swollen knee
+sintom-chasquidos-y-crujidos-artic|C:knee joint anatomy|U:knee close up
+sintom-cojera|U:man limping|U:walking cane
+sintom-cojera-y-dolor-de-piernas-e|U:child running|U:kids running park
+sintom-deformidades-de-la-columna-|C:Adams forward bend test|C:scoliosis back
+sintom-dolor-de-cadera-e-ingle|C:hip joint anatomy|C:hip joint illustration
+sintom-dolor-de-codo|C:elbow joint anatomy|C:elbow joint illustration
+sintom-dolor-de-cuello|C:cervical vertebrae illustration|C:cervical spine anatomy
+sintom-dolor-de-hombro|C:shoulder joint anatomy|C:shoulder joint illustration
+sintom-dolor-de-huesos|C:bone pain|C:skeleton x-ray full body
+sintom-dolor-de-muneca-y-mano|C:wrist x-ray normal|C:wrist anatomy
+sintom-dolor-de-rodilla|C:knee x-ray normal|C:knee joint illustration
+sintom-dolor-de-tobillo|C:ankle x-ray|C:ankle joint anatomy
+sintom-dolor-en-el-talon|C:heel spur x-ray|C:calcaneal spur
+sintom-dolor-en-la-planta-y-los-de|C:foot x-ray normal|C:foot bones anatomy
+sintom-dolor-lumbar|U:back pain|U:lower back
+sintom-dolor-muscular-y-calambres|U:calf cramp|U:leg cramp runner
+sintom-dolor-que-baja-por-la-piern|C:lumbar radiculopathy dermatomes|C:dermatomes
+sintom-hormigueo-y-adormecimiento-|C:median nerve hand|C:hand numbness
+sintom-perdida-de-fuerza-en-un-bra|C:grip strength dynamometer|C:hand dynamometer
+sintom-rigidez-articular|C:stiff hands rheumatoid|U:hands elderly
+sintom-rodilla-que-falla-o-se-bloq|C:bucket handle meniscus tear|C:knee locking
+tratam-anestesia-en-cirugia-ortope|C:spinal anaesthesia|C:nerve block ultrasound
+tratam-artroscopia|C:knee arthroscopy|C:arthroscopic surgery
+tratam-celulas-madre-y-terapias-bi|C:mesenchymal stem cells|C:stem cells culture
+tratam-cirugia-de-la-columna-desco|C:laminectomy|C:spinal fusion x-ray
+tratam-cirugia-de-la-mano-tunel-ca|C:carpal tunnel release|C:hand surgery instruments
+tratam-cirugia-del-menisco-sutura-|C:meniscus repair|C:meniscectomy arthroscopic
+tratam-cirugia-del-pie-hallux-valg|C:bunion surgery x-ray|C:hallux valgus osteotomy x-ray
+tratam-cirugia-minimamente-invasiv|C:minimally invasive surgery|C:percutaneous screw fixation
+tratam-complicaciones-de-la-cirugi|C:heterotopic ossification hip x-ray|C:implant failure x-ray
+tratam-fijacion-externa|C:external fixator|C:external fixation leg
+tratam-infiltraciones-con-acido-hi|C:hyaluronic acid injection knee|C:hyaluronic acid syringe
+tratam-infiltraciones-con-corticoi|C:corticosteroid injection|C:shoulder injection
+tratam-injertos-oseos-y-sustitutos|C:bone graft|C:bone graft substitute granules
+tratam-inmovilizacion-yesos-ferula|C:fiberglass cast|C:wrist splint
+tratam-ortogeriatria-el-anciano-co|C:elderly patient hospital|U:elderly patient hospital bed
+tratam-osteosintesis-placas-clavos|C:osteosynthesis plate screws|C:locking plate x-ray
+tratam-osteotomias|C:high tibial osteotomy x-ray|C:osteotomy x-ray
+tratam-plasma-rico-en-plaquetas|C:platelet-rich plasma|C:PRP centrifuge
+tratam-prepararse-para-una-cirugia|U:hospital room bed|U:hospital corridor
+tratam-prevencion-de-la-trombosis-|C:deep vein thrombosis ultrasound|C:anti-embolism stockings
+tratam-protesis-de-cadera|C:hip replacement x-ray|C:total hip arthroplasty x-ray
+tratam-protesis-de-hombro|C:shoulder replacement x-ray|C:reverse shoulder arthroplasty
+tratam-protesis-de-rodilla|C:knee replacement implant|C:total knee arthroplasty
+tratam-protesis-de-tobillo-codo-y-|C:ankle replacement x-ray|C:total ankle arthroplasty
+tratam-radiofrecuencia-y-bloqueos-|C:radiofrequency ablation spine|C:epidural injection fluoroscopy
+tratam-recambio-de-protesis|C:revision hip arthroplasty x-ray|C:revision knee arthroplasty
+tratam-reconstruccion-del-ligament|C:ACL reconstruction x-ray|C:ACL graft
+tratam-recuperacion-intensificada-|U:hospital patient walking corridor|C:early mobilization after surgery
+tratam-reduccion-cerrada-de-fractu|C:Kocher method shoulder reduction|C:closed reduction
+tratam-reparacion-del-cartilago-ar|C:cartilage defect knee arthroscopy|C:microfracture cartilage
+tratam-reparacion-del-manguito-rot|C:rotator cuff repair|C:suture anchors shoulder
+tratam-reposo-relativo-frio-calor-|C:cold pack injury|U:ice pack knee
+tratam-tratamiento-del-dolor-muscu|U:yoga stretching|U:tai chi older adults
+tratam-vertebroplastia-y-cifoplast|C:vertebroplasty|C:kyphoplasty
+urgenc-amputacion-traumatica-de-un|C:replantation finger|C:hand microsurgery
+urgenc-articulacion-roja-caliente-|C:gout x-ray|C:septic arthritis knee
+urgenc-caida-en-la-persona-mayor|U:elderly woman walker|U:senior walking frame
+urgenc-cuando-un-yeso-aprieta-dema|C:arm cast fingers|C:short arm cast
+urgenc-dolor-de-espalda-con-senale|C:lumbar spine MRI|C:spinal epidural abscess MRI
+urgenc-embolia-grasa|C:fat embolism|C:fat embolism lung histology
+urgenc-fractura-abierta-que-hacer|C:sterile dressing|C:first aid kit
+urgenc-lesion-vascular-o-nerviosa-|C:arteriogram leg|C:popliteal artery angiography
+urgenc-mordeduras-y-heridas-de-la-|C:hand wound dressing|C:bandaged hand
+urgenc-politraumatizado-la-primera|C:ambulance paramedics|C:emergency medical services stretcher
+urgenc-primeros-auxilios-ante-una-|C:arm sling first aid|C:triangular bandage sling
+urgenc-sindrome-compartimental-agu|C:compartment syndrome|C:fasciotomy
+urgenc-sospecha-de-lesion-de-la-co|C:spinal board immobilization|C:cervical collar ambulance
+urgenc-trombosis-venosa-y-embolia-|C:deep vein thrombosis|C:pulmonary embolism CT

@@ -1,0 +1,43 @@
+Lote Q02 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web (conducción tras prótesis de cadera; plantillas en pie plano infantil); una tercera (colágeno) no se pudo hacer porque se agotó el cupo compartido.
+
+07 Conducir tras fractura o prótesis (ES/EN)
+- Revisión sistemática Hip Int 2023 ("Doctor when can I drive?", THA): resultados (frenado vuelve al nivel basal hacia 6 semanas; recomendación media 4,5 semanas) vistos en la búsqueda; NO se confirmó el primer autor (se cita sin él). DOI 10.1177/1120700021998028 tomado del enlace de SAGE en los resultados.
+- Egol 2003 JBJS Am 85:1185-9 (frenado normal a las 9 semanas tras ORIF de tobillo derecho; ~6 semanas tras empezar a cargar): de memoria; el título exacto se dio de forma genérica.
+- Plazos de prótesis de rodilla (4-6 semanas), artroscopia (1-2), LCA (4-6), manguito rotador (6-8+), cirugía lumbar (2-6): orientativos, de la literatura general sin una cita concreta.
+- Artículo 18 del Reglamento General de Circulación (RD 1428/2003) y anexo IV del RD 818/2009: de memoria.
+- DVLA: no fija plazos para la mayoría de cirugías ortopédicas: de memoria.
+
+08 Infiltraciones (ES/EN)
+- McAlindon JAMA 2017 (140 pacientes; pérdida de cartílago ~0,21 vs 0,10 mm): cifras de memoria.
+- Bennell RESTORE JAMA 2021;326:2021-30 y Pereira BMJ 2022;378:e069722: paginación de memoria.
+- Riesgo de infección tras infiltración ("1 por varias decenas de miles"): formulado de forma imprecisa a propósito.
+- Mayor riesgo de infección protésica si se infiltró en los 3 meses previos: de memoria (estudios de bases de datos, sin cita concreta).
+- Norma de "3-4 infiltraciones al año, separadas 6-12 semanas": consenso de práctica, no basada en ensayos (así se indica en el texto).
+- Kompel Radiology 2019;293:656-63: paginación de memoria.
+
+09 Colágeno y glucosamina (ES/EN)
+- GAIT (1.583 pacientes), Wandel (10 ensayos, 3.803 pacientes), LEGS, CONCEPT: cifras y paginaciones de memoria.
+- García-Coronado Int Orthop 2019;43:531-8: de memoria; no se pudo buscar un metanálisis de colágeno 2020-2026 (cupo agotado).
+- Recomendaciones de ACR 2019 sobre condroitina en la mano (condicional) y de ESCEO 2019: de memoria.
+- Afirmación de que en el Reino Unido la glucosamina no se prescribe en el NHS para la artrosis (solo EN): de memoria (coherente con NICE NG226).
+- Estatus en España (algunas glucosaminas/condroitinas autorizadas como medicamento; colágeno como complemento alimenticio): general, sin comprobar en CIMA.
+
+10 Cuánto tarda en soldar un hueso (ES/EN)
+- Tiempos por hueso: orientativos de manual, sin una única fuente verificada.
+- Zura JAMA Surg 2016 (4,9 % de pseudoartrosis en >300.000 fracturas): de memoria.
+- Wildemann Nat Rev Dis Primers 2021;7:57 y Einhorn Nat Rev Rheumatol 2015;11:45-54: de memoria.
+- Tabaco "duplica aproximadamente" el riesgo de pseudoartrosis (Scolaro JBJS Am 2014;96:674-81): de memoria, formulado de forma aproximada.
+- Edición y año de Rockwood and Green 10.ª ed. y Apley and Solomon 10.ª ed. (2018): no comprobados.
+
+11 ¿Operarse o fisioterapia? (ES/EN)
+- Skou NEJM 2015 (KOOS4 32,5 vs 16,0; 24 vs 6 eventos adversos graves); KANON (~40 % del grupo opcional operado a 2 años); Wartolowska BMJ 2014 (mitad de 53 ensayos sin diferencia): de memoria.
+- Kukkonen Bone Joint J 2014 (y seguimiento a 2 años) y Lähdeoja BJSM 2020;54:665-73: de memoria.
+- Inclusión de artroscopia degenerativa y descompresión subacromial en la lista NHS Evidence-Based Interventions (solo EN): de memoria.
+- Paginaciones de UK FROST (Lancet 2020;396:977-89), CSAW, FIMPACT, Delitto: de memoria.
+
+12 Plantillas y pie plano infantil (ES/EN)
+- Molina-García, Children 2023;10(2):371 (7 ensayos 2017-2022, 679 niños de 3-14 años, evidencia débil): verificado en la búsqueda.
+- Pfeiffer Pediatrics 2006 (54 % a los 3 años, 24 % a los 6): de memoria.
+- Wenger JBJS Am 1989 (129 niños) y Whitford Foot Ankle Int 2007 (178 niños): de memoria.
+- Rao y Joseph JBJS Br 1992 (2.300 niños): de memoria.
+- Solo una fuente de 2020-2026 en esta ficha (Molina-García 2023); hay otro metanálisis reciente (J Foot Ankle Res, PMC9825043) que no se citó por no poder comprobar autores ni resultados.

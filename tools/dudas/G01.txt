@@ -1,0 +1,27 @@
+Lote G01 — datos no verificados del todo (12/12/2026)
+
+01 Sociedades científicas de traumatología y rehabilitación
+- Años de fundación citados (SECOT 1935, AAOS 1933, BOA 1918, SICOT 1929, AO 1958, EFORT 1991, WCPT 1951): de memoria, no comprobados en web.
+- Nombres oficiales exactos de SECMA (Sociedad Española de Cirugía de la Mano) y SEMCPT; relación orgánica de GEER, SEOP, SEROD, AEA, SECMA y SEMCPT con la SECOT (se ha escrito de forma genérica «integra o se relaciona»).
+- URL de AAOS guidelines (aaos.org/quality/quality-programs/) y de BOAST (boa.ac.uk/standards-guidance/boasts.html): no comprobadas.
+
+02 Guías de la lumbalgia y la ciática
+- Guía OMS 2023: la columna de la tabla resume de memoria; no verificado si califica el paracetamol, los antidepresivos, los relajantes y los opioides como «no recomendados» o con otra formulación, ni el detalle de acupuntura (condicional) y de tracción/TENS/ultrasonidos/órtesis.
+- Prevalencia de lumbalgia crónica en España (Encuesta Europea de Salud): se dejó sin cifra por no poder verificarla.
+- NERVES (Wilby 2021): resultado «sin diferencias significativas a las 18 semanas», volumen y páginas de memoria.
+- Páginas/volúmenes de OPAL, RESTORE (Kent), JOSPT 2021 y GBD LBP 2023: de memoria.
+
+03 Guías de la artrosis de rodilla y cadera
+- Gradación exacta de varias celdas de la tabla (OARSI: paracetamol, ácido hialurónico condicional; AAOS 2021/2023: AINE, ácido hialurónico, PRP; ACR: duloxetina, acupuntura). Revisar con las guías originales.
+- Si NICE NG226 mantiene la excepción de «bloqueo mecánico» para la artroscopia (se ha escrito «No» en la tabla y la excepción solo como decisión individual).
+- Recomendaciones propias de la SER sobre artrosis: no se cita documento concreto por no verificar edición vigente.
+- EPISER2016 (13,8 % rodilla y 5,1 % cadera): verificado por búsqueda.
+- Volúmenes/páginas de Steinmetz 2023, Bennell 2021 y Pereira 2022: de memoria.
+
+04 Guías de la fractura de cadera
+- Contenido exacto de la revisión de NICE CG124 de 2023 (no se detalla qué cambió).
+- Número anual de fracturas de cadera en España («varias decenas de miles») y en Reino Unido (unas 70.000, NHFD): orientativos.
+- Datos RNFC (edad media 86,7; 97 % operados; 66 horas en 2018) y metaanálisis de registros españoles (mortalidad 4 % hospitalaria y 18 % al año): verificados por búsqueda, pero el metaanálisis se cita sin autores ni año.
+- Referencia Ojeda-Thies et al., Osteoporos Int 2019: citada sin volumen ni páginas.
+- Indicadores NHFD (geriatría en 72 h, vuelta al domicilio a 120 días): de memoria.
+- HIP ATTACK (medianas de ~6 h frente a ~24 h) y WHiTE 5 (resultados): de memoria.

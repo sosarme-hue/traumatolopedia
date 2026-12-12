@@ -1,0 +1,41 @@
+Lote N02 - datos no verificados del todo (12/12/2026). Solo se pudieron hacer 2 búsquedas web (metformina JAMA 2025 y NICE HTE20); la tercera fue rechazada por agotarse el cupo compartido.
+
+05 Fármacos para la artrosis (ES/EN)
+- Verificado: Pan F et al., JAMA 2025;333:1804-1812 (metformina, 107 pacientes, -11,4 mm VAS).
+- De memoria: GBD 2021 artrosis 595 millones (Steinmetz, Lancet Rheumatol 2023;5:e508-22), paginación.
+- FORWARD (Hochberg JAMA 2019;322:1360-70; diferencia ~0,05 mm) y seguimiento 5 años (Eckstein ARD 2021;80:1062-9): cifras y paginación de memoria.
+- Lorecivivint: estado de la fase 3 formulado de forma vaga a propósito (no verificado).
+- Anti-NGF: voto del comité asesor de la FDA en marzo de 2021 y abandono del desarrollo; paginación de Schnitzer 2019 y Hochberg 2021 de memoria.
+- METHODS (Wang, Lancet 2023;402:1764-72) y PROMOTE (Kingsbury, Lancet Rheumatol 2024): resultado de PROMOTE formulado de forma prudente; autores/paginación sin verificar.
+- HERO, CANTOS-OA (Schieker 2020), ZAP2 (Cai JAMA 2020), MIV-711 (Conaghan 2020), UBX0101 (2020): paginación de memoria.
+- STEP 9 (Bliddal NEJM 2024;391:1573-83): pérdida de peso ~14 % vs ~3 % y 407 pacientes, de memoria.
+- Producto celular coreano (TissueGene-C/Invossa) aprobado 2017 y revocado 2019: de memoria, sin nombrar.
+- Borrador de guía FDA 2018 sobre criterios estructurales: de memoria.
+- Oo WM et al., Drug Des Devel Ther 2021: referencia de revisión de memoria (volumen/páginas sin verificar).
+
+06 Inteligencia artificial en la imagen (ES/EN)
+- Verificado: NICE HTE20, publicada en enero de 2025 (después reeditada como HTG739), cuatro programas recomendados de forma condicional y un quinto solo en investigación.
+- Kuo 2022 (Radiology 304:50-62; sensibilidad/especificidad ~91-92 %), Guermazi 2022 (24 lectores, +10 puntos de sensibilidad), Duron 2021, Recht AJR 2020, Larson 2018, Tiulpin 2018, Pickhardt 2020: cifras y paginación de memoria.
+- Reglamento europeo de IA: aplicación de obligaciones para productos sanitarios (anexo I) en agosto de 2027; podría cambiar con propuestas de simplificación ("salvo que se modifique el calendario").
+- Lista FDA de dispositivos con IA "más de mil": orientativo.
+- Uso en España: formulado de forma general, sin datos verificados.
+
+07 Ingeniería tisular de cartílago y menisco (ES/EN)
+- Knutsen (JBJS 2004, 2007, 2016), SUMMIT (Saris AJSM 2014; Brittberg 2018): de memoria.
+- Kon et al. AJSM 2021 (andamio de aragonito, ~250 pacientes) y autorización FDA en 2022: de memoria; se citó sin paginación.
+- Ensayo de fase 3 de esferoides frente a microfractura: descrito sin autores ni cifras (no verificado).
+- Spherox autorizado por la EMA en 2017; ChondroCelect 2009 y retirada; retirada europea de MACI en 2014; MACI FDA 2016: de memoria.
+- Producto alogénico de células madre aprobado en Corea del Sur en 2012 (Cartistem): de memoria.
+- NICE TA477 (octubre de 2017) y sus criterios: de memoria.
+- Rodkey JBJS 2008; Lamo-Espinosa J Transl Med 2016;14:246: de memoria.
+- Supervivencia del trasplante meniscal "en la mayoría a 10 años": formulación vaga a propósito.
+- Real Decreto 477/2014 (exención hospitalaria): de memoria.
+
+08 Unidades de coordinación de fracturas (ES/EN)
+- Búsqueda sobre número de unidades españolas y REFRA-FLS no realizada (cupo agotado): se dejó "decenas de unidades" sin cifra.
+- HORIZON-RFT (35 % y 28 %, 2.127 pacientes), Ganda 2013, Åkesson 2013, Johansson 2017, Wu Bone 2018 (resultados formulados sin cifras), Dell JBJS 2008 (37 %), McLellan 2011: paginación y cifras de memoria.
+- SCOPE 2021: ~70 % de brecha terapéutica en mujeres de alto riesgo y prevalencia española 22,6 %/6,8 % (esta última verificada por otro redactor según dudas/A01).
+- Naranjo et al. Osteoporos Int 2015 (Gran Canaria): de memoria.
+- Registro REFRA-FLS y papel de FFN-España: formulado de forma general.
+- RNFC: indicador de tratamiento al alta mencionado sin cifras; entidad promotora no indicada.
+- Guía SEIOMM 2022 (revista y año sin verificar); normas de la Royal Osteoporosis Society 2019 (título aproximado).

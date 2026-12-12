@@ -1,0 +1,36 @@
+Lote N01 — datos no verificados (cupo de búsqueda web agotado tras 2 búsquedas, ambas sobre RACER-Knee)
+
+01 Cirugía robótica en prótesis
+- RACER-Knee (Lancet 2026): 339 pacientes, 10 hospitales, FJS 49,2 vs 50,2, diferencia −1,5 (IC −7,5 a 4,5), no coste-efectivo al año: verificado solo con fuentes secundarias (nota de prensa de Warwick, prensa médica). Falta autor principal, volumen y páginas; mes de publicación (agosto 2026 según una fuente secundaria) no confirmado.
+- Ruangsomboon et al., Acta Orthop 2023: autores y año de memoria; sin volumen/páginas.
+- Kayani et al., Bone Joint J 2018;100-B:930-937 y Blyth et al., Bone Joint Res 2017;6:631-639: páginas de memoria.
+- Banger et al., Bone Jt Open 2021 (UKA a 5 años): revista y resultados resumidos de memoria.
+- "10-20 % de insatisfechos tras prótesis de rodilla", "más del 90 % duran más de 15-20 años", coste del robot ("cientos de miles a más de un millón de euros"): cifras orientativas no verificadas.
+- RACER-Hip "en marcha": no comprobado su estado actual.
+
+02 Cirugía de prótesis ambulatoria
+- Goyal et al. CORR 2017: "unos 220 pacientes" y "tres de cada cuatro altas el mismo día" de memoria.
+- Gromov et al. Acta Orthop 2017;88:516-521: autores, páginas y hallazgo ("solo una minoría" de no seleccionados) de memoria.
+- Meneghini et al. J Arthroplasty 2017;32:2325-2331 (OARA): páginas de memoria.
+- Wainwright et al. Acta Orthop 2020;91:3-19: páginas de memoria.
+- Fechas CMS (rodilla fuera de inpatient-only 2018, cadera 2020; ASC 2020 rodilla, 2021 cadera): de memoria.
+- Situación en España (programas en algunos hospitales) y GIRFT en el NHS: formulado de forma genérica, sin cifras.
+- Telerrehabilitación con resultados similares a la presencial: afirmación general sin cita concreta.
+
+03 Cirugía simulada
+- FIDELITY a 5 años (Br J Sports Med 2020) y "tendencia a más progresión radiológica": revista y matiz de memoria.
+- FIMPACT a 5 años (2021): revista no citada por duda (creo Br J Sports Med 2021).
+- Kroslak y Murrell, Am J Sports Med 2018: tamaño muestral no indicado (pequeño); páginas retiradas.
+- Wartolowska 2014: 53 ensayos, 74 % y 51 %: de memoria.
+- Cobb 1959 / Dimond 1960: citados sin referencia completa.
+- NICE 2007 (IPG230) y programa británico Evidence-Based Interventions (lavado de rodilla 2019; descompresión subacromial en lista posterior): de memoria.
+- Inclusión de la artroscopia en artrosis de rodilla en las recomendaciones "No hacer" (Compromiso por la Calidad) de SECOT/semFYC: no comprobado el texto exacto.
+
+04 Impresión 3D
+- Thienpont et al. JBJS Am 2017;99:521-530: referencia y conclusión de memoria.
+- Wixted et al. JAAOS Glob Res Rev 2021: referencia de memoria (comprobar existencia y título exactos).
+- Tack et al. Biomed Eng Online 2016;15:115: de memoria.
+- Vértebra impresa en 3D en Pekín, 2014: de memoria, sin cita.
+- Real Decreto 192/2023, de 21 de marzo: fecha de memoria.
+- FDA guidance diciembre 2017 y MDR aplicable 26 de mayo de 2021: de memoria (razonablemente seguros).
+- MHRA en la versión inglesa: formulación genérica.

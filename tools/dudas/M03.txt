@@ -1,0 +1,46 @@
+Lote M03 - datos no verificados del todo (comprobar antes de publicar)
+Nota: el cupo compartido de búsqueda web estaba agotado; no se pudo hacer ninguna búsqueda. Todo lo siguiente es de memoria.
+
+09 Anestésicos locales
+- Guay y Kopp, Cochrane 2020 (CD001159): conclusiones (dolor al movilizar a 30 min, delirio, neumonía) y número de volumen/año de memoria.
+- Griffiths R et al., guía de la Association of Anaesthetists 2020 (Anaesthesia 2021;76:225-37): páginas de memoria.
+- NICE CG124: no se comprobó la redacción actual de la recomendación sobre bloqueos nerviosos tras la actualización; citada sin detalle.
+- Neal JM et al. ASRA LAST 2017 executive summary (Reg Anesth Pain Med 2018;43:113-23): referencia de memoria.
+- Handoll 2002 (CD003320), Prabhakar 2015 (CD010645), Thomson 2007 (Plast Reconstr Surg 119:260-6), Kerr y Kohan 2008, Hansen 2007 (condrólisis): datos bibliográficos de memoria.
+- Aviso FDA 2009 sobre condrólisis con infusión intraarticular continua: año de memoria; título abreviado.
+- Apósito de lidocaína 5 %: indicación autorizada en España (neuralgia posherpética) y frase EN sobre que NHS England desaconseja su prescripción fuera de indicación (documento «items which should not routinely be prescribed», 2017) - de memoria.
+- Prilocaína como fármaco de referencia del bloqueo de Bier en el Reino Unido: de memoria.
+- Lista de anestésicos comercializados en España (incluida cloroprocaína): no comprobada en CIMA.
+- Miller's Anesthesia 9.ª ed. 2020: edición/año de memoria.
+
+10 Condroprotectores
+- NICE NG226 (2022): «no ofrecer glucosamina» de memoria; no se comprobó la redacción exacta sobre condroitina en la versión 2022 (la de 2014 desaconsejaba ambos).
+- OARSI 2019 y AAOS 2021: postura sobre glucosamina/condroitina formulada de forma general («no recomendada», «sin beneficio consistente»); no se comprobó la fuerza exacta de la recomendación.
+- ACR 2019: fuertemente en contra de glucosamina; en contra de condroitina en rodilla y cadera; condicional a favor en mano - de memoria.
+- Cifras de ensayos (GAIT 1.583; LEGS 605; MOVES 606; Roman-Blas 164; CONCEPT 604; Wandel 10 ensayos y ~3.800; Cochrane Singh 43 ensayos; respuesta placebo ~60 % en GAIT): de memoria.
+- Restricción EMA de la diacereína (2014, no recomendada desde los 65 años): de memoria.
+- Situación en España: que glucosamina sulfato y condroitín sulfato sean medicamentos con receta - de memoria; no se afirma nada sobre su financiación por desconocer el estado actual.
+- Pérdida de peso del 5-10 % mejora dolor y función de rodilla: formulada de forma general.
+
+11 Calcio y vitamina D
+- Referencia SEIOMM 2022 (Riancho JA et al., Rev Clin Esp 2022;222(7):432-9): datos bibliográficos de memoria; cifras de calcio (1.000-1.200 mg) y vitamina D (800 UI) atribuidas a la guía de memoria.
+- EFSA: calcio 950-1.000 mg/día; IA vitamina D 15 µg; UL 100 µg - de memoria (años 2015-2016 para las opiniones).
+- NOGG 2022: calcio 700-1.200 mg/día y 800 UI - de memoria.
+- Endocrine Society 2024 (Demay MB et al., JCEM 2024;109:1907-47): contenido resumido de memoria (no medir de rutina ni suplementar por encima de lo recomendado en adultos sanos <75 años).
+- D-Health (Australia, >20.000 personas de 60-84 años, dosis mensuales, publicado 2023): sin reducción de fracturas - de memoria; no se citó en Fuentes por no recordar con seguridad la revista.
+- Cifras de ensayos (Chapuy ~40 % menos de fractura de cadera a 18 meses; WHI 36.282 y +17 % cálculos; RECORD 5.292; VITAL 25.871 y 2.000 UI; Yao 6 % y 16 %; Lappe ~20 %; Bolland ~30 %): de memoria.
+- Nota de seguridad AEMPS 2019 sobre hipercalcemia por sobredosis de vitamina D (calcifediol): título aproximado, sin número de referencia.
+- Tabla de calcio en alimentos: valores aproximados de memoria.
+- Que la vitamina D esté «entre los fármacos más dispensados en atención primaria» en España y que varios servicios de salud hayan emitido recomendaciones para reducir su uso: de memoria, formulado sin cifras.
+- Recomendación del Reino Unido de 10 µg/día en otoño-invierno (SACN 2016/PHE): de memoria.
+
+12 Bisfosfonatos
+- Cifras de ensayos (FIT 47 % y 51 %; VERT 41 % y 39 %; HIP 30 %; HORIZON-PFT 70 % y 41 %; HORIZON-RFT 35 % y 28 %; Reid 2018 ~37 %): de memoria.
+- Reacción de fase aguda tras la primera infusión de zoledrónico «en torno a uno de cada tres»: aproximada.
+- Incidencia de osteonecrosis de mandíbula en osteoporosis (1/10.000-1/100.000 pacientes-año): de memoria (consenso Khan 2015).
+- Black 2020 NEJM (casi 200.000 mujeres): cifra aproximada; conclusión formulada de forma cualitativa.
+- Umbrales renales (30-35 ml/min según fármaco) y absorción oral <1 %: de memoria.
+- «Alrededor de la mitad abandona el tratamiento oral en el primer año»: cifra orientativa de memoria.
+- NICE TA464 (2017) y NOGG 2022 (alendronato como primera elección): de memoria.
+- Neridronato/pamidronato en SDRC: no autorizado en España ni Reino Unido - de memoria.
+- Referencia SEIOMM 2022: ver ficha 11.

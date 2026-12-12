@@ -1,0 +1,25 @@
+Lote K04 - datos no verificados (12-12-2026)
+
+19 Per Henrik Ling
+- El alivio del dolor de brazo con la esgrima es relato del propio Ling (se presenta como tal).
+- Participación de mujeres formadas en gimnasia sueca en la sociedad de masajistas de 1894 (antecesora de la CSP): formulado de forma general.
+- Fechas de la mecanoterapia de Zander ("a partir de la década de 1860") y nombre actual GIH: de memoria, no contrastados en la web.
+- Fuentes 2 y 3 (Pettman 2007; Terlouw 2007, J Man Manip Ther): volumen y páginas de memoria; sin DOI.
+
+20 Mary McMillan
+- Comprobado (búsqueda): nacimiento 28-11-1880 en Hyde Park (Boston), graduación en Liverpool Gymnasium College 1905, Liverpool 1914-1916, Maine 1916-1918, Reed College, PUMC 1932, internamiento en Santo Tomás y Chapei hasta 1944, muerte 24-10-1959.
+- No verificado: colaboración directa con Robert Jones (formulado con prudencia), trabajo en Walter Reed, nombre APTA desde 1947, Mary McMillan Lecture desde 1963, ingreso de hombres en los años treinta, instructora en Harvard, liberación en intercambio de prisioneros, editorial de su manual (WB Saunders 1921).
+- Fuente 4 (Moffat 2003, J Phys Ther Educ): volumen y páginas de memoria.
+
+21 Frank Netter
+- No verificado: estudios en City College, National Academy of Design y Art Students League; inicio de la colaboración con CIBA a finales de los años treinta; fechas del volumen musculoesquelético de la Colección CIBA (1987-1993); 8.ª ed. del Atlas en inglés 2022 y en castellano 2023; cifra de unas 4.000 láminas.
+- Fuente 4 (Netter, Bull N Y Acad Med 1957): volumen y páginas de memoria.
+
+22 Andreas Vesalio
+- No verificado en la web (datos de manual bien conocidos): fechas de París (1533-1536), atribución de grabados a Van Calcar/taller de Tiziano (presentada como discutida), reimpresión de los tacos en 1934 y destrucción en Múnich en 1944, estancia en Madrid 1559-1564, papel en la asistencia del príncipe don Carlos.
+- Fuente 4 (Zampieri et al. 2015, Glob Cardiol Sci Pract): referencia de memoria.
+
+23 Lluís Cervera - FICHA NO REDACTADA
+- Tres búsquedas web (castellano y catalán) no encontraron ningún médico, fisioterapeuta ni traumatólogo histórico llamado Lluís Cervera con aportaciones a la traumatología, la ortopedia o la rehabilitación. Solo aparecen homónimos o nombres parecidos: Leandre Cervera i Astor (fisiólogo, 1891), Luis Cervera Vera (arquitecto), Lluís Cerveró i Gomis (archivero) y un rehabilitador actual de Barcelona (Miguel Ángel Cervera Jiménez).
+- No se pudo consultar el Diccionari biogràfic de metges catalans (medcat.sciencia.cat está fuera de la red permitida).
+- Para no inventar una biografía no se han creado src/es/personajes/23-lluis-cervera.md ni src/en/people/23-lluis-cervera.md. Hace falta que Alex aclare de quién se trata (nombre completo, fechas, especialidad, alguna fuente) o que se sustituya el personaje en el catálogo.

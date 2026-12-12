@@ -1,0 +1,37 @@
+Lote N03 — datos no verificados (sin búsqueda web: el cupo compartido estaba agotado). Todo se redactó de memoria con formulaciones prudentes.
+
+== 09 Sensores, aplicaciones y rehabilitación digital ==
+- Tamaños muestrales (Russell 2011: 65; Moffet 2015: 205; VERITAS 2020: 306; Bennell 2017: 148; Nelligan 2021: 206; selfBACK 2021: 461) y páginas de las referencias: de memoria.
+- selfBACK: diferencia en Roland-Morris "menos de un punto" (recuerdo 0,79).
+- FDA 2021: primer componente tibial de prótesis de rodilla con sensor integrado (autorización De Novo, octubre de 2021): no comprobado.
+- NICE: que tenga en marcha evaluaciones tempranas (early value assessment) de tecnologías digitales musculoesqueléticas (p. ej. lumbalgia, HTE16): no comprobado; se formuló de forma genérica, sin número.
+- España: ausencia de un sistema general de prescripción/financiación de apps a dic-2026: no comprobado.
+- NG59 "actualizada en 2020": comprobar fecha exacta de la última actualización.
+
+== 10 Nuevos tratamientos de la rotura del tendón de Aquiles ==
+- Myhrvold 2022: re-rotura 6,2 % frente a 0,6 %; más lesiones del sural con la técnica mínimamente invasiva; NNT ≈ 18 calculado a partir de esas cifras.
+- UKSTAR: 540 participantes; re-roturas "bajas y parecidas" (sin cifra).
+- Ochen 2019: re-rotura ~2 % vs ~4 % (recuerdo 2,3 % vs 3,9 %).
+- Nilsson-Helander 2010: 97 pacientes; re-roturas algo más frecuentes sin cirugía (no se dio cifra).
+- Incidencia escandinava 20-40/100.000/año: rango aproximado de memoria.
+- "Hasta un 20 % se pasan por alto en la primera consulta": cifra clásica, no verificada.
+- Maffulli 1998: sensibilidad ~96 % de la compresión de la pantorrilla; páginas omitidas. Silbernagel 2012: páginas omitidas.
+- Zellers 2016: ~80 % de vuelta al deporte, ~6 meses.
+- Protocolos funcionales británicos/nórdicos mencionados sin nombre (Swansea SMART, Leicester LAMP) por no poder verificarlos.
+- No se citó ninguna guía AAOS actualizada (solo la de 2009); comprobar si existe actualización.
+
+== 11 Implantes biodegradables y recubiertos ==
+- WHiTE 8 (Lancet 2023;402:196-202): ~4.900 participantes, gentamicina + clindamicina, infección profunda a 90 días baja y similar (recuerdo ~1,7 % vs 1,8 %): verificar cifras y paginación.
+- Windhagen 2013: 26 pacientes y marcado CE en 2013. Lee 2016: 53 pacientes. Zhao 2016: detalles del estudio comparativo.
+- Cochrane Debieux 2016 (CD009772): número de revisión y conclusiones de memoria.
+- Romanò 2016 (J Bone Jt Infect): título exacto y resultados; Hardes 2010 y Tsuchiya 2012: paginación.
+- Infección de prótesis primaria 1-2 %: cifra orientativa habitual.
+
+== 12 Osteointegración en amputados ==
+- FDA 2015: Humanitarian Device Exemption para OPRA (transfemoral): fecha no verificada.
+- Brånemark 2014: 51 pacientes; frecuencia de infección superficial/profunda descrita sin cifras exactas.
+- Hagberg 2020 (15 años): referencia y conclusiones de memoria; no se dieron porcentajes de retirada.
+- Hebert 2017, Kunutsor 2018, Hoellwarth 2020: datos bibliográficos de memoria.
+- España: experiencia "escasa, en muy pocos centros" y fuera de la cartera ortoprotésica habitual: no verificado.
+- Reino Unido: centros especializados y programas para veteranos; existencia de guía NICE de procedimiento intervencionista no comprobada (no se citó).
+- Fases de rehabilitación y tiempos: orientativos, de memoria.

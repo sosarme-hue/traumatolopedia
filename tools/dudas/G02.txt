@@ -1,0 +1,38 @@
+G02 — Datos no verificados (sin cupo de búsqueda web disponible durante la redacción; todo se escribió de memoria con formulación prudente)
+
+05 Guías de la osteoporosis y la prevención de fracturas
+- SCOPE 2021: 32 millones con osteoporosis, 4,3 millones de fracturas por fragilidad y ~57.000 millones de euros (UE27+2, 2019). Comprobar cifras exactas.
+- Recomendaciones SER sobre osteoporosis: citada como Naranjo et al., Reumatol Clin 2019;15(4):188-210. Comprobar si hay actualización posterior.
+- SEIOMM 2022: referencia Rev Osteoporos Metab Miner 2022;14(1):13-33 (paginación por confirmar).
+- NICE CG146 (2012, act. 2017): comprobar si NICE ha publicado ya una guía nueva de osteoporosis que la sustituya.
+- USPSTF 2025 (cribado en mujeres ≥65 y posmenopáusicas más jóvenes con riesgo; insuficiente en varones): cita sin volumen/páginas.
+- Criterios NOGG de «riesgo muy alto» y umbral T ≤ −3: formulados de forma genérica («entre otros criterios»).
+- «Solo una minoría sale del hospital con tratamiento tras fractura de cadera/vertebral»: sin cifra concreta a propósito.
+- «La mitad abandona el bisfosfonato oral en el primer año»: cifra orientativa de la literatura de adherencia, sin fuente concreta citada.
+- Umbrales fijos FRAX en EE. UU. (20 % fractura mayor, 3 % cadera): proceden de NOF/BHOF; confirmar que BHOF 2022 los mantiene.
+
+06 Guías del hombro doloroso
+- AAOS Rotator Cuff CPG: citada la edición de 2019; no pude comprobar si existe una actualización de 2025.
+- JOSPT Adhesive capsulitis CPG 2013: no pude comprobar si hay revisión publicada después.
+- «Las guías británicas proponen no superar dos o tres infiltraciones sin revaloración»: formulación orientativa, no localizada literalmente en BESS/BOA.
+- Prevalencia (Luime 2004: 5 % a casi la mitad) y «dos tercios por manguito rotador»: cifras aproximadas.
+- Minagawa 2013 (J Orthop 2013;10:8-12): ~20 % de roturas en población general, mayoría asintomáticas.
+- No consta una guía española nacional reciente específica del hombro doloroso (semFYC/SER/SECOT); afirmado con prudencia.
+
+07 Guías de las fracturas abiertas y el politraumatizado
+- ATLS: citada la 10.ª ed. (2018); no pude comprobar si la 11.ª edición está ya publicada/implantada.
+- BOAST Open fractures: citada la versión de 2017; comprobar si hay revisión posterior.
+- Incidencia ~30/100.000/año (Court-Brown, Injury 2012;43:891-7).
+- Riesgos de infección por tipo de Gustilo expresados solo cualitativamente.
+- Moran 2018 (EClinicalMedicine): aumento de supervivencia ajustada tras redes de trauma; sin cifra concreta a propósito.
+- RETRAUCI (SEMICYUC) y «códigos de activación autonómicos»: formulación general.
+- Pautas antibióticas británicas descritas de forma genérica («protocolo local»).
+
+08 Guías de la tromboprofilaxis en cirugía ortopédica
+- NICE NG89: pautas por cirugía transcritas de memoria (cadera: HBPM 10 d + aspirina 28 d / HBPM 28 d + medias / rivaroxabán; rodilla: aspirina 14 d / HBPM 14 d + medias / rivaroxabán; fractura de cadera: HBPM o fondaparinux 1 mes; artroscopia: anestesia >90 min). Conviene cotejar con el texto vigente.
+- ASH 2019: preferencia de DOAC sobre HBPM si se anticoagula y aspirina como opción; no detallé la recomendación sobre profilaxis combinada mecánica+farmacológica por no recordarla con seguridad.
+- ICM-VTE 2022: cita sin páginas.
+- ESA 2018 executive summary (Eur J Anaesthesiol 2018;35:77-83): paginación por confirmar.
+- Cifras de ensayos (EPCAT II 0,64 % vs 0,70 %; CRISTAL 3,45 % vs 1,82 %; PEP «un tercio»): de memoria, coherentes con las publicaciones.
+- Trombosis sintomática «en torno al 1-2 %» tras prótesis con profilaxis actual: orientativo.
+- No cité ninguna guía española específica (SECOT/SEHH) porque no pude confirmar su existencia y edición vigentes.

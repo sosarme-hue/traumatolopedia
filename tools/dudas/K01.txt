@@ -1,0 +1,45 @@
+Lote K01 - datos no verificados con fuente primaria (redactados de memoria o formulados con prudencia)
+Única búsqueda web realizada: biografía de Mathijsen (fechas y lugares confirmados).
+
+01 Hipócrates
+- Fechas (c. 460-c. 370 a. C.) y muerte en Larisa: tradicionales, inciertas por naturaleza.
+- Referencia Gredos «Tratados hipocráticos vol. VII (tratados quirúrgicos)»: número de volumen sin comprobar; citada sin año.
+- Alkaduhimi et al., Turk J Emerg Med 2016;16(4):155-168: datos bibliográficos sin verificar.
+- Brorson S, Clin Orthop Relat Res 2009;467(7):1907-1914: volumen/páginas sin verificar.
+- Fechas de las técnicas de Kocher (1870) y Stimson (1900): aproximadas.
+- Propuesta de cauterizar la axila en la luxación recidivante: de memoria (On Joints).
+
+02 Ambroise Paré
+- Fecha de nacimiento (c. 1510) y lugar (Bourg-Hersent) según tradición; año exacto discutido.
+- Fecha de la fractura de la pierna (1561) y del experimento con el bezoar (1567): de memoria.
+- Hernigou P, Int Orthop 2013;37(3):543-547: páginas sin verificar (se retiró una segunda parte de título dudoso).
+- Drucker CB, Yale J Biol Med 2008;81(4):199-202: sin verificar.
+- Editor de Les Œuvres (Gabriel Buon, 1575) y edición Keynes 1951 (Falcon Educational Books): sin verificar.
+
+03 Nicolas Andry
+- Doctorado en Reims y en París (1697), Collège Royal 1701, decanato 1724: de memoria.
+- Editor de L'Orthopédie (La Veuve Alix, 1741) y de la traducción inglesa (A. Millar, 1743): sin verificar.
+- Kohler R, J Child Orthop 2010;4(4):349-355: volumen/páginas sin verificar.
+- Tratado sobre alimentos de Cuaresma: existe (Traité des alimens de Caresme, 1713), año no incluido en el texto.
+
+04 Percivall Pott
+- Fecha de nacimiento (6-1-1714) y frase final atribuida: de memoria; la frase es tradicional.
+- Lugar de la caída (Southwark) y que Nourse aconsejó esperar: versión de Earle (1790).
+- Ley de deshollinadores de 1788: de memoria.
+- Editores de los tratados de 1768 y 1779 (Hawes, Clarke and Collins; J. Johnson): sin verificar.
+- Dobson J, Ann R Coll Surg Engl 1972;50(1):54-65 y Brown & Thornton, Br J Ind Med 1957;14(1):68-70: sin verificar páginas.
+- Años Danis-Weber (1949/1966) y Lauge-Hansen (1950): aproximados.
+
+05 Antonius Mathijsen
+- Verificado (búsqueda web): nacimiento 4-11-1805 en Budel, ejército 1828, Haarlem 1851, publicación febrero 1852, retiro 1868 como teniente coronel, muerte 15-6-1878 en Hamont.
+- Revista exacta de la publicación de 1852 (se cita sin editorial ni revista).
+- Monro JK, Br J Surg 1935;23(90):257-266: sin verificar páginas.
+- Perry DC et al. (FORCE), Lancet 2022;400(10345):39-47: datos bibliográficos de memoria.
+- Volkmann 1881 y anécdota del escultor de Pirogov: de memoria.
+
+06 Hugh Owen Thomas
+- Fecha de nacimiento (23-8-1834), MRCS 1857, dirección 11 Nelson Street, muerte 6-1-1891: de memoria.
+- Cifras de mortalidad de fracturas abiertas de fémur en la IGM (aprox. 80 % a <20 %): formuladas de forma aproximada y advirtiendo de su origen.
+- Watson F, The Life of Sir Robert Jones, 1934: editorial sin verificar.
+- Que Robert Jones cofundara la British Orthopaedic Association (1918): de memoria.
+- Propuesta de Thomas para estimular la pseudoartrosis (percusión/congestión): de memoria.
