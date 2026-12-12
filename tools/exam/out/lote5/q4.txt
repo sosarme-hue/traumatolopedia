@@ -1,0 +1,699 @@
+@hombro-codo-mano|est|lesiones/fractura-de-la-extremidad-distal-del-radio/|no puedes estirar el pulgar
+Q: Mujer de 64 años con una fractura de radio distal poco desplazada tratada con yeso. A las cinco semanas consulta porque de repente no puede estirar la punta del pulgar. ¿Qué complicación hay que sospechar?
+= Rotura del tendón extensor largo del pulgar
+- Síndrome del túnel carpiano agudo
+- Pérdida de reducción de la fractura
+- Síndrome de dolor regional complejo
+X: La rotura del extensor largo del pulgar puede aparecer semanas después de fracturas poco desplazadas y se manifiesta porque de repente no se puede estirar la punta del pulgar. El túnel carpiano produce hormigueo en pulgar, índice y medio, no una pérdida aislada de la extensión del pulgar.
+q: A 64-year-old woman has a minimally displaced distal radius fracture treated in a cast. At five weeks she presents because she suddenly cannot straighten the tip of her thumb. Which complication should be suspected?
+= Rupture of the extensor pollicis longus tendon
+- Acute carpal tunnel syndrome
+- Loss of fracture reduction
+- Complex regional pain syndrome
+x: Extensor pollicis longus rupture can occur weeks after minimally displaced fractures and presents as a sudden inability to straighten the thumb tip. Carpal tunnel syndrome causes tingling in the thumb, index and middle fingers, not isolated loss of thumb extension.
+
+@hombro-codo-mano|est|lesiones/fractura-de-la-extremidad-distal-del-radio/|revisa la salud ósea
+Q: Una mujer de 68 años se rompe la muñeca al caer desde su propia altura en la calle. Además de tratar la fractura, ¿qué debe hacer su médico de familia?
+= Valorar osteoporosis y riesgo de caídas, ya que es una fractura por fragilidad
+- Pedir una resonancia de muñeca para descartar lesiones ligamentosas
+- Indicar reposo absoluto de la mano hasta la consolidación
+- Recomendar vitamina C como única medida preventiva
+X: Tras una fractura por traumatismo de baja energía en mayores de 50 años, el médico de familia revisa la salud ósea y el riesgo de caídas, idealmente en una unidad de coordinación de fracturas. La vitamina C para prevenir el dolor regional complejo tiene resultados contradictorios y no sustituye al estudio de osteoporosis.
+q: A 68-year-old woman breaks her wrist after a fall from standing height in the street. In addition to treating the fracture, what should her GP do?
+= Assess osteoporosis and fall risk, as it is a fragility fracture
+- Request a wrist MRI to rule out ligament injuries
+- Advise complete rest of the hand until union
+- Recommend vitamin C as the only preventive measure
+x: After a low-energy fracture in people over 50, the GP reviews bone health and fall risk, ideally within a fracture liaison service. Vitamin C to prevent complex regional pain syndrome has conflicting trial results and does not replace osteoporosis assessment.
+
+@hombro-codo-mano|fis|lesiones/fractura-de-la-extremidad-distal-del-radio/|desde el primer día
+Q: ¿Qué recomendación de rehabilitación es correcta para una persona que acaba de salir de urgencias con un yeso por una fractura de radio distal?
+= Mover dedos, codo y hombro desde el primer día y mantener la mano en alto
+- Mantener la mano y el hombro inmóviles hasta retirar el yeso
+- Empezar a fortalecer la prensión con pesas en la primera semana
+- Hacer apoyos sobre la mano contra la pared desde el primer día
+X: La fase de protección busca controlar la hinchazón y evitar la rigidez de dedos, codo y hombro, que es más difícil de resolver que la propia fractura. El trabajo de fuerza se reserva para las 6-8 semanas, con consolidación, y los apoyos sobre la mano para la fase final.
+q: Which rehabilitation advice is correct for someone just discharged from A&E in a cast for a distal radius fracture?
+= Move the fingers, elbow and shoulder from the first day and keep the hand elevated
+- Keep the hand and shoulder still until the cast is removed
+- Start strengthening grip with weights in the first week
+- Do weight-bearing through the hand against a wall from the first day
+x: The protection phase aims to control swelling and prevent stiffness of the fingers, elbow and shoulder, which is harder to resolve than the fracture itself. Strengthening is reserved for 6-8 weeks, once the fracture has united, and weight-bearing through the hand for the final phase.
+
+@columna|est|columna/ciatica-y-radiculopatia-lumbar/|disminuido o abolido
+Q: Varón de 38 años con dolor que baja por la cara posterior del muslo y la pantorrilla hasta la planta del pie, dificultad para ponerse de puntillas y reflejo aquíleo abolido. ¿Qué raíz está afectada con más probabilidad?
+= S1
+- L5
+- L4
+- L3
+X: La raíz S1 produce dolor en cara posterior del muslo, pantorrilla, talón y planta, debilidad de la flexión plantar (marcha de puntillas) y reflejo aquíleo disminuido o abolido. La L5 afecta al dorso del pie y a la extensión del dedo gordo, sin reflejo fiable.
+q: A 38-year-old man has pain radiating down the back of the thigh and calf to the sole of the foot, difficulty standing on tiptoe and an absent ankle reflex. Which nerve root is most likely affected?
+= S1
+- L5
+- L4
+- L3
+x: The S1 root causes pain in the posterior thigh, calf, heel and sole, weakness of plantar flexion (tiptoe walking) and a reduced or absent ankle reflex. L5 affects the dorsum of the foot and big toe extension, with no reliable reflex.
+
+@columna|est|columna/ciatica-y-radiculopatia-lumbar/|por falta de beneficio y riesgo de daño
+Q: Según la guía NICE, ¿qué fármacos se desaconsejan para el dolor radicular lumbar?
+= Gabapentinoides, corticoides orales y benzodiacepinas
+- Antiinflamatorios no esteroideos a corto plazo
+- Paracetamol en las primeras semanas
+- Cualquier analgésico durante la primera semana
+X: NICE desaconseja los gabapentinoides, otros antiepilépticos, los corticoides orales y las benzodiacepinas en la ciática por falta de beneficio y riesgo de daño; el ensayo PRECISE no halló beneficio de la pregabalina. Los AINE pueden aliviar a corto plazo valorando sus riesgos.
+q: According to the NICE guideline, which drugs are advised against for lumbar radicular pain?
+= Gabapentinoids, oral corticosteroids and benzodiazepines
+- Non-steroidal anti-inflammatory drugs in the short term
+- Paracetamol in the first few weeks
+- Any analgesic during the first week
+x: NICE advises against gabapentinoids, other antiepileptics, oral corticosteroids and benzodiazepines for sciatica because of lack of benefit and risk of harm; the PRECISE trial found no benefit of pregabalin. NSAIDs may give short-term relief after weighing their risks.
+
+@columna|fis|columna/ciatica-y-radiculopatia-lumbar/|conviene modificar el ejercicio
+Q: Durante un ejercicio de extensión tumbado boca abajo, un paciente con ciática nota que el dolor baja más por la pierna. ¿Cómo debe interpretarlo el fisioterapeuta?
+= Es periferalización y conviene modificar el ejercicio
+- Es centralización y conviene aumentar las repeticiones
+- Es una respuesta normal que indica pasar a la fase de fuerza
+- Indica que el paciente debe guardar reposo en cama
+X: La centralización (el dolor se retira de la pierna hacia la espalda) es buena señal; la periferalización (el dolor baja más) indica que conviene modificar el ejercicio. El reposo en cama no se recomienda en la ciática.
+q: During a prone extension exercise, a patient with sciatica notices the pain spreading further down the leg. How should the physiotherapist interpret this?
+= It is peripheralisation and the exercise should be modified
+- It is centralisation and the repetitions should be increased
+- It is a normal response indicating progression to the strength phase
+- It indicates that the patient should rest in bed
+x: Centralisation (pain retreating from the leg towards the back) is a good sign; peripheralisation (pain spreading further down) means the exercise should be modified. Bed rest is not recommended for sciatica.
+
+@cadera-rodilla|est|lesiones/fractura-de-rotula-y-rotura-del-aparato-extensor/|aunque la radiografía sea normal
+Q: Hombre de 58 años que nota un chasquido al bajar un escalón en falso. No consigue levantar la pierna estirada de la camilla y se palpa un hueco por encima de la rótula; la radiografía es normal. ¿Cuál es la actitud correcta en atención primaria?
+= Derivación urgente el mismo día por sospecha de rotura del aparato extensor
+- Vendaje compresivo y revisión en dos semanas
+- Fisioterapia para fortalecer el cuádriceps
+- Infiltración de corticoide y reposo relativo
+X: Si falla la extensión activa, la derivación es urgente aunque la radiografía sea normal: las roturas tendinosas no se ven en la radiografía y la reparación precoz es el factor pronóstico más importante. Infiltrar corticoides junto a los tendones está desaconsejado.
+q: A 58-year-old man feels a snap when missing a step. He cannot lift his straightened leg off the couch and a gap is palpable above the patella; the radiograph is normal. What is the correct management in primary care?
+= Urgent same-day referral for suspected extensor mechanism rupture
+- Compression bandage and review in two weeks
+- Physiotherapy to strengthen the quadriceps
+- Corticosteroid injection and relative rest
+x: If active extension fails, referral is urgent even if the radiograph is normal: tendon ruptures are not visible on X-ray and early repair is the most important prognostic factor. Injecting corticosteroids near tendons is advised against.
+
+@cadera-rodilla|est|lesiones/fractura-de-rotula-y-rotura-del-aparato-extensor/|por encima sugiere rotura del tendón rotuliano
+Q: En la radiografía lateral de rodilla tras un traumatismo, el índice de Insall-Salvati es de 1,5. ¿Qué sugiere este hallazgo?
+= Rotura del tendón rotuliano con rótula alta
+- Rotura del tendón cuadricipital con rótula baja
+- Rótula bipartita sin significado patológico
+- Fractura transversa de rótula no desplazada
+X: El índice de Insall-Salvati es normal entre 0,8 y 1,2; por encima sugiere rotura del tendón rotuliano (el cuádriceps tira de la rótula hacia arriba) y por debajo, del cuádriceps. La rótula bipartita es una variante anatómica que no altera la altura rotuliana.
+q: On a lateral knee radiograph after an injury, the Insall-Salvati ratio is 1.5. What does this finding suggest?
+= Patellar tendon rupture with patella alta
+- Quadriceps tendon rupture with patella baja
+- Bipartite patella with no pathological significance
+- Undisplaced transverse patellar fracture
+x: The Insall-Salvati ratio is normal between 0.8 and 1.2; above this it suggests patellar tendon rupture (the quadriceps pulls the patella upwards) and below it, quadriceps rupture. Bipartite patella is an anatomical variant that does not alter patellar height.
+
+@cadera-rodilla|fis|lesiones/fractura-de-rotula-y-rotura-del-aparato-extensor/|contracciones isométricas del cuádriceps
+Q: Tras la osteosíntesis de una fractura transversa de rótula, durante las primeras semanas con ortesis bloqueada en extensión, ¿qué ejercicio es propio de la fase de protección?
+= Contracciones isométricas del cuádriceps apretando la rodilla contra la camilla
+- Sentadillas parciales y prensa de piernas
+- Carrera progresiva y ejercicios pliométricos
+- Subir y bajar escalones sin ortesis
+X: En la fase de protección (0-6 semanas) se activa el cuádriceps con contracciones isométricas, se mueven tobillo y cadera y se progresa la flexión pasiva limitada por la ortesis. Las sentadillas y la prensa pertenecen a la fase de fuerza (10-16 semanas).
+q: In the first weeks after fixation of a transverse patellar fracture, with a brace locked in extension, which exercise belongs to the protection phase?
+= Isometric quadriceps contractions pressing the knee into the couch
+- Partial squats and leg press
+- Progressive running and plyometric exercises
+- Stepping up and down stairs without the brace
+x: In the protection phase (0-6 weeks) the quadriceps is activated with isometric contractions, the ankle and hip are moved and passive flexion is progressed within the brace limits. Squats and leg press belong to the strength phase (10-16 weeks).
+
+@fracturas-urgencias|est|sintomas/perdida-de-fuerza-en-un-brazo-o-una-pierna/|pérdida rápida de peso
+Q: Hombre de 50 años que ha adelgazado mucho en pocos meses y pasa horas con las piernas cruzadas. Presenta pie caído derecho con alteración sensitiva en el dorso del pie, sin dolor lumbar, con inversión del pie y abducción de cadera normales. ¿Dónde está la lesión más probable?
+= Nervio peroneo común a la altura de la cabeza del peroné
+- Raíz L5 por hernia discal
+- Raíz S1 por estenosis foraminal
+- Médula espinal cervical
+X: En la lesión del peroneo (piernas cruzadas, pérdida rápida de peso, yeso apretado) no se debilitan la inversión del pie ni la abducción de cadera ni suele haber dolor lumbar, a diferencia de la radiculopatía L5. El electromiograma ayuda si la clínica no basta.
+q: A 50-year-old man has lost a lot of weight in a few months and spends hours with his legs crossed. He has a right foot drop with altered sensation on the dorsum of the foot, no low back pain, and normal foot inversion and hip abduction. Where is the lesion most likely to be?
+= Common peroneal nerve at the fibular head
+- L5 root due to a disc herniation
+- S1 root due to foraminal stenosis
+- Cervical spinal cord
+x: In peroneal nerve lesions (crossed legs, rapid weight loss, a tight cast) foot inversion and hip abduction are spared and there is usually no back pain, unlike L5 radiculopathy. Electromyography helps if the clinical picture is not enough.
+
+@fracturas-urgencias|est|sintomas/perdida-de-fuerza-en-un-brazo-o-una-pierna/|Movimiento contra la gravedad, sin resistencia
+Q: Al explorar la flexión dorsal del tobillo, el paciente levanta el pie contra la gravedad pero no vence ninguna resistencia del explorador. ¿Qué grado tiene en la escala MRC?
+= Grado 3
+- Grado 2
+- Grado 4
+- Grado 1
+X: En la escala del Medical Research Council, el grado 3 es movimiento contra la gravedad sin resistencia. El grado 2 es movimiento sin vencer la gravedad y el 4, movimiento contra cierta resistencia.
+q: On testing ankle dorsiflexion, the patient lifts the foot against gravity but cannot overcome any resistance from the examiner. What is the MRC grade?
+= Grade 3
+- Grade 2
+- Grade 4
+- Grade 1
+x: On the Medical Research Council scale, grade 3 is movement against gravity without resistance. Grade 2 is movement with gravity eliminated and grade 4 is movement against some resistance.
+
+@fracturas-urgencias|est|sintomas/perdida-de-fuerza-en-un-brazo-o-una-pierna/|empieza en los pies y sube
+Q: Mujer de 32 años que tuvo una diarrea hace tres semanas y ahora presenta debilidad que empieza en los pies y sube en pocos días, con cierta dificultad para tragar. ¿Qué actitud es la adecuada?
+= Remitirla a urgencias hospitalarias de inmediato por posible Guillain-Barré
+- Pedir un electromiograma ambulatorio en un mes
+- Iniciar fisioterapia de fortalecimiento en atención primaria
+- Solicitar resonancia lumbar programada
+X: La debilidad que progresa en horas o días, sobre todo si empieza en los pies y sube o se acompaña de dificultad para respirar o tragar, sugiere un síndrome de Guillain-Barré y es una urgencia. El electromiograma es más útil a partir de 2-3 semanas y no debe retrasar la valoración urgente.
+q: A 32-year-old woman had diarrhoea three weeks ago and now has weakness that starts in the feet and ascends over a few days, with some difficulty swallowing. What is the appropriate management?
+= Refer her to hospital A&E immediately for possible Guillain-Barré syndrome
+- Request outpatient electromyography in a month
+- Start strengthening physiotherapy in primary care
+- Request a routine lumbar MRI
+x: Weakness progressing over hours or days, especially if it starts in the feet and ascends or is accompanied by difficulty breathing or swallowing, suggests Guillain-Barré syndrome and is an emergency. Electromyography is more useful after 2-3 weeks and must not delay urgent assessment.
+
+@hombro-codo-mano|est|enfermedades/ganglion/|Explicar, observar, revisar si cambia
+Q: Una mujer de 27 años consulta por un bulto liso y elástico en el dorso de la muñeca, que transilumina con una linterna y apenas le molesta. Le preocupa que sea un tumor maligno. ¿Cuál es la actitud preferente?
+= Explicar su naturaleza benigna y observar, porque muchos desaparecen solos
+- Extirpación quirúrgica programada para evitar su malignización
+- Resonancia magnética antes de cualquier decisión
+- Romperlo con un golpe seco para vaciarlo
+X: En el ganglión típico asintomático o poco molesto la opción preferente es explicar, observar y revisar si cambia: alrededor de la mitad de los gangliones dorsales desaparecen solos y no se malignizan. La resonancia no es necesaria en un ganglión típico y golpearlo está desaconsejado.
+q: A 27-year-old woman has a smooth, rubbery lump on the back of her wrist that transilluminates with a torch and barely bothers her. She is worried it might be a malignant tumour. What is the preferred approach?
+= Explain that it is benign and observe, as many resolve on their own
+- Planned surgical excision to prevent malignant change
+- MRI before any decision is made
+- Burst it with a sharp blow to empty it
+x: For a typical ganglion that is asymptomatic or only mildly bothersome, the preferred option is to explain, observe and review if it changes: about half of dorsal ganglia resolve spontaneously and they do not become malignant. MRI is unnecessary for a typical ganglion and striking it is advised against.
+
+@hombro-codo-mano|est|enfermedades/ganglion/|reaparece en cerca de la mitad de los casos
+Q: Respecto a la punción-aspiración de un ganglión de muñeca, ¿qué afirmación es correcta?
+= Alivia, pero el quiste reaparece en cerca de la mitad de los casos porque el pedículo persiste
+- Añadir corticoide reduce de forma consistente la recidiva
+- Su tasa de recidiva es inferior a la de la extirpación quirúrgica
+- Es el tratamiento indicado para el quiste mucoso de repetición
+X: La punción es rápida y alivia, pero el pedículo persiste y el quiste reaparece en cerca de la mitad de los casos; la extirpación sí reduce claramente la recidiva frente a la aspiración. El corticoide no ha demostrado disminuirla de forma consistente y el quiste mucoso no debe puncionarse repetidamente.
+q: Regarding needle aspiration of a wrist ganglion, which statement is correct?
+= It gives relief, but the cyst recurs in about half of cases because the stalk persists
+- Adding corticosteroid consistently reduces recurrence
+- Its recurrence rate is lower than that of surgical excision
+- It is the indicated treatment for a recurrent mucous cyst
+x: Aspiration is quick and gives relief, but the stalk persists and the cyst recurs in about half of cases; excision clearly reduces recurrence compared with aspiration. Corticosteroid has not been shown to reduce it consistently and a mucous cyst should not be aspirated repeatedly.
+
+@hombro-codo-mano|est|enfermedades/ganglion/|posible infección articular
+Q: Mujer de 74 años con artrosis de los dedos y un quiste mucoso junto a la uña del índice, que se ha abierto y supura; la piel está roja y caliente. ¿Cuándo debe valorarse?
+= En el día, por posible infección de la articulación del dedo
+- En la consulta programada de cirugía de la mano en unos meses
+- Tras un mes de observación con AINE tópicos
+- Solo si aparece hormigueo o pérdida de fuerza
+X: Un quiste mucoso abierto con supuración, enrojecimiento o calor requiere valoración en el día por posible infección articular de la interfalángica distal. La derivación normal a cirugía de la mano se reserva para el quiste mucoso que deforma la uña sin signos de infección.
+q: A 74-year-old woman with finger osteoarthritis has a mucous cyst next to her index fingernail that has opened and is discharging; the skin is red and warm. When should she be assessed?
+= The same day, because of possible infection of the finger joint
+- At a routine hand surgery appointment in a few months
+- After one month of observation with topical NSAIDs
+- Only if tingling or weakness appears
+x: An open mucous cyst with discharge, redness or warmth needs same-day assessment for possible infection of the distal interphalangeal joint. Routine referral to hand surgery is for a mucous cyst deforming the nail without signs of infection.
+
+@tobillo-pie|est|enfermedades/dedos-en-garra-y-en-martillo/|hiperextendida
+Q: ¿Qué rasgo distingue el dedo en garra del dedo en martillo en los dedos menores del pie?
+= En la garra la metatarsofalángica está hiperextendida y ambas interfalángicas flexionadas
+- En la garra solo se flexiona la interfalángica distal
+- En la garra la interfalángica proximal queda en extensión
+- En la garra la metatarsofalángica está flexionada hacia la planta
+X: En el dedo en garra la MTF está extendida o hiperextendida y la IFP y la IFD flexionadas; en el martillo se flexiona la IFP con la MTF neutra o algo extendida. La flexión aislada de la IFD corresponde al dedo en mazo.
+q: Which feature distinguishes a claw toe from a hammer toe in the lesser toes?
+= In a claw toe the metatarsophalangeal joint is hyperextended and both interphalangeal joints are flexed
+- In a claw toe only the distal interphalangeal joint is flexed
+- In a claw toe the proximal interphalangeal joint remains extended
+- In a claw toe the metatarsophalangeal joint is flexed towards the sole
+x: In a claw toe the MTP joint is extended or hyperextended and the PIP and DIP joints are flexed; in a hammer toe the PIP joint is flexed with the MTP neutral or slightly extended. Isolated DIP flexion is a mallet toe.
+
+@tobillo-pie|est|enfermedades/dedos-en-garra-y-en-martillo/|No pasar por alto unas garras múltiples
+Q: Hombre de 42 años con dedos en garra en todos los dedos de ambos pies, de aparición en pocos meses y con pie cavo. ¿Qué se debe hacer?
+= Explorar la neurología y derivar de forma preferente a neurología
+- Indicar solo calzado de puntera ancha y revisar en un año
+- Infiltrar corticoide en las metatarsofalángicas
+- Proponer una osteotomía de Weil de los metatarsianos
+X: Las garras múltiples de aparición rápida, asimétricas o con debilidad obligan a explorar la neurología y a derivar de forma preferente (neuropatía hereditaria como Charcot-Marie-Tooth, diabetes, lesión medular). Infiltrar corticoide debilita la placa plantar y puede acelerar la luxación.
+q: A 42-year-old man has claw deformities of all the toes of both feet, developing over a few months, with a cavus foot. What should be done?
+= Examine the neurology and make a priority referral to neurology
+- Advise only wide toe-box footwear and review in a year
+- Inject corticosteroid into the metatarsophalangeal joints
+- Propose a Weil osteotomy of the metatarsals
+x: Multiple claw toes of rapid onset, asymmetric or with weakness require a neurological examination and a priority referral (hereditary neuropathy such as Charcot-Marie-Tooth, diabetes, spinal cord injury). Corticosteroid injection weakens the plantar plate and may accelerate dislocation.
+
+@tobillo-pie|fis|enfermedades/dedos-en-garra-y-en-martillo/|fortalecer los intrínsecos
+Q: Una paciente con dedos en martillo todavía flexibles pregunta qué ejercicios puede hacer en casa. ¿Qué programa es el adecuado?
+= Pie corto, recoger una toalla con los dedos y estirar pasivamente cada dedo
+- Marcha de puntillas prolongada con calzado de tacón
+- Inmovilizar los dedos con esparadrapo día y noche durante meses
+- Saltos pliométricos descalzo sobre superficie dura
+X: Los ejercicios buscan fortalecer los intrínsecos y mantener la flexibilidad del dedo y del tobillo (pie corto, recoger toalla o canicas, separar los dedos, estiramientos pasivos y del gemelo) y son útiles sobre todo en las deformidades flexibles. El tacón carga el antepié y favorece la deformidad.
+q: A patient with still-flexible hammer toes asks which exercises she can do at home. Which programme is appropriate?
+= Short foot, picking up a towel with the toes and passively stretching each toe
+- Prolonged tiptoe walking in high-heeled shoes
+- Taping the toes day and night for months
+- Barefoot plyometric jumps on a hard surface
+x: The exercises aim to strengthen the intrinsic muscles and maintain toe and ankle flexibility (short foot, picking up a towel or marbles, spreading the toes, passive and calf stretches) and are most useful in flexible deformities. High heels load the forefoot and promote the deformity.
+
+@infantil-deporte|est|infantil/piernas-arqueadas-y-rodillas-juntas/|sin pruebas ni plantillas
+Q: Los padres de una niña de 3 años y medio consultan porque tiene las rodillas juntas y los tobillos separados al estar de pie. La deformidad es simétrica, no duele y la talla está en percentiles normales. ¿Qué se debe hacer?
+= Explicar la evolución normal, medir, hacer una foto y revisar en 4-6 meses
+- Prescribir plantillas y botas ortopédicas hasta los 7 años
+- Pedir una telemetría de miembros inferiores en carga
+- Derivar de forma preferente a ortopedia infantil
+X: El valgo es máximo hacia los 3-4 años y, si es simétrico, compatible con la edad y con talla normal, basta explicar, medir, sacar una foto y revisar, sin pruebas ni plantillas. Las plantillas y botas no corrigen una alineación que se va a corregir sola.
+q: The parents of a three-and-a-half-year-old girl are concerned because she stands with her knees together and ankles apart. The deformity is symmetrical, painless, and her height is within normal centiles. What should be done?
+= Explain normal development, measure, take a photo and review in 4-6 months
+- Prescribe insoles and orthopaedic boots until age 7
+- Request standing long-leg radiographs
+- Refer soon to paediatric orthopaedics
+x: Valgus peaks at around 3-4 years and, if symmetrical, age-appropriate and with normal height, it is enough to explain, measure, take a photo and review, without tests or insoles. Insoles and boots do not correct an alignment that will correct itself.
+
+@infantil-deporte|est|infantil/piernas-arqueadas-y-rodillas-juntas/|salto lateral, obesidad, marcha precoz
+Q: Niño de 2 años y medio con obesidad que empezó a andar a los 9 meses. Sus piernas arqueadas no han mejorado e incluso empeoran, y al apoyar se observa un salto lateral de la rodilla. ¿Qué diagnóstico debe sospecharse?
+= Enfermedad de Blount infantil
+- Varo fisiológico del lactante
+- Fenómeno de Cozen
+- Torsión tibial interna aislada
+X: Un varo que no mejora o empeora, con salto lateral de la rodilla, obesidad y marcha precoz orienta a la enfermedad de Blount infantil, que se estudia con radiografía (ángulo de Drennan, Langenskiöld). El varo fisiológico es simétrico y se corrige hacia los 18-24 meses.
+q: A two-and-a-half-year-old boy with obesity started walking at 9 months. His bow legs have not improved and are even getting worse, and a lateral thrust of the knee is seen on weight-bearing. Which diagnosis should be suspected?
+= Infantile Blount disease
+- Physiological infant varus
+- Cozen phenomenon
+- Isolated internal tibial torsion
+x: Varus that fails to improve or worsens, with a lateral knee thrust, obesity and early walking suggests infantile Blount disease, which is investigated with radiographs (Drennan angle, Langenskiöld). Physiological varus is symmetrical and corrects at around 18-24 months.
+
+@infantil-deporte|est|infantil/piernas-arqueadas-y-rodillas-juntas/|la vitamina D está baja y la PTH alta
+Q: En un lactante con piernas arqueadas, muñecas ensanchadas y rosario costal, ¿qué patrón analítico apoya un raquitismo carencial?
+= 25-hidroxivitamina D baja con PTH alta
+- Fósforo bajo con vitamina D normal y pérdida de fosfato en orina
+- Calcio, fósforo y fosfatasa alcalina normales
+- Vitamina D alta con PTH suprimida
+X: En el raquitismo carencial la vitamina D está baja y la PTH alta; en el hipofosfatémico ligado al X el fósforo está bajo con vitamina D normal o casi normal y hay pérdida de fosfato en orina.
+q: In an infant with bow legs, widened wrists and a rachitic rosary, which laboratory pattern supports nutritional rickets?
+= Low 25-hydroxyvitamin D with high PTH
+- Low phosphate with normal vitamin D and urinary phosphate wasting
+- Normal calcium, phosphate and alkaline phosphatase
+- High vitamin D with suppressed PTH
+x: In nutritional rickets vitamin D is low and PTH high; in X-linked hypophosphataemic rickets phosphate is low with normal or near-normal vitamin D and urinary phosphate wasting.
+
+@infantil-deporte|est|deporte/sindrome-compartimental-cronico-por-esfuerzo/|Es la prueba de referencia
+Q: Corredora de 24 años con dolor y tensión en la cara anterolateral de ambas piernas que aparece siempre a los 15 minutos de correr, con hormigueo entre el primer y el segundo dedo, y que cede en minutos al parar. La exploración en reposo es normal. ¿Qué prueba es la de referencia para confirmar el diagnóstico?
+= Medición de la presión intracompartimental antes y después del ejercicio
+- Resonancia magnética de ambas piernas en reposo
+- Radiografía simple de tibia y peroné
+- Eco-Doppler arterial con maniobras de provocación
+X: Ante una sospecha de síndrome compartimental crónico por esfuerzo, la medición de la presión intracompartimental antes y después de un ejercicio que reproduzca los síntomas es la prueba de referencia, interpretada junto a una historia típica. La resonancia en reposo suele ser normal y sirve para descartar otras causas.
+q: A 24-year-old female runner has pain and tightness in the anterolateral aspect of both legs that always starts after 15 minutes of running, with tingling between the first and second toes, and settles within minutes of stopping. Examination at rest is normal. Which test is the reference standard to confirm the diagnosis?
+= Intracompartmental pressure measurement before and after exercise
+- MRI of both legs at rest
+- Plain radiograph of the tibia and fibula
+- Arterial Doppler ultrasound with provocative manoeuvres
+x: When chronic exertional compartment syndrome is suspected, measuring intracompartmental pressure before and after exercise that reproduces the symptoms is the reference test, interpreted alongside a typical history. MRI at rest is usually normal and is used to rule out other causes.
+
+@infantil-deporte|fis|deporte/sindrome-compartimental-cronico-por-esfuerzo/|acortar la zancada y aumentar la cadencia
+Q: En un corredor con síndrome compartimental crónico anterior que quiere evitar la cirugía, ¿en qué consiste la reeducación de la técnica de carrera?
+= Pasar del apoyo de talón al de antepié o mediopié, acortar la zancada y aumentar la cadencia
+- Alargar la zancada y aumentar el apoyo marcado de talón
+- Añadir creatina para fortalecer el tibial anterior
+- Correr con una media de compresión sin modificar la técnica
+X: La reeducación busca pasar de un apoyo marcado de talón a un apoyo de antepié o mediopié, acortar la zancada y aumentar la cadencia, con cambios graduales y fortalecimiento de la pantorrilla. La creatina aumenta el volumen muscular y conviene suspenderla.
+q: In a runner with anterior chronic exertional compartment syndrome who wants to avoid surgery, what does running gait retraining involve?
+= Switching from heel strike to forefoot or midfoot strike, shortening the stride and increasing cadence
+- Lengthening the stride and emphasising heel strike
+- Adding creatine to strengthen the tibialis anterior
+- Running in a compression sock without changing technique
+x: Retraining aims to move from a marked heel strike to a forefoot or midfoot strike, shorten the stride and increase cadence, with gradual changes and calf strengthening. Creatine increases muscle volume and should be stopped.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/terapia-ocupacional/|reducción de riesgos en el hogar
+Q: Según la revisión Cochrane de Clemson y colaboradores (2023), ¿qué intervención reduce la tasa de caídas en personas mayores que viven en la comunidad?
+= La valoración y reducción de riesgos en el hogar, con más efecto en las de alto riesgo
+- La entrega aislada de productos de apoyo sin valoración del domicilio
+- Los folletos educativos sobre caídas sin otra intervención
+- Las precauciones estrictas de cadera en todas las personas mayores
+X: Los programas de valoración y reducción de riesgos en el hogar reducen la tasa de caídas, sobre todo en personas de alto riesgo como quienes ya se han caído; los productos de apoyo o la educación aislados no la reducen. Las Guías Mundiales de Caídas recomiendan esa valoración, idealmente por un terapeuta ocupacional.
+q: According to the Cochrane review by Clemson and colleagues (2023), which intervention reduces the rate of falls in older people living in the community?
+= Home hazard assessment and modification, with greater effect in those at high risk
+- Supplying assistive devices alone without a home assessment
+- Educational leaflets on falls without any other intervention
+- Strict hip precautions for all older people
+x: Home hazard assessment and modification programmes reduce the rate of falls, especially in high-risk people such as those who have already fallen; assistive devices or education alone do not. The World Falls Guidelines recommend this assessment, ideally by an occupational therapist.
+
+@fisioterapia-rehabilitacion-ortopedia|fis|fisioterapia-y-ortopedia/terapia-ocupacional/|pinza alcanzadora
+Q: Mujer de 82 años operada de una fractura de cadera, en su quinto día de ingreso. ¿Qué objetivo es más propio del terapeuta ocupacional que del fisioterapeuta?
+= Entrenar el vestido y el aseo con calzador de medias, pinza alcanzadora y alza de inodoro
+- Fortalecer el cuádriceps y los glúteos con ejercicios progresivos
+- Reeducar la marcha con andador y subir escaleras
+- Mejorar el equilibrio estático y dinámico en bipedestación
+X: Tras una fractura de cadera, el terapeuta ocupacional entrena el aseo, el vestido y los traslados con productos de apoyo y prepara el domicilio, mientras que el fisioterapeuta trabaja levantarse, caminar, subir escaleras y fortalecer. Ambas profesiones se coordinan, a menudo a través del médico rehabilitador.
+q: An 82-year-old woman is on her fifth day in hospital after surgery for a hip fracture. Which goal belongs more to the occupational therapist than to the physiotherapist?
+= Training dressing and washing with a sock aid, reacher and raised toilet seat
+- Strengthening the quadriceps and gluteal muscles with progressive exercise
+- Retraining gait with a walking frame and stair climbing
+- Improving static and dynamic standing balance
+x: After a hip fracture, the occupational therapist trains washing, dressing and transfers with assistive devices and prepares the home, whereas the physiotherapist works on standing up, walking, climbing stairs and strengthening. Both professions work together, often coordinated by the rehabilitation physician.
+
+@fisioterapia-rehabilitacion-ortopedia|est|fisioterapia-y-ortopedia/terapia-ocupacional/|Protección articular en artritis reumatoide
+Q: ¿Cuál de estas aportaciones de la terapia ocupacional se considera razonablemente probada?
+= La educación en protección articular en la artritis reumatoide
+- Las precauciones estrictas tras toda prótesis de cadera para evitar luxaciones
+- Los productos de apoyo, por sí solos, para prevenir caídas
+- El efecto a largo plazo de la férula nocturna en el túnel carpiano
+X: La protección articular en la artritis reumatoide mejora la capacidad funcional (Steultjens, Cochrane 2004; Hammond y Freeman, 2001). La evidencia sobre las precauciones estrictas tras prótesis de cadera es de baja calidad e insuficiente para saber si reducen las luxaciones.
+q: Which of these contributions of occupational therapy is considered reasonably well proven?
+= Joint protection education in rheumatoid arthritis
+- Strict precautions after every hip replacement to prevent dislocation
+- Assistive devices on their own to prevent falls
+- The long-term effect of night splinting in carpal tunnel syndrome
+x: Joint protection in rheumatoid arthritis improves functional ability (Steultjens, Cochrane 2004; Hammond and Freeman, 2001). The evidence on strict precautions after hip replacement is low quality and insufficient to know whether they reduce dislocations.
+
+@fracturas-urgencias|est|urgencias/primeros-auxilios-ante-una-fractura-o-una-luxacion/|lesionar el nervio axilar
+Q: Durante un partido, un jugador de 22 años cae y se luxa el hombro; un compañero se ofrece a «meterlo» en el campo. ¿Qué es lo correcto?
+= No recolocarlo, inmovilizarlo en la posición más cómoda y trasladarlo a urgencias
+- Reducirlo de inmediato antes de que se hinche
+- Tirar del brazo con fuerza mientras otro sujeta el tronco
+- Aplicar calor y esperar a que se recoloque solo
+X: Fuera de entornos remotos y sin personal entrenado no conviene recolocar una luxación: puede haber una fractura asociada que solo se ve en la radiografía y una maniobra mal hecha puede lesionar el nervio axilar. Lo correcto es inmovilizar en la posición más cómoda y trasladar; en las primeras horas el frío es mejor que el calor.
+q: During a match, a 22-year-old player falls and dislocates his shoulder; a teammate offers to "pop it back in" on the pitch. What is correct?
+= Do not reduce it, immobilise it in the most comfortable position and take him to A&E
+- Reduce it immediately before it swells
+- Pull hard on the arm while someone holds the trunk
+- Apply heat and wait for it to relocate on its own
+x: Outside remote settings and without trained staff, a dislocation should not be reduced: there may be an associated fracture visible only on X-ray, and a poorly performed manoeuvre can injure the axillary nerve. The right approach is to immobilise in the most comfortable position and transfer; in the first hours cold is better than heat.
+
+@fracturas-urgencias|fis|urgencias/primeros-auxilios-ante-una-fractura-o-una-luxacion/|la articulación de arriba y la de abajo
+Q: Al improvisar una férula para una posible fractura de antebrazo antes del traslado, ¿qué indicación es correcta?
+= Inmovilizar desde el codo hasta la mano, rellenar los huecos y dejar que quepa un dedo bajo la venda
+- Enderezar primero el antebrazo y luego vendarlo muy apretado
+- Inmovilizar solo el foco de fractura, dejando libres codo y muñeca
+- Aplicar el hielo directamente sobre la piel bajo la férula
+X: Hay que inmovilizar la zona tal como está, incluyendo la articulación de arriba y la de abajo (en el antebrazo, del codo a la mano), rellenar los huecos y no apretar: la venda debe permitir meter un dedo. El hielo se aplica envuelto en un paño, nunca directamente sobre la piel.
+q: When improvising a splint for a possible forearm fracture before transfer, which instruction is correct?
+= Immobilise from the elbow to the hand, pad the gaps and leave room for a finger under the bandage
+- First straighten the forearm and then bandage it very tightly
+- Immobilise only the fracture site, leaving the elbow and wrist free
+- Apply ice directly to the skin under the splint
+x: The limb should be immobilised as it lies, including the joint above and the joint below (for the forearm, from elbow to hand), the gaps padded and the bandage not too tight: a finger should fit underneath. Ice is applied wrapped in a cloth, never directly on the skin.
+
+@fracturas-urgencias|est|urgencias/primeros-auxilios-ante-una-fractura-o-una-luxacion/|no comer ni beber
+Q: Mujer de 79 años que se cae en casa y no puede levantarse; refiere dolor intenso en la ingle. Su hija pregunta qué hacer mientras llega la ambulancia. ¿Qué recomendación es correcta?
+= No forzarla a levantarse, abrigarla, almohada bajo la cabeza y no darle de comer ni de beber
+- Ayudarla a ponerse de pie para comprobar si puede caminar
+- Darle una comida y algo de alcohol para el dolor
+- Masajear la cadera con una pomada antiinflamatoria
+X: En la persona mayor que no puede levantarse tras una caída se sospecha una fractura de cadera: no se la fuerza, se la abriga, se coloca una almohada bajo la cabeza y se llama al 112. Es prudente no comer ni beber hasta la valoración porque puede necesitarse anestesia.
+q: A 79-year-old woman falls at home and cannot get up; she reports severe groin pain. Her daughter asks what to do while the ambulance is on its way. Which advice is correct?
+= Do not force her to get up, keep her warm, put a pillow under her head and give her nothing to eat or drink
+- Help her stand up to check whether she can walk
+- Give her a meal and some alcohol for the pain
+- Massage the hip with an anti-inflammatory cream
+x: In an older person who cannot get up after a fall, a hip fracture is suspected: she should not be forced up, should be kept warm with a pillow under her head, and 112 called. It is prudent to give nothing to eat or drink until assessment, as anaesthesia may be needed.
+
+@anatomia-exploracion|est|pruebas/reglas-de-ottawa-y-decision-de-pedir-radiografias/|no se pide radiografía
+Q: Una mujer de 30 años se ha torcido el tobillo. Le duele por delante del maléolo lateral, no tiene dolor en el borde posterior ni en la punta de ninguno de los maléolos ni en el mediopié, y camina cuatro pasos cojeando. ¿Qué indican las reglas de Ottawa?
+= No hace falta radiografía; tratamiento funcional y revisión si no mejora
+- Radiografía de tobillo porque cojea al caminar
+- Radiografía de tobillo y pie por el dolor anterior al maléolo
+- Resonancia magnética para descartar una fractura oculta
+X: Si no hay dolor en los puntos óseos de la regla (borde posterior o punta de los maléolos, base del quinto metatarsiano, escafoides) y la persona puede dar cuatro pasos aunque cojee, no se pide radiografía. La zona anterior al maléolo corresponde al ligamento, que casi siempre duele en un esguince.
+q: A 30-year-old woman has twisted her ankle. She has pain in front of the lateral malleolus, no tenderness at the posterior edge or tip of either malleolus or in the midfoot, and can walk four steps with a limp. What do the Ottawa rules indicate?
+= No radiograph is needed; functional treatment and review if it does not improve
+- Ankle radiograph because she limps when walking
+- Ankle and foot radiographs because of the pain in front of the malleolus
+- MRI to rule out an occult fracture
+x: If there is no tenderness at the bony points of the rule (posterior edge or tip of the malleoli, base of the fifth metatarsal, navicular) and the person can take four steps even with a limp, no radiograph is requested. The area in front of the malleolus corresponds to the ligament, which is almost always painful in a sprain.
+
+@anatomia-exploracion|est|pruebas/reglas-de-ottawa-y-decision-de-pedir-radiografias/|cabeza del peroné
+Q: Tras un traumatismo agudo de rodilla en un hombre de 40 años, ¿cuál de estos hallazgos es un criterio de la regla de Ottawa de rodilla para pedir radiografía?
+= Dolor a la palpación de la cabeza del peroné
+- Derrame articular moderado
+- Dolor en la interlínea articular medial
+- Prueba de Lachman positiva
+X: La regla de Ottawa de rodilla indica radiografía con edad de 55 años o más, dolor aislado de la rótula, dolor en la cabeza del peroné, incapacidad para flexionar a 90° o para dar cuatro pasos. Las roturas de ligamentos y meniscos no se ven en la radiografía y se sospechan con la exploración.
+q: After an acute knee injury in a 40-year-old man, which of these findings is an Ottawa knee rule criterion for requesting a radiograph?
+= Tenderness of the fibular head
+- Moderate joint effusion
+- Medial joint line tenderness
+- Positive Lachman test
+x: The Ottawa knee rule indicates a radiograph for age 55 or over, isolated patellar tenderness, fibular head tenderness, inability to flex to 90° or to take four steps. Ligament and meniscal tears are not visible on X-ray and are suspected on examination.
+
+@anatomia-exploracion|est|pruebas/reglas-de-ottawa-y-decision-de-pedir-radiografias/|Pérdida de sensibilidad en la pierna
+Q: Hombre de 63 años con neuropatía diabética que se tuerce el tobillo. No refiere dolor a la palpación de los puntos óseos y camina sin dificultad. ¿Qué es lo correcto?
+= No aplicar las reglas de Ottawa, porque no son válidas con pérdida de sensibilidad
+- Descartar la fractura, ya que la regla de Ottawa es negativa
+- Aplicar la regla de Pittsburgh en lugar de la de Ottawa
+- Repetir la exploración solo si hay dolor a los 15 días
+X: Las reglas solo son seguras en las situaciones en que se validaron; no sirven si hay pérdida de sensibilidad en la pierna (neuropatía diabética, lesión medular), intoxicación, lesiones múltiples o niños pequeños. En esos casos se pide radiografía o se valora de otra forma.
+q: A 63-year-old man with diabetic neuropathy twists his ankle. He reports no tenderness at the bony points and walks without difficulty. What is correct?
+= Do not apply the Ottawa rules, as they are not valid when sensation is impaired
+- Rule out a fracture, since the Ottawa rule is negative
+- Apply the Pittsburgh rule instead of the Ottawa rule
+- Re-examine only if there is pain at 15 days
+x: The rules are only safe in the situations in which they were validated; they do not apply if there is loss of sensation in the leg (diabetic neuropathy, spinal cord injury), intoxication, multiple injuries or young children. In these cases a radiograph is requested or another assessment is made.
+
+@pruebas-tratamientos-farmacos|est|farmacos/denosumab/|fracturas vertebrales múltiples
+Q: Mujer de 73 años con osteoporosis que lleva cuatro años con denosumab semestral. Quiere dejarlo «para descansar», como hizo su hermana con un bisfosfonato. ¿Qué se le debe explicar?
+= No debe suspenderse sin un plan: hay que pasar a un bisfosfonato para evitar el efecto rebote
+- Puede hacer vacaciones terapéuticas de dos años sin riesgo
+- Basta con retrasar las inyecciones a una al año
+- Puede suspenderlo porque el fármaco queda fijado al hueso durante años
+X: Al pasar el efecto de la última dosis los osteoclastos se reactivan, se pierde casi toda la densidad ganada y aumenta el riesgo de fracturas vertebrales múltiples; por eso se pasa a un bisfosfonato, en general zoledrónico unos 6 meses después de la última inyección. A diferencia de los bisfosfonatos, el denosumab no se fija al hueso.
+q: A 73-year-old woman with osteoporosis has been on six-monthly denosumab for four years. She wants to stop it "to have a break", as her sister did with a bisphosphonate. What should she be told?
+= It must not be stopped without a plan: she should switch to a bisphosphonate to avoid the rebound effect
+- She can take a two-year drug holiday without risk
+- It is enough to space the injections to one a year
+- She can stop because the drug remains bound to bone for years
+x: When the last dose wears off, osteoclasts reactivate, almost all the bone density gained is lost and the risk of multiple vertebral fractures rises; therefore a bisphosphonate is started, usually zoledronic acid about 6 months after the last injection. Unlike bisphosphonates, denosumab does not bind to bone.
+
+@pruebas-tratamientos-farmacos|est|farmacos/denosumab/|insuficiencia renal avanzada o diálisis
+Q: ¿En qué pacientes es mucho más frecuente la hipocalcemia grave tras la inyección de denosumab?
+= En personas con insuficiencia renal avanzada o en diálisis
+- En mujeres posmenopáusicas con función renal normal
+- En quienes toman bisfosfonatos orales a la vez
+- En pacientes jóvenes con osteoporosis por corticoides
+X: La hipocalcemia es mucho más frecuente con insuficiencia renal avanzada o diálisis; en un estudio de la FDA afectó de forma grave a cerca del 41 % de las personas en diálisis. Por eso se corrigen antes el calcio y la vitamina D y se requiere valoración especializada en la enfermedad renal crónica avanzada.
+q: In which patients is severe hypocalcaemia after a denosumab injection much more frequent?
+= In people with advanced renal failure or on dialysis
+- In postmenopausal women with normal renal function
+- In those taking oral bisphosphonates at the same time
+- In young patients with corticosteroid-induced osteoporosis
+x: Hypocalcaemia is much more frequent with advanced renal failure or dialysis; in an FDA study it was severe in about 41% of people on dialysis. Calcium and vitamin D are therefore corrected beforehand, and specialist assessment is required in advanced chronic kidney disease.
+
+@pruebas-tratamientos-farmacos|fis|farmacos/denosumab/|calendario semestral
+Q: ¿Cuál es una función clave de enfermería en la atención primaria de una persona tratada con denosumab para la osteoporosis?
+= Administrar la inyección, educar en la técnica y llevar el calendario semestral para evitar retrasos
+- Suspender el tratamiento ante cualquier extracción dental
+- Espaciar las dosis a una al año si la densitometría mejora
+- Sustituir el ejercicio por el fármaco en quien ha sufrido caídas
+X: Enfermería administra la inyección, educa en la técnica y lleva el calendario semestral, a menudo con recordatorios, porque olvidar o retrasar la dosis favorece el efecto rebote. Las extracciones sencillas no obligan a suspender el tratamiento, aunque conviene coordinarlas.
+q: What is a key nursing role in primary care for a person treated with denosumab for osteoporosis?
+= Giving the injection, teaching the technique and keeping the six-monthly schedule to avoid delays
+- Stopping treatment before any dental extraction
+- Spacing doses to once a year if the bone density scan improves
+- Replacing exercise with the drug in people who have fallen
+x: Nurses give the injection, teach the technique and manage the six-monthly schedule, often with reminders, because missing or delaying a dose promotes the rebound effect. Simple extractions do not require stopping treatment, although they should be coordinated.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reparacion-del-cartilago-articular/|no es candidato a reparación
+Q: Hombre de 66 años con dolor difuso de rodilla de años de evolución y radiografía con artrosis. Ha leído sobre el implante de condrocitos y pregunta si podría «regenerar» su rodilla. ¿Qué se le debe responder?
+= No es candidato: la reparación del cartílago trata defectos localizados, no la artrosis
+- Es el candidato ideal, porque la artrosis es la indicación principal
+- Basta con microfracturas para revertir la artrosis difusa
+- Primero debe tomar colágeno oral para preparar el cartílago
+X: La reparación del cartílago se dirige a defectos localizados en personas jóvenes o de mediana edad sin artrosis generalizada; ante dolor difuso de mayor edad con radiografía de artrosis se hace el manejo de la artrosis y no es candidato a reparación. El colágeno oral no repara un defecto.
+q: A 66-year-old man has had diffuse knee pain for years and his radiograph shows osteoarthritis. He has read about chondrocyte implantation and asks whether it could "regenerate" his knee. What should he be told?
+= He is not a candidate: cartilage repair treats localised defects, not osteoarthritis
+- He is the ideal candidate, because osteoarthritis is the main indication
+- Microfracture alone is enough to reverse diffuse osteoarthritis
+- He should first take oral collagen to prepare the cartilage
+x: Cartilage repair targets localised defects in young or middle-aged people without generalised osteoarthritis; in an older person with diffuse pain and radiographic osteoarthritis, osteoarthritis management is appropriate and he is not a candidate for repair. Oral collagen does not repair a defect.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reparacion-del-cartilago-articular/|se transforma en fibrocartílago
+Q: ¿Qué tipo de tejido rellena habitualmente un defecto condral tratado con microfracturas?
+= Fibrocartílago, rico en colágeno tipo I y menos resistente que el original
+- Cartílago hialino idéntico al original, rico en colágeno tipo II
+- Hueso subcondral que sustituye a la superficie articular
+- Tejido sinovial con abundantes vasos y nervios
+X: Las microfracturas dejan salir células de la médula y forman un coágulo que se transforma en fibrocartílago, rico en colágeno tipo I y menos resistente que el cartílago hialino. Por eso sus resultados tienden a empeorar a partir de los 2-5 años en una parte de los pacientes.
+q: What type of tissue usually fills a chondral defect treated with microfracture?
+= Fibrocartilage, rich in type I collagen and less resilient than the original
+- Hyaline cartilage identical to the original, rich in type II collagen
+- Subchondral bone replacing the joint surface
+- Synovial tissue with abundant vessels and nerves
+x: Microfracture releases marrow cells that form a clot which turns into fibrocartilage, rich in type I collagen and less resilient than hyaline cartilage. This is why results tend to deteriorate after 2-5 years in some patients.
+
+@pruebas-tratamientos-farmacos|fis|tratamientos/reparacion-del-cartilago-articular/|rodillera bloqueada en extensión
+Q: En la fase de protección tras la reparación de un defecto de cartílago de la rótula, ¿cómo suele pautarse la carga?
+= Carga con rodillera bloqueada en extensión, porque la rótula se protege de la flexión con carga
+- Descarga completa durante seis meses con silla de ruedas
+- Carga libre sin ortesis y sentadillas profundas desde la primera semana
+- Carrera suave a las tres semanas si no hay dolor
+X: En la rótula y la tróclea se evita la flexión con carga, por lo que en la fase de protección se permite la carga con rodillera bloqueada en extensión; en los cóndilos, en cambio, se pauta carga parcial con muletas. La carrera suave no se inicia hasta los 6-9 meses.
+q: In the protection phase after repair of a patellar cartilage defect, how is weight-bearing usually prescribed?
+= Weight-bearing in a knee brace locked in extension, because the patella is protected from loaded flexion
+- Complete non-weight-bearing for six months in a wheelchair
+- Free weight-bearing without a brace and deep squats from the first week
+- Gentle running at three weeks if there is no pain
+x: For the patella and trochlea, loaded flexion is avoided, so in the protection phase weight-bearing is allowed in a brace locked in extension; for the condyles, by contrast, partial weight-bearing with crutches is prescribed. Gentle running does not start until 6-9 months.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/celulas-madre-y-terapias-biologicas-lo-que-se-sabe/|ninguna de las terapias celulares fue superior
+Q: ¿Qué mostró el ensayo de Mautner y colaboradores (Nature Medicine, 2023) en 480 personas con artrosis de rodilla?
+= Ninguna terapia celular fue superior a una infiltración de corticoide a los 12 meses
+- Las células de cordón umbilical regeneraron el cartílago en la resonancia
+- El aspirado de médula ósea fue superior al corticoide en dolor y función
+- La grasa microfragmentada evitó la necesidad de prótesis a los 5 años
+X: El ensayo comparó aspirado de médula ósea, fracción estromal de grasa y células de cordón umbilical con corticoide; a los 12 meses ninguna de las terapias celulares fue superior en dolor ni en función, ni hubo diferencias estructurales en la resonancia.
+q: What did the trial by Mautner and colleagues (Nature Medicine, 2023) in 480 people with knee osteoarthritis show?
+= No cell therapy was superior to a corticosteroid injection at 12 months
+- Umbilical cord cells regenerated cartilage on MRI
+- Bone marrow aspirate was superior to corticosteroid for pain and function
+- Microfragmented fat avoided the need for joint replacement at 5 years
+x: The trial compared bone marrow aspirate, adipose stromal fraction and umbilical cord cells with corticosteroid; at 12 months none of the cell therapies was superior for pain or function, and there were no structural differences on MRI.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/celulas-madre-y-terapias-biologicas-lo-que-se-sabe/|no cobra al participante
+Q: A una mujer de 60 años con artrosis de rodilla le ofrecen en una clínica privada entrar en un «ensayo» con células madre, pagando varios miles de euros por adelantado y sin número de registro. ¿Qué dato indica que no es un ensayo legítimo?
+= Un ensayo legítimo no cobra al participante y está registrado y autorizado por la AEMPS
+- Los ensayos legítimos siempre se realizan en otro país
+- Un ensayo legítimo garantiza la regeneración del cartílago
+- Los ensayos legítimos no necesitan aprobación de un comité de ética
+X: Un ensayo legítimo no cobra al participante, tiene un protocolo aprobado por un comité de ética, autorización de la AEMPS y está registrado. El pago por adelantado, la falta de registro y las promesas de regenerar la artrosis son señales de una oferta sin respaldo.
+q: A 60-year-old woman with knee osteoarthritis is offered a place in a stem cell "trial" at a private clinic, paying several thousand euros upfront and with no registration number. Which fact indicates that it is not a legitimate trial?
+= A legitimate trial does not charge participants and is registered and authorised by the Spanish medicines agency (AEMPS)
+- Legitimate trials are always carried out in another country
+- A legitimate trial guarantees cartilage regeneration
+- Legitimate trials do not need ethics committee approval
+x: A legitimate trial does not charge participants, has a protocol approved by an ethics committee and AEMPS authorisation, and is registered. Upfront payment, no registration and promises to regenerate osteoarthritis are signs of an unsupported offer.
+
+@anatomia-exploracion|est|anatomia/mochilas-pantallas-y-postura-en-ninos-y-adolescentes/|Las mochilas no causan escoliosis
+Q: La madre de una chica de 13 años con una escoliosis idiopática recién diagnosticada pregunta si la mochila pesada del colegio la ha provocado. ¿Qué se le debe responder?
+= No: la escoliosis idiopática es multifactorial, con fuerte componente genético, y no se debe a la mochila
+- Sí: llevar más del 10 % del peso corporal causa escoliosis
+- Sí: llevar la mochila en un solo hombro produce la curva con rotación
+- No se sabe, por lo que debe dejar de llevar mochila hasta acabar el crecimiento
+X: Las mochilas no causan escoliosis: la escoliosis idiopática tiene un origen multifactorial con fuerte componente genético. El límite orientativo del 10-15 % del peso corporal es una recomendación prudente por comodidad y seguridad, no un umbral demostrado de daño.
+q: The mother of a 13-year-old girl with newly diagnosed idiopathic scoliosis asks whether her heavy school backpack caused it. What should she be told?
+= No: idiopathic scoliosis is multifactorial with a strong genetic component and is not caused by the backpack
+- Yes: carrying more than 10% of body weight causes scoliosis
+- Yes: carrying the backpack on one shoulder produces the rotational curve
+- It is unknown, so she should stop carrying a backpack until she stops growing
+x: Backpacks do not cause scoliosis: idiopathic scoliosis has a multifactorial origin with a strong genetic component. The guide figure of 10-15% of body weight is a prudent recommendation for comfort and safety, not a proven harm threshold.
+
+@anatomia-exploracion|est|anatomia/mochilas-pantallas-y-postura-en-ninos-y-adolescentes/|Cifosis rígida o dolorosa
+Q: Chico de 14 años con dolor dorsal y una espalda muy redondeada que no se corrige cuando se le pide que se estire ni al tumbarse. ¿Qué actitud es la adecuada en atención primaria?
+= Radiografía lateral y derivación a traumatología o rehabilitación para descartar una enfermedad de Scheuermann
+- Tranquilizar, porque es una cifosis postural sin importancia
+- Prohibir el deporte y recomendar reposo prolongado
+- Prescribir plantillas para corregir la postura de la espalda
+X: Si la espalda redondeada no se corrige, es muy marcada o duele, merece una valoración para descartar una enfermedad de Scheuermann; ante una cifosis rígida o dolorosa se pide radiografía lateral y se deriva. La cifosis postural, en cambio, se corrige al estirarse.
+q: A 14-year-old boy has thoracic back pain and a markedly rounded back that does not correct when asked to straighten up or when lying down. What is the appropriate approach in primary care?
+= Lateral radiograph and referral to orthopaedics or rehabilitation to rule out Scheuermann disease
+- Reassure, as it is an insignificant postural kyphosis
+- Ban sport and advise prolonged rest
+- Prescribe insoles to correct the posture of the back
+x: If a rounded back does not correct, is very marked or is painful, it should be assessed to rule out Scheuermann disease; for rigid or painful kyphosis a lateral radiograph is requested and the patient referred. Postural kyphosis, by contrast, corrects on straightening.
+
+@guias-historia|est|novedades/cirugia-robotica-en-protesis/|prácticamente iguales
+Q: ¿Cuál fue el resultado principal del ensayo RACER-Knee (The Lancet, 2026) sobre la prótesis total de rodilla con brazo robótico?
+= La función y el dolor al año fueron prácticamente iguales con y sin robot, aunque el robot fue más preciso
+- El robot redujo a la mitad los recambios protésicos al año
+- La técnica robótica mejoró de forma clínicamente relevante el Forgotten Joint Score
+- La técnica robótica tuvo más efectos adversos graves que la convencional
+X: En RACER-Knee (339 pacientes), el Forgotten Joint Score a los 12 meses fue de 49,2 con robot frente a 50,2 sin robot, lejos de la diferencia clínicamente relevante; el robot fue más preciso, sin más efectos adversos graves. El efecto sobre los recambios se valorará con 10 años de seguimiento.
+q: What was the main result of the RACER-Knee trial (The Lancet, 2026) on robotic-arm total knee replacement?
+= Function and pain at one year were virtually the same with and without the robot, although the robot was more accurate
+- The robot halved revision rates at one year
+- The robotic technique produced a clinically relevant improvement in the Forgotten Joint Score
+- The robotic technique had more serious adverse events than the conventional one
+x: In RACER-Knee (339 patients), the Forgotten Joint Score at 12 months was 49.2 with the robot versus 50.2 without, far from a clinically relevant difference; the robot was more accurate, with no more serious adverse events. The effect on revisions will be assessed with 10-year follow-up.
+
+@guias-historia|est|novedades/cirugia-robotica-en-protesis/|bloquea el corte fuera de la zona planificada
+Q: ¿Cómo actúa un sistema robótico semiactivo (háptico), el más extendido en la prótesis de rodilla?
+= El cirujano mueve el brazo robótico, que bloquea el corte fuera de la zona planificada
+- El robot fresa el hueso de forma autónoma mientras el cirujano supervisa
+- Solo muestra en pantalla la posición, sin limitar el corte
+- Sustituye al cirujano en la decisión del tamaño del implante
+X: En los sistemas semiactivos o hápticos el cirujano mueve el brazo, que bloquea el corte fuera de la zona planificada. El fresado autónomo corresponde a los sistemas activos, hoy minoritarios, y la navegación indica la posición sin limitar el corte; el robot nunca opera solo.
+q: How does a semi-active (haptic) robotic system, the most widely used in knee replacement, work?
+= The surgeon moves the robotic arm, which blocks cutting outside the planned zone
+- The robot mills the bone autonomously while the surgeon supervises
+- It only displays the position on screen without limiting the cut
+- It replaces the surgeon in deciding the implant size
+x: In semi-active or haptic systems the surgeon moves the arm, which blocks cutting outside the planned zone. Autonomous milling belongs to active systems, now a minority, and navigation shows the position without limiting the cut; the robot never operates on its own.
+
+@guias-historia|est|historia/la-poliomielitis-y-la-ortopedia/|sensibilidad conservada
+Q: ¿Qué patrón de parálisis producía la poliomielitis y por qué?
+= Parálisis flácida asimétrica con sensibilidad conservada, por destrucción de las motoneuronas del asta anterior
+- Parálisis espástica simétrica por lesión de la corteza motora
+- Parálisis flácida con anestesia en guante y calcetín por neuropatía periférica
+- Debilidad fatigable que mejora con el reposo por fallo de la unión neuromuscular
+X: El poliovirus destruye las motoneuronas del asta anterior de la médula espinal, de modo que los músculos quedan paralizados de forma asimétrica, con sensibilidad conservada. El desequilibrio muscular resultante causaba contracturas, deformidades y dismetrías en el niño en crecimiento.
+q: What pattern of paralysis did poliomyelitis produce, and why?
+= Asymmetric flaccid paralysis with preserved sensation, due to destruction of anterior horn motor neurons
+- Symmetrical spastic paralysis due to motor cortex damage
+- Flaccid paralysis with glove-and-stocking anaesthesia due to peripheral neuropathy
+- Fatigable weakness that improves with rest due to neuromuscular junction failure
+x: Poliovirus destroys the anterior horn motor neurons of the spinal cord, so muscles are paralysed asymmetrically with sensation preserved. The resulting muscle imbalance caused contractures, deformities and leg length discrepancies in the growing child.
+
+@guias-historia|est|historia/la-poliomielitis-y-la-ortopedia/|no extenuante
+Q: Mujer de 70 años que tuvo poliomielitis a los 4 años y ahora, décadas después, nota nueva debilidad, fatiga y dolor muscular, con exploración sensitiva normal y sin progresión brusca. ¿Cuál es el pilar del tratamiento si se confirma un síndrome pospolio?
+= Rehabilitación coordinada con ejercicio individualizado, no extenuante y con pausas
+- Inmunoglobulinas intravenosas, que han demostrado frenar la enfermedad
+- Reposo absoluto para no agotar las motoneuronas
+- Entrenamiento de fuerza máxima diario hasta el agotamiento
+X: Ninguna medicación ha demostrado frenar el síndrome pospolio (revisión Cochrane de 2015); el pilar es la rehabilitación, con ejercicio individualizado, no extenuante y con pausas, evitando tanto el reposo como el sobreesfuerzo. Una pérdida de fuerza brusca o con alteración sensitiva exige valoración urgente.
+q: A 70-year-old woman who had poliomyelitis at age 4 now, decades later, notices new weakness, fatigue and muscle pain, with normal sensory examination and no sudden progression. What is the mainstay of treatment if post-polio syndrome is confirmed?
+= Coordinated rehabilitation with individualised, non-exhausting exercise with rest breaks
+- Intravenous immunoglobulin, which has been shown to halt the disease
+- Complete rest so as not to exhaust the motor neurons
+- Daily maximal strength training to exhaustion
+x: No medication has been shown to halt post-polio syndrome (Cochrane review, 2015); the mainstay is rehabilitation, with individualised, non-exhausting exercise with breaks, avoiding both rest and overexertion. Sudden weakness or weakness with sensory changes requires urgent assessment.
+
+@guias-historia|est|personajes/mary-mcmillan/|primera presidenta
+Q: ¿Por qué se considera a Mary McMillan la madre fundadora de la fisioterapia organizada en Estados Unidos?
+= Fue en 1921 la primera presidenta de la asociación que hoy es la American Physical Therapy Association
+- Inventó el masaje y la gimnasia médica a comienzos del siglo XX
+- Desarrolló el método de compresas calientes para la poliomielitis
+- Fundó la primera escuela de cirugía ortopédica de Liverpool
+X: En enero de 1921 antiguas auxiliares de reconstrucción fundaron la American Women's Physical Therapeutic Association, con McMillan como primera presidenta; desde 1947 es la APTA. No inventó la fisioterapia, que ya existía, sino que organizó la profesión; las compresas calientes fueron el método de Elizabeth Kenny.
+q: Why is Mary McMillan considered the founding mother of organised physiotherapy in the United States?
+= In 1921 she was the first president of the association that is now the American Physical Therapy Association
+- She invented massage and medical gymnastics at the beginning of the 20th century
+- She developed the hot pack method for poliomyelitis
+- She founded the first school of orthopaedic surgery in Liverpool
+x: In January 1921 former reconstruction aides founded the American Women's Physical Therapeutic Association, with McMillan as first president; since 1947 it has been the APTA. She did not invent physiotherapy, which already existed, but organised the profession; hot packs were Elizabeth Kenny's method.
+
+@guias-historia|est|personajes/mary-mcmillan/|auxiliares de reconstrucción
+Q: Durante la Primera Guerra Mundial, ¿qué tarea dirigió Mary McMillan en el Reed College de Portland?
+= La formación de las «auxiliares de reconstrucción» que rehabilitaban a los soldados heridos
+- La creación de las primeras unidades de cuidados intensivos
+- El diseño de la férula de Thomas para las fracturas de fémur
+- La campaña de vacunación contra la poliomielitis en el Ejército
+X: El Ejército estadounidense creó el cuerpo civil de auxiliares de reconstrucción, mujeres formadas en masaje y ejercicio para rehabilitar a soldados con fracturas, amputaciones y lesiones nerviosas; McMillan dirigió su formación en el Reed College en 1918. Los cuidados intensivos nacieron en la epidemia de polio de Copenhague de 1952.
+q: During the First World War, what task did Mary McMillan lead at Reed College in Portland?
+= Training the "reconstruction aides" who rehabilitated wounded soldiers
+- Setting up the first intensive care units
+- Designing the Thomas splint for femoral fractures
+- The polio vaccination campaign in the Army
+x: The US Army created the civilian corps of reconstruction aides, women trained in massage and exercise to rehabilitate soldiers with fractures, amputations and nerve injuries; McMillan led their training at Reed College in 1918. Intensive care was born in the Copenhagen polio epidemic of 1952.
+
+@guias-historia|est|preguntas-frecuentes/que-diferencia-hay-entre-traumatologo-reumatologo-rehabilitador-y-fisioterapeuta/|derivará a reumatología de forma preferente
+Q: Mujer de 44 años con varias articulaciones de las manos hinchadas y rigidez matutina de más de una hora desde hace dos meses. ¿Cuál es el circuito habitual en el Sistema Nacional de Salud?
+= Consultar al médico de familia, que la derivará a reumatología de forma preferente
+- Acudir directamente al traumatólogo para valorar cirugía
+- Iniciar fisioterapia sin valoración médica previa
+- Esperar a que aparezcan deformidades para consultar
+X: Ante varias articulaciones hinchadas y rígidas por la mañana más de 30-60 minutos, el primer paso es el médico de familia, que deriva a reumatología de forma preferente; el reumatólogo trata las artritis inflamatorias y autoinmunes y no opera.
+q: A 44-year-old woman has had several swollen hand joints and morning stiffness lasting more than an hour for two months. What is the usual pathway in the Spanish National Health System?
+= See her GP, who will refer her soon to rheumatology
+- Go directly to an orthopaedic surgeon to consider surgery
+- Start physiotherapy without prior medical assessment
+- Wait until deformities appear before seeking advice
+x: With several swollen joints and morning stiffness lasting more than 30-60 minutes, the first step is the GP, who refers soon to rheumatology; the rheumatologist treats inflammatory and autoimmune arthritis and does not operate.
+
+@guias-historia|est|preguntas-frecuentes/que-diferencia-hay-entre-traumatologo-reumatologo-rehabilitador-y-fisioterapeuta/|no prescribe fármacos ni pruebas
+Q: ¿Qué afirmación describe correctamente la diferencia entre el médico rehabilitador y el fisioterapeuta en España?
+= El rehabilitador es médico especialista vía MIR; el fisioterapeuta es graduado universitario que no prescribe fármacos ni pruebas
+- Ambos son médicos especialistas formados por la vía MIR
+- El fisioterapeuta prescribe órtesis y fármacos, y el rehabilitador aplica la terapia manual
+- El rehabilitador es un fisioterapeuta con más años de experiencia
+X: El médico rehabilitador hace Medicina y el MIR de Medicina Física y Rehabilitación, valora la función y prescribe rehabilitación, órtesis y ayudas técnicas. El fisioterapeuta tiene el grado en Fisioterapia, trata con ejercicio, terapia manual y educación, y no prescribe fármacos ni pruebas.
+q: Which statement correctly describes the difference between the rehabilitation physician and the physiotherapist in Spain?
+= The rehabilitation physician is a medical specialist trained via residency; the physiotherapist is a university graduate who does not prescribe drugs or tests
+- Both are medical specialists trained via residency
+- The physiotherapist prescribes orthoses and drugs, and the rehabilitation physician delivers manual therapy
+- The rehabilitation physician is a physiotherapist with more years of experience
+x: The rehabilitation physician studies Medicine and completes the residency in Physical Medicine and Rehabilitation, assesses function and prescribes rehabilitation, orthoses and assistive devices. The physiotherapist holds a degree in Physiotherapy, treats with exercise, manual therapy and education, and does not prescribe drugs or tests.
