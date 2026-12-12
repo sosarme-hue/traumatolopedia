@@ -1,0 +1,34 @@
+Lote L05 - datos no verificados (12/12/2026). Búsquedas web hechas: 3 (incidencia del escafoides/Duckworth 2012; revisiones 2022-2025 sobre lesión escafosemilunar; ensayos de sindactilia en fractura del boxeador).
+
+17 Fractura de la extremidad distal del radio
+- Court-Brown y Caesar 2006: 17-18 % de las fracturas del adulto (de memoria).
+- Valores radiológicos normales (inclinación palmar ~11°, radial ~22°, altura 11-12 mm) y umbrales de aceptabilidad (≤10° dorsal, escalón <2 mm): de memoria; formulados como orientativos.
+- AAOS 2020: recomendación de que en >65 años la cirugía no mejora resultados a largo plazo, citada de memoria (no se leyó el texto). Postura sobre vitamina C formulada de forma genérica («no hay acuerdo entre guías»).
+- BOAST distal radial fractures: citado como 2017; no comprobado si hay actualización posterior.
+- DRAFFT2 (BMJ 2022): sin volumen/página; detalle de que parte del grupo yeso necesitó cirugía, de memoria.
+- CROSSFIRE JAMA Surg 2021;156:229-37, WRIST JAMA Netw Open 2021;4:e2112710, Ochen JAMA Netw Open 2020;3:e203497, Arora JBJS Am 2011;93:2146-53, FORCE Lancet 2022;400:39-47, SCOPE 2021 Arch Osteoporos 16:82: paginaciones de memoria.
+- Rockwood and Green: se citó la 9.ª ed. (2019) porque no se comprobaron los editores de la 10.ª.
+
+18 Fractura de escafoides
+- Incidencia 29/100.000/año (Duckworth 2012) verificada por búsqueda; paginación J Trauma Acute Care Surg 2012;72:E41-5 de memoria.
+- 60-70 % de las fracturas del carpo; «dos de cada tres en la cintura»; 5-20 % de fracturas reales entre las sospechas con radiografía normal; 5-10 % de pseudoartrosis con yeso: cifras de memoria, formuladas como rangos.
+- NICE NG38: redacción exacta de la recomendación sobre RM como primera línea tras radiografía negativa no comprobada.
+- SWIFFT: 439 participantes y desplazamiento ≤2 mm, de memoria (bastante seguro). HTA 2020;24(52) sin comprobar.
+- Buijze 2014 J Hand Surg Am 39:621-7; Mallee Cochrane 2015 CD010023; Gelberman 1980; Herbert 1984: paginaciones de memoria.
+- Green's Operative Hand Surgery 8.ª ed. 2022: año y editores de memoria.
+
+19 Lesiones de los ligamentos del carpo
+- Herzberg 1993: ~25 % no diagnosticadas inicialmente (de memoria).
+- Umbrales radiológicos (separación >3 mm, ángulo escafosemilunar >60-70°): de memoria, formulados como orientativos.
+- Tabla de estadios «inspirada en García-Elias»: simplificación propia, no reproduce literalmente su clasificación.
+- Liew et al. Br Med Bull 2023;145:30-44 y Lameire et al. J Wrist Surg 2024: localizados por búsqueda; no se comprobaron las iniciales de los autores (citados sin ellas).
+- Paginaciones de Mayfield 1980, Geissler 1996, Garcia-Elias 2006, Watson 1988, Palmer 1989, Tay 2007, Karagiannopoulos 2016: de memoria.
+- Duración de agujas ~8 semanas y plazos de rehabilitación: orientativos, de memoria.
+
+20 Fracturas de metacarpianos y falanges
+- Court-Brown 2006: metacarpianos como segunda localización tras el radio distal, de memoria (no se dio porcentaje).
+- Ángulos tolerables por metacarpiano: rangos de memoria, variables entre autores; formulados como orientativos.
+- Pellatt 2019 Ann Emerg Med 74:88-97 (existencia confirmada por búsqueda; resultado «sin peor función» y paginación de memoria).
+- van Aaken 2016 Arch Orthop Trauma Surg 136:135-42: confirmado por búsqueda que es multicéntrico y de no inferioridad; paginación de memoria.
+- Metaanálisis Cureus 2022: citado sin autores (no se comprobaron).
+- Poolman Cochrane 2005 CD003210 y Kollitz Hand 2014;9:16-23: de memoria.

@@ -1,0 +1,39 @@
+Lote E04 — datos no verificados del todo (revisar antes de publicar)
+
+13 Ganglión / Ganglion cyst
+- Porcentajes por localización (dorsal 60-70 %, volar 18-20 %, vaina flexora 10-12 %) y «traumatismo previo en ~10 %»: cifras clásicas de libros de texto, no comprobadas con fuente primaria.
+- Recidiva tras extirpación abierta «en torno al 10-20 %»: horquilla orientativa; las revisiones dan rangos muy amplios (6-41 % abierta, 0-16 % artroscópica en una revisión sistemática de 2021-2022 cuyo autor no pude identificar, por eso no se cita).
+- Dias 2007: «alrededor de la mitad desaparecieron solos» — cifra aproximada (recuerdo ~51-58 %), no comprobada en el original.
+- Westbrook 2000: contenido resumido de memoria (temor a malignidad), sin cifras.
+- Gregush y Habusta, StatPearls: autores y año de actualización (2023) no comprobados.
+- NHS Evidence-Based Interventions (2019): la inclusión de la extirpación del ganglión está comprobada en mi memoria, no la edición posterior concreta.
+- Kang 2008 (ensayo artroscopia frente a cirugía abierta): referencia citada de memoria (volumen y páginas sin comprobar).
+
+14 Enfermedad de Dupuytren / Dupuytren's disease
+- DISC (NEJM 2024): resultados comprobados con una búsqueda web (no inferioridad no demostrada; complicaciones 2 % frente a 5 %; retratamiento 8 % frente a 1,7 %; 31 hospitales). Sin volumen ni páginas. Que el cuestionario principal fuera el PEM (Patient Evaluation Measure) no está comprobado del todo.
+- Retirada de Xiapex en la UE (efectiva el 1-3-2020): comprobado en la EMA. No sé si sigue disponible en el Reino Unido (la ficha inglesa dice que se compruebe localmente).
+- CORDLESS: recidiva «alrededor del 47 %» de las articulaciones corregidas a 5 años, de memoria.
+- Lesión de nervio o arteria digital en la fasciectomía «2-4 %»: horquilla orientativa de series y metaanálisis (Denkler 2010), no comprobada.
+- NICE, radioterapia en la enfermedad de Dupuytren precoz: año (2016) y recomendación (disposiciones especiales) de memoria; no comprobé el número de la guía (¿IPG573?), por eso no se da.
+- RIDD (Lancet Rheumatol 2022;4:e407-16): paginación de memoria.
+- Jerosch-Herold 2011 (SCoRD): título y número de artículo de memoria.
+- Rodrigues JN et al., Cochrane 2015 CD010143: número de revisión y lista de autores de memoria.
+
+15 Rizartrosis / Thumb base osteoarthritis
+- EPISER2016, artrosis de mano 7,7 %: comprobado con búsqueda (Blanco et al., Reumatol Clin 2021;17:461-70). El DOI no coincide entre fuentes (10.1016/j.reuma.2020.01.008 y 10.1016/j.reumae.2020.01.005), así que se cita sin DOI.
+- GBD 2021 (595 millones con artrosis en 2020; Lancet Rheumatol 2023;5:e508-22): paginación de memoria.
+- Armstrong 1994: «alrededor de una cuarta parte de las mujeres posmenopáusicas», de memoria.
+- Deveza 2021 (JAMA Intern Med): el texto describe el resultado de forma deliberadamente genérica (mejora a corto plazo, beneficios modestos); no comprobé los momentos exactos de medición.
+- Tsehaie 2018 (cohorte neerlandesa; pocos pasaron a cirugía): cita y resultado de memoria; en el texto se resumen sin cifra.
+- Postura de EULAR 2018 sobre el condroitín sulfato y de ACR 2019 sobre las ortesis de la 1.ª CMC («recomendación firme»): de memoria, sin volver a comprobar el texto.
+
+16 Enfermedad de Kienböck / Kienböck's disease
+- Camus EJ, Van Overstraeten L. «Kienböck's disease in 2021». OTSR 2022;108(1S):103161: existencia y datos bibliográficos no comprobados (una búsqueda no lo encontró). Es la única fuente de 2020-2026 de la ficha: verificar o sustituir por una revisión reciente comprobada.
+- Proporción hombres/mujeres (~2:1) y formas en niños y en mujeres mayores de 70 años: según series y libros de texto, no comprobado con fuente primaria.
+- Clasificación de Antuña Zapico (formas del semilunar): citada solo de forma genérica.
+- Carpectomía de la primera fila: «conserva alrededor de la mitad o algo más del arco de flexoextensión» es orientativo.
+- Bain y Begg 2006, Hultén 1928, Kienböck 1910 y Keith 2004: datos bibliográficos de memoria.
+- No hay registros poblacionales de incidencia; no se da cifra.
+
+General
+- Tiempos de rehabilitación y de vuelta al trabajo y al deporte: orientativos, según la práctica clínica habitual y los libros de texto (Green's 8.ª ed.), no tomados de ensayos.

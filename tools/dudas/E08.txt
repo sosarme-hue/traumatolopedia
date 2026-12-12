@@ -1,0 +1,34 @@
+Lote E08 — datos no verificados del todo (12-12-2026)
+
+29 Fascitis plantar
+- Prevalencia de por vida «~10 %» atribuida a la guía JOSPT 2023 (Koc et al.): cifra muy citada, no comprobada en el texto de la guía.
+- Rasenberg 2019 (Br J Gen Pract): «unos 4 diagnósticos nuevos por 1.000 pacientes y año», mujeres y 45-64 años: de memoria; volumen/páginas sin verificar.
+- «80-90 % mejora en un año» con tratamiento conservador: cifra clásica, sin fuente primaria concreta.
+- Hansen 2018 (Orthop J Sports Med): formulado de forma vaga («una proporción no despreciable seguía con molestias»); no recuerdo el porcentaje exacto.
+- Grosor ecográfico de la fascia > ~4 mm: umbral habitual, no contrastado.
+- Rasenberg 2018 (BJSM 52:1040-6) y Morrissey 2021 (BJSM 55:1106-18): referencias de memoria; páginas sin comprobar.
+- No se cita el ensayo de Rasenberg 2021 (plantillas en atención primaria) por no recordar los datos con seguridad.
+
+30 Tendinopatía aquílea
+- Proporción porción media 55-65 % / insercional 20-25 %: cifras clásicas de revisiones, sin fuente primaria comprobada.
+- «Alrededor de un tercio de los casos en personas sedentarias» (Rolf y Movin, 1997): no citado ni verificado.
+- Kujala 2005: 52 % de incidencia acumulada en corredores de élite: de memoria.
+- van der Plas 2012: «cerca de la mitad conservaba algunas molestias a 5 años»: aproximado.
+- Fecha exacta de la nota de la AEMPS sobre fluoroquinolonas (2018) y enlace genérico a aemps.gob.es (sin URL exacta).
+- Silbernagel 2007: umbral de dolor 5/10 citado de memoria.
+
+31 Hallux valgus
+- Cai 2023 (J Foot Ankle Res 16:63): prevalencia global formulada como «en torno a una de cada cinco»; no he comprobado la cifra exacta ni los coautores (citado como et al.).
+- Ji 2022 (Front Surg 9:843410): resultados tomados del resumen; coautores no verificados (et al.).
+- Umbrales de la clasificación radiológica (Mann/Coughlin) varían entre autores; se indica en el texto.
+- Tasas de recurrencia: no se dan cifras por la heterogeneidad (formulado de forma general).
+- Tiempos de baja, conducción (~6 semanas) y calzado: orientativos de práctica clínica, no de una guía concreta.
+- Coughlin y Jones 2007 (Foot Ankle Int 28:759-77), Garrow 2001 (JAPMA 91:74-8) y Ray 2019 (Foot Ankle Orthop): referencias de memoria.
+
+32 Hallux rigidus
+- Roddy 2015: 16,7 % artrosis sintomática del pie y ~8 % (7,8 %) de la 1.ª MTF en ≥ 50 años: de memoria.
+- Arceri 2024: revista no identificada (se cita con enlace PMC11642111); cifras (11 % complicaciones, 7,4 % reintervenciones) tomadas del resumen de búsqueda.
+- Smyth 2021 (Foot Ankle Spec): volumen y páginas no verificados; «series independientes con más fracasos» del implante sintético, formulado sin cifras.
+- Valores de flexión dorsal normal (60-80°) y de los grados de Coughlin-Shurnas: de memoria del artículo original.
+- Tiempos de consolidación, conducción y baja tras queilectomía/artrodesis: orientativos.
+- Roddy y Menz 2018 (Ther Adv Musculoskelet Dis): volumen/páginas omitidos por duda.

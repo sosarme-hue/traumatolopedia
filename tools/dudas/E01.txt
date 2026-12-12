@@ -1,0 +1,45 @@
+Lote E01 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web: guía JOSPT 2025 de tendinopatía del manguito (Desmeules; verificada cita y DOI 10.2519/jospt.2025.13182) y metaanálisis 2023 de Bankart frente a tratamiento conservador (Hu et al., Eur J Med Res 2023; cifras 7,5 % frente a 53,0 % de reluxación verificadas en el resumen; inicial del primer autor, volumen y páginas no comprobados, por eso se cita sin ellos).
+
+01 Tendinopatía del manguito rotador y síndrome subacromial (ES/EN)
+- Luime 2004 (prevalencia puntual 7-26 %): de memoria; paginación 33:73-81 no reconsultada.
+- "Más de la mitad del dolor de hombro en consulta es del manguito": formulación prudente de revisiones clínicas, sin cifra exacta verificada.
+- Minagawa 2013 (20,7 % de roturas completas, dos tercios asintomáticas): de memoria.
+- Holmgren 2012 (20 % frente a 63 % eligieron cirugía): de memoria.
+- GRASP (708 participantes; infiltración con beneficio a 8 semanas, sin diferencias a 12 meses): de memoria, paginación 398:416-28 no comprobada.
+- CSAW (313 pacientes) y FIMPACT 5 años (Br J Sports Med 2021;55:99-107): paginación no reconsultada.
+- AAOS: se cita la CPG de 2019; no se comprobó si existe actualización publicada en 2025.
+- Inclusión de la descompresión subacromial en la lista de intervenciones de poco valor del NHS England (Evidence-Based Interventions): de memoria.
+- Proporción con síntomas al año ("cerca de la mitad en algunas series") y "la mitad se resuelve en unos 6 meses": formulación aproximada de cohortes de atención primaria.
+- Paginación de Kulkarni 2015 (Shoulder Elbow 7:135-43), Diercks 2014 (Acta Orthop 85:314-22), Hegedus 2012 y Lewis 2015: de memoria.
+
+02 Hombro congelado (ES/EN)
+- Prevalencia 2-5 % y afectación del hombro contrario 6-17 %: cifras clásicas de revisiones, no reconsultadas.
+- Zreik 2016 (13,4 % en diabetes; Muscles Ligaments Tendons J 6:26-34): de memoria.
+- Duración de las fases (2-9, 4-12, 5-24 meses): valores clásicos orientativos (Reeves 1975 y revisiones); variables según la fuente.
+- UK FROST (503 participantes; liberación con mejor Oxford sin relevancia clínica, más eventos graves; MBA más coste-efectiva): de memoria; paginación 396:977-89 no comprobada.
+- Challoumas 2020 (JAMA Netw Open 3:e2029581): número de artículo de memoria.
+- Hand 2008 (59 % normal o casi normal, 41 % con síntomas mayoritariamente leves): se redondeó el tamaño muestral ("más de 200 personas") y el seguimiento ("unos 4 años") por no recordar con seguridad si eran 223 pacientes/269 hombros.
+- Millar 2022 Nat Rev Dis Primers 8:59; Page 2014 Cochrane CD011275; Buchbinder 2008 Cochrane CD007005; Rangan 2015 Shoulder Elbow 7:299-307: identificadores de memoria.
+- No se citó una posible revisión 2025 de la guía JOSPT de capsulitis adhesiva porque no se pudo confirmar.
+
+03 Tendinitis calcificante del hombro (ES/EN)
+- Bosworth 1941 (2,7 %; 12.122 hombros; JAMA 116:2477-82): de memoria.
+- Louwerens 2015 (7,8 % sin síntomas y 42,5 % con dolor subacromial): de memoria; se redondeó a "alrededor del 8 %" y "más del 40 %".
+- Localización en el supraespinoso en 80-90 %: valor de revisiones, orientativo.
+- Louwerens 2020 (Arthroscopy 36:1823-33; lavado frente a ondas de choque con resultados clínicos similares): resultado y paginación de memoria; conviene comprobar.
+- Conclusión de la Cochrane de Surace 2020 sobre ondas de choque (beneficio pequeño o incierto, certeza baja-moderada): de memoria.
+- de Witte 2013 (AJSM 41:1665-73) y 2017 (AJSM 45:3305-14): paginación de memoria.
+- Que la guía JOSPT 2025 incluya las formas con calcificación: confirmado en la búsqueda (ámbito de la guía); sus recomendaciones concretas sobre lavado y ondas de choque no se comprobaron y no se citan.
+- Que la guía neerlandesa de Diercks 2014 trate la tendinopatía calcificante: de memoria.
+- Clasificaciones de Gärtner y de la Sociedad Francesa de Artroscopia: descripción de memoria.
+
+04 Inestabilidad del hombro (ES/EN)
+- Zacchilli y Owens 2010 (23,9/100.000 personas-año): de memoria.
+- Robinson 2006 ("más de la mitad recidivó en los dos primeros años", 55,7 %): de memoria; formulado sin cifra exacta.
+- Hovelius 2008 (25 años): se evitó dar porcentajes por grupo de edad por no recordarlos con seguridad.
+- "Alrededor del 95 % de las luxaciones son anteriores": cifra clásica de manual.
+- Hurley et al. 2022, Arthroscopy 38:214-23 (consenso internacional, parte I): autores y paginación de memoria; la recomendación de considerar estabilización precoz en deportistas jóvenes de alto riesgo se formula de forma general.
+- ISIS (Balg y Boileau 2007; >6 puntos, recidiva ~70 % en la serie original): se formuló como "muy alto" sin cifra.
+- Plazos de rehabilitación y vuelta al deporte tras Bankart y Latarjet: orientativos, de protocolos habituales; varían según el cirujano.
+- Brownson 2015 (BESS/BOA, Shoulder Elbow 7:214-26), Lewis 2004 (Curr Orthop 18:97-108), Farber 2006, Liavaag 2011, Hanchard 2014 (Cochrane CD004962): identificadores de memoria.
+- Programa de Watson para la inestabilidad multidireccional: mencionado sin citar ensayo concreto.

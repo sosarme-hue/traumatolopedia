@@ -1,0 +1,35 @@
+Lote L07 — datos no verificados o verificados solo parcialmente (12-12-2026)
+
+25 Fracturas vertebrales / Vertebral fractures
+- Proporción de fracturas toracolumbares con déficit neurológico: formulada como «una minoría», sin cifra.
+- «Hasta alrededor de una de cada diez» con fractura vertebral no contigua: cifra orientativa de series clínicas, no comprobada en una fuente concreta.
+- Tiempos de vuelta al trabajo y al deporte (6-12 semanas sedentario; 3-6 meses trabajo pesado; 4-6 meses carrera): orientativos de práctica clínica, sin fuente única.
+- Paginación de Wood 2015 (JBJS Am 97:3-9) y Bailey 2014 (Spine J 14:2557-64): de memoria.
+- Afirmación de mayor mortalidad al año en fracturas de odontoides en muy mayores: sin cifra.
+
+26 Lesión medular traumática / Traumatic spinal cord injury
+- GBD 2016 (Lancet Neurol 2019): 0,93 millones de casos nuevos y unos 27 millones prevalentes; cifras de memoria.
+- Nota de la OMS (2024): «más de 15 millones en 2021»; no comprobada la cifra exacta.
+- Incidencia en España: formulada de forma vaga («varias decenas de casos por millón»); no se pudo comprobar estudio concreto (posible Pérez K et al., Accid Anal Prev 2012).
+- Objetivo de presión arterial media AO Spine/Praxis 2024 (75-80 a 90-95 mmHg, 3-7 días) y recomendación de descompresión <24 h: confirmados por búsqueda en resúmenes, no en el texto completo.
+- Up-LIFT (Moritz, Nat Med 2024;30:1276-83): paginación de memoria; resultado descrito sin cifras («mejoría modesta»).
+- Riluzol (ensayo RISCIS): solo se dice que no permite recomendarlo; no se cita el ensayo.
+- Duración orientativa de la rehabilitación hospitalaria (2-4 meses paraplejia, 4-6 tetraplejia): orientativa.
+- Rupp R et al. ISNCSCI 2019 (Top Spinal Cord Inj Rehabil 2021;27:1-22): referencia de memoria.
+
+27 Fracturas de pelvis y acetábulo / Pelvic and acetabular fractures
+- Kannus 2015 (Calcif Tissue Int 97:577-80): referencia y período (1970-2013) de memoria; aumento descrito sin cifras.
+- Tran et al., EFORT Open Rev 2025;10(9):709-17: localizada por búsqueda, sin acceso a la cifra combinada de mortalidad ni a la inicial del autor; en el texto solo se dice que la mortalidad «se acerca a la de la fractura de cadera en muchas series».
+- BOAST de pelvis y acetábulo: citada sin año ni título exacto (enlace a la página general de BOAST).
+- Umbral de 2 mm de desplazamiento en la zona de carga del acetábulo: criterio clásico, sin fuente concreta citada.
+- Tiempos de carga y vuelta al trabajo: orientativos.
+
+28 Fractura de cadera en la persona mayor / Hip fracture in older people
+- RNFC primer informe (Ojeda-Thies, Osteoporos Int 2019;30:1243-54): edad 86,7 años, 75,4 % mujeres, 7.208 pacientes, 54 hospitales (confirmado por búsqueda); paginación de memoria.
+- Cifras de la revisión sistemática de registros españoles (≈40 % operados en <48 h, demora media ≈65 h, mortalidad 4 % hospitalaria y 18 % al año): obtenidas de un resumen; no se cita la revisión en Fuentes por no poder confirmar autores ni año (probablemente Rev Esp Cir Ortop Traumatol, 2022).
+- Número anual en España: formulado como «decenas de miles».
+- NHFD «más de 70.000 casos al año»: de memoria.
+- Sing 2023 (JBMR 38:1064-75): «casi se duplicará en 2050» de memoria.
+- NICE CG124: «última actualización 2023» y criterios de prótesis total (caminar fuera de casa con un bastón como máximo, autonomía esperada a largo plazo) confirmados solo parcialmente por búsqueda; recomendación de implante extramedular en trocantéreas (salvo oblicuas invertidas) y clavo en subtrocantéreas confirmada en QS16.
+- Fairhall 2022 (Cochrane CD001704) y Handoll 2021 (Cochrane CD007125): números de volumen e identificadores de memoria.
+- Mortalidad al año 20-30 % y «alrededor de la mitad no recupera la movilidad previa»: cifras orientativas de la literatura general.

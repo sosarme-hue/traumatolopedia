@@ -1,0 +1,48 @@
+Lote L01 - datos no verificados del todo (12/12/2026)
+
+01 Fracturas: tipos, clasificación y tratamiento / Fractures: types, classification and treatment
+- GBD 2019 (Wu, Lancet Healthy Longev 2021): 178 millones de fracturas nuevas, +33 % desde 1990, 455 millones de casos prevalentes. Citado de memoria; comprobar cifras y paginación (e580-92).
+- Incidencia de Court-Brown y Caesar 2006 (~11 por 1.000 adultos y año): valor aproximado; el artículo da cifras separadas por sexo.
+- "Alrededor de un tercio de los niños se fractura antes de los 16 años": orientativo (series británicas tipo Cooper 2004 dan cifras distintas para niños y niñas).
+- Sensibilidad de las reglas de Ottawa de tobillo (~98 %, Bachmann BMJ 2003): aproximada.
+- FORCE (Perry, Lancet 2022;400:39-47): comprobar volumen y páginas.
+- Pseudoartrosis ~5 % (Zura, JAMA Surg 2016, 4,9 % en ~309.000 fracturas): de memoria.
+- POT-CAST: van Adrichem NEJM 2017;376:515-25 (incluye POT-KAST): comprobar paginación.
+- Rockwood and Green 10.ª ed.: no se ha comprobado año ni editores; se cita sin ellos.
+- Tiempos de vuelta al trabajo y al deporte (2-6 semanas oficina, 3-6 meses trabajo manual; 90 % de fuerza): orientativos de la práctica clínica, sin fuente única.
+- EN: mención de las "virtual fracture clinics" en el Reino Unido y de la National Hip Fracture Database: conocidas, sin cifra.
+
+02 Fracturas abiertas / Open fractures
+- BOAST open fractures 2017: antibiótico en 1 h, desbridamiento inmediato / 12 h / 24 h comprobados por búsqueda; la cobertura definitiva en 72 h aparece como indicador ligado a BOAST, pero no se ha leído literalmente en el texto vigente.
+- Guía AAOS 2022 de prevención de infección del sitio quirúrgico tras traumatismo grave de extremidades: existencia recordada; título exacto y año sin comprobar.
+- Incidencia 30,7/100.000 (Court-Brown, Injury 2012;43:891-7): de memoria.
+- Tasas de infección por tipo de Gustilo (0-2 %, 2-7 %, 7-10 %, 10-50 %): intervalos orientativos de series clásicas, varían según la serie.
+- Lack 2015: umbral de 66 minutos, de memoria.
+- Duración del antibiótico (hasta 72 h o 24 h tras el cierre): práctica habitual recogida en guías; no se ha comprobado la redacción exacta de BOAST/AAOS.
+- LEAP: "alrededor de la mitad había vuelto a trabajar a los dos años": aproximado.
+- WHIST 2020: el ensayo trata heridas quirúrgicas cerradas en fracturas de miembro inferior por traumatismo grave; resultado nulo recordado.
+- OTA-OFC 2010 (J Orthop Trauma 24:457-64): paginación sin comprobar.
+
+03 Fracturas por fragilidad / Fragility fractures
+- SCOPE 2021: 4,3 millones de fracturas, 32 millones con osteoporosis, 56.900 millones de euros, brecha de tratamiento 71 %, España 22,6 % mujeres / 6,8 % hombres, probabilidad de fractura de cadera desde los 50 años 12,1 % / 4,0 %: comprobado por búsqueda. La cifra española de 14,8 fracturas por 1.000 (usada redondeada como "unas 15" en la ficha 01) procede del resumen de país, cuya maquetación era confusa.
+- RNFC (edad muy avanzada, mayoría mujeres de más de 80 años): descripción cualitativa; no se dan cifras.
+- Mortalidad al año de la fractura de cadera "una de cada cuatro o cinco": intervalo orientativo de muchas series.
+- "Alrededor de la mitad no recupera del todo la marcha y autonomía previas al año": orientativo.
+- "Dos de cada tres fracturas vertebrales pasan inadvertidas": cifra clásica (IOF), sin fuente concreta en Fuentes.
+- HIP ATTACK: medianas de unas 6 h frente a 24 h, de memoria.
+- AAOS 2020 extremidad distal del radio (mayores de 65 años, sin mejor resultado a largo plazo con cirugía): redacción de la recomendación no comprobada literalmente.
+- Sherrington Cochrane 2019: reducción del 23 % en la tasa de caídas, de memoria.
+- SEIOMM 2022 (Rev Osteoporos Metab Miner 2022;14:13-33): autores y páginas sin comprobar.
+- NOGG: Gregson, Arch Osteoporos 2022;17:58 (guía de 2021): comprobar.
+- EN: "la National Hip Fracture Database registra decenas de miles de fracturas de cadera al año": formulado sin cifra exacta a propósito.
+
+04 Fracturas por estrés / Stress fractures
+- Bennell 1996: incidencia anual de alrededor del 21 % en atletas de pista: de memoria.
+- Proporción de la tibia (entre un tercio y la mitad de los casos): orientativa.
+- Hoenig BJSM 2023;57:427-32: 76 estudios y 2.974 lesiones, comprobado por búsqueda; no se dan tiempos medios de vuelta porque no se pudieron comprobar. Los tiempos de 6-12 semanas (bajo riesgo) y 3-6 meses (alto riesgo) son orientativos de la práctica clínica.
+- Hoenig, Nat Rev Dis Primers 2022;8:26: comprobar orden de autores.
+- Lappe 2008 (reducción de ~20 % en mujeres reclutas de la Marina): de memoria.
+- Navicular: descarga sin apoyo ~6 semanas; umbral del 50 % del cuello femoral para cirugía: criterios clásicos, varían entre autores.
+- Ortesis neumáticas en la tibia: "estudios pequeños"; no se cita fuente.
+- Warden, Davis, Fredericson JOSPT 2014;44:749-65 y Fredericson AJSM 1995;23:472-81: paginación de memoria.
+- Brukner & Khan 5.ª ed. (2017): comprobar año y editorial.

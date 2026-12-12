@@ -1,0 +1,32 @@
+Lote E05 - datos no verificados con certeza (diciembre de 2026)
+
+17 Artrosis de cadera
+- EPISER 2016: prevalencia de artrosis de cadera sintomática "en torno al 5 %" en >=40 años (recuerdo 5,13 %); formulado de forma aproximada, sin comprobar en la publicación.
+- Frydendal T et al., NEJM 2024;391:1610-20 (prótesis frente a entrenamiento de fuerza): volumen y páginas de memoria, no comprobados.
+- AAOS CPG de artrosis de cadera 2023: recomendación en contra del ácido hialurónico citada de memoria.
+- GBD 2021 OA (Lancet Rheumatol 2023;5:e508-22): páginas de memoria.
+- Evans JT et al. Lancet 2019 (58 % a 25 años) y Bennell 2014 JAMA: datos de memoria, alta confianza.
+- JOSPT CPG de artrosis de cadera: se cita la revisión 2017 (Cibulka); no se comprobó si existe una actualización 2024-2025.
+
+18 Síndrome doloroso del trocánter mayor
+- Segal 2007 (MOST): prevalencia 17-18 % en 50-79 años y razón mujer/hombre ~3; cifras de memoria, formuladas de forma aproximada.
+- Kjeldsen T et al., Physiotherapy 2024: título completo y conclusiones tomados de un resumen de búsqueda; sin volumen ni páginas.
+- Grimaldi 2017 (Br J Sports Med 2017;51:519-24) y Lequesne 2008 (Arthritis Rheum 2008;59:241-6): referencias de memoria.
+- Brinks 2011 Ann Fam Med y Rompe 2009 AJSM: resultados resumidos de memoria.
+- No hay datos de prevalencia españoles ni británicos fiables: se dice así en el texto.
+
+19 Choque femoroacetabular y lesiones del labrum
+- HIPARTI (ensayo noruego con cirugía simulada, NCT02692807): no se pudo confirmar si ya se han publicado sus resultados; el texto dice solo que está diseñado.
+- Hunter DJ et al., FAIS trial, PLoS Med 2021: resultados resumidos de memoria (mejoría sintomática algo mayor con cirugía, sin diferencia en cartílago); sin volumen ni páginas.
+- Kemp JL et al., consenso de Zúrich 2018, Br J Sports Med 2020;54:504-11: volumen y páginas de memoria.
+- Frank 2015 (Arthroscopy) y Register 2012 (AJSM): porcentajes formulados de forma aproximada; páginas retiradas.
+- Mansell 2018 AJSM: páginas retiradas.
+- Reiman 2015 BJSM 49:811: referencia de memoria.
+
+20 Necrosis avascular de la cabeza femoral
+- 10 000-20 000 casos nuevos/año en EE. UU.: cifra clásica de las revisiones de Mont; no comprobada en la edición 2020.
+- Bilateralidad "en más de la mitad de los casos no traumáticos": formulado de forma aproximada.
+- Mont 2010 (historia natural de lesiones asintomáticas, ~59 % progresan): de memoria.
+- Hines JT et al., J Korean Med Sci 2021;36:e177: referencia de memoria.
+- Ando W et al., J Orthop Sci 2021;26:46-68 (guía JOA 2019) y Yoon 2020 J Arthroplasty 35:933-40: páginas de memoria.
+- Ensayos de concentrado medular "contradictorios" (Gangji 2004 positivo; otros negativos): no se citó el ensayo negativo por no recordar la referencia exacta.

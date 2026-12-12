@@ -1,0 +1,36 @@
+Lote L04 - datos no verificados del todo (12/12/2026). Búsquedas web hechas: 4 (RAMBO/Mason II; prótesis frente a fijación en paleta humeral; FuncSiE; revisión de placas en antebrazo 2024).
+
+13 Fracturas del codo en el adulto (ES/EN)
+- "Las fracturas del codo suponen en torno al 7 % de las fracturas del adulto": cifra clásica de manual (series de Edimburgo), no reconsultada.
+- Robinson 2003 (J Orthop Trauma 17:38-47), incidencia de paleta humeral 5-6/100.000/año y franjas de edad de la distribución bimodal: de memoria.
+- Duckworth 2017 Bone Joint J (olécranon en >75 años, ensayo detenido por complicaciones) y Duckworth 2017 JBJS Am (placa frente a cerclaje): volumen y páginas de memoria; el dato de "pérdida de fuerza de extensión" en no operados, no verificado.
+- Seok HG et al. 2022 (metanálisis, PMC9571352): revista no comprobada (se cita sin revista, con enlace PMC del resultado de búsqueda).
+- McKee 2009 JSES 18:3-12: verificado en búsqueda (42 pacientes); el detalle de las conversiones intraoperatorias a prótesis es de memoria.
+- Appelboam 2008 BMJ (prueba de extensión): que varias fracturas no detectadas fueran de olécranon, de memoria.
+- Restricción de cargas tras prótesis total de codo: formulada de forma genérica (sin kilos concretos) porque los protocolos varían.
+- Pérdida de extensión de 15-25° tras fijación de paleta humeral: orientativa.
+
+14 Luxación de codo (ES/EN)
+- Stoneback 2012: 5,21/100.000 y pico 10-19 años, casi la mitad en deporte: de memoria; deportes por sexo (fútbol americano, lucha, baloncesto / gimnasia, patinaje) de memoria.
+- FuncSiE (Iordens 2017): cifras de 6 semanas y 1 año verificadas en búsqueda; volumen/páginas (51:531-8) de memoria.
+- Josefsson 1987 JBJS Am 69:605-8; O'Driscoll 1992 CORR 280:186-97; Pugh 2004 JBJS Am 86:1122-30; Wolff y Hotchkiss 2006 J Hand Ther 19:238-43: referencias de memoria.
+- Reluxación 1-2 % y "más del 80-90 % posteriores/posterolaterales": cifras orientativas de manual.
+- Tiempos de vuelta al deporte (6-12 semanas) y al trabajo: orientativos.
+- Fuentes 2020-2026: solo Rockwood 10.ª ed. (2024) y Campbell 14.ª ed. (2021); no se buscó una revisión reciente específica.
+
+15 Fractura de la cabeza del radio (ES/EN)
+- Kaas 2010 JSES 19:520-3: incidencia 2,8/10.000/año de memoria; edad media (en torno a 48 años) y predominio femenino en mayores formulados de forma aproximada.
+- "1,5-4 % de todas las fracturas" y "un tercio de las fracturas del codo": cifras de manual.
+- 60 % de la carga axial por la cabeza del radio (Morrey): cifra biomecánica clásica, no reconsultada.
+- RAMBO: el ensayo (45 pacientes, función similar a 3, 6 y 12 meses) verificado en búsqueda; autoría (Mulders MAM et al.), revista (J Shoulder Elbow Surg 2021;30:1670-8) de memoria.
+- Åkesson 2006 JBJS Am 88:1909-14 (seguimiento de 19 años): resultados descritos de forma cualitativa; páginas de memoria.
+- Ring 2002 JBJS Am 84:1811-5; Ruan 2009 Int Orthop 33:249-53; Liow 2002 Injury 33:801-6: referencias de memoria (Liow especialmente dudosa en páginas).
+- Mención en la versión inglesa a "virtual fracture clinic" en el Reino Unido: práctica extendida, sin cita concreta.
+
+16 Fracturas del antebrazo (ES/EN)
+- "En torno al 1 % de las fracturas del adulto" (diáfisis de radio y cúbito, series de Edimburgo): aproximado, no reconsultado.
+- Vasara 2024 JBJS Open Access (15 estudios, 944 adultos, 24 % efectos adversos, 14 % mayores, nervio ~7 %, pseudoartrosis ~5 %): verificado en búsqueda; nombre completo de autores no comprobado.
+- Chapman 1989 JBJS Am 71:159-69 (consolidación ~98 %); Schemitsch y Richards 1992 JBJS Br 74:1068-78; Handoll y Pearce Cochrane 2012 CD000523; Bado 1967 CORR 50:71-86: de memoria.
+- Criterios de estabilidad de la fractura aislada del cúbito (<50 % desplazamiento, <10-15° angulación, fuera del tercio proximal): de manual, con variaciones entre autores.
+- BOAST Open fractures: citado como "edición vigente" porque no se comprobó si hay actualización posterior a 2017.
+- Tiempos de vuelta al trabajo y deporte: orientativos.

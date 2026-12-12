@@ -1,0 +1,24 @@
+C05 - Datos no verificados del todo (redactados de forma prudente)
+
+== columna/17-coxigodinia (ES/EN) ==
+- Proporción mujer/hombre «unas cinco veces»: cifra clásica de las revisiones (Nathan 2010, Lirette 2014); no comprobada en texto completo.
+- Edad media de presentación «en torno a 40 años»: cifra habitual en series clínicas; no verificada en una fuente concreta.
+- «En torno al 90 % mejora sin cirugía»: cifra repetida en revisiones (Nathan 2010); Andersen 2022 (Global Spine J) verificada solo a nivel de resumen.
+- Resultado de la coccigectomía «bueno o excelente en tres-cuatro de cada cinco (~75-80 %)»: rango aproximado de series y revisiones; cifras exactas por revisión no comprobadas.
+- Infección de herida tras coccigectomía «más frecuente que en otras cirugías de columna»: sin cifra concreta a propósito.
+- Ensayo de Maigne 2006 (manipulación intrarrectal): resultado expresado de forma cualitativa («beneficio modesto en una minoría»), sin porcentajes.
+- Clasificación de Postacchini-Massobrio (tipos II-IV más frecuentes en dolor): de memoria; páginas de la cita (JBJS Am 1983;65:1116-24) no comprobadas.
+- Garg y Ahuja 2021 (J Clin Orthop Trauma 12:123-9): volumen/páginas de memoria.
+- Tiempos de vuelta al trabajo (4-8 semanas) y al deporte (3 meses) tras coccigectomía: orientativos, no de una guía.
+- Ondas de choque, bloqueo del ganglio impar y radiofrecuencia: descritos de forma genérica por evidencia escasa.
+
+== columna/18-dolor-lumbar-persistente-tras-cirugia-de-columna (ES/EN) ==
+- Prevalencia 10-40 % (Thomson 2013, Br J Pain): rango clásico; no comprobado en texto completo.
+- Christelis et al. Pain Med 2021;22:807-18 (propuesta PSPS tipo 1/2): volumen y páginas de memoria, no verificados en búsqueda.
+- Schug et al. Pain 2019;160:45-52 (CIE-11 dolor posquirúrgico crónico): de memoria.
+- PROCESS (Kumar 2007) y North 2005: resultados expresados sin porcentajes (recuerdo ~48 % vs 9 % en PROCESS, no incluido).
+- Traeger et al. Cochrane 2023 CD014789: verificado por búsqueda (13 ensayos, 699 participantes; poco o ningún beneficio frente a placebo).
+- Hara et al. JAMA 2022;328:1506-14: de memoria (resultado sí seguro).
+- Tasa de recidiva de hernia y de reintervenciones: formulado sin cifras.
+- Tiempos de vuelta al trabajo tras discectomía (2-6 semanas sedentario, 2-3 meses físico) y artrodesis (3-6 meses): orientativos.
+- Versión inglesa: mención al British Spine Registry sin cifras.

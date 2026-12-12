@@ -1,0 +1,37 @@
+L10 - Datos no verificados o verificados solo parcialmente (redactado sin búsqueda directa salvo lo indicado)
+
+37 Fractura de rótula y rotura del aparato extensor
+- Incidencias de Clayton y Court-Brown 2008 (1,37 y 0,68 por 100.000/año): citadas de memoria.
+- Steinmetz S et al., Swiss Med Wkly 2020;150:w20165: la búsqueda confirmó una revisión práctica suiza de 2020 sobre fracturas de rótula; autores, volumen y número de artículo citados de memoria.
+- Hoshino 2013 (JBJS Am 95:653-9): referencia de memoria; no se dan cifras concretas de retirada de material.
+- Rockwood and Green 10.ª ed. con año 2024 y editores (Tornetta, Ricci, Ostrum...): año y editores sin comprobar.
+- Nota de la AEMPS sobre fluoroquinolonas de 2018: enlazada a la portada de la AEMPS, no a la nota concreta.
+- Estimación de casos en España (varios miles de fracturas, cientos de roturas tendinosas): extrapolación propia, sin fuente.
+- Protocolo de flexión progresiva (0-30° a 90° hacia la 6.ª semana) y criterios de fuerza: orientativos, varían según el centro.
+
+38 Fracturas de la meseta tibial
+- Elsoe 2015 (10,3/100.000): de memoria.
+- Gardner 2005 (más del 90 % con lesión de partes blandas, sobre todo del menisco externo): de memoria, formulado de forma general.
+- COTS 2006 (fijador circular frente a placas): se formula solo como «sin peores resultados funcionales»; la cifra de infecciones no se da.
+- Russell y Leighton 2008 (cemento de fosfato cálcico con menos hundimiento): de memoria.
+- Wasserstein 2014 (7,3 % de prótesis a 10 años, unas cinco veces más): de memoria.
+- Revisión sistemática de 2023 (conversión a prótesis en torno al 5 %): confirmada en la búsqueda, pero sin autores; se cita por título y enlace a PMC.
+- Reparto de la carga (60 % en el platillo medial): dato clásico de libro, sin fuente concreta.
+- Casos al año en España (4.000-5.000) y en el Reino Unido (unos 7.000): extrapolación propia.
+
+39 Fracturas de tibia y peroné
+- Court-Brown y McBirnie 1995 (26/100.000) y «una de cada cinco abiertas»: de memoria.
+- McQueen 2000 (36 % de los síndromes compartimentales): de memoria.
+- BOAST de fracturas abiertas (antibiótico en 1 h, desbridamiento en 12 h en las de energía alta, cobertura en 72 h): de memoria; conviene comprobar la versión vigente de la BOAST.
+- Dolor anterior de rodilla tras el clavo («hasta la mitad en algunas series»): formulado de forma imprecisa a propósito.
+- Umbrales de alineación aceptable para el tratamiento conservador: orientativos, de libro de texto.
+- Datos de los ensayos SPRINT, FLOW, TRUST, WOLLF, WHIST y PREVENT CLOT: de memoria (resultados principales).
+- Casos al año en España (10.000-12.000): extrapolación propia. Se quitó una referencia a Sarmiento por dudas en la cita.
+
+40 Esguince de tobillo
+- Waterman 2010 (2,15/1.000 personas-año): de memoria.
+- van Rijn 2008 (dolor residual entre el 5 % y el 46 %; recaídas entre el 3 % y el 34 %): de memoria.
+- Doherty 2016 (unas cuatro de cada diez con inestabilidad crónica al año): de memoria.
+- van Dijk 1996 (sensibilidad del 96 % y especificidad del 84 % con la exploración diferida): de memoria.
+- Hupperets 2009 (alrededor de un tercio menos de recaídas): de memoria.
+- No se encontró ninguna cifra de incidencia en España ni en el Reino Unido; se deja sin cifra.

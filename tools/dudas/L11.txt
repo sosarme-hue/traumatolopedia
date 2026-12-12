@@ -1,0 +1,45 @@
+Lote L11 - datos no verificados del todo (12/12/2026). Se hicieron 2 búsquedas web (Lisfranc artrodesis frente a RAFI; calcáneo abordaje del seno del tarso).
+
+41 Fracturas de tobillo (ES/EN)
+- Incidencia 100-180/100.000/año y 9 % de las fracturas del adulto (Court-Brown y Caesar 2006): de memoria, formulado como rango.
+- Proporciones unimaleolar (~2/3), bimaleolar (~1/4), trimaleolar (~7 %): cifras clásicas de manual, no reconsultadas.
+- SUPER-FIN (Kortekangas, BMJ 2022): número de participantes (247), volumen y paginación no verificados; citado sin número de artículo.
+- WAX (Bretherton, Lancet 2024): "más de 500 participantes" y año de memoria; citado sin volumen ni páginas.
+- AIM (Willett, JAMA 2016;316:1455-63; 620 participantes): de memoria.
+- EXACT (Moseley, JAMA Intern Med 2015;175:1527-34): revista, año y paginación de memoria.
+- POT-CAST/POT-KAST (van Adrichem, NEJM 2017;376:515-25): paginación de memoria.
+- Ramsey y Hamilton 1976 (reducción ~40 % del área de contacto con 1 mm): dato clásico, no reconsultado.
+- Saltzman 2005 (~70 % de artrosis de tobillo postraumática): de memoria.
+- BOAST de fracturas de tobillo (2016): año no reconfirmado; se enlaza a la página general de BOAST.
+- Infección tras RAFI 1-5 %: rango orientativo de manual.
+- Rockwood and Green 10.ª ed. (2024): año de edición no verificado.
+
+42 Rotura del tendón de Aquiles (ES/EN)
+- Ganestam 2016 (31/100.000 en 2013; KSSTA 24:3730-7): paginación de memoria.
+- Myhrvold NEJM 2022 (554 pacientes; rerrotura ~6 % frente a <1 %; más lesiones del sural con técnica mínimamente invasiva): cifras de memoria, formuladas de forma aproximada.
+- UKSTAR (Costa, Lancet 2020;395:441-8; 540 pacientes; ATRS a 9 meses): de memoria.
+- Ochen BMJ 2019 (reducción absoluta de rerrotura ~1,5-2 puntos): formulado de forma aproximada.
+- Sensibilidades de Matles (~88 %) y del hueco palpable (~73 %) (Maffulli 1998): de memoria.
+- "Hasta una de cada cinco roturas se pasa por alto": cifra clásica, no reconsultada.
+- Tasas de rerrotura (3-6 % / 1-3 %) e infección (2-5 %) de la tabla: rangos orientativos de la literatura.
+- Silbernagel 2012 (AJSM 40:1564-71) y déficit de fuerza 10-30 %: de memoria.
+- Zellers 2016 (~80 % vuelven al deporte): de memoria.
+- PATH-2 (Keene, BMJ 2019;367:l6132): número de artículo de memoria.
+- Avisos de la MHRA (solo en la versión inglesa): sin fecha concreta a propósito.
+
+43 Fractura de calcáneo (ES/EN)
+- Mitchell 2009 (The Foot 19:197-200; ~11/100.000): revista y paginación de memoria.
+- 60 % de fracturas del tarso, 1-2 % de todas, 75 % intraarticulares, 5-10 % bilaterales, ~10 % con fractura vertebral, ~10 % síndrome compartimental: cifras clásicas de manual.
+- Ensayo ELA frente a seno del tarso (186 fracturas, reclutamiento 2020-2023): verificado solo por el resumen de búsqueda (PMC11697837); revista y año exactos no confirmados.
+- Buckley 2002 (471 fracturas), UK HeFT 2014 (151 pacientes), Ågren 2013 (82 pacientes): números de memoria.
+- Cochrane Bruce y Sutherland 2013 (CD008628): número de revisión de memoria.
+- Ángulos de Böhler (20-40°) y Gissane (120-145°): valores de manual.
+- Sanders 1993 CORR (290):87-95 y Essex-Lopresti 1952 Br J Surg 39:395-419: paginación de memoria.
+
+44 Fracturas de los metatarsianos y lesión de Lisfranc (ES/EN)
+- Incidencia 70-80/100.000/año y 5-6 % de las fracturas: formulado como rango aproximado, sin fuente específica verificada.
+- Lisfranc ~0,2 % de las fracturas, 1/55.000/año, hasta 20 % no diagnosticadas: cifras clásicas no reconsultadas.
+- Ensayo Int Orthop 2022 (78 lesiones, favorece la artrodesis) y metanálisis 2024 (5 ensayos, 241 pacientes, sin superioridad): verificados solo por el resumen de búsqueda; autores no comprobados, por eso se citan por descripción, DOI y PMID.
+- Mologne 2005 ("cerca de la mitad" de fracasos con yeso): de memoria, formulado de forma aproximada.
+- Ly y Coetzee 2006, Nunley y Vertullo 2002, Myerson 1986, Lawrence y Botte 1993: paginación de memoria.
+- Ensayos sobre avulsión de la base del quinto (yeso frente a vendaje o calzado rígido): mencionados de forma genérica, sin citar uno concreto.

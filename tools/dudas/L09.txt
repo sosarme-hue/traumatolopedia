@@ -1,0 +1,38 @@
+L09 — Datos no verificados (redactados de memoria; búsquedas web limitadas al cupo)
+
+33 Lesiones del LCP y multiligamentosas
+- Sanders 2017 (KSSTA): incidencia de LCP aislado ~1,8/100.000/año; comprobar cifra exacta y páginas.
+- Fanelli y Edson 1995: 38 % de hemartrosis agudas en un centro de trauma (Part II, Arthroscopy 11:526-9).
+- Medina 2014 (CORR): lesión vascular ~18 % y nerviosa ~25 %; comprobar cifras exactas.
+- Mills 2004: ITB < 0,90 con sensibilidad del 100 %; comprobar.
+- Rubinstein 1994: sensibilidad/especificidad del cajón posterior ~90 % (citado como orientativo).
+- Winkler 2021 KSSTA 29:682-93 (part 2): no verificado el título exacto ni las páginas.
+- Ng, Myint, Ali. EFORT Open Rev 2020;5:145-55: no verificado.
+- Tasas de fracaso reparación/reconstrucción de la esquina posterolateral (37-40 % frente a 6-9 %, Stannard 2005 y Levy 2010): cifras aproximadas.
+- BOAST de lesiones arteriales asociadas a fracturas y luxaciones: enlace genérico a la página de BOAST; no verificado número ni año vigente.
+- Cifra de luxación de rodilla < 0,5 % de todas las luxaciones: dato clásico no verificado.
+
+34 Ligamentos colaterales
+- «~40 % de las lesiones ligamentosas de rodilla» para el LCM: dato clásico de series antiguas; sin fuente concreta citada.
+- Lundblad 2013 BJSM 47:759-62: título recordado («The UEFA injury study: 11-year data concerning 346 MCL injuries and time to return to play»); no verificado.
+- LaPrade 2007 (Arthroscopy): esquina posterolateral en ~9 % de hemartrosis agudas; comprobar.
+- LaPrade 2010 (AJSM): 3,2 mm y 9,8 mm de apertura en radiografía en estrés; expresado de forma aproximada.
+- Plazos de vuelta al deporte por grados (Kim 2016): rangos aproximados.
+- Chahla 2021 (esquina posteromedial) y Chahla 2019 (esquina posterolateral): existencia confirmada por búsqueda; el contenido de las recomendaciones se resume de memoria.
+
+35 Rotura de menisco
+- Incidencia de roturas traumáticas 60-70/100.000/año: dato clásico (Baker 1985), no verificado; formulado como «del orden de».
+- Noorduyn 2022 (seguimiento a 5 años de ESCAPE, JAMA Netw Open): citado sin número de artículo; comprobar.
+- DREAM (Skou, NEJM Evid 2022;1(2)): resultados confirmados por búsqueda (121 participantes, 26 % de cruces); comprobar volumen/número.
+- Hegedus 2007: sensibilidad/especificidad orientativas de la palpación de la interlínea y McMurray (~60-70 %).
+- Nepple 2012: fracaso de la sutura ~23 % a 5 años, expresado como «uno de cada cinco».
+- Afirmación sobre la lista de «No hacer» del Ministerio de Sanidad/sociedades españolas que incluye la artroscopia en la rodilla degenerativa: no verificado qué sociedad exacta la recoge.
+
+36 Luxación de rótula
+- Cochrane 2023 (Smith, CD008106.pub4): existencia y DOI confirmados; conclusión («la cirugía podría reducir las recurrencias, evidencia de baja calidad») resumida de memoria a partir de la versión de 2015 («sin cambios en las conclusiones»).
+- Huntington 2020 (AJSM 48:2552-62): no verificado.
+- Jaquith y Parikh 2017: recurrencia ~88 % con los cuatro factores; comprobar.
+- Schneider 2016: redislocación ~1,2 % y vuelta al deporte ~84 %; expresado de forma aproximada.
+- Desio 1998: LFRM ~50-60 % de la resistencia lateral; expresado como rango.
+- Sanders 2017 (AJSM 45:1012-7), artrosis femororrotuliana tras luxación: no verificado.
+- Smith 2015 (Knee 22:313-20), ensayo VMO frente a cuádriceps general: no verificado.

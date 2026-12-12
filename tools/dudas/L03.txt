@@ -1,0 +1,37 @@
+Lote L03 - datos no verificados del todo (12/12/2026). Búsquedas web: 3 (PROFHER-2, guía AAOS manguito 2025, metaanálisis bíceps distal 2021).
+
+09 Fractura del húmero proximal (ES/EN)
+- PROFHER-2: confirmado el protocolo (Trials 2023) y que el registro figura como completado; NO se encontraron resultados publicados, por eso no se citan. Autores y nº de artículo del protocolo no verificados (se cita como "PROFHER-2 Trial Team", sin volumen).
+- Court-Brown 2001: ~5 % de las fracturas e incidencia ~60-65/100.000: de memoria.
+- "Entre la mitad y las tres cuartas partes poco desplazadas", ">80 % por caída desde la propia altura" y "duplica el riesgo de nueva fractura": formulados de forma aproximada, de memoria.
+- DelPHI (Lopiz 2019, JSES 28:2259-71): paginación y lista de autores de memoria.
+- Cochrane Handoll 2022 (CD000434): año/número de memoria (la búsqueda mostró una tabla de CD000434 en PMC9211385, coherente con 2022).
+- Guía SEIOMM 2022 (Riancho et al., Rev Osteoporos Metab Miner): autores y revista sin verificar.
+- Arteria circunfleja posterior como aporte principal a la cabeza: estudios anatómicos (Hettrich 2010), citado sin referencia.
+
+10 Fractura de la diáfisis del húmero (ES/EN)
+- FISH (Rämö, JAMA 2020;323:1792-801): "en torno a tres de cada diez del grupo ortesis operados por falta de consolidación" de memoria; formulado de forma aproximada.
+- Oliver WM et al., Bone Joint J 2020;102-B:1475-83 (900 fracturas, Edimburgo): existencia y conclusión recordadas con confianza moderada; paginación no verificada.
+- Tasa de pseudoartrosis con ortesis "10-20 % en series recientes": rango aproximado, sin una referencia concreta.
+- Ekholm 2006 (14,5/100.000; 401 fracturas), Shao 2005 (11,8 %; recuperación ~70 % espontánea y ~88 % total), Sarmiento 2000 (~98 % consolidación en cerradas): de memoria.
+- Criterios de alineación aceptables (20° anterior, 30° varo, 3 cm): valores clásicos de manual atribuidos a Klenerman 1966.
+- Rockwood and Green 10.ª ed.: año y editores no verificados (se cita sin ellos).
+
+11 Rotura del manguito rotador (ES/EN)
+- Guía AAOS 2025: verificada su existencia (agosto de 2025, sustituye a la de 2019) por nota de prensa; no se leyó el texto completo, por eso no se citan recomendaciones concretas.
+- Kukkonen 2021 (JSES 30:2455-64, >5 años): referencia de memoria; tamaño muestral "unos 180 hombros" aproximado.
+- Moosmayer 2019: "una cuarta parte del grupo de fisioterapia acabó operada" de memoria.
+- Minagawa 2013 (20,7 %; ~65 % asintomáticas) y Tempelhof 1999 (13/20/31/51 %): de memoria.
+- START:REACTS (Lancet 2022;399:1954-63) y UKUFF (HTA 2015;19(80)): paginación de memoria.
+- Tasas de nueva rotura (<20 % pequeñas, >40 % grandes/masivas): rango aproximado.
+- Efecto de la infiltración de corticoides previa a la reparación: evidencia observacional, formulado con prudencia.
+
+12 Rotura del tendón del bíceps (ES/EN)
+- Cuzzolin 2021 (Orthop J Sports Med): cifras 89 vs 63 % (supinación) y 95 vs 83 % (flexión) confirmadas en la búsqueda; autores secundarios y número de artículo de memoria.
+- Kelly 2015 (Am J Sports Med 43:2012-7; 2,55/100.000) y Safran 2002 (1,2/100.000; tabaco 7,5 veces): de memoria.
+- Hook test (O'Driscoll 2007): "sensibilidad y especificidad cercanas al 100 %" del estudio original; muestra pequeña.
+- Mariani 1988: pérdida de fuerza "10-20 %" formulada de forma aproximada.
+- MacDonald 2020 (AJSM 48:1439-49): resultado resumido de forma general (función similar, menos Popeye con tenodesis).
+- Grewal 2012: perfil de complicaciones resumido de forma general.
+- Proporción 90-97 % de roturas proximales: cifra clásica de manual.
+- Miller's Review 9.ª ed.: editores no verificados.

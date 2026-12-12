@@ -1,0 +1,38 @@
+Lote L08 - datos no verificados del todo (12-12-2026)
+
+29 Luxación de cadera
+- Frecuencias (posterior ~85-90 %, anterior ~10-15 %; 2-5 % de todas las luxaciones articulares; lesiones asociadas en la mitad o tres cuartas partes): de memoria (Clegg 2010 y Rockwood), no reverificadas.
+- Luxación de prótesis primaria de cadera 1-3 %: rango orientativo de series y registros, sin cifra concreta del NJR/RNAE.
+- Ahmed et al. 2017 (EJOST 27:1109-16): OR ~5 confirmado en la búsqueda; autores y paginación de memoria.
+- Kellam y Ostrum 2016 (J Orthop Trauma 30:10-6) y Sahin et al. 2003 (J Trauma 54:520-9): citas de memoria; las cifras 4,8 % vs 52,9 % (Sahin) no se incluyeron en el texto.
+- Lesión del nervio ciático «en torno al 10 %» y «alrededor de la mitad de las lesiones parciales mejora»: orientativo, de memoria.
+- Clasificaciones Thompson-Epstein (1951) y Pipkin (1957): referencias de memoria.
+- Solo una fuente 2020-2026 (Rockwood 10.ª ed., 2024; año de edición de memoria): no se encontró una revisión sistemática reciente fiable con una sola búsqueda.
+- URL de OrthoInfo citada a la raíz del sitio.
+
+30 Fractura de la diáfisis del fémur
+- Incidencia ~10/100.000 (Enninghorst 2013; Weiss 2009): de memoria.
+- Fractura de cuello femoral ipsilateral 2-9 %: rango orientativo de memoria.
+- Black et al. NEJM 2020;383:743-53: resultados resumidos de forma cualitativa (sin cifras).
+- Guía AAOS de fracturas diafisarias de fémur infantiles: citada como 2015; no se comprobó si hay actualización (creo que la hubo hacia 2020). La recomendación de valorar maltrato en <36 meses y la tabla por edades son de memoria.
+- Pape 2007 (Ann Surg 246:491-9), Bone 1989 (JBJS Am 71:336-40), COTS 2003 (JBJS Am 85:2093-6): referencias de memoria.
+- Afirmación de mortalidad en mayores frágiles «del mismo orden que la fractura de cadera en algunos estudios»: formulada con prudencia, sin estudio concreto.
+- Dos fuentes 2020-2026: Black 2020 y Rockwood 2024.
+
+31 Fracturas periprotésicas
+- COMPOSE (Scrimshire 2022, BJJ 104-B:987-96; Mitchell 2022, BJJ 104-B:997-1008, DOI confirmado en búsqueda): conclusiones confirmadas; nombres de coautores no verificados (citados con «et al.»).
+- No se encontró un BOAST específico de fracturas periprotésicas; no se cita.
+- Incidencia ~1 % tras prótesis primaria de cadera, 0,3-2,5 % en rodilla: rangos de memoria (Lindahl 2005/2007; Abdel 2016).
+- Bhattacharyya 2007 (JBJS Am 89:2658-62): mortalidad al año ~11 % y asociación con demora y osteosíntesis en lugar de recambio, de memoria.
+- Lindahl 2007 (Injury 38:651-4) y Rorabeck y Taylor 1999: referencias de memoria.
+- Afirmación de que los registros asocian vástagos no cementados a más fractura precoz en mayores: conocida, sin cita exacta del NJR.
+
+32 Rotura del ligamento cruzado anterior
+- Sanders 2016: 68,6/100.000 (redondeado a 69), de memoria.
+- Precisión de las maniobras (Benjaminse 2006): Lachman ~85/94 %, cajón ~55 %, pivot shift ~98 % de especificidad: de memoria.
+- COMPARE (Reijman BMJ 2021;372:n375) y ACL SNNAP (Beard Lancet 2022;400:605-15): resultados resumidos de forma cualitativa; páginas de memoria.
+- Recomendación AAOS 2022 sobre reconstrucción en los primeros meses: resumida de memoria.
+- STABILITY (Getgood AJSM 2020;48:285-97), Filbay BJSM 2023;57:1490-7 (Cross Bracing), Kotsifaki BJSM 2023;57:500-14, Wiggins AJSM 2016, Webster y Hewett 2018: volumen y páginas de memoria.
+- Grindem 2016: «cada mes de retraso hasta los 9 meses redujo ~50 % el riesgo» (recuerdo 51 %).
+- Existencia del UK National Ligament Registry mencionada en la versión inglesa: de memoria.
+- NICE CKS «Knee pain: assessment» citado sin URL exacta.

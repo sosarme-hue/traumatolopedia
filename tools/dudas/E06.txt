@@ -1,0 +1,33 @@
+Lote E06 - datos no verificados del todo (12-12-2026)
+
+21 Displasia de cadera en el adulto / Hip dysplasia in adults
+- Prevalencia «3-5 %» del Copenhagen City Heart Study (Jacobsen y Sonne-Holm 2005): cifra recordada de forma aproximada; varía según umbral y sexo.
+- Fuente 7 (O'Connor MI, et al., Iowa Orthop J 2024): autoría y título tomados de un resultado de búsqueda; sin volumen ni páginas.
+- Fuente 8 (EFORT Open Rev, diciembre de 2024, revisión sobre definiciones y umbrales del ángulo centro-borde): no conozco los autores; citada sin ellos.
+- Fuente 9 (Tønning LU, et al., Arch Orthop Trauma Surg 2023): título aproximado; sin volumen ni páginas; no vi los resultados.
+- Lerch 2017 (un tercio de caderas a 30 años) y ANCHOR 2017: volumen y páginas de memoria.
+- Umbrales radiológicos (centro-borde anterior 20-25°, índice de extrusión > 25 %): valores habituales en la literatura, pero varían entre autores.
+- Que la artrosis de cadera sintomática en España sea «alrededor del 5 %» (EPISER 2016): de memoria (5,13 %).
+- Tiempos de rehabilitación tras la osteotomía periacetabular: orientativos, varían entre centros.
+
+22 Artrosis de rodilla / Knee osteoarthritis
+- EPISER 2016: artrosis de rodilla sintomática 13,8 % (de memoria).
+- GBD 2021 (Steinmetz 2023): 595 millones en 2020 y casi 1.000 millones en 2050 (de memoria).
+- Reino Unido: «uno de cada cinco mayores de 45 años en Inglaterra» (Versus Arthritis, aprox. 18 %) y «unas 100.000 prótesis primarias de rodilla al año» en el NJR: aproximados, sin verificar la edición del informe.
+- «Entre un 10 % y un 20 % sigue con dolor o insatisfacción tras la prótesis»: rango habitual en la literatura, sin fuente concreta citada.
+- GLA:D: «mejoras mantenidas al año», sin cifras concretas.
+- Que el Ministerio de Sanidad (Compromiso por la Calidad) incluya la artroscopia de lavado en las recomendaciones de «No hacer»: de memoria.
+
+23 Dolor femororrotuliano / Patellofemoral pain
+- Autores y paginación de la parte 2 del consenso de Manchester 2016 (Crossley KM, van Middelkoop M, Callaghan MJ, et al.; BJSM 2016;50:844-52): de memoria.
+- Winters M et al. BJSM 2021;55:369-77 (metaanálisis en red con actualización continua): paginación de memoria.
+- Lankhorst 2016: «una proporción importante sigue con dolor a los 5-8 años»; no di cifra porque no la recuerdo con seguridad.
+- Plantillas: alivio «hasta unas 6 semanas» según el consenso de 2016; aproximado.
+- Que aumentar la cadencia de zancada reduzca la carga femororrotuliana: basado en estudios biomecánicos, no en grandes ensayos clínicos.
+
+24 Tendinopatía rotuliana / Patellar tendinopathy
+- Prevalencias de Lian 2005 (voleibol 44,6 %, baloncesto 31,9 %, total 14,2 %) y Zwerver 2011 (8,5 %): de memoria.
+- Ensayo JUMPER (Breda 2021): sin cifras concretas de VISA-P porque no las recuerdo con seguridad.
+- Kongsgaard 2009: resultados descritos de forma cualitativa.
+- Tiempos de la rehabilitación y de la vuelta al deporte tras la cirugía (6-12 meses): orientativos.
+- Escala de Blazina (1973): descripción simplificada de los grados.

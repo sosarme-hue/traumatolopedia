@@ -1,0 +1,36 @@
+Lote E07 — datos no verificados del todo (12-12-2026)
+
+25 Síndrome de la cintilla iliotibial
+- «Alrededor del 10 % de las lesiones de carrera»: tomado del resumen de Sánchez-Alvarado et al., Front Sports Act Living 2024;6:1386456 (verificado por búsqueda); no he podido confirmar la lista completa de autores (citado como «et al.»).
+- Geisler PR, J Athl Train 2021;56:805-15: cita de memoria; título, volumen y páginas sin comprobar.
+- Serie de Fredericson 2000 (24 corredores, «la mayoría» sin dolor a las 6 semanas): la cifra exacta (22/24) no se ha comprobado, por eso se formula sin número.
+- Ensayo de ondas de choque radiales frente a terapia manual (Weckström y Söderström 2016): mencionado sin citar por no poder verificar la referencia.
+- Gunter y Schwellnus 2004: 18 corredores, de memoria.
+
+26 Quiste de Baker
+- Prevalencia «5 % a algo más del 30 %» en series de imagen: rango aproximado de las revisiones; no verificado cifra a cifra.
+- Van Nest DS et al., JBJS Rev 2020;8:e0139 y Zhou XN et al., J Orthop Surg Res 2016;11:22 (96,7 % frente a 84,6 %): verificados por búsqueda; volumen/página de Van Nest de memoria.
+- Acebes JC et al. 2006 (J Clin Ultrasound 34:113-7) y Köroğlu M et al. 2012 (Eur J Radiol 81:3466-71): de memoria, sin comprobar páginas.
+- Escala de Rauschning y Lindgren (1979): definición de grados de memoria.
+- EPISER2016 (artrosis de rodilla ~14 % en ≥20 años; Blanco FJ et al., Reumatol Clin 2021;17:461-70): de memoria.
+- Baker WM 1877, St Bartholomew's Hosp Rep 13:245-61: páginas de memoria.
+- Edad típica del quiste infantil (4-7 años) y resolución espontánea: dato de revisiones, sin cifra exacta.
+
+27 Bursitis de la rodilla y pata de ganso
+- No encontré revisión sistemática 2020-2026 específica de la pata de ganso; las fuentes recientes son guías de artrosis (NICE 2022, ACR/AF 2020).
+- Rennie y Saifuddin 2005 (2,5 % de resonancias de rodillas sintomáticas): cifra de memoria.
+- S. aureus ~80 % de bursitis sépticas: dato de revisiones (Aaron 2011, Lormeau 2019), de memoria.
+- Lormeau C et al., Joint Bone Spine 2019;86:583-8 y Baumbach SF et al., Arch Orthop Trauma Surg 2014;134:359-70: de memoria.
+- RD 1299/2006: inclusión de la bursitis prerrotuliana en el grupo 2 (posturas forzadas) de memoria; no comprobado el código exacto.
+- Reino Unido (solo ficha inglesa): bursitis/celulitis de rodilla por presión como «prescribed disease» del Industrial Injuries Disablement Benefit (creo que PD A6); no verificado, citado sin código.
+- Distancia de la bursa de la pata de ganso (4-6 cm bajo la interlínea): aproximada.
+
+28 Osteocondritis disecante
+- Chau MM et al., JBJS Am 2021;103:1132-51: verificado por búsqueda (volumen 103, n.º 12); páginas de memoria.
+- Kessler JI et al. 2014: incidencia 9,5/100.000 (6-19 años) de memoria; razón varones/mujeres «tres a cuatro veces» formulada de forma aproximada.
+- Curación conservadora «la mitad a dos tercios» de las lesiones juveniles estables (Wall et al. 2008): formulado de forma imprecisa a propósito.
+- Gunton MJ et al. 2013 (perforaciones, curación ~85-90 %): de memoria.
+- Conrad y Stanitski 2003 (signo de Wilson poco sensible): de memoria.
+- Andriolo L et al., Cartilage 2020;11:273-90: de memoria (la búsqueda confirmó una revisión sistemática de etiopatogenia, sin ver la cita completa).
+- Guía AAOS de OCD (2010; Chambers et al. 2011): no he comprobado si la AAOS la ha retirado o actualizado.
+- Proporción en el cóndilo interno («alrededor de dos tercios») y bilateralidad: aproximadas.

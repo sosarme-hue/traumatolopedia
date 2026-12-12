@@ -1,0 +1,41 @@
+Lote L06 - datos no verificados del todo (12/12/2026)
+
+21 Lesiones de los tendones de la mano / Hand tendon injuries
+- Incidencia de 33/100.000/año (de Jong 2014, Clin Orthop Surg): de memoria; no se comprobaron en el artículo el reparto exacto entre extensores y flexores ni el intervalo de edad (20-50 años).
+- Dedo de jersey en el anular "en torno a tres de cada cuatro casos": cifra clásica de las series, sin comprobar en la fuente original.
+- Rerrotura "en torno a un 4 %" tras reparación de flexores (Dy 2012): de memoria; comprobar en el metaanálisis.
+- Starr 2013: se resume como "algo más de movilidad con movilización activa y riesgo de rerrotura bajo en todos los grupos"; no se comprobaron las cifras exactas por grupo.
+- Collocott 2020 (J Hand Ther 33:13-24): citado de memoria; comprobar autores, volumen y páginas.
+- Tang 2012 (J Hand Surg Eur 37:279-85), Lalonde 2009 (Plast Reconstr Surg 123:623-5), Hirth 2016 (J Hand Ther 29:405-32): referencias de memoria; comprobar paginación.
+- Plazos de reparación (ideal en días, aceptable hasta unas dos semanas) y de vuelta al trabajo/deporte: orientativos según manuales y protocolos, no de una fuente única.
+- Estándares BSSH sobre reparación en unidades especializadas: mencionados sin cita de documento concreto ni año.
+
+22 Esguince del pulgar / Thumb sprain
+- Metaanálisis de 2021 en J Hand Surg Eur sobre ecografía (S 95 %, E 94 %) y RM (S 93 %, E 98 %) para la lesión de Stener: datos obtenidos de una búsqueda; NO se pudieron comprobar autores ni título exacto (la web de Oxford no era accesible). Completar la referencia 3.
+- Revisión "The Stener lesion and complete UCL injuries of the thumb: a review" (PMID 30865860, 2019): autores y revista sin comprobar.
+- Frecuencia de la lesión de Stener "más de la mitad en varias series": prudente; las cifras de la literatura oscilan mucho.
+- Umbrales de la maniobra de estrés (30-35° o >15° respecto al lado sano, sin tope): umbrales clásicos (Heyman 1993 y manuales); varían entre autores.
+- Campbell 1955 (JBJS Br 37:148-9), Pulos y Shin 2017 (JBJS Rev 5(2):e3), Ritting 2010, Mahajan 2013: de memoria; comprobar paginación.
+- Indicaciones quirúrgicas del fragmento óseo (desplazamiento "de varios milímetros", porcentaje de superficie articular): sin cifra exacta a propósito; no hay consenso.
+- Suture tape: se dice que su ventaja clínica a largo plazo sigue en estudio; no se buscó evidencia reciente.
+- No se encontraron dos fuentes 2020-2026 sólidas: solo el metaanálisis de 2021 (incompleto).
+
+23 Dedo en martillo / Mallet finger
+- Incidencia de unos 10/100.000/año y "lesión tendinosa más frecuente" (Clayton y Court-Brown, Injury 2008): de memoria; comprobar cifra exacta.
+- Peng et al. 2023 (J Plast Surg Hand Surg, PMID 36625383): datos de la búsqueda (13 estudios, 3 ECA, cirugía no superior); iniciales de los autores y título exacto sin comprobar.
+- Garberman 1994: "hasta unas 4 semanas" de retraso con resultados comparables; de memoria.
+- Duración de la férula (6 semanas óseo, 6-8 tendinoso, 2-4 nocturnas) y flexión inicial de 20-25°: protocolos habituales, variables entre centros.
+- Clasificación de Doyle: la referencia del capítulo (Green 3.ª ed., 1993) es de memoria.
+- Ishiguro 1997 (Tech Hand Up Extrem Surg 1:95-102): comprobar paginación.
+- Solo una fuente de 2020-2026 (Peng 2023); no se encontró otra revisión reciente fiable.
+
+24 Esguince cervical y latigazo cervical / Neck sprain and whiplash
+- ">300 casos/100.000/año atendidos en urgencias" (Holm 2008): de memoria; comprobar.
+- GBD 2021 neck pain "unos 200 millones" (Lancet Rheumatol 2024;6:e142-55): cifra (203 millones en 2020) y paginación de memoria.
+- "Mitad con molestias al año" y "una de cada cuatro o cinco con discapacidad moderada-grave": redondeos de Carroll 2008, Kamper 2008 y trabajos de Sterling; sin cifra exacta.
+- Ley 35/2015, art. 135 (traumatismos cervicales menores): se describen los criterios de causalidad de forma general; no se comprobó la redacción vigente ni posibles modificaciones posteriores.
+- Whiplash Injury Regulations 2021 (Reino Unido), vigentes desde el 31 de mayo de 2021: de memoria.
+- Andersen 2021 (Pain 162:1221-32): resultado resumido con prudencia (mejora del TEPT, efecto menos claro en dolor); comprobar.
+- StressModex 2019 (BJSM 53:1240-7) y Rosenfeld 2000/2003: de memoria.
+- Existe una guía australiana multidisciplinar del latigazo agudo y crónico (en elaboración en 2022, posiblemente publicada hacia 2024); no se citó por no poder confirmar su publicación.
+- Regla de Ritchie 2013: no se dan los puntos de corte (edad 35, NDI 32/40, hiperactivación) por no poder verificarlos.

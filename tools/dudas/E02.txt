@@ -1,0 +1,41 @@
+Lote E02 - datos no verificados del todo (12/12/2026). Búsquedas web: 4 (guía AAOS artrosis glenohumeral; revisiones recientes de neuropatía cubital, dos; epitrocleitis).
+
+05 Artrosis de hombro / Shoulder osteoarthritis (ES/EN)
+- Guía AAOS 2020 (Khazzam, Gee, Pearl; JAAOS 2020;28:790-4; doi 10.5435/JAAOS-D-20-00405): año, autores y paginación verificados en búsqueda; el contenido concreto de las recomendaciones (prótesis total preferible a hemiartroplastia, ácido hialurónico "evidencia limitada", ácido tranexámico) es de memoria, sin la fuerza de cada recomendación.
+- Prevalencia radiográfica 5-17 % en mayores de 60 años ("alrededor de 1 de cada 10"): de memoria (estudios japoneses tipo Kobayashi 2014 y escandinavos); formulada de forma aproximada.
+- Ibounig T et al., Scand J Surg 2021;110:441-51: referencia y paginación de memoria.
+- GBD 2021 artrosis: 595 millones en 2020 (Steinmetz, Lancet Rheumatol 2023;5:e508-22): de memoria.
+- NJR: "la prótesis invertida es ya el tipo de prótesis de hombro más registrado": de memoria, sin cifra; no reconsultado el informe vigente.
+- Supervivencia de prótesis de hombro "en torno al 90 % a los 10 años": orden de magnitud de registros/series, no de una fuente única.
+- Cochrane Singh 2010 (CD008089): título exacto ("Surgery for shoulder osteoarthritis") y autores de memoria.
+- Bercik 2016 (JSES 25:1601-6), Walch 1999 (J Arthroplasty 14:756-60), Samilson-Prieto 1983 (JBJS Am 65:456-60): paginación de memoria. Umbrales de Samilson-Prieto (<3, 3-7, >7 mm) de memoria.
+- Bloqueo/radiofrecuencia del nervio supraescapular: evidencia descrita de forma genérica.
+- Tiempos de rehabilitación tras prótesis (conducción 6 semanas, trabajo, deporte 4-6 meses): orientativos de protocolos habituales.
+- Campbell's 14.ª ed. (Azar, Beaty; 2021): editores y año de memoria.
+
+06 Epicondilitis / Lateral epicondylitis (ES/EN)
+- Shiri 2006 (prevalencia 1,3 % lateral y 0,4 % medial; Health 2000, ~5.000 adultos 30-64 años; pico 45-54): cifras de memoria, bastante seguras.
+- "Menos de 1 de cada 10 casos se relaciona con el tenis" y "cirugía en torno al 5 % o menos": cifras clásicas de revisiones, no verificadas.
+- Coombes 2013: recaídas "más de la mitad frente a alrededor de 1 de cada 10" (recuerdo 54 % vs 12 %); Smidt 2002 y Bisset 2006 "8 de cada 10 mejoran con espera": de memoria.
+- Guía JOSPT 2022 (Lucado et al., JOSPT 2022;52(12):CPG1-111): autores y paginación de memoria; contenido de las recomendaciones resumido de forma general.
+- Cochrane PRP 2021 (Karjalainen, CD010951): de memoria. Cochrane cirugía: se cita Buchbinder 2011 (CD003525) de memoria; puede existir actualización posterior.
+- Kroslak y Murrell 2018 (AJSM 46:1106-13), Tyler 2010 (JSES 19:917-22), Vaquero-Picado 2016 (EFORT Open Rev 1:391-7), Nirschl 1979 (JBJS Am 61:832-9): paginación de memoria.
+- Real Decreto 1299/2006 (BOE núm. 302, 19/12/2006): fecha de publicación de memoria; afirmación de que el grupo 2 está entre las enfermedades profesionales más comunicadas (CEPROSS) sin cifra.
+- Duración media 6 meses-2 años: orientativa.
+
+07 Epitrocleitis / Medial epicondylitis (ES/EN)
+- Revisión británica 2025 (PMC12931734) y revisión sistemática de técnicas quirúrgicas 2025 (PubMed 40131732): localizadas en búsqueda; se citan sin autores ni revista porque no se pudieron confirmar.
+- Stahl y Kaufman 1997 (JBJS Am 79:1648-52; beneficio a 6 semanas, no a 3 meses ni al año): de memoria.
+- Descatha 2003 (J Occup Environ Med 45:993-1001): referencia de memoria.
+- Gabel y Morrey 1995, Amin 2015, Barco y Antuña 2017 (EFORT Open Rev 2:362-71), O'Driscoll 2005: paginación de memoria.
+- "Tres veces menos frecuente que la epicondilitis": derivado de Shiri 2006 (0,4 vs 1,3 %).
+
+08 Atrapamiento del nervio cubital / Ulnar nerve entrapment (ES/EN)
+- Mondelli 2005 (incidencia ~25/100.000/año, 24,7 recordado; mayor en hombres): de memoria. Latinovic 2006 "orden de magnitud similar": sin cifra a propósito.
+- Metaanálisis 2022 de tratamiento conservador (PMC9902076; 89 % mejoría con férula vs 54 % con infiltración): cifras tomadas del resumen de la búsqueda; autores y revista no confirmados (se cita sin ellos).
+- Svernlöv 2009 ("en torno a 9 de cada 10 mejoraron"): de memoria.
+- van Veen 2015 (Muscle Nerve 52:380-5), Bartels 2005 (Neurosurgery 56:522-30), Zlowodzki 2007 (JBJS Am 89:2591-8), Caliandro 2016 (Cochrane CD006839), Staples y Calfee 2017 (JAAOS 25:e215-24), AAEM 1999 (Muscle Nerve 22:408-11): paginación de memoria.
+- Criterios AANEM (<50 m/s; caída >10 m/s) y punto de corte ecográfico ~10 mm²: de memoria; formulados como orientativos.
+- Clasificación de McGowan modificada (IIA/IIB): de memoria.
+- Tiempos de vuelta al trabajo y de recuperación motora (12-18 meses): orientativos.
+- No se encontró guía de práctica clínica de gran sociedad específica (coherente con lo que señalan las revisiones).
