@@ -1122,3 +1122,12 @@ h2.gh{margin:44px 0 16px;scroll-margin-top:90px}
 .mega li.msub{padding-left:18px;position:relative}
 .mega li.msub::before{content:"↳";position:absolute;left:2px;top:.25em;opacity:.55}
 @media (max-width:1180px){.menu a.mtop{display:none}.mega{border-top:0;margin-top:0;padding-top:4px}}
+/* Portada: H1 con la especialidad y el lema debajo (Alex, 13-12-2026) */
+.och h1.oh1{font-size:clamp(32px,3.4vw,46px);line-height:1.1;margin:0 0 14px;color:var(--ink)}
+.och .olema{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(30px,3.6vw,50px);line-height:1.08;letter-spacing:-.035em;margin:0 0 18px;color:var(--ink);text-wrap:balance}
+.och .olema em{color:var(--accent);font-style:normal}
+@media(max-width:480px){.och h1.oh1{font-size:30px}.och .olema{font-size:32px}}
+/* Regiones: pocos ejemplos y más protagonismo al enlace a la categoría completa */
+.och .oregmore{margin:8px 0 4px}
+.och .oregmore a{display:inline-block;padding:6px 14px;border:1px solid var(--accent);border-radius:999px;font-weight:600;font-size:13.5px;color:var(--accent);text-decoration:none;background:#fff}
+.och .oregmore a:hover{background:var(--accent);color:#fff}

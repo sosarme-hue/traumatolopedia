@@ -230,8 +230,8 @@ def home(lang, g, allsec):
              (str(n["fisioterapia-y-ortopedia"]), L("fichas de fisioterapia, rehabilitación y ortopedia técnica", "articles on physiotherapy, rehabilitation and orthotics")),
              ("1.000" if es else "1,000", L("preguntas tipo test en 5 exámenes de 200, en Medpedia", "multiple-choice questions in 5 exams of 200, on Medpedia"))]
     stats_h = "".join(f'<div><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in stats)
-    hero = (f'<section class="ohero" id="inicio"><div class="wrap"><div class="ohero-grid"><div><p class="eyebrow">{L("Traumatología y cirugía ortopédica", "Orthopaedics and trauma surgery")}</p>'
-            f'<h1>{L("Comprender el movimiento.<br><em>Recuperar la función.</em>", "Understand movement.<br><em>Restore function.</em>")}</h1>'
+    hero = (f'<section class="ohero" id="inicio"><div class="wrap"><div class="ohero-grid"><div><h1 class="oh1">{L("Traumatología y cirugía ortopédica", "Orthopaedics and trauma surgery")}</h1>'
+            f'<p class="olema">{L("Comprender el movimiento.<br><em>Recuperar la función.</em>", "Understand movement.<br><em>Restore function.</em>")}</p>'
             f'<p class="olead">{L("Huesos, articulaciones, músculos, tendones y ligamentos. Una mirada completa a las lesiones, sus tratamientos y el camino hacia la recuperación, con la fisioterapia y la rehabilitación en primer plano. Para pacientes, estudiantes y profesionales, con fuentes científicas citadas.", "Bones, joints, muscles, tendons and ligaments. Explore injuries, treatment options and the path to recovery, with physiotherapy and rehabilitation to the fore. For patients, students and professionals, with cited scientific sources.")}</p>'
             f'<form class="search" id="hero-search" role="search"><label class="olabel" for="hero-q">{L("¿Qué quieres comprender?", "What would you like to understand?")}</label>'
             f'<div class="osearch"><input id="hero-q" type="search" placeholder="{L("Rodilla, lumbalgia, resonancia…", "Knee, back pain, MRI…")}" autocomplete="off"><button type="submit">{L("Buscar", "Search")}</button></div></form>'
@@ -255,8 +255,8 @@ def home(lang, g, allsec):
         reg_h += (f'<article class="oregion" id="region-{rid}"><div class="oregtop"><span class="on" aria-hidden="true">{i:02d}</span><span class="ocnt">{n_les + n_enf + len(anat)} {L("fichas", "articles")}</span></div>'
                   f'<h3>{E(L(te, tn))}</h3>'
                   f'<p class="oregk">{L("Anatomía", "Anatomy")}</p><div class="oreglinks">{links(anat)}</div>'
-                  f'<p class="oregk">{L("Lesiones", "Injuries")}</p><div class="oreglinks">{links(les)}</div><p class="oregmore">{les_more}</p>'
-                  f'<p class="oregk">{L("Enfermedades", "Conditions") if enf_g[0][0] != "columna" else L("Enfermedades de la columna", "Spinal conditions")}</p><div class="oreglinks">{links(enf)}</div><p class="oregmore">{enf_more}</p>'
+                  f'<p class="oregk">{L("Lesiones", "Injuries")}</p><div class="oreglinks">{links(les[:2])}</div><p class="oregmore">{les_more}</p>'
+                  f'<p class="oregk">{L("Enfermedades", "Conditions") if enf_g[0][0] != "columna" else L("Enfermedades de la columna", "Spinal conditions")}</p><div class="oreglinks">{links(enf[:2])}</div><p class="oregmore">{enf_more}</p>'
                   f'<p class="oregsin">{L("Si empieza por un síntoma:", "If it starts with a symptom:")} {" · ".join(alink(x) for x in sin)}</p></article>')
 
     # galería de láminas (solo las que existen en el idioma de la página)
@@ -444,9 +444,8 @@ def home(lang, g, allsec):
 
     body = ('<div class="och">' + hero + regiones + sintomas + aviso + fisio + beyond + aprender + diag + trat + historia
             + bl + consulta + consulta_js + editorial + red + zoom_dlg + '</div>')
-    title = L("Traumatolopedia | Traumatología, fisioterapia y lesiones", "Traumatolopedia | Orthopaedics, physiotherapy and injuries")
-    desc = L("Enciclopedia de traumatología y cirugía ortopédica en español y en inglés: anatomía por regiones con láminas, lesiones y fracturas, enfermedades del aparato locomotor, columna, infancia y deporte, fisioterapia, rehabilitación y ortopedia técnica, urgencias, pruebas y tratamientos, con fuentes científicas actuales.",
-             "An encyclopedia of orthopaedics and trauma surgery in English and Spanish: regional anatomy with plates, injuries and fractures, musculoskeletal conditions, the spine, children and sport, physiotherapy, rehabilitation and orthotics, emergencies, tests and treatments, with up-to-date scientific sources.")
+    title = L("Traumatolopedia | Traumatología y cirugía ortopédica", "Traumatolopedia | Orthopaedics and trauma surgery")
+    desc = L("Enciclopedia de traumatología y cirugía ortopédica. Consulta lesiones, fracturas, pruebas y rehabilitación con láminas anatómicas y fuentes científicas.", "Encyclopaedia of orthopaedics and trauma surgery. Explore injuries, fractures, tests and rehabilitation with anatomical plates and scientific sources.")
     g["write"](path, g["page"](lang, path, title, desc, body, full_title=True, foot_net=False))
 
 

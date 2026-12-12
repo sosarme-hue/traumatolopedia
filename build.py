@@ -93,8 +93,8 @@ MEGA = {
            ("Find out more", ["guidelines", "advances", "history", "people"]),
            ("Learn", ["faq", "blog", "exams"])],
 }
-TOPNAV = {"es": ["anatomia", "lesiones", "enfermedades", "columna", "fisioterapia-y-ortopedia", "urgencias", "examenes"],
-          "en": ["anatomy", "injuries", "conditions", "spine", "physiotherapy-and-orthotics", "emergencies", "exams"]}
+TOPNAV = {"es": ["sintomas", "anatomia", "lesiones", "enfermedades", "fisioterapia-y-ortopedia", "urgencias", "examenes"],
+          "en": ["symptoms", "anatomy", "injuries", "conditions", "physiotherapy-and-orthotics", "emergencies", "exams"]}
 NOINDEX_FOLLOW = {"buscar/", "en/search/"}  # páginas útiles para navegar pero fuera del índice y del sitemap
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "temas/": "topics/", "buscar/": "search/"}
@@ -105,7 +105,7 @@ T = {
     "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Comprender el movimiento. Recuperar la función.",
                desc="Enciclopedia de traumatología y cirugía ortopédica en castellano y en inglés, con fisioterapia, rehabilitación y ortopedia técnica: anatomía por regiones, síntomas, lesiones y fracturas, enfermedades del aparato locomotor, columna, ortopedia infantil, deporte, urgencias, pruebas, tratamientos, fármacos y guías. Con fuentes científicas actuales.",
                foot="Traumatología, cirugía ortopédica, fisioterapia y rehabilitación. Información educativa para pacientes, estudiantes y profesionales: un síntoma no es un diagnóstico y una imagen necesita contexto clínico. Esta web no diagnostica ni sustituye una exploración; las decisiones requieren valoración profesional y contexto individual.",
-               help="¿Has sufrido un traumatismo grave, tienes un hueso que asoma por una herida, una extremidad fría, pálida o sin pulso, un dolor que no para de aumentar bajo un yeso o una férula, pérdida de fuerza o de sensibilidad en un brazo o una pierna, dolor de espalda con pérdida del control de la orina o las heces o adormecimiento en la zona genital, una articulación caliente e hinchada con fiebre, o una persona mayor tiene dolor de cadera y no puede apoyar la pierna tras una caída? Acude a urgencias o llama al <b>112</b>. No muevas a alguien con una posible lesión de columna salvo peligro inmediato. Para el resto de dudas, consulta a tu <b>médico o pediatra de familia</b>, a tu <b>enfermera</b>, a tu <b>fisioterapeuta</b> o a tu <b>traumatólogo</b>.",
+               help="<b>¿Urgencia?</b> Traumatismo grave, hueso que asoma, extremidad fría o sin pulso, o dolor que no cede bajo un yeso: llama al <b>112</b>. <a href=\"@@BASE@@urgencias/\">Cuándo ir a urgencias →</a>",
                sec="Secciones", proj="Proyecto", net="Red de webs", read="Leer →", upd="Actualización editorial", refs="Fuentes",
                rev="Revisión clínica", rev_pending="Revisión clínica independiente: pendiente",
                err="¿Has visto un error? Escríbenos a", by="Texto: Alejandro Rosàs, médico de familia",
@@ -117,7 +117,7 @@ T = {
     "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Understand movement. Restore function.",
                desc="An encyclopedia of orthopaedics and trauma surgery in English and Spanish, with physiotherapy, rehabilitation and orthotics: regional anatomy, symptoms, injuries and fractures, musculoskeletal conditions, the spine, paediatric orthopaedics, sport, emergencies, tests, treatments, medicines and guidelines. With up-to-date scientific sources.",
                foot="Orthopaedics, trauma surgery, physiotherapy and rehabilitation. Educational information for patients, students and professionals: a symptom is not a diagnosis and an image needs clinical context. This site does not diagnose or replace an examination; decisions need professional assessment and individual context.",
-               help="Have you had a major injury, is a bone showing through a wound, is a limb cold, pale or without a pulse, is pain getting steadily worse under a cast or splint, have you lost strength or feeling in an arm or leg, do you have back pain with loss of bladder or bowel control or numbness around the genitals, a hot swollen joint with a fever, or is an older person unable to put weight on a leg with hip pain after a fall? Go to A&amp;E or call <b>112 in Europe, 999 in the UK, or your local emergency number</b>. Do not move someone with a possible spinal injury unless they are in immediate danger. For anything else, see your <b>GP</b>, your <b>nurse</b>, your <b>physiotherapist</b> or your <b>orthopaedic surgeon</b>.",
+               help="<b>Emergency?</b> Major injury, bone through the skin, a cold or pulseless limb, or pain that keeps rising under a cast: call <b>112</b> (999 in the UK). <a href=\"@@BASE@@emergencies/\">When to go to A&amp;E →</a>",
                sec="Sections", proj="Project", net="Sister sites", read="Read →", upd="Editorial update", refs="Sources",
                rev="Clinical review", rev_pending="Independent clinical review: pending",
                err="Spotted a mistake? Write to", by="Text: Alejandro Rosàs, family physician",
