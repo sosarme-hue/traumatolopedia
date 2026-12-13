@@ -132,6 +132,7 @@
       '<p class="actions">' + (wrong.length ? '<button type="button" class="btn primary" id="ex-redo">' + esc(T.redo(wrong.length)) + "</button> " : "") +
       '<button type="button" class="btn" id="ex-new">' + esc(T.again) + "</button></p>" +
       (wrong.length ? "<h3>" + esc(T.toReview) + '</h3><ol class="ex-wrong">' + list + "</ol>" : "<p>" + esc(T.perfect) + "</p>") +
+      (D.cta ? '<div class="ex-cta"><h3>' + esc(D.cta.t) + "</h3><p>" + esc(D.cta.d) + '</p><p><a class="btn primary" href="' + esc(D.cta.url) + '" rel="noopener">' + esc(D.cta.b) + "</a></p></div>" : "") +
       "</div>";
     var rd = $("#ex-redo");
     if (rd) rd.addEventListener("click", function () { var keep = cfg.n; cfg.n = 0; start(wrong.map(function (it) { return it.q; })); cfg.n = keep; });

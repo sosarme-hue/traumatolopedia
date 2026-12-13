@@ -133,7 +133,12 @@ for L in C["langs"]:
     tx = L["tx"]
     # página del examen
     p, alt = L["path"], other["path"]
-    data = {"lang": L["code"], "base": "../" * depth(p), "cats": L["cats"], "levels": L["levels"], "tx": None, "qs": qdata(L, p)}
+    data = {"lang": L["code"], "base": "../" * depth(p), "cats": L["cats"], "levels": L["levels"], "tx": None, "qs": qdata(L, p),
+            "cta": ({"url": "https://medpedia.net/cuenta/?banco=traumatologia" + ("" if L["code"] == "es" else "&lang=en"),
+                     "t": "Exámenes de Traumatología y cirugía ortopédica", "d": "Ya has visto cómo se explica cada respuesta. En Medpedia tienes cinco exámenes de 200 preguntas, con explicaciones y fichas para repasar. La suscripción anual de 45 € incluye también los exámenes de las demás especialidades.", "b": "Ver los exámenes en Medpedia →"}
+                    if L["code"] == "es" else
+                    {"url": "https://medpedia.net/cuenta/?banco=traumatologia&lang=en",
+                     "t": "Orthopaedics and trauma surgery exams", "d": "You have seen how each answer is explained. On Medpedia there are five exams of 200 questions, with explanations and articles to revise. The 45 € annual subscription also includes the exams for every other specialty.", "b": "See the exams on Medpedia →"}) if "traumatolopedia" in json.dumps(C) else None}
     js_tx = L["jstx"]
     data_json = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     body = ('<div class="wrap narrow">'
