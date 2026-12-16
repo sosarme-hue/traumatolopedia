@@ -29,4 +29,4 @@ Traumatolopedia es una enciclopedia divulgativa. **Un síntoma no es un diagnós
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

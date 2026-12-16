@@ -63,4 +63,4 @@ We separate what has been shown from what is being researched and from what is f
 
 ## Corrections
 
-If you spot a mistake, write to [partenopides@gmail.com](mailto:partenopides@gmail.com). We correct it and update the article's date.
+If you spot a mistake, write to [info@medpedia.net](mailto:info@medpedia.net). We correct it and update the article's date.

@@ -29,4 +29,4 @@ Traumatolopedia is an educational encyclopedia. **A symptom is not a diagnosis a
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)
